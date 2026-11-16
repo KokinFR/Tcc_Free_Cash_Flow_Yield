@@ -1,0 +1,92 @@
+{
+  "cnpj": "61189288000189",
+  "name": "MARISA LOJAS S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "61189288000189",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "MARISA LOJAS S.A.",
+    "CD_CVM": "022055",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155950",
+    "DT_RECEB": "2026-03-31",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155950",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "022055"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T03:10:21.746573+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155950&numVersao=1&numProtocolo=022055DFP311220250100155950-76&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T03:10:22.176882+00:00",
+      "status": 200,
+      "bytes": 4263,
+      "sha256": "f20fdd8336ebecb2b8fd72667f8231105ac37048cf8132b4417f5eb0aca16111",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_61189288000189_155950_attempt1_f20fdd8336eb.bin",
+      "issue": "resposta_nao_e_pacote_nativo_zip"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155950",
+      "collected_at": "2026-11-15T03:10:22.510129+00:00",
+      "status": 200,
+      "bytes": 25662856,
+      "sha256": "3b118adadac5c65f03719394d378afea148eec4bdc499a789235321bd8a1f0a4",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_61189288000189_155950_attempt2_3b118adadac5.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "61189288000189",
+    "cvm": "022055",
+    "document_id": "155950",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjIwNTUiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_61189288000189_2026.json",
+    "sha256": "e3cff477ed5f559afd94928e185c09ac5158fbd69072f8f8dc3d1dfc111a5d29"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "022055",
+      "companyName": "MARISA LOJAS S.A.",
+      "tradingName": "LOJAS MARISA"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "31/03/2026 21:47:57",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155950",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155950&numVersao=1&numProtocolo=022055DFP311220250100155950-76&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-31T21:47:57",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "MARISA LOJAS S.A."
+  },
+  "members": [
+    "022055DFP31-12-2025v1.xml",
+    "155950_022055_15112026001040.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_61189288000189_155950_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155950",
+  "sha256": "3b118adadac5c65f03719394d378afea148eec4bdc499a789235321bd8a1f0a4",
+  "bytes": 25662856
+}

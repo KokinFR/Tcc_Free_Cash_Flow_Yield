@@ -1,0 +1,40 @@
+{
+  "cnpj": "15141799000103",
+  "ipe": {
+    "CNPJ_Companhia": "15.141.799/0001-03",
+    "Nome_Companhia": "CIA FERRO LIGAS BAHIA FERBASA",
+    "Codigo_CVM": "3069",
+    "Data_Referencia": "2025-12-01",
+    "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+    "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+    "Especie": "",
+    "Assunto": "",
+    "Data_Entrega": "2026-01-09",
+    "Tipo_Apresentacao": "AP - Apresentação",
+    "Protocolo_Entrega": "003069IPE011220250115617119-56",
+    "Versao": "1",
+    "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465479&numSequencia=990185&numVersao=1",
+    "cnpj": "15141799000103",
+    "index_archive": "docs/evidencias/etapa7/research/ipe_2026_recheck.zip",
+    "index_archive_sha256": "498337a805a0efb1f5856a79fa74c9507141b0b932ddf81f19a627dc46e5279e"
+  },
+  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465479&numSequencia=990185&numVersao=1",
+  "started_at": "2026-11-15T11:05:25.914985+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465479&numSequencia=990185&numVersao=1",
+      "status": 200,
+      "bytes": 80986,
+      "sha256": "814a283571933de20d34be4e9049f910b0d0db093bb80d5b5dac5a8fbd5dc284",
+      "file": "docs/evidencias/etapa10/capital/sources/15141799000103_990185_v1_814a28357193.pdf",
+      "collected_at": "2026-11-15T11:05:26.539475+00:00"
+    }
+  ],
+  "status": "retrieved",
+  "file": "docs/evidencias/etapa10/capital/sources/15141799000103_990185_v1_814a28357193.pdf",
+  "sha256": "814a283571933de20d34be4e9049f910b0d0db093bb80d5b5dac5a8fbd5dc284",
+  "bytes": 80986,
+  "pages": 1,
+  "extracted_pages": "docs/evidencias/etapa10/capital/sources/15141799000103_990185_v1_pages.json",
+  "finished_at": "2026-11-15T11:05:26.550139+00:00"
+}

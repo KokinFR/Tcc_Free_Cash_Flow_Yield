@@ -1,0 +1,46 @@
+[
+  {
+    "cnpj": "60851615000153",
+    "document_id": "155860",
+    "reference": "2025-12-31",
+    "version": "1",
+    "expected_quantities": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "issued": "607192",
+        "treasury": "0"
+      },
+      {
+        "class_id": "PNA",
+        "kind": "PN",
+        "issued": "992808",
+        "treasury": "0"
+      }
+    ],
+    "supporting_sources": [
+      {
+        "kind": "annual_capital_note",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1498494&numSequencia=1023200&numVersao=1",
+        "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1498494&numSequencia=1023200&numVersao=1",
+        "file": "../../etapa5/historical/annual_60851615000153_202512.pdf",
+        "sha256": "d5b933888d1f7d6b1718981f6245d8385df865af29bb675fd3972a0c81699fe4",
+        "pages": [
+          81,
+          82,
+          83
+        ],
+        "reference": "2025-12-31",
+        "disclosed_at": "2026-03-30",
+        "ipe_protocol": "001520IPE311220250102314124-35",
+        "version": "1"
+      }
+    ],
+    "reason": "A nota23(d), página82, declara expressamente ausência de novas emissões e compra de ações próprias durante o exercício abrangido. A nota23(a) dá607.192ON e992.808PN exatas, a média ponderada anual por espécie coincide com as emitidas, e a composição DFP tem tesourariazero. O conjunto documental dá cobertura ao intervalo30–31/12, sem exigir informe mensal redundante. Não se estende esta invariância a2026.",
+    "event_kind": "capital_invariance",
+    "from_date": "2025-12-30",
+    "to_date": "2025-12-31",
+    "scenario": "current",
+    "observed_events": []
+  }
+]

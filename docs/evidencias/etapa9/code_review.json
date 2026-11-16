@@ -1,0 +1,162 @@
+{
+  "review_kind": "independent_code_review_followup",
+  "started_at": "2026-11-15T06:04:53.000089+00:00",
+  "finished_at": "2026-11-15T06:04:54.121963+00:00",
+  "scope": "Leitura dos modulos e reproducao isolada dos sete achados; nenhuma alteracao de src/config/web, fontes, relatorios globais ou pointers. Artefatos desta revisao somente.",
+  "passed": true,
+  "test_result": {
+    "tests_run": 22,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed_ids": [
+      "test_accounting9.DocumentaryFcoConflictTests.test_different_scope_period_unit_or_no_difference_is_not_a_valid_conflict",
+      "test_accounting9.DocumentaryFcoConflictTests.test_same_scope_conflicting_fco_blocks_only_indicator_preserves_source_values",
+      "test_accounting9.DocumentedComponentTests.test_all_excluded_components_do_not_infer_zero_global_capex",
+      "test_accounting9.DocumentedComponentTests.test_documented_gross_components_of_zero_net_are_not_labelled_no_impact",
+      "test_accounting9.DocumentedComponentTests.test_incomplete_or_inconsistent_component_evidence_stays_pending",
+      "test_accounting9.DocumentedComponentTests.test_native_descendants_cannot_double_count_a_documentary_opening",
+      "test_accounting9.DocumentedComponentTests.test_other_document_or_statement_cannot_reuse_the_opening",
+      "test_accounting9.DocumentedComponentTests.test_other_row_value_unit_period_version_or_company_is_rejected",
+      "test_accounting9.DocumentedComponentTests.test_real_annual_document_opening_reconciles_and_reverses_wrong_positive_fcf",
+      "test_accounting9.DocumentedComponentTests.test_zero_net_component_child_cannot_be_hidden_under_included_parent",
+      "test_accounting9.DocumentedComponentTests.test_zero_net_component_receives_global_sign_block_and_is_not_observation",
+      "test_accounting9.LeaseMixedRegressionTests.test_explicit_non_cash_acquisition_is_not_cash_capex",
+      "test_accounting9.LeaseMixedRegressionTests.test_explicit_zero_acquisition_is_not_blocked_by_its_unneeded_classification",
+      "test_accounting9.LeaseMixedRegressionTests.test_isolated_lease_and_liability_payment_remain_outside_capex",
+      "test_accounting9.LeaseMixedRegressionTests.test_mixed_lease_asset_acquisition_is_not_wholly_excluded",
+      "test_accounting9.LeaseMixedRegressionTests.test_real_selected_dfc_cannot_publish_fcf_without_mixed_opening",
+      "test_accounting9.LeaseMixedRegressionTests.test_unidentified_investments_mixed_with_operating_assets_need_opening",
+      "test_accounting9.LeaseMixedRegressionTests.test_unknown_operating_asset_vocabulary_cannot_be_erased_by_lease_word",
+      "test_accounting9.LeaseMixedRegressionTests.test_zero_acquisition_does_not_resolve_unknown_nonzero_or_missing",
+      "test_accounting9.LeaseMixedRegressionTests.test_zero_other_without_operating_acquisition_does_not_infer_zero_capex",
+      "test_accounting9.MetadataProtectionTests.test_invalid_fco_review_is_attributed_to_fco_in_requirements",
+      "test_accounting9.MetadataProtectionTests.test_source_bytes_or_economic_decision_are_not_metadata_only_changes"
+    ],
+    "log": "test_different_scope_period_unit_or_no_difference_is_not_a_valid_conflict (test_accounting9.DocumentaryFcoConflictTests.test_different_scope_period_unit_or_no_difference_is_not_a_valid_conflict) ... ok\ntest_same_scope_conflicting_fco_blocks_only_indicator_preserves_source_values (test_accounting9.DocumentaryFcoConflictTests.test_same_scope_conflicting_fco_blocks_only_indicator_preserves_source_values) ... ok\ntest_all_excluded_components_do_not_infer_zero_global_capex (test_accounting9.DocumentedComponentTests.test_all_excluded_components_do_not_infer_zero_global_capex) ... ok\ntest_documented_gross_components_of_zero_net_are_not_labelled_no_impact (test_accounting9.DocumentedComponentTests.test_documented_gross_components_of_zero_net_are_not_labelled_no_impact) ... ok\ntest_incomplete_or_inconsistent_component_evidence_stays_pending (test_accounting9.DocumentedComponentTests.test_incomplete_or_inconsistent_component_evidence_stays_pending) ... ok\ntest_native_descendants_cannot_double_count_a_documentary_opening (test_accounting9.DocumentedComponentTests.test_native_descendants_cannot_double_count_a_documentary_opening) ... ok\ntest_other_document_or_statement_cannot_reuse_the_opening (test_accounting9.DocumentedComponentTests.test_other_document_or_statement_cannot_reuse_the_opening) ... ok\ntest_other_row_value_unit_period_version_or_company_is_rejected (test_accounting9.DocumentedComponentTests.test_other_row_value_unit_period_version_or_company_is_rejected) ... ok\ntest_real_annual_document_opening_reconciles_and_reverses_wrong_positive_fcf (test_accounting9.DocumentedComponentTests.test_real_annual_document_opening_reconciles_and_reverses_wrong_positive_fcf) ... ok\ntest_zero_net_component_child_cannot_be_hidden_under_included_parent (test_accounting9.DocumentedComponentTests.test_zero_net_component_child_cannot_be_hidden_under_included_parent) ... ok\ntest_zero_net_component_receives_global_sign_block_and_is_not_observation (test_accounting9.DocumentedComponentTests.test_zero_net_component_receives_global_sign_block_and_is_not_observation) ... ok\ntest_explicit_non_cash_acquisition_is_not_cash_capex (test_accounting9.LeaseMixedRegressionTests.test_explicit_non_cash_acquisition_is_not_cash_capex) ... ok\ntest_explicit_zero_acquisition_is_not_blocked_by_its_unneeded_classification (test_accounting9.LeaseMixedRegressionTests.test_explicit_zero_acquisition_is_not_blocked_by_its_unneeded_classification) ... ok\ntest_isolated_lease_and_liability_payment_remain_outside_capex (test_accounting9.LeaseMixedRegressionTests.test_isolated_lease_and_liability_payment_remain_outside_capex) ... ok\ntest_mixed_lease_asset_acquisition_is_not_wholly_excluded (test_accounting9.LeaseMixedRegressionTests.test_mixed_lease_asset_acquisition_is_not_wholly_excluded) ... ok\ntest_real_selected_dfc_cannot_publish_fcf_without_mixed_opening (test_accounting9.LeaseMixedRegressionTests.test_real_selected_dfc_cannot_publish_fcf_without_mixed_opening) ... ok\ntest_unidentified_investments_mixed_with_operating_assets_need_opening (test_accounting9.LeaseMixedRegressionTests.test_unidentified_investments_mixed_with_operating_assets_need_opening) ... ok\ntest_unknown_operating_asset_vocabulary_cannot_be_erased_by_lease_word (test_accounting9.LeaseMixedRegressionTests.test_unknown_operating_asset_vocabulary_cannot_be_erased_by_lease_word) ... ok\ntest_zero_acquisition_does_not_resolve_unknown_nonzero_or_missing (test_accounting9.LeaseMixedRegressionTests.test_zero_acquisition_does_not_resolve_unknown_nonzero_or_missing) ... ok\ntest_zero_other_without_operating_acquisition_does_not_infer_zero_capex (test_accounting9.LeaseMixedRegressionTests.test_zero_other_without_operating_acquisition_does_not_infer_zero_capex) ... ok\ntest_invalid_fco_review_is_attributed_to_fco_in_requirements (test_accounting9.MetadataProtectionTests.test_invalid_fco_review_is_attributed_to_fco_in_requirements) ... C:\\Users\\KokinFR\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n  from starlette.testclient import TestClient as TestClient  # noqa\nok\ntest_source_bytes_or_economic_decision_are_not_metadata_only_changes (test_accounting9.MetadataProtectionTests.test_source_bytes_or_economic_decision_are_not_metadata_only_changes) ... ok\n\n----------------------------------------------------------------------\nRan 22 tests in 0.605s\n\nOK\n"
+  },
+  "reviewed_files": {
+    "src/fcf/cash_components.py": "e814e046d5aa219541a89410b4b39685aa1f62d2cd6bc2defcc534f724451d88",
+    "src/fcf/reviews.py": "5cb5e959ba9f2c2571b7be37f17a619a868ef96f5147669241c4066ef5a5e29b",
+    "src/fcf/accounting.py": "cb6fbee91a1edbabe25eef7f14da87b8de9ecf9be5ea2f2c4b0712867f5b8f0a",
+    "src/fcf/diagnostics.py": "9a7db47b52de6dbc6b637556a59b639507b2ea00a664ab6f9032c3bff2880cb7",
+    "web/app.js": "7a90ca04e06d186e910ef5b2a89dbc58034c6723eaf6aa3012da64fc6b26ee27",
+    "scripts/register_stage9_evidence.py": "bae2cf8e29af00a4675596b87c143a3ddc0b3579b10e167bcd13dc6aca81588c",
+    "tests/test_accounting9.py": "723077b2e20a03df60ae31e45139bc23b46ba5c5727589d81b5ad13a349913d5",
+    "docs/evidencias/etapa9/smartfit/selected_annual_dfc.csv": "24fa817d622867e63c47f7fdd066dcc974a7dbef1e96a8c2e39bfbac04e5e83c",
+    "docs/evidencias/etapa9/smartfit/documented_account_reviews.json": "040f2b26a03a8d2054d15c13e75ceac242f8d899345093ed735689f0af478e48",
+    "docs/evidencias/etapa9/accounting/documented_account_reviews_v2.json": "fc527fd6e5c8fcad4f8f11b23468151caf4bc86b5cce690fcaeb967507bc019a"
+  },
+  "findings": [
+    {
+      "id": "CR9-01",
+      "title": "Hierarquia com abertura documental de agregado zero",
+      "original_observation": "Pai include cobria filha components de agregado zero e CAPEX bruto relevante, omitindo o desembolso.",
+      "fixed_behavior": "A hierarquia fica inconsistente; CAPEX e FCF ficam indisponiveis.",
+      "regression_tests": [
+        "test_accounting9.DocumentedComponentTests.test_zero_net_component_child_cannot_be_hidden_under_included_parent"
+      ],
+      "fixed_verified": true
+    },
+    {
+      "id": "CR9-02",
+      "title": "Abertura somente de componentes excluidos",
+      "original_observation": "A representacao components inferia CAPEX global zero sem aquisicao operacional declarada.",
+      "fixed_behavior": "Sem componente incluido ou base explicita de zero, preserva capex_nao_identificado.",
+      "regression_tests": [
+        "test_accounting9.DocumentedComponentTests.test_all_excluded_components_do_not_infer_zero_global_capex"
+      ],
+      "fixed_verified": true
+    },
+    {
+      "id": "CR9-03",
+      "title": "Rubricas mistas com arrendamento e investimentos genericos",
+      "original_observation": "Pagamentos de arrendamentos e equipamentos era excluido; aquisicao de imobilizado e investimentos diversos era integralmente incluida.",
+      "fixed_behavior": "Os dois objetos exigem abertura; pagamentos isolados de arrendamento e juros continuam excluidos.",
+      "regression_tests": [
+        "test_accounting9.LeaseMixedRegressionTests.test_isolated_lease_and_liability_payment_remain_outside_capex",
+        "test_accounting9.LeaseMixedRegressionTests.test_unidentified_investments_mixed_with_operating_assets_need_opening"
+      ],
+      "fixed_verified": true
+    },
+    {
+      "id": "CR9-04",
+      "title": "Protecao do hash em atualizacao de metadata",
+      "original_observation": "Trocar source_sha256 era aceito como fatos financeiros inalterados.",
+      "fixed_behavior": "Troca de bytes/hash deixa de ser atualizacao exclusiva de metadata.",
+      "regression_tests": [
+        "test_accounting9.MetadataProtectionTests.test_source_bytes_or_economic_decision_are_not_metadata_only_changes"
+      ],
+      "fixed_verified": true
+    },
+    {
+      "id": "CR9-05",
+      "title": "Bloqueio global em componente com agregado zero",
+      "original_observation": "Conflito de sinais bloqueava o FCF, mas a rubrica com CAPEX bruto era apresentada como observacao.",
+      "fixed_behavior": "A rubrica recebe blocks_fcf e sai das observacoes sem bloqueio.",
+      "regression_tests": [
+        "test_accounting9.DocumentedComponentTests.test_zero_net_component_receives_global_sign_block_and_is_not_observation"
+      ],
+      "fixed_verified": true
+    },
+    {
+      "id": "CR9-06",
+      "title": "Estrutura nula em componente",
+      "original_observation": "Um elemento null provocava AttributeError e interrompia a validacao.",
+      "fixed_behavior": "Estrutura invalida retorna revisao contabil invalida e preserva FCF indisponivel.",
+      "regression_tests": [
+        "test_accounting9.DocumentedComponentTests.test_incomplete_or_inconsistent_component_evidence_stays_pending"
+      ],
+      "fixed_verified": true
+    },
+    {
+      "id": "CR9-07",
+      "title": "Atribuicao de revisao invalida de FCO na matriz",
+      "original_observation": "revisao_contabil_invalida:6.01 mantinha fco_valid verdadeiro e derrubava capex_valid.",
+      "fixed_behavior": "A matriz invalida FCO e preserva a validacao independente do CAPEX.",
+      "regression_tests": [
+        "test_accounting9.MetadataProtectionTests.test_invalid_fco_review_is_attributed_to_fco_in_requirements"
+      ],
+      "fixed_verified": true
+    }
+  ],
+  "real_fixture_checks": {
+    "smartfit": {
+      "fco": 2092680000,
+      "capex": 2339120000,
+      "fcf": -246440000,
+      "coverage": "Teste real com coluna anual selecionada e abertura documentada; nao executa mercado."
+    },
+    "smto": {
+      "fco": 3224879000,
+      "capex": 2626198000,
+      "fcf": 598681000,
+      "coverage": "Replay isolado anterior em memoria corroborado; vinculo 157941/v1, consolidado, MIL/REAL, 2025-04-01 a 2026-03-31. Fontes primarias e escopo em accounting/primary_scope_verification.json."
+    }
+  },
+  "limits": [
+    "Nao equivale a auditoria universal das descricoes textuais ou a prova automatica do conteudo economico de qualquer PDF.",
+    "Os cenarios finais, cobertura total, capital/precos/eventos e navegador pertencem aos respectivos relatorios e execucoes finais.",
+    "Fixtures sinteticas mutadas demonstram as condicoes dos bugs; seus numeros nao substituem os resultados reais publicados.",
+    "A aprovacao cobre os hashes registrados; alteracoes posteriores exigem nova verificacao pertinente.",
+    "Uma abertura valida mantem exigencias de identidade, periodo, versao, escopo, moeda, escala, sinais e soma exata; ausencia documental nao virou zero."
+  ],
+  "packaging_script_validation": {
+    "script": "scripts/package_stage9_compact.py",
+    "sha256": "cef5d6b1cac0a65634d87d3bc6dbb3d7ee58180120f2b44221cd010e853a79ca",
+    "syntax_valid": true,
+    "standalone_verifier_syntax_valid": true,
+    "in_memory_crc_sha_check": {
+      "files": 2,
+      "zip_crc_verified": true,
+      "all_file_hashes_verified": true,
+      "safe_posix_paths": true,
+      "uncompressed_bytes": 151,
+      "manifest_sha256": "2846146232f211a56877e13b2d5c5071e11b0416f92b871db7734b5d411cad85"
+    },
+    "tampered_payload_rejected": true,
+    "safe_path_rejections_passed": true,
+    "build_executed": false,
+    "scope": "Somente importacao/AST e ZIP sintetico em BytesIO; nenhum pacote financeiro produzido."
+  }
+}

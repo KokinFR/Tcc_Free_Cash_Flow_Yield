@@ -1,0 +1,2575 @@
+{
+  "run_id": "20261115T034006_58923370",
+  "scenario": "latest",
+  "company": {
+    "cnpj": "08613550000198",
+    "cvm": "021180",
+    "name": "NEXPE PARTICIPAÇÕES S.A",
+    "sector": "Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "08613550000198",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "NEXPE PARTICIPAÇÕES S.A",
+      "CD_CVM": "021180",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155945",
+      "DT_RECEB": "2026-03-31",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155945",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "021180"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": -13169000.0,
+      "capex": null,
+      "fcf": null,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "-13169.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -13169000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-641.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -641000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Recompra de Ações",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "Terrenos Disponíveis para a Venda",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.03",
+          "description": "Titulos e Valores Mobiliários",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.04",
+          "description": "Investimentos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.05",
+          "description": "Ativo Imobilizado",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.06",
+          "description": "Ativo Intangível",
+          "raw_value": "-22.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -22000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "capex_contribution": null,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "classification_pending",
+          "calculation_message": "Classificação pendente",
+          "blocks_fcf": true,
+          "blocking_issues": [
+            "capex_ambiguo:6.02.06"
+          ]
+        },
+        {
+          "code": "6.02.07",
+          "description": "Ativo Intangível Contas a Pagar_Aquisição de Empresas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Rubrica mistura aquisição operacional e investimento financeiro/societário",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.08",
+          "description": "Terrenos Disponíveis para Venda",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.09",
+          "description": "Partes relacionadas",
+          "raw_value": "101.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 101000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "capex_contribution": null,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "classification_pending",
+          "calculation_message": "Classificação pendente",
+          "blocks_fcf": true,
+          "blocking_issues": [
+            "capex_ambiguo:6.02.09"
+          ]
+        },
+        {
+          "code": "6.02.10",
+          "description": "Caixa Líquido gerado (consumido) nas atividades descontinuadas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.11",
+          "description": "Direito de uso em arrendamentos",
+          "raw_value": "-720.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -720000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento isolado, sem aquisição operacional identificada; fora da medida principal",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.03.04",
+          "description": "Arrendamento Custo Amortizado",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente",
+          "economic_decision": "exclude",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [
+        "capex_ambiguo:6.02.06",
+        "capex_ambiguo:6.02.09",
+        "capex_nao_identificado"
+      ],
+      "warnings": [],
+      "observations": [
+        {
+          "code": "6.02.01",
+          "description": "Recompra de Ações",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional"
+        },
+        {
+          "code": "6.02.02",
+          "description": "Terrenos Disponíveis para a Venda",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Receita de alienação não é desembolso de aquisição"
+        },
+        {
+          "code": "6.02.03",
+          "description": "Titulos e Valores Mobiliários",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.04",
+          "description": "Investimentos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.05",
+          "description": "Ativo Imobilizado",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.07",
+          "description": "Ativo Intangível Contas a Pagar_Aquisição de Empresas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Rubrica mistura aquisição operacional e investimento financeiro/societário"
+        },
+        {
+          "code": "6.02.08",
+          "description": "Terrenos Disponíveis para Venda",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Receita de alienação não é desembolso de aquisição"
+        },
+        {
+          "code": "6.02.10",
+          "description": "Caixa Líquido gerado (consumido) nas atividades descontinuadas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.03.04",
+          "description": "Arrendamento Custo Amortizado",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": null,
+          "reason": "Arrendamento não incorporado automaticamente"
+        }
+      ],
+      "provisional_fcf": null,
+      "status": "pending"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "08.613.550/0001-98",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "NEXPE PARTICIPAÇÕES S.A",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "2655569",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "2655569",
+        "QT_ACAO_ORDIN_TESOURO": "0",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "0"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "partial_value": 5921918.920650959,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "NEXP3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 158868, referência 2026-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": 2655569,
+          "treasury": 0,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "quantity_location": "DFP composição de capital ID155945 e FRE ID149341 / capital ID336479",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "08.613.550/0001-98",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "NEXPE PARTICIPAÇÕES S.A",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "2655569",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "2655569",
+              "QT_ACAO_ORDIN_TESOURO": "0",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "0"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "08.613.550/0001-98",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "2",
+                "ID_Documento": "149341",
+                "Nome_Companhia": "NEXPE PARTICIPAÇÕES S.A",
+                "ID_Capital_Social": "336479",
+                "Tipo_Capital": "Capital Emitido",
+                "Data_Autorizacao_Aprovacao": "2022-12-27",
+                "Valor_Capital": "828684951.80",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "2655569",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "2655569"
+              },
+              {
+                "CNPJ_Companhia": "08.613.550/0001-98",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "2",
+                "ID_Documento": "149341",
+                "Nome_Companhia": "NEXPE PARTICIPAÇÕES S.A",
+                "ID_Capital_Social": "336481",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2022-12-27",
+                "Valor_Capital": "828684951.80",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "2655569",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "2655569"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "08613550000198",
+              "document_id": "155945",
+              "reference": "2025-12-31",
+              "version": "1",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": 2655569,
+              "treasury": 0,
+              "scale": "1",
+              "precision": "exact_cross_source",
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155945 e FRE ID149341 / capital ID336479",
+              "unit_evidence": {
+                "method": "exact_cross_source_counts",
+                "dfp_raw": {
+                  "CNPJ_CIA": "08.613.550/0001-98",
+                  "DT_REFER": "2025-12-31",
+                  "VERSAO": "1",
+                  "DENOM_CIA": "NEXPE PARTICIPAÇÕES S.A",
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "2655569",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "2655569",
+                  "QT_ACAO_ORDIN_TESOURO": "0",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "0"
+                },
+                "fre_records": [
+                  {
+                    "CNPJ_Companhia": "08.613.550/0001-98",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "2",
+                    "ID_Documento": "149341",
+                    "Nome_Companhia": "NEXPE PARTICIPAÇÕES S.A",
+                    "ID_Capital_Social": "336479",
+                    "Tipo_Capital": "Capital Emitido",
+                    "Data_Autorizacao_Aprovacao": "2022-12-27",
+                    "Valor_Capital": "828684951.80",
+                    "Prazo_Integralizacao": "",
+                    "Quantidade_Acoes_Ordinarias": "2655569",
+                    "Quantidade_Acoes_Preferenciais": "0",
+                    "Quantidade_Total_Acoes": "2655569"
+                  },
+                  {
+                    "CNPJ_Companhia": "08.613.550/0001-98",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "2",
+                    "ID_Documento": "149341",
+                    "Nome_Companhia": "NEXPE PARTICIPAÇÕES S.A",
+                    "ID_Capital_Social": "336481",
+                    "Tipo_Capital": "Capital Integralizado",
+                    "Data_Autorizacao_Aprovacao": "2022-12-27",
+                    "Valor_Capital": "828684951.80",
+                    "Prazo_Integralizacao": "",
+                    "Quantidade_Acoes_Ordinarias": "2655569",
+                    "Quantidade_Acoes_Preferenciais": "0",
+                    "Quantidade_Total_Acoes": "2655569"
+                  }
+                ],
+                "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+              },
+              "ingestion_mode": "automatic_cvm_reconciliation",
+              "capital_record_id": "7fb9337267d939ef964d8e0b4d221be9a53902fd431fb33116bd6c7f439ca698"
+            }
+          ],
+          "position_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155945 e FRE ID149341 / capital ID336479",
+              "record_id": "7fb9337267d939ef964d8e0b4d221be9a53902fd431fb33116bd6c7f439ca698",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155945 e FRE ID149341 / capital ID336479",
+              "record_id": "7fb9337267d939ef964d8e0b4d221be9a53902fd431fb33116bd6c7f439ca698",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "price": 2.2300000190734863,
+          "price_date": "2026-11-12",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/NEXP3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "NEXP3",
+            "symbol": "NEXP3.SA",
+            "date": "2026-11-12",
+            "price": 2.2300000190734863,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-13T17:06:44.105552+00:00",
+            "source": "https://finance.yahoo.com/quote/NEXP3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "2.2300000190734863",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-13",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-14",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "library_version": "1.8.0",
+            "query_id": "a7f0dbc2f9bd2cbd91d3011ea66e399adc92dc3aec825c74f0237066c4a4f594",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\a7f0dbc2f9bd2cbd91d3011ea66e399adc92dc3aec825c74f0237066c4a4f594_1794589604648481600.json.gz",
+            "snapshot_sha256": "cc895f44852d9617fc5d19183a0d330ff27857385cb270c6139e395c20469506",
+            "requested_date": "2026-11-13",
+            "valuation_mode": "latest"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [],
+          "outstanding": 2655569,
+          "issued_exact": "2655569",
+          "treasury_exact": "0",
+          "outstanding_exact": "2655569",
+          "value": 5921918.920650959,
+          "value_exact": "5921918.9206509589402047"
+        }
+      ],
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "warnings": [],
+      "evidence": {
+        "cnpj": "08613550000198",
+        "document_id": "155945",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "NEXP3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 158868, referência 2026-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": 2655569,
+            "treasury": 0,
+            "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "quantity_location": "DFP composição de capital ID155945 e FRE ID149341 / capital ID336479",
+            "precision": "exact_cross_source",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "08.613.550/0001-98",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "NEXPE PARTICIPAÇÕES S.A",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "2655569",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "2655569",
+                "QT_ACAO_ORDIN_TESOURO": "0",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "0"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "08.613.550/0001-98",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "2",
+                  "ID_Documento": "149341",
+                  "Nome_Companhia": "NEXPE PARTICIPAÇÕES S.A",
+                  "ID_Capital_Social": "336479",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2022-12-27",
+                  "Valor_Capital": "828684951.80",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "2655569",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "2655569"
+                },
+                {
+                  "CNPJ_Companhia": "08.613.550/0001-98",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "2",
+                  "ID_Documento": "149341",
+                  "Nome_Companhia": "NEXPE PARTICIPAÇÕES S.A",
+                  "ID_Capital_Social": "336481",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2022-12-27",
+                  "Valor_Capital": "828684951.80",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "2655569",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "2655569"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "position_records": [
+              {
+                "cnpj": "08613550000198",
+                "document_id": "155945",
+                "reference": "2025-12-31",
+                "version": "1",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": 2655569,
+                "treasury": 0,
+                "scale": "1",
+                "precision": "exact_cross_source",
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155945 e FRE ID149341 / capital ID336479",
+                "unit_evidence": {
+                  "method": "exact_cross_source_counts",
+                  "dfp_raw": {
+                    "CNPJ_CIA": "08.613.550/0001-98",
+                    "DT_REFER": "2025-12-31",
+                    "VERSAO": "1",
+                    "DENOM_CIA": "NEXPE PARTICIPAÇÕES S.A",
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "2655569",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "2655569",
+                    "QT_ACAO_ORDIN_TESOURO": "0",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "0"
+                  },
+                  "fre_records": [
+                    {
+                      "CNPJ_Companhia": "08.613.550/0001-98",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "2",
+                      "ID_Documento": "149341",
+                      "Nome_Companhia": "NEXPE PARTICIPAÇÕES S.A",
+                      "ID_Capital_Social": "336479",
+                      "Tipo_Capital": "Capital Emitido",
+                      "Data_Autorizacao_Aprovacao": "2022-12-27",
+                      "Valor_Capital": "828684951.80",
+                      "Prazo_Integralizacao": "",
+                      "Quantidade_Acoes_Ordinarias": "2655569",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "2655569"
+                    },
+                    {
+                      "CNPJ_Companhia": "08.613.550/0001-98",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "2",
+                      "ID_Documento": "149341",
+                      "Nome_Companhia": "NEXPE PARTICIPAÇÕES S.A",
+                      "ID_Capital_Social": "336481",
+                      "Tipo_Capital": "Capital Integralizado",
+                      "Data_Autorizacao_Aprovacao": "2022-12-27",
+                      "Valor_Capital": "828684951.80",
+                      "Prazo_Integralizacao": "",
+                      "Quantidade_Acoes_Ordinarias": "2655569",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "2655569"
+                    }
+                  ],
+                  "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                  "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+                },
+                "ingestion_mode": "automatic_cvm_reconciliation",
+                "capital_record_id": "7fb9337267d939ef964d8e0b4d221be9a53902fd431fb33116bd6c7f439ca698"
+              }
+            ],
+            "position_sources": [
+              {
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155945 e FRE ID149341 / capital ID336479",
+                "record_id": "7fb9337267d939ef964d8e0b4d221be9a53902fd431fb33116bd6c7f439ca698",
+                "capital_document_id": null,
+                "source_reference": null
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155945 e FRE ID149341 / capital ID336479",
+                "record_id": "7fb9337267d939ef964d8e0b4d221be9a53902fd431fb33116bd6c7f439ca698",
+                "capital_document_id": null,
+                "source_reference": null
+              }
+            ],
+            "price": 2.2300000190734863,
+            "price_date": "2026-11-12",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/NEXP3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "NEXP3",
+              "symbol": "NEXP3.SA",
+              "date": "2026-11-12",
+              "price": 2.2300000190734863,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:06:44.105552+00:00",
+              "source": "https://finance.yahoo.com/quote/NEXP3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "2.2300000190734863",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "a7f0dbc2f9bd2cbd91d3011ea66e399adc92dc3aec825c74f0237066c4a4f594",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\a7f0dbc2f9bd2cbd91d3011ea66e399adc92dc3aec825c74f0237066c4a4f594_1794589604648481600.json.gz",
+              "snapshot_sha256": "cc895f44852d9617fc5d19183a0d330ff27857385cb270c6139e395c20469506",
+              "requested_date": "2026-11-13",
+              "valuation_mode": "latest"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": []
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "08613550000198",
+            "document_id": "155945",
+            "reference": "2025-12-31",
+            "version": "1",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 2655569,
+            "treasury": 0,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155945 e FRE ID149341 / capital ID336479",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "08.613.550/0001-98",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "NEXPE PARTICIPAÇÕES S.A",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "2655569",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "2655569",
+                "QT_ACAO_ORDIN_TESOURO": "0",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "0"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "08.613.550/0001-98",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "2",
+                  "ID_Documento": "149341",
+                  "Nome_Companhia": "NEXPE PARTICIPAÇÕES S.A",
+                  "ID_Capital_Social": "336479",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2022-12-27",
+                  "Valor_Capital": "828684951.80",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "2655569",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "2655569"
+                },
+                {
+                  "CNPJ_Companhia": "08.613.550/0001-98",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "2",
+                  "ID_Documento": "149341",
+                  "Nome_Companhia": "NEXPE PARTICIPAÇÕES S.A",
+                  "ID_Capital_Social": "336481",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2022-12-27",
+                  "Valor_Capital": "828684951.80",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "2655569",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "2655569"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation",
+            "capital_record_id": "7fb9337267d939ef964d8e0b4d221be9a53902fd431fb33116bd6c7f439ca698"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ],
+            "records": [
+              {
+                "cnpj": "08613550000198",
+                "document_id": "155945",
+                "reference": "2025-12-31",
+                "version": "1",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": 2655569,
+                "treasury": 0,
+                "scale": "1",
+                "precision": "exact_cross_source",
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155945 e FRE ID149341 / capital ID336479",
+                "unit_evidence": {
+                  "method": "exact_cross_source_counts",
+                  "dfp_raw": {
+                    "CNPJ_CIA": "08.613.550/0001-98",
+                    "DT_REFER": "2025-12-31",
+                    "VERSAO": "1",
+                    "DENOM_CIA": "NEXPE PARTICIPAÇÕES S.A",
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "2655569",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "2655569",
+                    "QT_ACAO_ORDIN_TESOURO": "0",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "0"
+                  },
+                  "fre_records": [
+                    {
+                      "CNPJ_Companhia": "08.613.550/0001-98",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "2",
+                      "ID_Documento": "149341",
+                      "Nome_Companhia": "NEXPE PARTICIPAÇÕES S.A",
+                      "ID_Capital_Social": "336479",
+                      "Tipo_Capital": "Capital Emitido",
+                      "Data_Autorizacao_Aprovacao": "2022-12-27",
+                      "Valor_Capital": "828684951.80",
+                      "Prazo_Integralizacao": "",
+                      "Quantidade_Acoes_Ordinarias": "2655569",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "2655569"
+                    },
+                    {
+                      "CNPJ_Companhia": "08.613.550/0001-98",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "2",
+                      "ID_Documento": "149341",
+                      "Nome_Companhia": "NEXPE PARTICIPAÇÕES S.A",
+                      "ID_Capital_Social": "336481",
+                      "Tipo_Capital": "Capital Integralizado",
+                      "Data_Autorizacao_Aprovacao": "2022-12-27",
+                      "Valor_Capital": "828684951.80",
+                      "Prazo_Integralizacao": "",
+                      "Quantidade_Acoes_Ordinarias": "2655569",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "2655569"
+                    }
+                  ],
+                  "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                  "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+                },
+                "ingestion_mode": "automatic_cvm_reconciliation",
+                "capital_record_id": "7fb9337267d939ef964d8e0b4d221be9a53902fd431fb33116bd6c7f439ca698"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "7fb9337267d939ef964d8e0b4d221be9a53902fd431fb33116bd6c7f439ca698"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "latest",
+        "valuation_date": "2026-11-15",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "capital_scale_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155945 e FRE ID149341 / capital ID336479",
+            "record_id": "7fb9337267d939ef964d8e0b4d221be9a53902fd431fb33116bd6c7f439ca698"
+          }
+        ],
+        "capital_scale_basis": "documented_sources_agree_on_units",
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "NEXP3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-12",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "NEXP3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-12",
+            "quote_date_basis": "class_price",
+            "verified": false,
+            "mode": "missing",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-31",
+          "2026-11-12"
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "valuation_state": "partial",
+      "reconstruction_state": "complete",
+      "component_coverage": {
+        "expected_classes": 1,
+        "valued_classes": 1,
+        "invalid_component": false
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "partial_value_exact": "5921918.9206509589402047",
+      "valuation_date": "2026-11-15",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2026-11-12"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "date_audit": [
+        {
+          "cnpj": "08613550000198",
+          "class_id": "ON",
+          "ticker": "NEXP3",
+          "requested_date": "2026-11-15",
+          "quote_requested_date": "2026-11-13",
+          "effective_quote_date": "2026-11-12",
+          "collected_at": "2026-11-13T17:06:44.105552+00:00",
+          "collected_at_local": "2026-11-13T14:06:44.105552-03:00",
+          "collected_after_run_started": false,
+          "provider": "yfinance",
+          "quote_from_cache": null,
+          "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\a7f0dbc2f9bd2cbd91d3011ea66e399adc92dc3aec825c74f0237066c4a4f594_1794589604648481600.json.gz",
+          "snapshot_sha256": "cc895f44852d9617fc5d19183a0d330ff27857385cb270c6139e395c20469506",
+          "requested_in_collection": false,
+          "same_collection": false,
+          "latest_attempt_status": null,
+          "latest_attempt_collected_at": null,
+          "freshness_status": "prior_snapshot_not_refreshed",
+          "reason": "Snapshot de pregão anterior preservado; a coleta deste lote não o substituiu nem comprova a atualidade do fechamento."
+        }
+      ],
+      "source_research": []
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-12",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-12",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "NEXP3",
+            "ticker_original": "NEXP3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 158868, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-12",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2007-10-26",
+            "DT_CANCEL": "",
+            "DT_REG": "2007-10-26",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": null,
+    "valuation_mode": "latest",
+    "scenario": "latest",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "capex_ambiguo:6.02.06",
+      "capex_ambiguo:6.02.09",
+      "capex_nao_identificado",
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [],
+    "tickers": [
+      "NEXP3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "fcf",
+        "label": "FCO e CAPEX anuais",
+        "codes": [
+          "capex_ambiguo:6.02.06",
+          "capex_ambiguo:6.02.09",
+          "capex_nao_identificado"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "fcf",
+          "label": "FCO e CAPEX anuais",
+          "codes": [
+            "capex_ambiguo:6.02.06",
+            "capex_ambiguo:6.02.09",
+            "capex_nao_identificado"
+          ]
+        },
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "capex_ambiguo:6.02.06",
+        "capex_ambiguo:6.02.09",
+        "capex_nao_identificado",
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": null
+  },
+  "requirements": {
+    "cnpj": "08613550000198",
+    "cvm": "021180",
+    "name": "NEXPE PARTICIPAÇÕES S.A",
+    "scenario": "latest",
+    "valuation_date": "2026-11-15",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "08613550000198",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "NEXPE PARTICIPAÇÕES S.A",
+      "CD_CVM": "021180",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155945",
+      "DT_RECEB": "2026-03-31",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155945",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "021180"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": -13169000.0,
+    "capex": null,
+    "fcf": null,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": false,
+    "accounting_status": "pending",
+    "accounting_issues": [
+      "capex_ambiguo:6.02.06",
+      "capex_ambiguo:6.02.09",
+      "capex_nao_identificado"
+    ],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "-13169.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -13169000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "-641.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -641000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Recompra de Ações",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.02",
+        "description": "Terrenos Disponíveis para a Venda",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Receita de alienação não é desembolso de aquisição",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.03",
+        "description": "Titulos e Valores Mobiliários",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.04",
+        "description": "Investimentos",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.05",
+        "description": "Ativo Imobilizado",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.06",
+        "description": "Ativo Intangível",
+        "raw_value": "-22.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -22000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "classification_pending",
+        "calculation_message": "Classificação pendente",
+        "blocks_fcf": true,
+        "blocking_issues": [
+          "capex_ambiguo:6.02.06"
+        ],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.07",
+        "description": "Ativo Intangível Contas a Pagar_Aquisição de Empresas",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Rubrica mistura aquisição operacional e investimento financeiro/societário",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.08",
+        "description": "Terrenos Disponíveis para Venda",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Receita de alienação não é desembolso de aquisição",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.09",
+        "description": "Partes relacionadas",
+        "raw_value": "101.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 101000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "classification_pending",
+        "calculation_message": "Classificação pendente",
+        "blocks_fcf": true,
+        "blocking_issues": [
+          "capex_ambiguo:6.02.09"
+        ],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.10",
+        "description": "Caixa Líquido gerado (consumido) nas atividades descontinuadas",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.11",
+        "description": "Direito de uso em arrendamentos",
+        "raw_value": "-720.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -720000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Arrendamento isolado, sem aquisição operacional identificada; fora da medida principal",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.03.04",
+        "description": "Arrendamento Custo Amortizado",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Arrendamento não incorporado automaticamente",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-12",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-12",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "NEXP3",
+            "ticker_original": "NEXP3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 158868, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-12",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2007-10-26",
+            "DT_CANCEL": "",
+            "DT_REG": "2007-10-26",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "fcf",
+        "label": "FCO e CAPEX anuais",
+        "codes": [
+          "capex_ambiguo:6.02.06",
+          "capex_ambiguo:6.02.09",
+          "capex_nao_identificado"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "fcf",
+          "label": "FCO e CAPEX anuais",
+          "codes": [
+            "capex_ambiguo:6.02.06",
+            "capex_ambiguo:6.02.09",
+            "capex_nao_identificado"
+          ]
+        },
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "capex_ambiguo:6.02.06",
+        "capex_ambiguo:6.02.09",
+        "capex_nao_identificado",
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "fcf",
+    "valuation_state": "partial",
+    "reconstruction_state": "complete",
+    "component_coverage": {
+      "expected_classes": 1,
+      "valued_classes": 1,
+      "invalid_component": false
+    },
+    "accounting_observations": [
+      {
+        "code": "6.02.01",
+        "description": "Recompra de Ações",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional"
+      },
+      {
+        "code": "6.02.02",
+        "description": "Terrenos Disponíveis para a Venda",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Receita de alienação não é desembolso de aquisição"
+      },
+      {
+        "code": "6.02.03",
+        "description": "Titulos e Valores Mobiliários",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.04",
+        "description": "Investimentos",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      },
+      {
+        "code": "6.02.05",
+        "description": "Ativo Imobilizado",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      },
+      {
+        "code": "6.02.07",
+        "description": "Ativo Intangível Contas a Pagar_Aquisição de Empresas",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Rubrica mistura aquisição operacional e investimento financeiro/societário"
+      },
+      {
+        "code": "6.02.08",
+        "description": "Terrenos Disponíveis para Venda",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Receita de alienação não é desembolso de aquisição"
+      },
+      {
+        "code": "6.02.10",
+        "description": "Caixa Líquido gerado (consumido) nas atividades descontinuadas",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      },
+      {
+        "code": "6.03.04",
+        "description": "Arrendamento Custo Amortizado",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": null,
+        "reason": "Arrendamento não incorporado automaticamente"
+      }
+    ],
+    "accounting_observation_count": 9,
+    "accounting_blocking_item_count": 2,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": false,
+      "identity": true,
+      "quantities": true,
+      "prices": true,
+      "events": false,
+      "capital_date": false
+    },
+    "scale_valid": true,
+    "capital_scale": 1.0,
+    "capital_position_date": "2025-12-31",
+    "capital_valid_to": "2025-12-31",
+    "capital_scale_sources": [
+      {
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "location": "DFP composição de capital ID155945 e FRE ID149341 / capital ID336479",
+        "record_id": "7fb9337267d939ef964d8e0b4d221be9a53902fd431fb33116bd6c7f439ca698"
+      }
+    ],
+    "capital_scale_basis": "documented_sources_agree_on_units",
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "08.613.550/0001-98",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "NEXPE PARTICIPAÇÕES S.A",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "2655569",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "2655569",
+        "QT_ACAO_ORDIN_TESOURO": "0",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "0"
+      }
+    ],
+    "capital_reconciliation": null,
+    "assets": [
+      {
+        "cnpj": "08613550000198",
+        "cvm": "021180",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "NEXP3",
+        "ticker_original": "NEXP3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "153586",
+        "source_reference": "2025-01-01",
+        "source_version": "3",
+        "source_trading_from": "2024-04-30",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 153586, referência 2025-01-01, versão 3",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "08613550000198",
+        "cvm": "021180",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "NEXP3",
+        "ticker_original": "NEXP3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "158868",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2024-04-30",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 158868, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "08613550000198",
+        "cvm": "021180",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "NEXP3",
+        "ticker_original": "NEXP3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "158868",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2024-04-30",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 158868, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "NEXP3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "identity_conflict": false,
+        "issued": 2655569,
+        "issued_exact": "2655569",
+        "treasury": 0,
+        "treasury_exact": "0",
+        "outstanding": 2655569,
+        "outstanding_exact": "2655569",
+        "precision": "exact_cross_source",
+        "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "quantity_location": "DFP composição de capital ID155945 e FRE ID149341 / capital ID336479",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "position_basis": null,
+        "position_time": null,
+        "position_timezone": null,
+        "price": 2.2300000190734863,
+        "price_date": "2026-11-12",
+        "price_provider": "yfinance",
+        "price_source": "https://finance.yahoo.com/quote/NEXP3.SA/history/",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": "5921918.9206509589402047",
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": "2026-11-13",
+        "quote_collected_at": "2026-11-13T17:06:44.105552+00:00",
+        "adjustment_basis": "reconstructed_trade_date",
+        "unit_evidence": {
+          "method": "exact_cross_source_counts",
+          "dfp_raw": {
+            "CNPJ_CIA": "08.613.550/0001-98",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "NEXPE PARTICIPAÇÕES S.A",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "2655569",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "2655569",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          },
+          "fre_records": [
+            {
+              "CNPJ_Companhia": "08.613.550/0001-98",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "2",
+              "ID_Documento": "149341",
+              "Nome_Companhia": "NEXPE PARTICIPAÇÕES S.A",
+              "ID_Capital_Social": "336479",
+              "Tipo_Capital": "Capital Emitido",
+              "Data_Autorizacao_Aprovacao": "2022-12-27",
+              "Valor_Capital": "828684951.80",
+              "Prazo_Integralizacao": "",
+              "Quantidade_Acoes_Ordinarias": "2655569",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "2655569"
+            },
+            {
+              "CNPJ_Companhia": "08.613.550/0001-98",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "2",
+              "ID_Documento": "149341",
+              "Nome_Companhia": "NEXPE PARTICIPAÇÕES S.A",
+              "ID_Capital_Social": "336481",
+              "Tipo_Capital": "Capital Integralizado",
+              "Data_Autorizacao_Aprovacao": "2022-12-27",
+              "Valor_Capital": "828684951.80",
+              "Prazo_Integralizacao": "",
+              "Quantidade_Acoes_Ordinarias": "2655569",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "2655569"
+            }
+          ],
+          "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+          "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+        },
+        "position_records": [
+          {
+            "cnpj": "08613550000198",
+            "document_id": "155945",
+            "reference": "2025-12-31",
+            "version": "1",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 2655569,
+            "treasury": 0,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155945 e FRE ID149341 / capital ID336479",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "08.613.550/0001-98",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "NEXPE PARTICIPAÇÕES S.A",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "2655569",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "2655569",
+                "QT_ACAO_ORDIN_TESOURO": "0",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "0"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "08.613.550/0001-98",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "2",
+                  "ID_Documento": "149341",
+                  "Nome_Companhia": "NEXPE PARTICIPAÇÕES S.A",
+                  "ID_Capital_Social": "336479",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2022-12-27",
+                  "Valor_Capital": "828684951.80",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "2655569",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "2655569"
+                },
+                {
+                  "CNPJ_Companhia": "08.613.550/0001-98",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "2",
+                  "ID_Documento": "149341",
+                  "Nome_Companhia": "NEXPE PARTICIPAÇÕES S.A",
+                  "ID_Capital_Social": "336481",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2022-12-27",
+                  "Valor_Capital": "828684951.80",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "2655569",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "2655569"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation",
+            "capital_record_id": "7fb9337267d939ef964d8e0b4d221be9a53902fd431fb33116bd6c7f439ca698"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": null,
+        "capital_document_id": null,
+        "capital_document_type": null,
+        "capital_document_version": null,
+        "position_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155945 e FRE ID149341 / capital ID336479",
+            "record_id": "7fb9337267d939ef964d8e0b4d221be9a53902fd431fb33116bd6c7f439ca698",
+            "capital_document_id": null,
+            "source_reference": null
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155945 e FRE ID149341 / capital ID336479",
+            "record_id": "7fb9337267d939ef964d8e0b4d221be9a53902fd431fb33116bd6c7f439ca698",
+            "capital_document_id": null,
+            "source_reference": null
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": null
+      }
+    ],
+    "quote_dates": [
+      "2026-11-12"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [],
+    "events": {
+      "verified": false,
+      "reason": null,
+      "source": null,
+      "interval": null,
+      "required_interval": [
+        "2025-12-31",
+        "2026-11-12"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "NEXP3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-12",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-12"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "NEXP3",
+          "from_date": "2025-12-31",
+          "to_date": "2026-11-12",
+          "quote_date_basis": "class_price",
+          "verified": false,
+          "mode": "missing",
+          "reviews": [],
+          "capital_invariance_verified": false,
+          "capital_invariance_reviews": []
+        }
+      ],
+      "location": null,
+      "reviews": []
+    },
+    "missing_evidence": [
+      {
+        "requirement": "events",
+        "code": "eventos_societarios_nao_verificados",
+        "class_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "NEXP3",
+            "position_date": "2025-12-31",
+            "quote_date": "2026-11-12",
+            "required_interval": [
+              "2025-12-31",
+              "2026-11-12"
+            ],
+            "direction": "forward",
+            "needs_reconciliation": true
+          }
+        ],
+        "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+      },
+      {
+        "requirement": "capital_date",
+        "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+        "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+      }
+    ],
+    "source_research": [],
+    "quote_date_audit": [
+      {
+        "cnpj": "08613550000198",
+        "class_id": "ON",
+        "ticker": "NEXP3",
+        "requested_date": "2026-11-15",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-12",
+        "collected_at": "2026-11-13T17:06:44.105552+00:00",
+        "collected_at_local": "2026-11-13T14:06:44.105552-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": null,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\a7f0dbc2f9bd2cbd91d3011ea66e399adc92dc3aec825c74f0237066c4a4f594_1794589604648481600.json.gz",
+        "snapshot_sha256": "cc895f44852d9617fc5d19183a0d330ff27857385cb270c6139e395c20469506",
+        "requested_in_collection": false,
+        "same_collection": false,
+        "latest_attempt_status": null,
+        "latest_attempt_collected_at": null,
+        "freshness_status": "prior_snapshot_not_refreshed",
+        "reason": "Snapshot de pregão anterior preservado; a coleta deste lote não o substituiu nem comprova a atualidade do fechamento."
+      }
+    ],
+    "market_cap": null,
+    "partial_value": 5921918.920650959,
+    "yield_percent": null,
+    "supplier_estimates": [],
+    "issues": [
+      "capex_ambiguo:6.02.06",
+      "capex_ambiguo:6.02.09",
+      "capex_nao_identificado",
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": []
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false
+}

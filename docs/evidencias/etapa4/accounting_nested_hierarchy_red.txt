@@ -1,0 +1,14 @@
+........F.......
+======================================================================
+FAIL: test_nested_parent_is_validated_before_becoming_covered (test_stage4_accounting.ZeroAndMissingTests.test_nested_parent_is_validated_before_becoming_covered)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage4_accounting.py", line 95, in test_nested_parent_is_validated_before_becoming_covered
+    self.assertIsNone(result['fcf'])
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+AssertionError: 70000.0 is not None
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.541s
+
+FAILED (failures=1)

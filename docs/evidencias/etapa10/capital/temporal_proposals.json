@@ -1,0 +1,362 @@
+{
+  "events": [
+    {
+      "cnpj": "02255187000108",
+      "cvm": "026050",
+      "document_id": "155459",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "ticker": "FIQE3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155459&numVersao=1&numProtocolo=026050DFP311220250100155459-78&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "source_sha256": "79618157cb01da597fe4938c5a6337246566ebf0edbf30b9f2a596ce3f9177e8",
+      "location": "Páginas físicas 3, 12, 25, 130, 131 da anual; informes próprios e atos individualizados nos supporting_sources.",
+      "reason": "A nota21 e o aviso986783v2 conciliam362.049.609+37.037.037=399.086.646ON. O próprio990180v1 identifica a emissora pelo CNPJ e declara exclusivamente bonificação de915.061ON no dia30/12, passando8.945.041 para9.860.102ON próprias. O registro cobre todo dezembro e não apresenta operação31/12. A DMPL anual integral separa a capitalização de reservas200.000MIL dos55.000 títulos entregues no ano e dos custos de custódia1MIL, conciliados na nota21.",
+      "documentary_judgment": "A vigência econômica em30/12 decorre do evento ex-bonificação explicitamente iniciado nesse dia e do registro próprio de bonificação no dia30, com fechamento anual exato. A inclusão operacional na posição dos acionistas02/01/2026 é preservada como data distinta; não se usa02/01 como aprovação nem se recua um aumento por subscrição futura. Os novos títulos derivam automaticamente da capitalização sem ingresso de recursos e o preço30/12 já é ex-bonificação. O demonstrativo mensal, identificado como próprio da emissora, exclui outras operações de tesouraria no intervalo.",
+      "scope_limitation": "O crédito02/01/2026 não é apagado; a ponte é da base econômica pós-bonificação que o próprio registra30/12 à posição anual31/12. ApenasON/FIQE3,30–31/12/2025. A versão1 do aviso tinha fator divergente e não prevalece sobrev2, que foi lida integralmente.",
+      "supporting_sources": [
+        {
+          "file": "docs/evidencias/etapa9/coverage/pdf/02255187000108_155459_v1.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155459&numVersao=1&numProtocolo=026050DFP311220250100155459-78&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "sha256": "79618157cb01da597fe4938c5a6337246566ebf0edbf30b9f2a596ce3f9177e8",
+          "bytes": 8388608,
+          "pages": [
+            3,
+            12,
+            25,
+            130,
+            131
+          ],
+          "role": "primary_annual_complete"
+        },
+        {
+          "file": "docs/evidencias/etapa10/capital/sources/02255187000108_990180_v1_51365f031ed5.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465474&numSequencia=990180&numVersao=1",
+          "sha256": "51365f031ed512078ca0046c02007e0a5ac161c94ed81f7b6ad546533846ed5f",
+          "bytes": 80383,
+          "pages": [
+            1
+          ],
+          "role": "primary_ipe",
+          "source_document": {
+            "CNPJ_Companhia": "02.255.187/0001-08",
+            "Nome_Companhia": "UNIFIQUE TELECOMUNICAÇÕES S.A.",
+            "Codigo_CVM": "26050",
+            "Data_Referencia": "2025-12-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-01-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "026050IPE011220250118636264-54",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465474&numSequencia=990180&numVersao=1",
+            "cnpj": "02255187000108",
+            "index_archive": "docs/evidencias/etapa7/research/ipe_2026_recheck.zip",
+            "index_archive_sha256": "498337a805a0efb1f5856a79fa74c9507141b0b932ddf81f19a627dc46e5279e"
+          }
+        },
+        {
+          "file": "docs/evidencias/etapa10/capital/sources/02255187000108_986783_v2_3ddf8d60b933.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1462077&numSequencia=986783&numVersao=2",
+          "sha256": "3ddf8d60b9338f4a3742e2f2a31cac5c70e6b49c58f67064eaab35c2d3097050",
+          "bytes": 163440,
+          "pages": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "role": "primary_ipe",
+          "source_document": {
+            "CNPJ_Companhia": "02.255.187/0001-08",
+            "Nome_Companhia": "UNIFIQUE TELECOMUNICAÇÕES S.A.",
+            "Codigo_CVM": "26050",
+            "Data_Referencia": "2025-12-29",
+            "Categoria": "Aviso aos Acionistas",
+            "Tipo": "Outros avisos",
+            "Especie": "",
+            "Assunto": "Bonificação/Desdobramento",
+            "Data_Entrega": "2025-12-29",
+            "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+            "Protocolo_Entrega": "026050IPE291220250249606523-78",
+            "Versao": "2",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1462077&numSequencia=986783&numVersao=2",
+            "cnpj": "02255187000108",
+            "index_archive": "docs/evidencias/etapa5/historical/ipe2025.zip",
+            "index_archive_sha256": "fdde2726b0986783f4a55fb7943a66d6b00a623ca443931447481c0be766d05d"
+          }
+        },
+        {
+          "file": "docs/evidencias/etapa10/capital/sources/02255187000108_986709_v1_6fb6a8fc5f8e.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1462003&numSequencia=986709&numVersao=1",
+          "sha256": "6fb6a8fc5f8e22751ed54bd92913d6516db62593664199bf5257a35928121a2a",
+          "bytes": 163317,
+          "pages": [
+            1,
+            4
+          ],
+          "role": "primary_ipe",
+          "source_document": {
+            "CNPJ_Companhia": "02.255.187/0001-08",
+            "Nome_Companhia": "UNIFIQUE TELECOMUNICAÇÕES S.A.",
+            "Codigo_CVM": "26050",
+            "Data_Referencia": "2025-12-29",
+            "Categoria": "Aviso aos Acionistas",
+            "Tipo": "Outros avisos",
+            "Especie": "",
+            "Assunto": "Bonificação/Desdobramento",
+            "Data_Entrega": "2025-12-29",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "026050IPE291220250141053760-44",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1462003&numSequencia=986709&numVersao=1",
+            "cnpj": "02255187000108",
+            "index_archive": "docs/evidencias/etapa5/historical/ipe2025.zip",
+            "index_archive_sha256": "fdde2726b0986783f4a55fb7943a66d6b00a623ca443931447481c0be766d05d"
+          }
+        }
+      ],
+      "expected_position": {
+        "position_date": "2025-12-31",
+        "issued": 399086646,
+        "treasury": 9860102
+      },
+      "reviewed_at": "2026-11-15T11:11:59.710725+00:00",
+      "method": "complete_documentary_reconciliation_scoped_to_actual_class_interval"
+    },
+    {
+      "cnpj": "15141799000103",
+      "cvm": "003069",
+      "document_id": "155153",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "ticker": "FESA3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155153&numVersao=1&numProtocolo=003069DFP311220250100155153-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "source_sha256": "cdb4d888c88b65d75aa2c67f6af57ca5f67f27a358e6e92e85f2311344c73e30",
+      "location": "Páginas físicas 2, 11, 25, 99, 100 da anual; informes próprios e atos individualizados nos supporting_sources.",
+      "reason": "Nota29 identifica117.725.000ON e235.450.000PN integralizadas. A DMPL2025 integral tem coluna capital sem emissão/cancelamento e abre somente recompraPN1.519.200 no ano, conciliando12.663.200+1.519.200=14.182.400PN. O próprio990185v1 identifica CNPJ15.141.799/0001-03, qualificação emissoraFESA3/FESA4, e afirma não realizadas operações em todo dezembro:125.000ON e14.182.400PN na abertura e no fechamento.",
+      "documentary_judgment": "As emitidas são sustentadas pela nota de capital completa e todas as mutações anuais; o calendário das próprias vem da declaração mensal explícita da própria emissora sem operações. Não se deduz invariância apenas da igualdade dos saldos nem da aprovação do programa de recompra. Quantidades exatas da tabela em unidades distinguem-se dos títulos em milhares da nota29.1 e dos valores monetáriosMIL.",
+      "scope_limitation": "O limite autorizado3.000.000MIL e o programa3.200.000PN são autorizações, não ações emitidas/compradas. A ponte limita-se à classe individual e30–31/12/2025; não alcança o último fechamento2026.",
+      "supporting_sources": [
+        {
+          "file": "docs/evidencias/etapa10/coverage/pdf/15141799000103_155153_v1.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155153&numVersao=1&numProtocolo=003069DFP311220250100155153-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "sha256": "cdb4d888c88b65d75aa2c67f6af57ca5f67f27a358e6e92e85f2311344c73e30",
+          "bytes": 8388608,
+          "pages": [
+            2,
+            11,
+            25,
+            99,
+            100
+          ],
+          "role": "primary_annual_complete"
+        },
+        {
+          "file": "docs/evidencias/etapa10/capital/sources/15141799000103_990185_v1_814a28357193.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465479&numSequencia=990185&numVersao=1",
+          "sha256": "814a283571933de20d34be4e9049f910b0d0db093bb80d5b5dac5a8fbd5dc284",
+          "bytes": 80986,
+          "pages": [
+            1
+          ],
+          "role": "primary_ipe",
+          "source_document": {
+            "CNPJ_Companhia": "15.141.799/0001-03",
+            "Nome_Companhia": "CIA FERRO LIGAS BAHIA FERBASA",
+            "Codigo_CVM": "3069",
+            "Data_Referencia": "2025-12-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-01-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "003069IPE011220250115617119-56",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465479&numSequencia=990185&numVersao=1",
+            "cnpj": "15141799000103",
+            "index_archive": "docs/evidencias/etapa7/research/ipe_2026_recheck.zip",
+            "index_archive_sha256": "498337a805a0efb1f5856a79fa74c9507141b0b932ddf81f19a627dc46e5279e"
+          }
+        }
+      ],
+      "expected_position": {
+        "position_date": "2025-12-31",
+        "issued": 117725000,
+        "treasury": 125000
+      },
+      "reviewed_at": "2026-11-15T11:11:59.710725+00:00",
+      "method": "complete_documentary_reconciliation_scoped_to_actual_class_interval"
+    },
+    {
+      "cnpj": "15141799000103",
+      "cvm": "003069",
+      "document_id": "155153",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "PN",
+      "ticker": "FESA4",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155153&numVersao=1&numProtocolo=003069DFP311220250100155153-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "source_sha256": "cdb4d888c88b65d75aa2c67f6af57ca5f67f27a358e6e92e85f2311344c73e30",
+      "location": "Páginas físicas 2, 11, 25, 99, 100 da anual; informes próprios e atos individualizados nos supporting_sources.",
+      "reason": "Nota29 identifica117.725.000ON e235.450.000PN integralizadas. A DMPL2025 integral tem coluna capital sem emissão/cancelamento e abre somente recompraPN1.519.200 no ano, conciliando12.663.200+1.519.200=14.182.400PN. O próprio990185v1 identifica CNPJ15.141.799/0001-03, qualificação emissoraFESA3/FESA4, e afirma não realizadas operações em todo dezembro:125.000ON e14.182.400PN na abertura e no fechamento.",
+      "documentary_judgment": "As emitidas são sustentadas pela nota de capital completa e todas as mutações anuais; o calendário das próprias vem da declaração mensal explícita da própria emissora sem operações. Não se deduz invariância apenas da igualdade dos saldos nem da aprovação do programa de recompra. Quantidades exatas da tabela em unidades distinguem-se dos títulos em milhares da nota29.1 e dos valores monetáriosMIL.",
+      "scope_limitation": "O limite autorizado3.000.000MIL e o programa3.200.000PN são autorizações, não ações emitidas/compradas. A ponte limita-se à classe individual e30–31/12/2025; não alcança o último fechamento2026.",
+      "supporting_sources": [
+        {
+          "file": "docs/evidencias/etapa10/coverage/pdf/15141799000103_155153_v1.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155153&numVersao=1&numProtocolo=003069DFP311220250100155153-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "sha256": "cdb4d888c88b65d75aa2c67f6af57ca5f67f27a358e6e92e85f2311344c73e30",
+          "bytes": 8388608,
+          "pages": [
+            2,
+            11,
+            25,
+            99,
+            100
+          ],
+          "role": "primary_annual_complete"
+        },
+        {
+          "file": "docs/evidencias/etapa10/capital/sources/15141799000103_990185_v1_814a28357193.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465479&numSequencia=990185&numVersao=1",
+          "sha256": "814a283571933de20d34be4e9049f910b0d0db093bb80d5b5dac5a8fbd5dc284",
+          "bytes": 80986,
+          "pages": [
+            1
+          ],
+          "role": "primary_ipe",
+          "source_document": {
+            "CNPJ_Companhia": "15.141.799/0001-03",
+            "Nome_Companhia": "CIA FERRO LIGAS BAHIA FERBASA",
+            "Codigo_CVM": "3069",
+            "Data_Referencia": "2025-12-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-01-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "003069IPE011220250115617119-56",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465479&numSequencia=990185&numVersao=1",
+            "cnpj": "15141799000103",
+            "index_archive": "docs/evidencias/etapa7/research/ipe_2026_recheck.zip",
+            "index_archive_sha256": "498337a805a0efb1f5856a79fa74c9507141b0b932ddf81f19a627dc46e5279e"
+          }
+        }
+      ],
+      "expected_position": {
+        "position_date": "2025-12-31",
+        "issued": 235450000,
+        "treasury": 14182400
+      },
+      "reviewed_at": "2026-11-15T11:11:59.710725+00:00",
+      "method": "complete_documentary_reconciliation_scoped_to_actual_class_interval"
+    },
+    {
+      "cnpj": "12420164000157",
+      "cvm": "025682",
+      "document_id": "155992",
+      "reference": "2025-12-31",
+      "version": "2",
+      "class_id": "ON",
+      "ticker": "VVEO3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155992",
+      "source_sha256": "4eaf30eabbb3e35a09470f80d96ce77026c0e8d21c1fd7816de10e311e3fa106",
+      "location": "Páginas físicas 3, 13, 28, 129, 130 da anual; informes próprios e atos individualizados nos supporting_sources.",
+      "reason": "Nota23(a) identifica322.820.608ON; a DMPL anual integral não contém emissão/cancelamento na coluna capital. A nota23(b)(iv) apresenta7.012.300ON adquiridas e o próprio989984v1 identifica expressamente CMHospitalar/CNPJ12.420.164/0001-57 e qualificaçãoTesouraria, com declaração de nenhuma operação em todo dezembro e7.012.300ON na abertura/fechamento.",
+      "documentary_judgment": "A nota e a DMPL integral sustentam emitidas; a declaração mensal própria sustenta invariância da tesouraria na janela30–31/12. Os3.173MIL de remuneração reconhecida2025 não são automaticamente entregas: o próprio confirma ausência de operações em dezembro. As debêntures declaradas na mesma página são mantidas separadas e não entram nas própriasON.",
+      "scope_limitation": "O encerramento do programa25/04/2025 e a igualdade do custo59.169MIL não são o fundamento exclusivo. ApenasON/VVEO3 e30–31/12/2025; nenhuma conclusão sobre2026.",
+      "supporting_sources": [
+        {
+          "file": "docs/evidencias/etapa10/coverage/pdf/12420164000157_155992_v2.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155992",
+          "sha256": "4eaf30eabbb3e35a09470f80d96ce77026c0e8d21c1fd7816de10e311e3fa106",
+          "bytes": 8388608,
+          "pages": [
+            3,
+            13,
+            28,
+            129,
+            130
+          ],
+          "role": "primary_annual_complete"
+        },
+        {
+          "file": "docs/evidencias/etapa10/capital/sources/12420164000157_989984_v1_b558d7de0e54.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465278&numSequencia=989984&numVersao=1",
+          "sha256": "b558d7de0e54c973518aea1e069302fc463a3ec7cfeb6242de722abfd9b59c3f",
+          "bytes": 79663,
+          "pages": [
+            1
+          ],
+          "role": "primary_ipe",
+          "source_document": {
+            "CNPJ_Companhia": "12.420.164/0001-57",
+            "Nome_Companhia": "CM HOSPITALAR S.A",
+            "Codigo_CVM": "25682",
+            "Data_Referencia": "2025-12-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-01-08",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "025682IPE011220250169639131-33",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465278&numSequencia=989984&numVersao=1",
+            "cnpj": "12420164000157",
+            "index_archive": "docs/evidencias/etapa7/research/ipe_2026_recheck.zip",
+            "index_archive_sha256": "498337a805a0efb1f5856a79fa74c9507141b0b932ddf81f19a627dc46e5279e"
+          }
+        }
+      ],
+      "expected_position": {
+        "position_date": "2025-12-31",
+        "issued": 322820608,
+        "treasury": 7012300
+      },
+      "reviewed_at": "2026-11-15T11:11:59.710725+00:00",
+      "method": "complete_documentary_reconciliation_scoped_to_actual_class_interval"
+    }
+  ],
+  "baseline_run": "20261115T033937_36481ffc",
+  "active_records_modified": false
+}

@@ -1,0 +1,83 @@
+{
+  "cnpj": "76627504000106",
+  "name": "INEPAR S.A. INDUSTRIA E CONSTRUCOES EM RECUPERACAO JUDICIAL",
+  "annual_document": {
+    "CNPJ_CIA": "76627504000106",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "INEPAR S.A. INDUSTRIA E CONSTRUCOES EM RECUPERACAO JUDICIAL",
+    "CD_CVM": "007595",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "156100",
+    "DT_RECEB": "2026-04-09",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=156100",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "007595"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:11:58.315697+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156100&numVersao=1&numProtocolo=007595DFP311220250100156100-70&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:11:59.260582+00:00",
+      "status": 200,
+      "bytes": 9074504,
+      "sha256": "fa99efdc338d0e68c9ecfdfa73aaf863b1241495dab7ea44de22fa9b1f9665f4",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_76627504000106_156100_attempt1_fa99efdc338d.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "76627504000106",
+    "cvm": "007595",
+    "document_id": "156100",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiNzU5NSIsImxhbmd1YWdlIjoicHQtYnIiLCJzdGF0dXMiOnRydWUsInllYXIiOiIyMDI2IiwidHlwZVJlcG9ydCI6IjQifQ==",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_76627504000106_2026.json",
+    "sha256": "7fd0c880e8380164820b7d895a7b74a63657443582071614223948f6e7c10a10"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "007595",
+      "companyName": "INEPAR S.A. INDUSTRIA E CONSTRUCOES EM RECUPERACAO JUDICIAL",
+      "tradingName": "INEPAR"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "09/04/2026 17:36:11",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=156100",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156100&numVersao=1&numProtocolo=007595DFP311220250100156100-70&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-04-09T17:36:11",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "INEPAR S.A. INDUSTRIA E CONSTRUCOES EM RECUPERACAO JUDICIAL"
+  },
+  "members": [
+    "007595DFP31-12-2025v1.xml",
+    "156100_007595_14112026231217.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_76627504000106_156100_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156100&numVersao=1&numProtocolo=007595DFP311220250100156100-70&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "fa99efdc338d0e68c9ecfdfa73aaf863b1241495dab7ea44de22fa9b1f9665f4",
+  "bytes": 9074504
+}

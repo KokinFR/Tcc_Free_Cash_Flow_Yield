@@ -1,0 +1,2441 @@
+{
+  "run_id": "20261115T012614_c081c348",
+  "scenario": "current",
+  "company": {
+    "cnpj": "61585865000151",
+    "cvm": "005258",
+    "name": "RAIA DROGASIL S.A.",
+    "sector": "Comércio (Atacado e Varejo)",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "61585865000151",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "RAIA DROGASIL S.A.",
+      "CD_CVM": "005258",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155035",
+      "DT_RECEB": "2026-03-03",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155035",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "005258"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 2430654000.0,
+      "capex": 1402977000.0,
+      "fcf": 1027677000.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "2430654.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 2430654000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-1405739.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -1405739000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Aquisição de Controlada",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "Caixa Adquirido em Combinação de Negócio",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.03",
+          "description": "Aquisições de Imobilizado e Intangível",
+          "raw_value": "-1402977.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -1402977000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 1402977000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.04",
+          "description": "Recebimentos por Vendas de Imobilizados",
+          "raw_value": "652.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 652000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.05",
+          "description": "Aquisição de Participação em Controlada, Sem Mudança de Controle",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.06",
+          "description": "Empréstimos concedidos a controladas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.07",
+          "description": "Ativos líquidos da empresa incorporada",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.08",
+          "description": "Aplicações Financeiras",
+          "raw_value": "-3414.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -3414000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.03.05",
+          "description": "Pagamentos de Arrendamentos",
+          "raw_value": "-921184.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -921184000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente",
+          "economic_decision": "exclude",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "observations": [
+        {
+          "code": "6.02.01",
+          "description": "Aquisição de Controlada",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.02",
+          "description": "Caixa Adquirido em Combinação de Negócio",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.05",
+          "description": "Aquisição de Participação em Controlada, Sem Mudança de Controle",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.06",
+          "description": "Empréstimos concedidos a controladas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.07",
+          "description": "Ativos líquidos da empresa incorporada",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        }
+      ],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "61.585.865/0001-51",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "RAIA DROGASIL S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "1752367344",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "1752367344",
+        "QT_ACAO_ORDIN_TESOURO": "5103450",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "5103450"
+      }
+    ],
+    "market": {
+      "market_cap": 40973339647.35656,
+      "partial_value": 40973339647.35656,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "RADL3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 149910, referência 2025-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": 1752367344,
+          "treasury": 5103450,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "quantity_location": "DFP composição de capital ID155035 e FRE ID156441 / capital ID349513",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "61.585.865/0001-51",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "RAIA DROGASIL S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "1752367344",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "1752367344",
+              "QT_ACAO_ORDIN_TESOURO": "5103450",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "5103450"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "61.585.865/0001-51",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "10",
+                "ID_Documento": "156441",
+                "Nome_Companhia": "RAIA DROGASIL S.A.",
+                "ID_Capital_Social": "349513",
+                "Tipo_Capital": "Capital Emitido",
+                "Data_Autorizacao_Aprovacao": "2025-12-22",
+                "Valor_Capital": "4750000000.00",
+                "Prazo_Integralizacao": "0",
+                "Quantidade_Acoes_Ordinarias": "1752367344",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "1752367344"
+              },
+              {
+                "CNPJ_Companhia": "61.585.865/0001-51",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "10",
+                "ID_Documento": "156441",
+                "Nome_Companhia": "RAIA DROGASIL S.A.",
+                "ID_Capital_Social": "349515",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2025-12-22",
+                "Valor_Capital": "4750000000.00",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "1752367344",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "1752367344"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "61585865000151",
+              "document_id": "155035",
+              "reference": "2025-12-31",
+              "version": "1",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": 1752367344,
+              "treasury": 5103450,
+              "scale": "1",
+              "precision": "exact_cross_source",
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155035 e FRE ID156441 / capital ID349513",
+              "unit_evidence": {
+                "method": "exact_cross_source_counts",
+                "dfp_raw": {
+                  "CNPJ_CIA": "61.585.865/0001-51",
+                  "DT_REFER": "2025-12-31",
+                  "VERSAO": "1",
+                  "DENOM_CIA": "RAIA DROGASIL S.A.",
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "1752367344",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "1752367344",
+                  "QT_ACAO_ORDIN_TESOURO": "5103450",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "5103450"
+                },
+                "fre_records": [
+                  {
+                    "CNPJ_Companhia": "61.585.865/0001-51",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "10",
+                    "ID_Documento": "156441",
+                    "Nome_Companhia": "RAIA DROGASIL S.A.",
+                    "ID_Capital_Social": "349513",
+                    "Tipo_Capital": "Capital Emitido",
+                    "Data_Autorizacao_Aprovacao": "2025-12-22",
+                    "Valor_Capital": "4750000000.00",
+                    "Prazo_Integralizacao": "0",
+                    "Quantidade_Acoes_Ordinarias": "1752367344",
+                    "Quantidade_Acoes_Preferenciais": "0",
+                    "Quantidade_Total_Acoes": "1752367344"
+                  },
+                  {
+                    "CNPJ_Companhia": "61.585.865/0001-51",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "10",
+                    "ID_Documento": "156441",
+                    "Nome_Companhia": "RAIA DROGASIL S.A.",
+                    "ID_Capital_Social": "349515",
+                    "Tipo_Capital": "Capital Integralizado",
+                    "Data_Autorizacao_Aprovacao": "2025-12-22",
+                    "Valor_Capital": "4750000000.00",
+                    "Prazo_Integralizacao": "",
+                    "Quantidade_Acoes_Ordinarias": "1752367344",
+                    "Quantidade_Acoes_Preferenciais": "0",
+                    "Quantidade_Total_Acoes": "1752367344"
+                  }
+                ],
+                "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+              },
+              "ingestion_mode": "automatic_cvm_reconciliation",
+              "capital_record_id": "ecf61babb94ab8aed5487b66827ed7316ebdf1592387d0585edfacb7e33c8a7d"
+            }
+          ],
+          "position_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155035 e FRE ID156441 / capital ID349513",
+              "record_id": "ecf61babb94ab8aed5487b66827ed7316ebdf1592387d0585edfacb7e33c8a7d",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155035 e FRE ID156441 / capital ID349513",
+              "record_id": "ecf61babb94ab8aed5487b66827ed7316ebdf1592387d0585edfacb7e33c8a7d",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "price": 23.450000762939453,
+          "price_date": "2025-12-30",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/RADL3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "RADL3",
+            "symbol": "RADL3.SA",
+            "date": "2025-12-30",
+            "price": 23.450000762939453,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-15T03:03:32.298762+00:00",
+            "source": "https://finance.yahoo.com/quote/RADL3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "23.450000762939453",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-15",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-16",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "exchange_timezone": "America/Sao_Paulo",
+            "collection_local_date": "2026-11-15",
+            "session_end_at": null,
+            "session_completed": true,
+            "library_version": "1.8.0",
+            "query_id": "b9580b8f93029fb4e7b366359457b208f0c066086ef83a60d3b30a85d8c456d3",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\b9580b8f93029fb4e7b366359457b208f0c066086ef83a60d3b30a85d8c456d3_1794711812627352300.json.gz",
+            "snapshot_sha256": "55931f750089a119791d8f0519bc115ca015197b0c585f45f9ca076598870cbf",
+            "from_cache": true,
+            "requested_date": "2025-12-31",
+            "valuation_mode": "retrospective"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [],
+          "yfinance_status": "ok",
+          "outstanding": 1747263894,
+          "issued_exact": "1752367344",
+          "treasury_exact": "5103450",
+          "outstanding_exact": "1747263894",
+          "value": 40973339647.35656,
+          "value_exact": "40973339647.356559535009982"
+        }
+      ],
+      "issues": [],
+      "warnings": [
+        "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+      ],
+      "evidence": {
+        "cnpj": "61585865000151",
+        "document_id": "155035",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "RADL3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 149910, referência 2025-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": 1752367344,
+            "treasury": 5103450,
+            "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "quantity_location": "DFP composição de capital ID155035 e FRE ID156441 / capital ID349513",
+            "precision": "exact_cross_source",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "61.585.865/0001-51",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "RAIA DROGASIL S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "1752367344",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "1752367344",
+                "QT_ACAO_ORDIN_TESOURO": "5103450",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "5103450"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "61.585.865/0001-51",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "10",
+                  "ID_Documento": "156441",
+                  "Nome_Companhia": "RAIA DROGASIL S.A.",
+                  "ID_Capital_Social": "349513",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-12-22",
+                  "Valor_Capital": "4750000000.00",
+                  "Prazo_Integralizacao": "0",
+                  "Quantidade_Acoes_Ordinarias": "1752367344",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "1752367344"
+                },
+                {
+                  "CNPJ_Companhia": "61.585.865/0001-51",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "10",
+                  "ID_Documento": "156441",
+                  "Nome_Companhia": "RAIA DROGASIL S.A.",
+                  "ID_Capital_Social": "349515",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-12-22",
+                  "Valor_Capital": "4750000000.00",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "1752367344",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "1752367344"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "position_records": [
+              {
+                "cnpj": "61585865000151",
+                "document_id": "155035",
+                "reference": "2025-12-31",
+                "version": "1",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": 1752367344,
+                "treasury": 5103450,
+                "scale": "1",
+                "precision": "exact_cross_source",
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155035 e FRE ID156441 / capital ID349513",
+                "unit_evidence": {
+                  "method": "exact_cross_source_counts",
+                  "dfp_raw": {
+                    "CNPJ_CIA": "61.585.865/0001-51",
+                    "DT_REFER": "2025-12-31",
+                    "VERSAO": "1",
+                    "DENOM_CIA": "RAIA DROGASIL S.A.",
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "1752367344",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "1752367344",
+                    "QT_ACAO_ORDIN_TESOURO": "5103450",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "5103450"
+                  },
+                  "fre_records": [
+                    {
+                      "CNPJ_Companhia": "61.585.865/0001-51",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "10",
+                      "ID_Documento": "156441",
+                      "Nome_Companhia": "RAIA DROGASIL S.A.",
+                      "ID_Capital_Social": "349513",
+                      "Tipo_Capital": "Capital Emitido",
+                      "Data_Autorizacao_Aprovacao": "2025-12-22",
+                      "Valor_Capital": "4750000000.00",
+                      "Prazo_Integralizacao": "0",
+                      "Quantidade_Acoes_Ordinarias": "1752367344",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "1752367344"
+                    },
+                    {
+                      "CNPJ_Companhia": "61.585.865/0001-51",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "10",
+                      "ID_Documento": "156441",
+                      "Nome_Companhia": "RAIA DROGASIL S.A.",
+                      "ID_Capital_Social": "349515",
+                      "Tipo_Capital": "Capital Integralizado",
+                      "Data_Autorizacao_Aprovacao": "2025-12-22",
+                      "Valor_Capital": "4750000000.00",
+                      "Prazo_Integralizacao": "",
+                      "Quantidade_Acoes_Ordinarias": "1752367344",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "1752367344"
+                    }
+                  ],
+                  "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                  "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+                },
+                "ingestion_mode": "automatic_cvm_reconciliation",
+                "capital_record_id": "ecf61babb94ab8aed5487b66827ed7316ebdf1592387d0585edfacb7e33c8a7d"
+              }
+            ],
+            "position_sources": [
+              {
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155035 e FRE ID156441 / capital ID349513",
+                "record_id": "ecf61babb94ab8aed5487b66827ed7316ebdf1592387d0585edfacb7e33c8a7d",
+                "capital_document_id": null,
+                "source_reference": null
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155035 e FRE ID156441 / capital ID349513",
+                "record_id": "ecf61babb94ab8aed5487b66827ed7316ebdf1592387d0585edfacb7e33c8a7d",
+                "capital_document_id": null,
+                "source_reference": null
+              }
+            ],
+            "price": 23.450000762939453,
+            "price_date": "2025-12-30",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/RADL3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "RADL3",
+              "symbol": "RADL3.SA",
+              "date": "2025-12-30",
+              "price": 23.450000762939453,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-15T03:03:32.298762+00:00",
+              "source": "https://finance.yahoo.com/quote/RADL3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "23.450000762939453",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-15",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-16",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-15",
+              "session_end_at": null,
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "b9580b8f93029fb4e7b366359457b208f0c066086ef83a60d3b30a85d8c456d3",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\b9580b8f93029fb4e7b366359457b208f0c066086ef83a60d3b30a85d8c456d3_1794711812627352300.json.gz",
+              "snapshot_sha256": "55931f750089a119791d8f0519bc115ca015197b0c585f45f9ca076598870cbf",
+              "from_cache": true,
+              "requested_date": "2025-12-31",
+              "valuation_mode": "retrospective"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "61585865000151",
+            "document_id": "155035",
+            "reference": "2025-12-31",
+            "version": "1",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 1752367344,
+            "treasury": 5103450,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155035 e FRE ID156441 / capital ID349513",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "61.585.865/0001-51",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "RAIA DROGASIL S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "1752367344",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "1752367344",
+                "QT_ACAO_ORDIN_TESOURO": "5103450",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "5103450"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "61.585.865/0001-51",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "10",
+                  "ID_Documento": "156441",
+                  "Nome_Companhia": "RAIA DROGASIL S.A.",
+                  "ID_Capital_Social": "349513",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-12-22",
+                  "Valor_Capital": "4750000000.00",
+                  "Prazo_Integralizacao": "0",
+                  "Quantidade_Acoes_Ordinarias": "1752367344",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "1752367344"
+                },
+                {
+                  "CNPJ_Companhia": "61.585.865/0001-51",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "10",
+                  "ID_Documento": "156441",
+                  "Nome_Companhia": "RAIA DROGASIL S.A.",
+                  "ID_Capital_Social": "349515",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-12-22",
+                  "Valor_Capital": "4750000000.00",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "1752367344",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "1752367344"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation",
+            "capital_record_id": "ecf61babb94ab8aed5487b66827ed7316ebdf1592387d0585edfacb7e33c8a7d"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ],
+            "records": [
+              {
+                "cnpj": "61585865000151",
+                "document_id": "155035",
+                "reference": "2025-12-31",
+                "version": "1",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": 1752367344,
+                "treasury": 5103450,
+                "scale": "1",
+                "precision": "exact_cross_source",
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155035 e FRE ID156441 / capital ID349513",
+                "unit_evidence": {
+                  "method": "exact_cross_source_counts",
+                  "dfp_raw": {
+                    "CNPJ_CIA": "61.585.865/0001-51",
+                    "DT_REFER": "2025-12-31",
+                    "VERSAO": "1",
+                    "DENOM_CIA": "RAIA DROGASIL S.A.",
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "1752367344",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "1752367344",
+                    "QT_ACAO_ORDIN_TESOURO": "5103450",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "5103450"
+                  },
+                  "fre_records": [
+                    {
+                      "CNPJ_Companhia": "61.585.865/0001-51",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "10",
+                      "ID_Documento": "156441",
+                      "Nome_Companhia": "RAIA DROGASIL S.A.",
+                      "ID_Capital_Social": "349513",
+                      "Tipo_Capital": "Capital Emitido",
+                      "Data_Autorizacao_Aprovacao": "2025-12-22",
+                      "Valor_Capital": "4750000000.00",
+                      "Prazo_Integralizacao": "0",
+                      "Quantidade_Acoes_Ordinarias": "1752367344",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "1752367344"
+                    },
+                    {
+                      "CNPJ_Companhia": "61.585.865/0001-51",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "10",
+                      "ID_Documento": "156441",
+                      "Nome_Companhia": "RAIA DROGASIL S.A.",
+                      "ID_Capital_Social": "349515",
+                      "Tipo_Capital": "Capital Integralizado",
+                      "Data_Autorizacao_Aprovacao": "2025-12-22",
+                      "Valor_Capital": "4750000000.00",
+                      "Prazo_Integralizacao": "",
+                      "Quantidade_Acoes_Ordinarias": "1752367344",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "1752367344"
+                    }
+                  ],
+                  "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                  "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+                },
+                "ingestion_mode": "automatic_cvm_reconciliation",
+                "capital_record_id": "ecf61babb94ab8aed5487b66827ed7316ebdf1592387d0585edfacb7e33c8a7d"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "ecf61babb94ab8aed5487b66827ed7316ebdf1592387d0585edfacb7e33c8a7d"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "retrospective",
+        "valuation_date": "2025-12-31",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "capital_scale_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155035 e FRE ID156441 / capital ID349513",
+            "record_id": "ecf61babb94ab8aed5487b66827ed7316ebdf1592387d0585edfacb7e33c8a7d"
+          }
+        ],
+        "capital_scale_basis": "documented_sources_agree_on_units",
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "RADL3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "RADL3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "class_price",
+            "verified": true,
+            "mode": "documented_review",
+            "reviews": [
+              {
+                "cnpj": "61585865000151",
+                "document_id": "155035",
+                "reference": "2025-12-31",
+                "from_date": "2025-12-30",
+                "to_date": "2025-12-31",
+                "status": "verified",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1",
+                "location": "annual_61585865000151_202512.pdf: páginas [86, 87], IPE 005258IPE311220250104606462-78; individual_61585865000151_202512.pdf: páginas [1], IPE 005258IPE011220250149292107-22; raia_bonus_notice_20251222.pdf: páginas [1], IPE 005258IPE221220250102551093-90",
+                "reason": "Nota 21(a)/(c) e o Fato Relevante de 22/12 conciliam a quantidade anual de 1.718.007.200 para 1.752.367.344 ON: emissão de 34.360.144 ON, uma nova por cinquenta, com data ex em 23/12 e crédito na depositária em 26/12 (visualização em 29/12). A tesouraria final é 5.103.450 ON; o informe individual de dezembro registra somente a operação de 100.067 ON no dia 22 sobre 5.003.383 iniciais, fechando em 5.103.450. O dia da operação mensal não substitui as datas próprias do aviso. Todas as etapas relevantes ocorreram antes de 30/12 e os valores finais coincidem com a DFP.",
+                "ingestion_mode": "file_import",
+                "version": "1",
+                "class_id": "ON",
+                "ticker": "RADL3",
+                "evidence_kind": "capital_invariance",
+                "quantities": "[\"issued\", \"treasury\"]",
+                "supporting_sources": "[{\"kind\": \"annual_capital_note\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1\", \"file\": \"annual_61585865000151_202512.pdf\", \"sha256\": \"5d8bce6645d04c5e5271985b25e5a6b0669199b0f1b1e997b088963b6445b06c\", \"pages\": [86, 87], \"reference\": \"2025-12-31\", \"disclosed_at\": \"2026-03-03\", \"ipe_protocol\": \"005258IPE311220250104606462-78\", \"version\": \"1\"}, {\"kind\": \"individual_own_and_subsidiaries_monthly\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466489&numSequencia=991195&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466489&numSequencia=991195&numVersao=1\", \"file\": \"individual_61585865000151_202512.pdf\", \"sha256\": \"b522beadb6f83858b3b4f3442a25b50b204bb0cecaa8348217a5036dd408c6d0\", \"pages\": [1], \"reference\": \"2025-12-01\", \"disclosed_at\": \"2026-01-12\", \"ipe_protocol\": \"005258IPE011220250149292107-22\", \"version\": \"1\"}, {\"kind\": \"bonus_issuance_effective_notice\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1460400&numSequencia=985106&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1460400&numSequencia=985106&numVersao=1\", \"file\": \"raia_bonus_notice_20251222.pdf\", \"sha256\": \"086c5ab0439b9619dc1751af6adf0e5cc0173f36c4994de2a0f118c6f589e4cd\", \"pages\": [1], \"reference\": \"2025-12-22\", \"disclosed_at\": \"2025-12-22\", \"ipe_protocol\": \"005258IPE221220250102551093-90\", \"version\": \"1\"}]",
+                "observed_events": "[{\"kind\": \"bonus\", \"approval_date\": \"2025-12-22\", \"record_date\": \"2025-12-22\", \"monthly_recorded_date\": \"2025-12-22\", \"credit_date\": \"2025-12-26\", \"effective_date\": \"2025-12-23\", \"custody_visible_date\": \"2025-12-29\", \"new_issued\": \"34360144\", \"effective_date_basis\": \"Fato Relevante de 22/12, página 1: data ex, crédito e visualização separados; o dia 22 no informe mensal não é tratado como eficácia global.\"}]",
+                "expected_issued": "1752367344",
+                "expected_treasury": "5103450",
+                "review_group": "stage5"
+              }
+            ],
+            "capital_invariance_verified": true,
+            "capital_invariance_reviews": [
+              {
+                "cnpj": "61585865000151",
+                "document_id": "155035",
+                "reference": "2025-12-31",
+                "from_date": "2025-12-30",
+                "to_date": "2025-12-31",
+                "status": "verified",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1",
+                "location": "annual_61585865000151_202512.pdf: páginas [86, 87], IPE 005258IPE311220250104606462-78; individual_61585865000151_202512.pdf: páginas [1], IPE 005258IPE011220250149292107-22; raia_bonus_notice_20251222.pdf: páginas [1], IPE 005258IPE221220250102551093-90",
+                "reason": "Nota 21(a)/(c) e o Fato Relevante de 22/12 conciliam a quantidade anual de 1.718.007.200 para 1.752.367.344 ON: emissão de 34.360.144 ON, uma nova por cinquenta, com data ex em 23/12 e crédito na depositária em 26/12 (visualização em 29/12). A tesouraria final é 5.103.450 ON; o informe individual de dezembro registra somente a operação de 100.067 ON no dia 22 sobre 5.003.383 iniciais, fechando em 5.103.450. O dia da operação mensal não substitui as datas próprias do aviso. Todas as etapas relevantes ocorreram antes de 30/12 e os valores finais coincidem com a DFP.",
+                "ingestion_mode": "file_import",
+                "version": "1",
+                "class_id": "ON",
+                "ticker": "RADL3",
+                "evidence_kind": "capital_invariance",
+                "quantities": "[\"issued\", \"treasury\"]",
+                "supporting_sources": "[{\"kind\": \"annual_capital_note\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1\", \"file\": \"annual_61585865000151_202512.pdf\", \"sha256\": \"5d8bce6645d04c5e5271985b25e5a6b0669199b0f1b1e997b088963b6445b06c\", \"pages\": [86, 87], \"reference\": \"2025-12-31\", \"disclosed_at\": \"2026-03-03\", \"ipe_protocol\": \"005258IPE311220250104606462-78\", \"version\": \"1\"}, {\"kind\": \"individual_own_and_subsidiaries_monthly\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466489&numSequencia=991195&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466489&numSequencia=991195&numVersao=1\", \"file\": \"individual_61585865000151_202512.pdf\", \"sha256\": \"b522beadb6f83858b3b4f3442a25b50b204bb0cecaa8348217a5036dd408c6d0\", \"pages\": [1], \"reference\": \"2025-12-01\", \"disclosed_at\": \"2026-01-12\", \"ipe_protocol\": \"005258IPE011220250149292107-22\", \"version\": \"1\"}, {\"kind\": \"bonus_issuance_effective_notice\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1460400&numSequencia=985106&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1460400&numSequencia=985106&numVersao=1\", \"file\": \"raia_bonus_notice_20251222.pdf\", \"sha256\": \"086c5ab0439b9619dc1751af6adf0e5cc0173f36c4994de2a0f118c6f589e4cd\", \"pages\": [1], \"reference\": \"2025-12-22\", \"disclosed_at\": \"2025-12-22\", \"ipe_protocol\": \"005258IPE221220250102551093-90\", \"version\": \"1\"}]",
+                "observed_events": "[{\"kind\": \"bonus\", \"approval_date\": \"2025-12-22\", \"record_date\": \"2025-12-22\", \"monthly_recorded_date\": \"2025-12-22\", \"credit_date\": \"2025-12-26\", \"effective_date\": \"2025-12-23\", \"custody_visible_date\": \"2025-12-29\", \"new_issued\": \"34360144\", \"effective_date_basis\": \"Fato Relevante de 22/12, página 1: data ex, crédito e visualização separados; o dia 22 no informe mensal não é tratado como eficácia global.\"}]",
+                "expected_issued": "1752367344",
+                "expected_treasury": "5103450",
+                "review_group": "stage5"
+              }
+            ]
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-30",
+          "2025-12-31"
+        ],
+        "events_review": "Cobertura documental completa dos intervalos efetivos por classe.",
+        "events_review_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1",
+        "events_location": "annual_61585865000151_202512.pdf: páginas [86, 87], IPE 005258IPE311220250104606462-78; individual_61585865000151_202512.pdf: páginas [1], IPE 005258IPE011220250149292107-22; raia_bonus_notice_20251222.pdf: páginas [1], IPE 005258IPE221220250102551093-90",
+        "events_interval": [
+          "2025-12-30",
+          "2025-12-31"
+        ],
+        "events_reviews_applicable": [
+          {
+            "cnpj": "61585865000151",
+            "document_id": "155035",
+            "reference": "2025-12-31",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "status": "verified",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1",
+            "location": "annual_61585865000151_202512.pdf: páginas [86, 87], IPE 005258IPE311220250104606462-78; individual_61585865000151_202512.pdf: páginas [1], IPE 005258IPE011220250149292107-22; raia_bonus_notice_20251222.pdf: páginas [1], IPE 005258IPE221220250102551093-90",
+            "reason": "Nota 21(a)/(c) e o Fato Relevante de 22/12 conciliam a quantidade anual de 1.718.007.200 para 1.752.367.344 ON: emissão de 34.360.144 ON, uma nova por cinquenta, com data ex em 23/12 e crédito na depositária em 26/12 (visualização em 29/12). A tesouraria final é 5.103.450 ON; o informe individual de dezembro registra somente a operação de 100.067 ON no dia 22 sobre 5.003.383 iniciais, fechando em 5.103.450. O dia da operação mensal não substitui as datas próprias do aviso. Todas as etapas relevantes ocorreram antes de 30/12 e os valores finais coincidem com a DFP.",
+            "ingestion_mode": "file_import",
+            "version": "1",
+            "class_id": "ON",
+            "ticker": "RADL3",
+            "evidence_kind": "capital_invariance",
+            "quantities": "[\"issued\", \"treasury\"]",
+            "supporting_sources": "[{\"kind\": \"annual_capital_note\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1\", \"file\": \"annual_61585865000151_202512.pdf\", \"sha256\": \"5d8bce6645d04c5e5271985b25e5a6b0669199b0f1b1e997b088963b6445b06c\", \"pages\": [86, 87], \"reference\": \"2025-12-31\", \"disclosed_at\": \"2026-03-03\", \"ipe_protocol\": \"005258IPE311220250104606462-78\", \"version\": \"1\"}, {\"kind\": \"individual_own_and_subsidiaries_monthly\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466489&numSequencia=991195&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466489&numSequencia=991195&numVersao=1\", \"file\": \"individual_61585865000151_202512.pdf\", \"sha256\": \"b522beadb6f83858b3b4f3442a25b50b204bb0cecaa8348217a5036dd408c6d0\", \"pages\": [1], \"reference\": \"2025-12-01\", \"disclosed_at\": \"2026-01-12\", \"ipe_protocol\": \"005258IPE011220250149292107-22\", \"version\": \"1\"}, {\"kind\": \"bonus_issuance_effective_notice\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1460400&numSequencia=985106&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1460400&numSequencia=985106&numVersao=1\", \"file\": \"raia_bonus_notice_20251222.pdf\", \"sha256\": \"086c5ab0439b9619dc1751af6adf0e5cc0173f36c4994de2a0f118c6f589e4cd\", \"pages\": [1], \"reference\": \"2025-12-22\", \"disclosed_at\": \"2025-12-22\", \"ipe_protocol\": \"005258IPE221220250102551093-90\", \"version\": \"1\"}]",
+            "observed_events": "[{\"kind\": \"bonus\", \"approval_date\": \"2025-12-22\", \"record_date\": \"2025-12-22\", \"monthly_recorded_date\": \"2025-12-22\", \"credit_date\": \"2025-12-26\", \"effective_date\": \"2025-12-23\", \"custody_visible_date\": \"2025-12-29\", \"new_issued\": \"34360144\", \"effective_date_basis\": \"Fato Relevante de 22/12, página 1: data ex, crédito e visualização separados; o dia 22 no informe mensal não é tratado como eficácia global.\"}]",
+            "expected_issued": "1752367344",
+            "expected_treasury": "5103450",
+            "review_group": "stage5"
+          }
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": true,
+        "capital_date": true
+      },
+      "valuation_state": "complete",
+      "reconstruction_state": "complete",
+      "component_coverage": {
+        "expected_classes": 1,
+        "valued_classes": 1,
+        "invalid_component": false
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "partial_value_exact": "40973339647.356559535009982",
+      "market_cap_exact": "40973339647.356559535009982",
+      "valuation_date": "2025-12-31",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2025-12-30"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "source_research": [
+        {
+          "cnpj": "61585865000151",
+          "name": "RAIA DROGASIL S.A.",
+          "scenario": "current",
+          "document_id": "155035",
+          "reference": "2025-12-31",
+          "version": "1",
+          "required_interval": [
+            "2025-12-30",
+            "2025-12-31"
+          ],
+          "classification": "documented_interval_invariance",
+          "status": "sufficient",
+          "supporting_sources": [
+            {
+              "kind": "annual_capital_note",
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1",
+              "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1",
+              "file": "annual_61585865000151_202512.pdf",
+              "sha256": "5d8bce6645d04c5e5271985b25e5a6b0669199b0f1b1e997b088963b6445b06c",
+              "pages": [
+                86,
+                87
+              ],
+              "reference": "2025-12-31",
+              "disclosed_at": "2026-03-03",
+              "ipe_protocol": "005258IPE311220250104606462-78",
+              "version": "1"
+            },
+            {
+              "kind": "individual_own_and_subsidiaries_monthly",
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466489&numSequencia=991195&numVersao=1",
+              "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466489&numSequencia=991195&numVersao=1",
+              "file": "individual_61585865000151_202512.pdf",
+              "sha256": "b522beadb6f83858b3b4f3442a25b50b204bb0cecaa8348217a5036dd408c6d0",
+              "pages": [
+                1
+              ],
+              "reference": "2025-12-01",
+              "disclosed_at": "2026-01-12",
+              "ipe_protocol": "005258IPE011220250149292107-22",
+              "version": "1"
+            },
+            {
+              "kind": "bonus_issuance_effective_notice",
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1460400&numSequencia=985106&numVersao=1",
+              "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1460400&numSequencia=985106&numVersao=1",
+              "file": "raia_bonus_notice_20251222.pdf",
+              "sha256": "086c5ab0439b9619dc1751af6adf0e5cc0173f36c4994de2a0f118c6f589e4cd",
+              "pages": [
+                1
+              ],
+              "reference": "2025-12-22",
+              "disclosed_at": "2025-12-22",
+              "ipe_protocol": "005258IPE221220250102551093-90",
+              "version": "1"
+            }
+          ],
+          "missing_information": [],
+          "reason": "Nota 21(a)/(c) e o Fato Relevante de 22/12 conciliam a quantidade anual de 1.718.007.200 para 1.752.367.344 ON: emissão de 34.360.144 ON, uma nova por cinquenta, com data ex em 23/12 e crédito na depositária em 26/12 (visualização em 29/12). A tesouraria final é 5.103.450 ON; o informe individual de dezembro registra somente a operação de 100.067 ON no dia 22 sobre 5.003.383 iniciais, fechando em 5.103.450. O dia da operação mensal não substitui as datas próprias do aviso. Todas as etapas relevantes ocorreram antes de 30/12 e os valores finais coincidem com a DFP.",
+          "observed_events": [
+            {
+              "kind": "bonus",
+              "approval_date": "2025-12-22",
+              "record_date": "2025-12-22",
+              "monthly_recorded_date": "2025-12-22",
+              "credit_date": "2025-12-26",
+              "effective_date": "2025-12-23",
+              "custody_visible_date": "2025-12-29",
+              "new_issued": "34360144",
+              "effective_date_basis": "Fato Relevante de 22/12, página 1: data ex, crédito e visualização separados; o dia 22 no informe mensal não é tratado como eficácia global."
+            }
+          ]
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "current",
+      "requested_date": "2025-12-31",
+      "assessment_date": "2025-12-31",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2025-12-31",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "source_reference": "2025-01-01",
+            "valid_from": "2025-01-01",
+            "valid_to": "2025-12-31",
+            "ticker": "RADL3",
+            "ticker_original": "RADL3",
+            "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+            "location": "valor_mobiliario + geral; FCA ID 149910, referência 2025-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2025-12-31",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "1977-07-20",
+            "DT_CANCEL": "",
+            "DT_REG": "1977-07-20",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": 2.5081602057456442,
+    "valuation_mode": "retrospective",
+    "scenario": "current",
+    "yield_percent": 2.5081602057456442,
+    "status": "calculado",
+    "issues": [],
+    "warnings": [
+      "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+    ],
+    "tickers": [
+      "RADL3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "complete",
+        "label": "Indicador completo",
+        "codes": []
+      },
+      "causes": [],
+      "consequences": [],
+      "all_issues": [],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": 55
+  },
+  "requirements": {
+    "cnpj": "61585865000151",
+    "cvm": "005258",
+    "name": "RAIA DROGASIL S.A.",
+    "scenario": "current",
+    "valuation_date": "2025-12-31",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "61585865000151",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "RAIA DROGASIL S.A.",
+      "CD_CVM": "005258",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155035",
+      "DT_RECEB": "2026-03-03",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155035",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "005258"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": 2430654000.0,
+    "capex": 1402977000.0,
+    "fcf": 1027677000.0,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": true,
+    "accounting_status": "validated",
+    "accounting_issues": [],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "2430654.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 2430654000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "-1405739.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -1405739000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Aquisição de Controlada",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.02",
+        "description": "Caixa Adquirido em Combinação de Negócio",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.03",
+        "description": "Aquisições de Imobilizado e Intangível",
+        "raw_value": "-1402977.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -1402977000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 1402977000.0,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.04",
+        "description": "Recebimentos por Vendas de Imobilizados",
+        "raw_value": "652.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 652000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "observation": null,
+        "reason": "Receita de alienação não é desembolso de aquisição",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.05",
+        "description": "Aquisição de Participação em Controlada, Sem Mudança de Controle",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.06",
+        "description": "Empréstimos concedidos a controladas",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.07",
+        "description": "Ativos líquidos da empresa incorporada",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.08",
+        "description": "Aplicações Financeiras",
+        "raw_value": "-3414.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -3414000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.03.05",
+        "description": "Pagamentos de Arrendamentos",
+        "raw_value": "-921184.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -921184000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "observation": null,
+        "reason": "Arrendamento não incorporado automaticamente",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "current",
+      "requested_date": "2025-12-31",
+      "assessment_date": "2025-12-31",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2025-12-31",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "source_reference": "2025-01-01",
+            "valid_from": "2025-01-01",
+            "valid_to": "2025-12-31",
+            "ticker": "RADL3",
+            "ticker_original": "RADL3",
+            "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+            "location": "valor_mobiliario + geral; FCA ID 149910, referência 2025-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2025-12-31",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "1977-07-20",
+            "DT_CANCEL": "",
+            "DT_REG": "1977-07-20",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "complete",
+        "label": "Indicador completo",
+        "codes": []
+      },
+      "causes": [],
+      "consequences": [],
+      "all_issues": [],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "complete",
+    "valuation_state": "complete",
+    "reconstruction_state": "complete",
+    "component_coverage": {
+      "expected_classes": 1,
+      "valued_classes": 1,
+      "invalid_component": false
+    },
+    "accounting_observations": [
+      {
+        "code": "6.02.01",
+        "description": "Aquisição de Controlada",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.02",
+        "description": "Caixa Adquirido em Combinação de Negócio",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.05",
+        "description": "Aquisição de Participação em Controlada, Sem Mudança de Controle",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.06",
+        "description": "Empréstimos concedidos a controladas",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.07",
+        "description": "Ativos líquidos da empresa incorporada",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      }
+    ],
+    "accounting_observation_count": 5,
+    "accounting_blocking_item_count": 0,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": true,
+      "identity": true,
+      "quantities": true,
+      "prices": true,
+      "events": true,
+      "capital_date": true
+    },
+    "scale_valid": true,
+    "capital_scale": 1.0,
+    "capital_position_date": "2025-12-31",
+    "capital_valid_to": "2025-12-31",
+    "capital_scale_sources": [
+      {
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "location": "DFP composição de capital ID155035 e FRE ID156441 / capital ID349513",
+        "record_id": "ecf61babb94ab8aed5487b66827ed7316ebdf1592387d0585edfacb7e33c8a7d"
+      }
+    ],
+    "capital_scale_basis": "documented_sources_agree_on_units",
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "61.585.865/0001-51",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "RAIA DROGASIL S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "1752367344",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "1752367344",
+        "QT_ACAO_ORDIN_TESOURO": "5103450",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "5103450"
+      }
+    ],
+    "capital_reconciliation": null,
+    "assets": [
+      {
+        "cnpj": "61585865000151",
+        "cvm": "005258",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "RADL3",
+        "ticker_original": "RADL3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "149910",
+        "source_reference": "2025-01-01",
+        "source_version": "1",
+        "source_trading_from": "2007-07-03",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 149910, referência 2025-01-01, versão 1",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "61585865000151",
+        "cvm": "005258",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "RADL3",
+        "ticker_original": "RADL3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "158356",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2007-07-03",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 158356, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "61585865000151",
+        "cvm": "005258",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "RADL3",
+        "ticker_original": "RADL3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "149910",
+        "source_reference": "2025-01-01",
+        "source_version": "1",
+        "source_trading_from": "2007-07-03",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 149910, referência 2025-01-01, versão 1",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "RADL3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "identity_conflict": false,
+        "issued": 1752367344,
+        "issued_exact": "1752367344",
+        "treasury": 5103450,
+        "treasury_exact": "5103450",
+        "outstanding": 1747263894,
+        "outstanding_exact": "1747263894",
+        "precision": "exact_cross_source",
+        "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "quantity_location": "DFP composição de capital ID155035 e FRE ID156441 / capital ID349513",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "position_basis": null,
+        "position_time": null,
+        "position_timezone": null,
+        "price": 23.450000762939453,
+        "price_date": "2025-12-30",
+        "price_provider": "yfinance",
+        "price_source": "https://finance.yahoo.com/quote/RADL3.SA/history/",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": "40973339647.356559535009982",
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": "2025-12-31",
+        "quote_collected_at": "2026-11-15T03:03:32.298762+00:00",
+        "adjustment_basis": "reconstructed_trade_date",
+        "unit_evidence": {
+          "method": "exact_cross_source_counts",
+          "dfp_raw": {
+            "CNPJ_CIA": "61.585.865/0001-51",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "RAIA DROGASIL S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "1752367344",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "1752367344",
+            "QT_ACAO_ORDIN_TESOURO": "5103450",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "5103450"
+          },
+          "fre_records": [
+            {
+              "CNPJ_Companhia": "61.585.865/0001-51",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "10",
+              "ID_Documento": "156441",
+              "Nome_Companhia": "RAIA DROGASIL S.A.",
+              "ID_Capital_Social": "349513",
+              "Tipo_Capital": "Capital Emitido",
+              "Data_Autorizacao_Aprovacao": "2025-12-22",
+              "Valor_Capital": "4750000000.00",
+              "Prazo_Integralizacao": "0",
+              "Quantidade_Acoes_Ordinarias": "1752367344",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "1752367344"
+            },
+            {
+              "CNPJ_Companhia": "61.585.865/0001-51",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "10",
+              "ID_Documento": "156441",
+              "Nome_Companhia": "RAIA DROGASIL S.A.",
+              "ID_Capital_Social": "349515",
+              "Tipo_Capital": "Capital Integralizado",
+              "Data_Autorizacao_Aprovacao": "2025-12-22",
+              "Valor_Capital": "4750000000.00",
+              "Prazo_Integralizacao": "",
+              "Quantidade_Acoes_Ordinarias": "1752367344",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "1752367344"
+            }
+          ],
+          "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+          "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+        },
+        "position_records": [
+          {
+            "cnpj": "61585865000151",
+            "document_id": "155035",
+            "reference": "2025-12-31",
+            "version": "1",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 1752367344,
+            "treasury": 5103450,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155035 e FRE ID156441 / capital ID349513",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "61.585.865/0001-51",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "RAIA DROGASIL S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "1752367344",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "1752367344",
+                "QT_ACAO_ORDIN_TESOURO": "5103450",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "5103450"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "61.585.865/0001-51",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "10",
+                  "ID_Documento": "156441",
+                  "Nome_Companhia": "RAIA DROGASIL S.A.",
+                  "ID_Capital_Social": "349513",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-12-22",
+                  "Valor_Capital": "4750000000.00",
+                  "Prazo_Integralizacao": "0",
+                  "Quantidade_Acoes_Ordinarias": "1752367344",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "1752367344"
+                },
+                {
+                  "CNPJ_Companhia": "61.585.865/0001-51",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "10",
+                  "ID_Documento": "156441",
+                  "Nome_Companhia": "RAIA DROGASIL S.A.",
+                  "ID_Capital_Social": "349515",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-12-22",
+                  "Valor_Capital": "4750000000.00",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "1752367344",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "1752367344"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation",
+            "capital_record_id": "ecf61babb94ab8aed5487b66827ed7316ebdf1592387d0585edfacb7e33c8a7d"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": null,
+        "capital_document_id": null,
+        "capital_document_type": null,
+        "capital_document_version": null,
+        "position_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155035 e FRE ID156441 / capital ID349513",
+            "record_id": "ecf61babb94ab8aed5487b66827ed7316ebdf1592387d0585edfacb7e33c8a7d",
+            "capital_document_id": null,
+            "source_reference": null
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155035 e FRE ID156441 / capital ID349513",
+            "record_id": "ecf61babb94ab8aed5487b66827ed7316ebdf1592387d0585edfacb7e33c8a7d",
+            "capital_document_id": null,
+            "source_reference": null
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": "ok"
+      }
+    ],
+    "quote_dates": [
+      "2025-12-30"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [],
+    "events": {
+      "verified": true,
+      "reason": "Cobertura documental completa dos intervalos efetivos por classe.",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1",
+      "interval": [
+        "2025-12-30",
+        "2025-12-31"
+      ],
+      "required_interval": [
+        "2025-12-30",
+        "2025-12-31"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "RADL3",
+          "position_date": "2025-12-31",
+          "quote_date": "2025-12-30",
+          "required_interval": [
+            "2025-12-30",
+            "2025-12-31"
+          ],
+          "direction": "backward",
+          "needs_reconciliation": true
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "RADL3",
+          "from_date": "2025-12-30",
+          "to_date": "2025-12-31",
+          "quote_date_basis": "class_price",
+          "verified": true,
+          "mode": "documented_review",
+          "reviews": [
+            {
+              "cnpj": "61585865000151",
+              "document_id": "155035",
+              "reference": "2025-12-31",
+              "from_date": "2025-12-30",
+              "to_date": "2025-12-31",
+              "status": "verified",
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1",
+              "location": "annual_61585865000151_202512.pdf: páginas [86, 87], IPE 005258IPE311220250104606462-78; individual_61585865000151_202512.pdf: páginas [1], IPE 005258IPE011220250149292107-22; raia_bonus_notice_20251222.pdf: páginas [1], IPE 005258IPE221220250102551093-90",
+              "reason": "Nota 21(a)/(c) e o Fato Relevante de 22/12 conciliam a quantidade anual de 1.718.007.200 para 1.752.367.344 ON: emissão de 34.360.144 ON, uma nova por cinquenta, com data ex em 23/12 e crédito na depositária em 26/12 (visualização em 29/12). A tesouraria final é 5.103.450 ON; o informe individual de dezembro registra somente a operação de 100.067 ON no dia 22 sobre 5.003.383 iniciais, fechando em 5.103.450. O dia da operação mensal não substitui as datas próprias do aviso. Todas as etapas relevantes ocorreram antes de 30/12 e os valores finais coincidem com a DFP.",
+              "ingestion_mode": "file_import",
+              "version": "1",
+              "class_id": "ON",
+              "ticker": "RADL3",
+              "evidence_kind": "capital_invariance",
+              "quantities": "[\"issued\", \"treasury\"]",
+              "supporting_sources": "[{\"kind\": \"annual_capital_note\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1\", \"file\": \"annual_61585865000151_202512.pdf\", \"sha256\": \"5d8bce6645d04c5e5271985b25e5a6b0669199b0f1b1e997b088963b6445b06c\", \"pages\": [86, 87], \"reference\": \"2025-12-31\", \"disclosed_at\": \"2026-03-03\", \"ipe_protocol\": \"005258IPE311220250104606462-78\", \"version\": \"1\"}, {\"kind\": \"individual_own_and_subsidiaries_monthly\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466489&numSequencia=991195&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466489&numSequencia=991195&numVersao=1\", \"file\": \"individual_61585865000151_202512.pdf\", \"sha256\": \"b522beadb6f83858b3b4f3442a25b50b204bb0cecaa8348217a5036dd408c6d0\", \"pages\": [1], \"reference\": \"2025-12-01\", \"disclosed_at\": \"2026-01-12\", \"ipe_protocol\": \"005258IPE011220250149292107-22\", \"version\": \"1\"}, {\"kind\": \"bonus_issuance_effective_notice\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1460400&numSequencia=985106&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1460400&numSequencia=985106&numVersao=1\", \"file\": \"raia_bonus_notice_20251222.pdf\", \"sha256\": \"086c5ab0439b9619dc1751af6adf0e5cc0173f36c4994de2a0f118c6f589e4cd\", \"pages\": [1], \"reference\": \"2025-12-22\", \"disclosed_at\": \"2025-12-22\", \"ipe_protocol\": \"005258IPE221220250102551093-90\", \"version\": \"1\"}]",
+              "observed_events": "[{\"kind\": \"bonus\", \"approval_date\": \"2025-12-22\", \"record_date\": \"2025-12-22\", \"monthly_recorded_date\": \"2025-12-22\", \"credit_date\": \"2025-12-26\", \"effective_date\": \"2025-12-23\", \"custody_visible_date\": \"2025-12-29\", \"new_issued\": \"34360144\", \"effective_date_basis\": \"Fato Relevante de 22/12, página 1: data ex, crédito e visualização separados; o dia 22 no informe mensal não é tratado como eficácia global.\"}]",
+              "expected_issued": "1752367344",
+              "expected_treasury": "5103450",
+              "review_group": "stage5"
+            }
+          ],
+          "capital_invariance_verified": true,
+          "capital_invariance_reviews": [
+            {
+              "cnpj": "61585865000151",
+              "document_id": "155035",
+              "reference": "2025-12-31",
+              "from_date": "2025-12-30",
+              "to_date": "2025-12-31",
+              "status": "verified",
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1",
+              "location": "annual_61585865000151_202512.pdf: páginas [86, 87], IPE 005258IPE311220250104606462-78; individual_61585865000151_202512.pdf: páginas [1], IPE 005258IPE011220250149292107-22; raia_bonus_notice_20251222.pdf: páginas [1], IPE 005258IPE221220250102551093-90",
+              "reason": "Nota 21(a)/(c) e o Fato Relevante de 22/12 conciliam a quantidade anual de 1.718.007.200 para 1.752.367.344 ON: emissão de 34.360.144 ON, uma nova por cinquenta, com data ex em 23/12 e crédito na depositária em 26/12 (visualização em 29/12). A tesouraria final é 5.103.450 ON; o informe individual de dezembro registra somente a operação de 100.067 ON no dia 22 sobre 5.003.383 iniciais, fechando em 5.103.450. O dia da operação mensal não substitui as datas próprias do aviso. Todas as etapas relevantes ocorreram antes de 30/12 e os valores finais coincidem com a DFP.",
+              "ingestion_mode": "file_import",
+              "version": "1",
+              "class_id": "ON",
+              "ticker": "RADL3",
+              "evidence_kind": "capital_invariance",
+              "quantities": "[\"issued\", \"treasury\"]",
+              "supporting_sources": "[{\"kind\": \"annual_capital_note\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1\", \"file\": \"annual_61585865000151_202512.pdf\", \"sha256\": \"5d8bce6645d04c5e5271985b25e5a6b0669199b0f1b1e997b088963b6445b06c\", \"pages\": [86, 87], \"reference\": \"2025-12-31\", \"disclosed_at\": \"2026-03-03\", \"ipe_protocol\": \"005258IPE311220250104606462-78\", \"version\": \"1\"}, {\"kind\": \"individual_own_and_subsidiaries_monthly\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466489&numSequencia=991195&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466489&numSequencia=991195&numVersao=1\", \"file\": \"individual_61585865000151_202512.pdf\", \"sha256\": \"b522beadb6f83858b3b4f3442a25b50b204bb0cecaa8348217a5036dd408c6d0\", \"pages\": [1], \"reference\": \"2025-12-01\", \"disclosed_at\": \"2026-01-12\", \"ipe_protocol\": \"005258IPE011220250149292107-22\", \"version\": \"1\"}, {\"kind\": \"bonus_issuance_effective_notice\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1460400&numSequencia=985106&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1460400&numSequencia=985106&numVersao=1\", \"file\": \"raia_bonus_notice_20251222.pdf\", \"sha256\": \"086c5ab0439b9619dc1751af6adf0e5cc0173f36c4994de2a0f118c6f589e4cd\", \"pages\": [1], \"reference\": \"2025-12-22\", \"disclosed_at\": \"2025-12-22\", \"ipe_protocol\": \"005258IPE221220250102551093-90\", \"version\": \"1\"}]",
+              "observed_events": "[{\"kind\": \"bonus\", \"approval_date\": \"2025-12-22\", \"record_date\": \"2025-12-22\", \"monthly_recorded_date\": \"2025-12-22\", \"credit_date\": \"2025-12-26\", \"effective_date\": \"2025-12-23\", \"custody_visible_date\": \"2025-12-29\", \"new_issued\": \"34360144\", \"effective_date_basis\": \"Fato Relevante de 22/12, página 1: data ex, crédito e visualização separados; o dia 22 no informe mensal não é tratado como eficácia global.\"}]",
+              "expected_issued": "1752367344",
+              "expected_treasury": "5103450",
+              "review_group": "stage5"
+            }
+          ]
+        }
+      ],
+      "location": "annual_61585865000151_202512.pdf: páginas [86, 87], IPE 005258IPE311220250104606462-78; individual_61585865000151_202512.pdf: páginas [1], IPE 005258IPE011220250149292107-22; raia_bonus_notice_20251222.pdf: páginas [1], IPE 005258IPE221220250102551093-90",
+      "reviews": [
+        {
+          "cnpj": "61585865000151",
+          "document_id": "155035",
+          "reference": "2025-12-31",
+          "from_date": "2025-12-30",
+          "to_date": "2025-12-31",
+          "status": "verified",
+          "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1",
+          "location": "annual_61585865000151_202512.pdf: páginas [86, 87], IPE 005258IPE311220250104606462-78; individual_61585865000151_202512.pdf: páginas [1], IPE 005258IPE011220250149292107-22; raia_bonus_notice_20251222.pdf: páginas [1], IPE 005258IPE221220250102551093-90",
+          "reason": "Nota 21(a)/(c) e o Fato Relevante de 22/12 conciliam a quantidade anual de 1.718.007.200 para 1.752.367.344 ON: emissão de 34.360.144 ON, uma nova por cinquenta, com data ex em 23/12 e crédito na depositária em 26/12 (visualização em 29/12). A tesouraria final é 5.103.450 ON; o informe individual de dezembro registra somente a operação de 100.067 ON no dia 22 sobre 5.003.383 iniciais, fechando em 5.103.450. O dia da operação mensal não substitui as datas próprias do aviso. Todas as etapas relevantes ocorreram antes de 30/12 e os valores finais coincidem com a DFP.",
+          "ingestion_mode": "file_import",
+          "version": "1",
+          "class_id": "ON",
+          "ticker": "RADL3",
+          "evidence_kind": "capital_invariance",
+          "quantities": "[\"issued\", \"treasury\"]",
+          "supporting_sources": "[{\"kind\": \"annual_capital_note\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1\", \"file\": \"annual_61585865000151_202512.pdf\", \"sha256\": \"5d8bce6645d04c5e5271985b25e5a6b0669199b0f1b1e997b088963b6445b06c\", \"pages\": [86, 87], \"reference\": \"2025-12-31\", \"disclosed_at\": \"2026-03-03\", \"ipe_protocol\": \"005258IPE311220250104606462-78\", \"version\": \"1\"}, {\"kind\": \"individual_own_and_subsidiaries_monthly\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466489&numSequencia=991195&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466489&numSequencia=991195&numVersao=1\", \"file\": \"individual_61585865000151_202512.pdf\", \"sha256\": \"b522beadb6f83858b3b4f3442a25b50b204bb0cecaa8348217a5036dd408c6d0\", \"pages\": [1], \"reference\": \"2025-12-01\", \"disclosed_at\": \"2026-01-12\", \"ipe_protocol\": \"005258IPE011220250149292107-22\", \"version\": \"1\"}, {\"kind\": \"bonus_issuance_effective_notice\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1460400&numSequencia=985106&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1460400&numSequencia=985106&numVersao=1\", \"file\": \"raia_bonus_notice_20251222.pdf\", \"sha256\": \"086c5ab0439b9619dc1751af6adf0e5cc0173f36c4994de2a0f118c6f589e4cd\", \"pages\": [1], \"reference\": \"2025-12-22\", \"disclosed_at\": \"2025-12-22\", \"ipe_protocol\": \"005258IPE221220250102551093-90\", \"version\": \"1\"}]",
+          "observed_events": "[{\"kind\": \"bonus\", \"approval_date\": \"2025-12-22\", \"record_date\": \"2025-12-22\", \"monthly_recorded_date\": \"2025-12-22\", \"credit_date\": \"2025-12-26\", \"effective_date\": \"2025-12-23\", \"custody_visible_date\": \"2025-12-29\", \"new_issued\": \"34360144\", \"effective_date_basis\": \"Fato Relevante de 22/12, página 1: data ex, crédito e visualização separados; o dia 22 no informe mensal não é tratado como eficácia global.\"}]",
+          "expected_issued": "1752367344",
+          "expected_treasury": "5103450",
+          "review_group": "stage5"
+        }
+      ]
+    },
+    "missing_evidence": [],
+    "source_research": [
+      {
+        "cnpj": "61585865000151",
+        "name": "RAIA DROGASIL S.A.",
+        "scenario": "current",
+        "document_id": "155035",
+        "reference": "2025-12-31",
+        "version": "1",
+        "required_interval": [
+          "2025-12-30",
+          "2025-12-31"
+        ],
+        "classification": "documented_interval_invariance",
+        "status": "sufficient",
+        "supporting_sources": [
+          {
+            "kind": "annual_capital_note",
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1",
+            "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1",
+            "file": "annual_61585865000151_202512.pdf",
+            "sha256": "5d8bce6645d04c5e5271985b25e5a6b0669199b0f1b1e997b088963b6445b06c",
+            "pages": [
+              86,
+              87
+            ],
+            "reference": "2025-12-31",
+            "disclosed_at": "2026-03-03",
+            "ipe_protocol": "005258IPE311220250104606462-78",
+            "version": "1"
+          },
+          {
+            "kind": "individual_own_and_subsidiaries_monthly",
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466489&numSequencia=991195&numVersao=1",
+            "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466489&numSequencia=991195&numVersao=1",
+            "file": "individual_61585865000151_202512.pdf",
+            "sha256": "b522beadb6f83858b3b4f3442a25b50b204bb0cecaa8348217a5036dd408c6d0",
+            "pages": [
+              1
+            ],
+            "reference": "2025-12-01",
+            "disclosed_at": "2026-01-12",
+            "ipe_protocol": "005258IPE011220250149292107-22",
+            "version": "1"
+          },
+          {
+            "kind": "bonus_issuance_effective_notice",
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1460400&numSequencia=985106&numVersao=1",
+            "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1460400&numSequencia=985106&numVersao=1",
+            "file": "raia_bonus_notice_20251222.pdf",
+            "sha256": "086c5ab0439b9619dc1751af6adf0e5cc0173f36c4994de2a0f118c6f589e4cd",
+            "pages": [
+              1
+            ],
+            "reference": "2025-12-22",
+            "disclosed_at": "2025-12-22",
+            "ipe_protocol": "005258IPE221220250102551093-90",
+            "version": "1"
+          }
+        ],
+        "missing_information": [],
+        "reason": "Nota 21(a)/(c) e o Fato Relevante de 22/12 conciliam a quantidade anual de 1.718.007.200 para 1.752.367.344 ON: emissão de 34.360.144 ON, uma nova por cinquenta, com data ex em 23/12 e crédito na depositária em 26/12 (visualização em 29/12). A tesouraria final é 5.103.450 ON; o informe individual de dezembro registra somente a operação de 100.067 ON no dia 22 sobre 5.003.383 iniciais, fechando em 5.103.450. O dia da operação mensal não substitui as datas próprias do aviso. Todas as etapas relevantes ocorreram antes de 30/12 e os valores finais coincidem com a DFP.",
+        "observed_events": [
+          {
+            "kind": "bonus",
+            "approval_date": "2025-12-22",
+            "record_date": "2025-12-22",
+            "monthly_recorded_date": "2025-12-22",
+            "credit_date": "2025-12-26",
+            "effective_date": "2025-12-23",
+            "custody_visible_date": "2025-12-29",
+            "new_issued": "34360144",
+            "effective_date_basis": "Fato Relevante de 22/12, página 1: data ex, crédito e visualização separados; o dia 22 no informe mensal não é tratado como eficácia global."
+          }
+        ]
+      }
+    ],
+    "quote_date_audit": [],
+    "market_cap": 40973339647.35656,
+    "partial_value": 40973339647.35656,
+    "yield_percent": 2.5081602057456442,
+    "supplier_estimates": [],
+    "issues": [],
+    "warnings": [
+      "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+    ]
+  }
+}

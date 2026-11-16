@@ -1,0 +1,758 @@
+{
+  "research": [
+    {
+      "cnpj": "02429144000193",
+      "name": "CPFL ENERGIA S.A.",
+      "cvm": "018660",
+      "document_id": "155108",
+      "reference": "2025-12-31",
+      "version": "1",
+      "scenario": "current",
+      "status": "verified",
+      "classification": "proposed_temporal_followup_v3",
+      "finding": "A composição em unidades fixa1.152.254.440ON e0 próprias. A nota24.1,físico121, afirma que a Companhia historicamente não vem adquirindo próprias no mercado. A DMPL2025 integral individual12 e consolidada26 não contém emissão, cancelamento ou aquisição/alienação própria: as transações são dividendos e a redução de capital1.122MIL é exclusiva dos não controladores, não da emissora. A DFC de financiamento da controladora,p11, abre o total−3.209.618MIL integralmente como dividendos/JCP pagos, sem outra entrada/saída de financiamento. A nota23,p120, especifica oILP em recursos financeiros/múltiplos salariais, corroborado pela remuneração exclusivamente curta/pós-emprego/outros benefícios longos na nota31,p127. A participação por classe,p139, reconcilia o total exato sem próprias em2025/2024. A leitura conjunta do conjunto anual completo oferece evidência afirmativa sobre a inexistência de aquisições próprias, seus canais de remuneração em caixa e a abertura de todas as mutações/fluxos de financiamento; não se usa somente o zero final ou igualdade dos saldos. A nota13.6,p95, trata da conversão deON emPN e aporte de dezembro na investida CPFLTransmissão, não de novas açõesCPFE. A coluna acionária suplementar139 é corroborante e não substitui o quadro de composição3 e a DMPL. O mensal990206 contém controladores, administradores e controladas, sem titular próprio, e não foi usado como confirmação de tesouraria.",
+      "missing_information": [],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "CPFE3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 150841, referência 2025-01-01, versão 2",
+          "identity_conflict": false,
+          "issued": 1152254440,
+          "treasury": 0,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "quantity_location": "DFP composição de capital ID155108 e FRE ID156677 / capital ID350029",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "02.429.144/0001-93",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "CPFL ENERGIA S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "1152254440",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "1152254440",
+              "QT_ACAO_ORDIN_TESOURO": "0",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "0"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "02.429.144/0001-93",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "7",
+                "ID_Documento": "156677",
+                "Nome_Companhia": "CPFL ENERGIA S.A.",
+                "ID_Capital_Social": "350029",
+                "Tipo_Capital": "Capital Emitido",
+                "Data_Autorizacao_Aprovacao": "2019-06-27",
+                "Valor_Capital": "9435625759.75",
+                "Prazo_Integralizacao": "Não aplicável",
+                "Quantidade_Acoes_Ordinarias": "1152254440",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "1152254440"
+              },
+              {
+                "CNPJ_Companhia": "02.429.144/0001-93",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "7",
+                "ID_Documento": "156677",
+                "Nome_Companhia": "CPFL ENERGIA S.A.",
+                "ID_Capital_Social": "350031",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2006-04-28",
+                "Valor_Capital": "9435625759.75",
+                "Prazo_Integralizacao": "Não aplicável",
+                "Quantidade_Acoes_Ordinarias": "1152254440",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "1152254440"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "02429144000193",
+              "document_id": "155108",
+              "reference": "2025-12-31",
+              "version": "1",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": 1152254440,
+              "treasury": 0,
+              "scale": "1",
+              "precision": "exact_cross_source",
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155108 e FRE ID156677 / capital ID350029",
+              "unit_evidence": {
+                "method": "exact_cross_source_counts",
+                "dfp_raw": {
+                  "CNPJ_CIA": "02.429.144/0001-93",
+                  "DT_REFER": "2025-12-31",
+                  "VERSAO": "1",
+                  "DENOM_CIA": "CPFL ENERGIA S.A.",
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "1152254440",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "1152254440",
+                  "QT_ACAO_ORDIN_TESOURO": "0",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "0"
+                },
+                "fre_records": [
+                  {
+                    "CNPJ_Companhia": "02.429.144/0001-93",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "7",
+                    "ID_Documento": "156677",
+                    "Nome_Companhia": "CPFL ENERGIA S.A.",
+                    "ID_Capital_Social": "350029",
+                    "Tipo_Capital": "Capital Emitido",
+                    "Data_Autorizacao_Aprovacao": "2019-06-27",
+                    "Valor_Capital": "9435625759.75",
+                    "Prazo_Integralizacao": "Não aplicável",
+                    "Quantidade_Acoes_Ordinarias": "1152254440",
+                    "Quantidade_Acoes_Preferenciais": "0",
+                    "Quantidade_Total_Acoes": "1152254440"
+                  },
+                  {
+                    "CNPJ_Companhia": "02.429.144/0001-93",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "7",
+                    "ID_Documento": "156677",
+                    "Nome_Companhia": "CPFL ENERGIA S.A.",
+                    "ID_Capital_Social": "350031",
+                    "Tipo_Capital": "Capital Integralizado",
+                    "Data_Autorizacao_Aprovacao": "2006-04-28",
+                    "Valor_Capital": "9435625759.75",
+                    "Prazo_Integralizacao": "Não aplicável",
+                    "Quantidade_Acoes_Ordinarias": "1152254440",
+                    "Quantidade_Acoes_Preferenciais": "0",
+                    "Quantidade_Total_Acoes": "1152254440"
+                  }
+                ],
+                "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+              },
+              "ingestion_mode": "automatic_cvm_reconciliation",
+              "capital_record_id": "92be6ea48ac668af915e30001713fc220eb225d11060f1224155eaa6361ae8fe"
+            }
+          ],
+          "position_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155108 e FRE ID156677 / capital ID350029",
+              "record_id": "92be6ea48ac668af915e30001713fc220eb225d11060f1224155eaa6361ae8fe",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155108 e FRE ID156677 / capital ID350029",
+              "record_id": "92be6ea48ac668af915e30001713fc220eb225d11060f1224155eaa6361ae8fe",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "price": 53.290000915527344,
+          "price_date": "2025-12-30",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/CPFE3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "CPFE3",
+            "symbol": "CPFE3.SA",
+            "date": "2025-12-30",
+            "price": 53.290000915527344,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-13T17:04:09.952173+00:00",
+            "source": "https://finance.yahoo.com/quote/CPFE3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "53.290000915527344",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-13",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-14",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "library_version": "1.8.0",
+            "query_id": "20fdee1ff30b8b996d5f9f4b1b5b00095a84ab2b2aa7da55eb9714df7efcf533",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\20fdee1ff30b8b996d5f9f4b1b5b00095a84ab2b2aa7da55eb9714df7efcf533_1794589450534338300.json.gz",
+            "snapshot_sha256": "4f093bf3837ca052fe341e873f8c0ab0c773232978fdd674194feed1bf41f444",
+            "requested_date": "2025-12-31",
+            "valuation_mode": "retrospective"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [],
+          "outstanding": 1152254440,
+          "issued_exact": "1152254440",
+          "treasury_exact": "0",
+          "outstanding_exact": "1152254440",
+          "value": 61403640162.52045,
+          "value_exact": "61403640162.520447065407360"
+        }
+      ],
+      "supporting_sources": [
+        {
+          "file": "docs/evidencias/etapa10/coverage/pdf/02429144000193_155108_v1.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155108",
+          "pages": [
+            3,
+            11,
+            12,
+            26,
+            95,
+            120,
+            121,
+            127,
+            139
+          ],
+          "role": "primary_annual_complete",
+          "sha256": "3bcf89c798f7396c3c1697be61a849534dc64fbae0efef0480d776326619afcc",
+          "bytes": 8388608
+        },
+        {
+          "file": "docs/evidencias/etapa10/capital/sources/02429144000193_990206_v1_0c92e63a40a0.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465500&numSequencia=990206&numVersao=1",
+          "pages": [
+            1,
+            4,
+            9,
+            14
+          ],
+          "role": "primary_ipe",
+          "sha256": "0c92e63a40a00d4eed47688a652668163134011b8008299c86d17bcd24299825",
+          "bytes": 127943,
+          "source_document": {
+            "CNPJ_Companhia": "02.429.144/0001-93",
+            "Nome_Companhia": "CPFL ENERGIA SA",
+            "Codigo_CVM": "18660",
+            "Data_Referencia": "2025-12-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-01-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "018660IPE011220250156946420-40",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465500&numSequencia=990206&numVersao=1",
+            "cnpj": "02429144000193",
+            "index_archive": "docs/evidencias/etapa7/research/ipe_2026_recheck.zip",
+            "index_archive_sha256": "498337a805a0efb1f5856a79fa74c9507141b0b932ddf81f19a627dc46e5279e"
+          }
+        }
+      ],
+      "reviewed_at": "2026-11-15T11:31:58.628248+00:00",
+      "stage": "10",
+      "financial_values_changed_by_annotation": false
+    },
+    {
+      "cnpj": "17245234000100",
+      "name": "CIA FIACAO TECIDOS CEDRO CACHOEIRA",
+      "cvm": "003077",
+      "document_id": "155716",
+      "reference": "2025-12-31",
+      "version": "1",
+      "scenario": "current",
+      "status": "partial",
+      "classification": "issued_effective_but_own_stock_interval_unresolved",
+      "finding": "A emissão11.167PN não está mais pendente apenas de data de aprovação: a ata962891v3,30/09,p5–6, declara capital todo realizado e nova estrutura5.707.104ON/4.304.063PN; comunicado975839v1,p1, informa averbaçãoJUCEMG em22/10/2025,nº13128389,protocolo256792682 de16/10 e publicação30/10. Nota16 anual55–57 registra a incorporação e nota26p72 concilia4.292.896+11.167=4.304.063PN. O conjunto situa a emissão integralizada antes de30/12. As quotas daMineração eCedroServiços incorporadas não geraram emissão adicional nem próprias herdadas. Resta a ponte de próprias: a composição0ON/0PN e a DMPL/DFC integral sem operações próprias não são acompanhadas de declaração explícita sem operações ou livro próprio; mensal990382 é pessoal de controlador/conselho, não da emissora.",
+      "missing_information": [
+        {
+          "requirement": "events",
+          "needed": "Declaração própriaCedro de inexistência de aquisições/transferências/cancelamentos em30–31/12/2025 ou livro próprio de dezembro porON/PN. Não voltar a pedir a data das11.167PN: a ata integralizada e a averbação22/10 já a situam antes do intervalo."
+        }
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "CEDO3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 147467, referência 2025-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": 5707104,
+          "treasury": 0,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "quantity_location": "DFP composição de capital ID155716 e FRE ID154496 / capital ID346172",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "17.245.234/0001-00",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "CIA FIACAO TECIDOS CEDRO CACHOEIRA",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "5707104",
+              "QT_ACAO_PREF_CAP_INTEGR": "4304063",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "10011167",
+              "QT_ACAO_ORDIN_TESOURO": "0",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "0"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "17.245.234/0001-00",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "8",
+                "ID_Documento": "154496",
+                "Nome_Companhia": "CIA FIACAO TECIDOS CEDRO CACHOEIRA",
+                "ID_Capital_Social": "346172",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2025-09-30",
+                "Valor_Capital": "151350000.00",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "5707104",
+                "Quantidade_Acoes_Preferenciais": "4304063",
+                "Quantidade_Total_Acoes": "10011167"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "17245234000100",
+              "document_id": "155716",
+              "reference": "2025-12-31",
+              "version": "1",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": 5707104,
+              "treasury": 0,
+              "scale": "1",
+              "precision": "exact_cross_source",
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155716 e FRE ID154496 / capital ID346172",
+              "unit_evidence": {
+                "method": "exact_cross_source_counts",
+                "dfp_raw": {
+                  "CNPJ_CIA": "17.245.234/0001-00",
+                  "DT_REFER": "2025-12-31",
+                  "VERSAO": "1",
+                  "DENOM_CIA": "CIA FIACAO TECIDOS CEDRO CACHOEIRA",
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "5707104",
+                  "QT_ACAO_PREF_CAP_INTEGR": "4304063",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "10011167",
+                  "QT_ACAO_ORDIN_TESOURO": "0",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "0"
+                },
+                "fre_records": [
+                  {
+                    "CNPJ_Companhia": "17.245.234/0001-00",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "8",
+                    "ID_Documento": "154496",
+                    "Nome_Companhia": "CIA FIACAO TECIDOS CEDRO CACHOEIRA",
+                    "ID_Capital_Social": "346172",
+                    "Tipo_Capital": "Capital Integralizado",
+                    "Data_Autorizacao_Aprovacao": "2025-09-30",
+                    "Valor_Capital": "151350000.00",
+                    "Prazo_Integralizacao": "",
+                    "Quantidade_Acoes_Ordinarias": "5707104",
+                    "Quantidade_Acoes_Preferenciais": "4304063",
+                    "Quantidade_Total_Acoes": "10011167"
+                  }
+                ],
+                "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+              },
+              "ingestion_mode": "automatic_cvm_reconciliation",
+              "capital_record_id": "5726cfbcc7b53a1a6b294b779d30fc6aa81c2817a69d028def5bbc8c99ff6dc6"
+            }
+          ],
+          "position_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155716 e FRE ID154496 / capital ID346172",
+              "record_id": "5726cfbcc7b53a1a6b294b779d30fc6aa81c2817a69d028def5bbc8c99ff6dc6",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155716 e FRE ID154496 / capital ID346172",
+              "record_id": "5726cfbcc7b53a1a6b294b779d30fc6aa81c2817a69d028def5bbc8c99ff6dc6",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "price": 14.0,
+          "price_date": "2025-12-30",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/CEDO3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "CEDO3",
+            "symbol": "CEDO3.SA",
+            "date": "2025-12-30",
+            "price": 14.0,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-13T17:03:45.653636+00:00",
+            "source": "https://finance.yahoo.com/quote/CEDO3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "14.0",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-13",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-14",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "library_version": "1.8.0",
+            "query_id": "63e4840b8dcfbcf8aeb8a81f1b0d888e236343d8137e6cac68273faac6b053c5",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\63e4840b8dcfbcf8aeb8a81f1b0d888e236343d8137e6cac68273faac6b053c5_1794589426103355000.json.gz",
+            "snapshot_sha256": "4e957dab735e0a9c21b1176d67630c359a1ab0e6348a499aab522e02c6cdf02a",
+            "requested_date": "2025-12-31",
+            "valuation_mode": "retrospective"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [],
+          "outstanding": 5707104,
+          "issued_exact": "5707104",
+          "treasury_exact": "0",
+          "outstanding_exact": "5707104",
+          "value": 79899456.0,
+          "value_exact": "79899456.0"
+        },
+        {
+          "class_id": "PN",
+          "kind": "PN",
+          "ticker": "CEDO4",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 147467, referência 2025-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": 4304063,
+          "treasury": 0,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "quantity_location": "DFP composição de capital ID155716 e FRE ID154496 / capital ID346172",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "17.245.234/0001-00",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "CIA FIACAO TECIDOS CEDRO CACHOEIRA",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "5707104",
+              "QT_ACAO_PREF_CAP_INTEGR": "4304063",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "10011167",
+              "QT_ACAO_ORDIN_TESOURO": "0",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "0"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "17.245.234/0001-00",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "8",
+                "ID_Documento": "154496",
+                "Nome_Companhia": "CIA FIACAO TECIDOS CEDRO CACHOEIRA",
+                "ID_Capital_Social": "346172",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2025-09-30",
+                "Valor_Capital": "151350000.00",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "5707104",
+                "Quantidade_Acoes_Preferenciais": "4304063",
+                "Quantidade_Total_Acoes": "10011167"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "17245234000100",
+              "document_id": "155716",
+              "reference": "2025-12-31",
+              "version": "1",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "class_id": "PN",
+              "kind": "PN",
+              "issued": 4304063,
+              "treasury": 0,
+              "scale": "1",
+              "precision": "exact_cross_source",
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155716 e FRE ID154496 / capital ID346172",
+              "unit_evidence": {
+                "method": "exact_cross_source_counts",
+                "dfp_raw": {
+                  "CNPJ_CIA": "17.245.234/0001-00",
+                  "DT_REFER": "2025-12-31",
+                  "VERSAO": "1",
+                  "DENOM_CIA": "CIA FIACAO TECIDOS CEDRO CACHOEIRA",
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "5707104",
+                  "QT_ACAO_PREF_CAP_INTEGR": "4304063",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "10011167",
+                  "QT_ACAO_ORDIN_TESOURO": "0",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "0"
+                },
+                "fre_records": [
+                  {
+                    "CNPJ_Companhia": "17.245.234/0001-00",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "8",
+                    "ID_Documento": "154496",
+                    "Nome_Companhia": "CIA FIACAO TECIDOS CEDRO CACHOEIRA",
+                    "ID_Capital_Social": "346172",
+                    "Tipo_Capital": "Capital Integralizado",
+                    "Data_Autorizacao_Aprovacao": "2025-09-30",
+                    "Valor_Capital": "151350000.00",
+                    "Prazo_Integralizacao": "",
+                    "Quantidade_Acoes_Ordinarias": "5707104",
+                    "Quantidade_Acoes_Preferenciais": "4304063",
+                    "Quantidade_Total_Acoes": "10011167"
+                  }
+                ],
+                "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+              },
+              "ingestion_mode": "automatic_cvm_reconciliation",
+              "capital_record_id": "08c39f2707f7d5a4f95be92f426ff530e9317fbb2d0c4988f73e23569f219e8d"
+            }
+          ],
+          "position_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155716 e FRE ID154496 / capital ID346172",
+              "record_id": "08c39f2707f7d5a4f95be92f426ff530e9317fbb2d0c4988f73e23569f219e8d",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155716 e FRE ID154496 / capital ID346172",
+              "record_id": "08c39f2707f7d5a4f95be92f426ff530e9317fbb2d0c4988f73e23569f219e8d",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "price": 10.289999961853027,
+          "price_date": "2025-12-30",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/CEDO4.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "CEDO4",
+            "symbol": "CEDO4.SA",
+            "date": "2025-12-30",
+            "price": 10.289999961853027,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-13T17:03:46.360659+00:00",
+            "source": "https://finance.yahoo.com/quote/CEDO4.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "10.289999961853027",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-13",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-14",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "library_version": "1.8.0",
+            "query_id": "7aeb9b78c24c45e9c29ffbdcb94a7684cf8e354c4cdbaca1efea7d5ee26cf0f9",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\7aeb9b78c24c45e9c29ffbdcb94a7684cf8e354c4cdbaca1efea7d5ee26cf0f9_1794589426807058000.json.gz",
+            "snapshot_sha256": "6dd3e3d701f67aa5190afea8afa90f86e1cd735ceb38cf82b97a1cab514e4cc5",
+            "requested_date": "2025-12-31",
+            "valuation_mode": "retrospective"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [],
+          "outstanding": 4304063,
+          "issued_exact": "4304063",
+          "treasury_exact": "0",
+          "outstanding_exact": "4304063",
+          "value": 44288808.10581303,
+          "value_exact": "44288808.105813024948701"
+        }
+      ],
+      "supporting_sources": [
+        {
+          "file": "docs/evidencias/etapa10/coverage/pdf/17245234000100_155716_v1.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155716&numVersao=1&numProtocolo=003077DFP311220250100155716-73&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "pages": [
+            2,
+            11,
+            12,
+            55,
+            56,
+            57,
+            72
+          ],
+          "role": "primary_annual_complete",
+          "sha256": "ee4da9ad1879f6b552a18a9ea0a3663a09f3a7dd90f68f4bcf4f607e914d5a66",
+          "bytes": 4194304
+        },
+        {
+          "file": "docs/evidencias/etapa10/capital/sources/17245234000100_962891_v3_5be5e0d9cf4b.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1438179&numSequencia=962891&numVersao=3",
+          "pages": [
+            1,
+            2,
+            3,
+            5,
+            6
+          ],
+          "role": "primary_ipe",
+          "sha256": "5be5e0d9cf4b60357a318577512c5502b7daa2207e29adf4589a325644a45268",
+          "bytes": 2995632,
+          "source_document": {
+            "CNPJ_Companhia": "17.245.234/0001-00",
+            "Nome_Companhia": "COMPANHIA DE FIACAO E TECIDOS CEDRO E CACHOEIRA",
+            "Codigo_CVM": "3077",
+            "Data_Referencia": "2025-09-30",
+            "Categoria": "Assembleia",
+            "Tipo": "AGE",
+            "Especie": "Ata",
+            "Assunto": "Incorporação da Cedro Serviços Ltda., CNPJ 32.316.459/0001-95||Incorporação da Companhia de Fiação e Tecidos Santo Antônio||Incorporação da Mineração Cedrense Ltda., CNPJ 18.791.822/0001-01||Remuneração dos administradores",
+            "Data_Entrega": "2025-10-31",
+            "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+            "Protocolo_Entrega": "003077IPE300920250337587068-49",
+            "Versao": "3",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1438179&numSequencia=962891&numVersao=3",
+            "cnpj": "17245234000100",
+            "index_archive": "docs/evidencias/etapa5/historical/ipe2025.zip",
+            "index_archive_sha256": "fdde2726b0986783f4a55fb7943a66d6b00a623ca443931447481c0be766d05d"
+          }
+        },
+        {
+          "file": "docs/evidencias/etapa10/capital/sources/17245234000100_975839_v1_505ea70d4054.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1451127&numSequencia=975839&numVersao=1",
+          "pages": [
+            1,
+            2,
+            7,
+            8,
+            12,
+            13
+          ],
+          "role": "primary_ipe",
+          "sha256": "505ea70d4054fd17d7876e33d16d39cdd654d9f44c21db017daa3bf7c38d37f2",
+          "bytes": 596494,
+          "source_document": {
+            "CNPJ_Companhia": "17.245.234/0001-00",
+            "Nome_Companhia": "COMPANHIA DE FIACAO E TECIDOS CEDRO E CACHOEIRA",
+            "Codigo_CVM": "3077",
+            "Data_Referencia": "2025-11-25",
+            "Categoria": "Comunicado ao Mercado",
+            "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+            "Especie": "",
+            "Assunto": "Anexo E||Incorporação da (i) COMPANHIA DE FIAÇÃO E TECIDOS SANTO ANTÔNIO (\"Santo Antônio\"), CNPJs Matriz 25.582.727/0002-36, e suas filiais: 25.582.727/0001-55, 25.582.727/0004-06, 25.582.727/0007-40 e 25.582.||Incorporação da (ii) MINERAÇÃO CEDRENSE LTDA. (\"Cedrense\"), CNPJ 18.791.822/0001-01||Incorporação da (iii) CEDRO SERVIÇOS LTDA., CNPJ 32.316.459/0001-95.",
+            "Data_Entrega": "2025-11-29",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "003077IPE251120250121858769-67",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1451127&numSequencia=975839&numVersao=1",
+            "cnpj": "17245234000100",
+            "index_archive": "docs/evidencias/etapa5/historical/ipe2025.zip",
+            "index_archive_sha256": "fdde2726b0986783f4a55fb7943a66d6b00a623ca443931447481c0be766d05d"
+          }
+        },
+        {
+          "file": "docs/evidencias/etapa10/capital/sources/17245234000100_990382_v1_e31342706bf7.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465676&numSequencia=990382&numVersao=1",
+          "pages": [
+            1,
+            2
+          ],
+          "role": "primary_ipe",
+          "sha256": "e31342706bf70fe21410ba0b8a56dfb6657a23d4c3ea40d110caced518ad1420",
+          "bytes": 82875,
+          "source_document": {
+            "CNPJ_Companhia": "17.245.234/0001-00",
+            "Nome_Companhia": "COMPANHIA DE FIACAO E TECIDOS CEDRO E CACHOEIRA",
+            "Codigo_CVM": "3077",
+            "Data_Referencia": "2025-12-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-01-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "003077IPE011220250121315927-77",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465676&numSequencia=990382&numVersao=1",
+            "cnpj": "17245234000100",
+            "index_archive": "docs/evidencias/etapa7/research/ipe_2026_recheck.zip",
+            "index_archive_sha256": "498337a805a0efb1f5856a79fa74c9507141b0b932ddf81f19a627dc46e5279e"
+          }
+        }
+      ],
+      "reviewed_at": "2026-11-15T11:31:58.628248+00:00",
+      "stage": "10",
+      "financial_values_changed_by_annotation": false
+    }
+  ],
+  "active_records_modified": false
+}

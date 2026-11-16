@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Análise rastreável de DFPs anuais e Free Cash Flow Yield.">
+  <title>Observatório FCF · DFPs anuais</title>
+  <link rel="stylesheet" href="/static/style.css"><script src="/static/app.js" defer></script>
+</head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="#overview"><span class="brand-icon">ƒ</span><span>Observatório<span class="brand-sub">FREE CASH FLOW</span></span></a>
+  <p class="nav-caption">ANÁLISE DE COMPANHIAS</p>
+  <nav aria-label="Navegação principal">
+    <a href="#overview" data-view="overview"><span>◫</span> Visão geral</a>
+    <a href="#ranking" data-view="ranking"><span>↗</span> Ranking FCF Yield</a>
+    <a href="#universe" data-view="universe"><span>▦</span> Universo e pendências</a>
+    <a href="#audit" data-view="audit"><span>◎</span> Auditoria de capital</a>
+    <a href="#update" data-view="update"><span>⟳</span> Atualização de dados</a>
+    <a href="#method" data-view="method"><span>≡</span> Método e fontes</a>
+  </nav>
+  <div class="sidebar-note"><span class="live-dot"></span> Dados oficiais da CVM<p>Uma companhia. Um documento.<br>Uma memória de cálculo.</p></div>
+  <div class="sidebar-footer">PROJETO ACADÊMICO · TCC 2026<br><small>Ferramenta de análise, sem recomendação de investimento.</small></div>
+</aside>
+<div class="workspace">
+  <header class="topbar"><span>Pesquisa aplicada <span class="slash">/</span> Mercado brasileiro</span><label>Cenário <select id="scenario"><option value="current">Retrospectivo · referência do balanço</option><option value="latest">Última DFP / último fechamento</option><option value="historical">Histórico · corte de entregas</option></select></label></header>
+  <main id="content" aria-live="polite"><div class="loading">Carregando execução local…</div></main>
+  <footer class="footer">OBSERVATÓRIO FCF <span>Transparência na origem. Rigor no cálculo.</span></footer>
+</div>
+<div id="toast" role="alert" hidden></div>
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+  "cnpj": "04913711000108",
+  "ipe": {
+    "CNPJ_Companhia": "04.913.711/0001-08",
+    "Nome_Companhia": "BANCO DO ESTADO DO PARÁ S/A.",
+    "Codigo_CVM": "1171",
+    "Data_Referencia": "2026-10-01",
+    "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+    "Tipo": "Posição Consolidada",
+    "Especie": "",
+    "Assunto": "",
+    "Data_Entrega": "2026-11-09",
+    "Tipo_Apresentacao": "AP - Apresentação",
+    "Protocolo_Entrega": "001171IPE011020260190864586-59",
+    "Versao": "1",
+    "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586050&numSequencia=1110756&numVersao=1",
+    "cnpj": "04913711000108"
+  },
+  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586050&numSequencia=1110756&numVersao=1",
+  "started_at": "2026-11-15T11:07:30.553983+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586050&numSequencia=1110756&numVersao=1",
+      "status": 200,
+      "bytes": 74471,
+      "file": "docs/evidencias/etapa10/latest/sources/04913711000108_1110756_v1_cffed090ce69.pdf",
+      "sha256": "cffed090ce69e7856dc6276b7e95956d7b6a31feaa3444ccf5d4697232030762",
+      "collected_at": "2026-11-15T11:07:31.065159+00:00"
+    }
+  ],
+  "file": "docs/evidencias/etapa10/latest/sources/04913711000108_1110756_v1_cffed090ce69.pdf",
+  "sha256": "cffed090ce69e7856dc6276b7e95956d7b6a31feaa3444ccf5d4697232030762",
+  "status": "retrieved",
+  "pages": 3,
+  "extracted_pages": "docs/evidencias/etapa10/latest/sources/04913711000108_1110756_v1_pages.json",
+  "finished_at": "2026-11-15T11:07:31.095965+00:00"
+}

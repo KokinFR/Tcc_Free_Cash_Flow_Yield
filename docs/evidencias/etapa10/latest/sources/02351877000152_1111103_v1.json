@@ -1,0 +1,37 @@
+{
+  "cnpj": "02351877000152",
+  "ipe": {
+    "CNPJ_Companhia": "02.351.877/0001-52",
+    "Nome_Companhia": "LWSA S/A",
+    "Codigo_CVM": "24910",
+    "Data_Referencia": "2026-10-01",
+    "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+    "Tipo": "Posição Consolidada",
+    "Especie": "",
+    "Assunto": "",
+    "Data_Entrega": "2026-11-09",
+    "Tipo_Apresentacao": "AP - Apresentação",
+    "Protocolo_Entrega": "024910IPE011020260116650567-67",
+    "Versao": "1",
+    "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586397&numSequencia=1111103&numVersao=1",
+    "cnpj": "02351877000152"
+  },
+  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586397&numSequencia=1111103&numVersao=1",
+  "started_at": "2026-11-15T11:07:27.296602+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586397&numSequencia=1111103&numVersao=1",
+      "status": 200,
+      "bytes": 76358,
+      "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111103_v1_dd7b9f5213c8.pdf",
+      "sha256": "dd7b9f5213c8f81ae84bdfe0d0c50cdbfffa3044d641ea99ba37fdd388b17f21",
+      "collected_at": "2026-11-15T11:07:27.773647+00:00"
+    }
+  ],
+  "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111103_v1_dd7b9f5213c8.pdf",
+  "sha256": "dd7b9f5213c8f81ae84bdfe0d0c50cdbfffa3044d641ea99ba37fdd388b17f21",
+  "status": "retrieved",
+  "pages": 3,
+  "extracted_pages": "docs/evidencias/etapa10/latest/sources/02351877000152_1111103_v1_pages.json",
+  "finished_at": "2026-11-15T11:07:27.806706+00:00"
+}

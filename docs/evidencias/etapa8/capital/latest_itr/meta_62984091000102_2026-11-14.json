@@ -1,0 +1,76 @@
+{
+  "cnpj": "62984091000102",
+  "name": "CRUZEIRO DO SUL EDUCACIONAL S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "62984091000102",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "CRUZEIRO DO SUL EDUCACIONAL S.A.",
+    "CD_CVM": "025526",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155694",
+    "DT_RECEB": "2026-03-25",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155694",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "025526"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "requested_date": "2026-11-14",
+  "collected_at": "2026-11-15T02:22:31.243030+00:00",
+  "role": "market_capital_position_only",
+  "numerator_changed": false,
+  "temporal_transport_proven": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjU1MjYiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiIzIn0=",
+    "file": "docs/evidencias/etapa8/capital/latest_itr/index_62984091000102_2026-11-14.json",
+    "sha256": "c648605217c5f2f525eccb994d1d700659122dbe5012a320a6c374dd71d11c9b"
+  },
+  "expected": {
+    "cnpj": "62984091000102",
+    "cvm": "025526",
+    "document_id": "162240",
+    "type": "ITR",
+    "reference": "2026-09-30",
+    "version": "1"
+  },
+  "filing": {
+    "company": {
+      "codeCVM": "025526",
+      "companyName": "CRUZEIRO DO SUL EDUCACIONAL S.A.",
+      "tradingName": "CRUZEIRO EDU"
+    },
+    "dateReference": "30/09/2026",
+    "delivery": "Apresentação",
+    "deliveryDate": "10/11/2026 18:39:26",
+    "status": "Ativo",
+    "category": "ITR-Informações Trimestrais",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=162240",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162240&numVersao=1&numProtocolo=025526ITR300920260100162240-71&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-11-10T18:39:26",
+    "dateTimeReference": "2026-09-30T00:00:00",
+    "tradingName": "CRUZEIRO DO SUL EDUCACIONAL S.A."
+  },
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162240&numVersao=1&numProtocolo=025526ITR300920260100162240-71&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+  "path": "docs/evidencias/etapa8/capital/latest_itr/itr_62984091000102_162240_v1_1524e0657123.zip",
+  "sha256": "1524e06571230f2d81fcab0e3e0d98ac5d593cd8191d6d107280a49b1eaf9a32",
+  "bytes": 13010275,
+  "http_status": 200,
+  "members": [
+    "025526ITR30-09-2026v1.xml",
+    "162240_025526_14112026232248.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraITR.xml"
+  ],
+  "status": "package_obtained"
+}

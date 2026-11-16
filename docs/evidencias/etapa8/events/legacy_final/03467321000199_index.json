@@ -1,0 +1,667 @@
+{
+  "cnpj": "03467321000199",
+  "document": {
+    "CNPJ_CIA": "03467321000199",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A",
+    "CD_CVM": "014605",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155319",
+    "DT_RECEB": "2026-03-12",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155319",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "014605"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "classes": [
+    {
+      "class_id": "ON",
+      "kind": "ON",
+      "ticker": "ENMT3",
+      "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+      "identity_location": "valor_mobiliario + geral; FCA ID 148556, referência 2025-01-01, versão 1",
+      "identity_conflict": false,
+      "issued": 75529774,
+      "treasury": 0,
+      "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+      "quantity_location": "DFP composição de capital ID155319 e FRE ID157328 / capital ID351000",
+      "precision": "exact_cross_source",
+      "unit_evidence": {
+        "method": "exact_cross_source_counts",
+        "dfp_raw": {
+          "CNPJ_CIA": "03.467.321/0001-99",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "75529774",
+          "QT_ACAO_PREF_CAP_INTEGR": "143412165",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "218941939",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        },
+        "fre_records": [
+          {
+            "CNPJ_Companhia": "03.467.321/0001-99",
+            "Data_Referencia": "2025-12-31",
+            "Versao": "12",
+            "ID_Documento": "157328",
+            "Nome_Companhia": "ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A",
+            "ID_Capital_Social": "351000",
+            "Tipo_Capital": "Capital Emitido",
+            "Data_Autorizacao_Aprovacao": "2022-04-27",
+            "Valor_Capital": "1677112703.58",
+            "Prazo_Integralizacao": "N/A",
+            "Quantidade_Acoes_Ordinarias": "75529774",
+            "Quantidade_Acoes_Preferenciais": "143412165",
+            "Quantidade_Total_Acoes": "218941939"
+          },
+          {
+            "CNPJ_Companhia": "03.467.321/0001-99",
+            "Data_Referencia": "2025-12-31",
+            "Versao": "12",
+            "ID_Documento": "157328",
+            "Nome_Companhia": "ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A",
+            "ID_Capital_Social": "351002",
+            "Tipo_Capital": "Capital Integralizado",
+            "Data_Autorizacao_Aprovacao": "2022-04-27",
+            "Valor_Capital": "1677112703.58",
+            "Prazo_Integralizacao": "N/A",
+            "Quantidade_Acoes_Ordinarias": "75529774",
+            "Quantidade_Acoes_Preferenciais": "143412165",
+            "Quantidade_Total_Acoes": "218941939"
+          }
+        ],
+        "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+        "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+      },
+      "position_date": "2025-12-31",
+      "position_valid_to": "2025-12-31",
+      "position_records": [
+        {
+          "cnpj": "03467321000199",
+          "document_id": "155319",
+          "reference": "2025-12-31",
+          "version": "1",
+          "position_date": "2025-12-31",
+          "valid_from": "2025-12-31",
+          "valid_to": "2025-12-31",
+          "class_id": "ON",
+          "kind": "ON",
+          "issued": 75529774,
+          "treasury": 0,
+          "scale": "1",
+          "precision": "exact_cross_source",
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155319 e FRE ID157328 / capital ID351000",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "03.467.321/0001-99",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "75529774",
+              "QT_ACAO_PREF_CAP_INTEGR": "143412165",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "218941939",
+              "QT_ACAO_ORDIN_TESOURO": "0",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "0"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "03.467.321/0001-99",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "12",
+                "ID_Documento": "157328",
+                "Nome_Companhia": "ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A",
+                "ID_Capital_Social": "351000",
+                "Tipo_Capital": "Capital Emitido",
+                "Data_Autorizacao_Aprovacao": "2022-04-27",
+                "Valor_Capital": "1677112703.58",
+                "Prazo_Integralizacao": "N/A",
+                "Quantidade_Acoes_Ordinarias": "75529774",
+                "Quantidade_Acoes_Preferenciais": "143412165",
+                "Quantidade_Total_Acoes": "218941939"
+              },
+              {
+                "CNPJ_Companhia": "03.467.321/0001-99",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "12",
+                "ID_Documento": "157328",
+                "Nome_Companhia": "ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A",
+                "ID_Capital_Social": "351002",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2022-04-27",
+                "Valor_Capital": "1677112703.58",
+                "Prazo_Integralizacao": "N/A",
+                "Quantidade_Acoes_Ordinarias": "75529774",
+                "Quantidade_Acoes_Preferenciais": "143412165",
+                "Quantidade_Total_Acoes": "218941939"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "ingestion_mode": "automatic_cvm_reconciliation",
+          "capital_record_id": "be6be415121d904143cabb4cf4a536788091f73fc6b15e2638684ec537115833"
+        }
+      ],
+      "position_sources": [
+        {
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155319 e FRE ID157328 / capital ID351000",
+          "record_id": "be6be415121d904143cabb4cf4a536788091f73fc6b15e2638684ec537115833",
+          "capital_document_id": null,
+          "source_reference": null
+        }
+      ],
+      "quantity_sources": [
+        {
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155319 e FRE ID157328 / capital ID351000",
+          "record_id": "be6be415121d904143cabb4cf4a536788091f73fc6b15e2638684ec537115833",
+          "capital_document_id": null,
+          "source_reference": null
+        }
+      ],
+      "price": 52.0,
+      "price_date": "2025-12-30",
+      "currency": "BRL",
+      "adjusted": false,
+      "price_source": "https://finance.yahoo.com/quote/ENMT3.SA/history/",
+      "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+      "price_evidence": {
+        "ticker": "ENMT3",
+        "symbol": "ENMT3.SA",
+        "date": "2025-12-30",
+        "price": 52.0,
+        "currency": "BRL",
+        "adjusted": "false",
+        "provider": "yfinance",
+        "collected_at": "2026-11-15T03:02:37.548944+00:00",
+        "source": "https://finance.yahoo.com/quote/ENMT3.SA/history/",
+        "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+        "yahoo_close": "52.0",
+        "split_factor_after_quote": "1",
+        "split_reconciliation_complete": true,
+        "adjustment_basis": "reconstructed_trade_date",
+        "events_observed_through": "2026-11-15",
+        "params": {
+          "start": "2025-12-17",
+          "end": "2026-11-16",
+          "interval": "1d",
+          "auto_adjust": false,
+          "back_adjust": false,
+          "actions": true,
+          "repair": false,
+          "keepna": true,
+          "rounding": false,
+          "prepost": false,
+          "timeout": 15
+        },
+        "ingestion_mode": "provider",
+        "exchange_timezone": "America/Sao_Paulo",
+        "collection_local_date": "2026-11-15",
+        "session_end_at": null,
+        "session_completed": true,
+        "library_version": "1.8.0",
+        "query_id": "a8fb82298fb65993ddae59facb1b42d6ad04249413125bd32087151337518acd",
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\a8fb82298fb65993ddae59facb1b42d6ad04249413125bd32087151337518acd_1794711758160730200.json.gz",
+        "snapshot_sha256": "8c799c80c3cdd13dc0c90fa1e7287be6a96ac552b741cbb266475fd1e4b63109",
+        "from_cache": false,
+        "requested_date": "2025-12-31",
+        "valuation_mode": "retrospective"
+      },
+      "price_provider": "yfinance",
+      "alternative_quotes": [],
+      "yfinance_status": "ok",
+      "outstanding": 75529774,
+      "issued_exact": "75529774",
+      "treasury_exact": "0",
+      "outstanding_exact": "75529774",
+      "value": 3927548248.0,
+      "value_exact": "3927548248.0"
+    },
+    {
+      "class_id": "PN",
+      "kind": "PN",
+      "ticker": "ENMT4",
+      "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+      "identity_location": "valor_mobiliario + geral; FCA ID 148556, referência 2025-01-01, versão 1",
+      "identity_conflict": false,
+      "issued": 143412165,
+      "treasury": 0,
+      "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+      "quantity_location": "DFP composição de capital ID155319 e FRE ID157328 / capital ID351000",
+      "precision": "exact_cross_source",
+      "unit_evidence": {
+        "method": "exact_cross_source_counts",
+        "dfp_raw": {
+          "CNPJ_CIA": "03.467.321/0001-99",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "75529774",
+          "QT_ACAO_PREF_CAP_INTEGR": "143412165",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "218941939",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        },
+        "fre_records": [
+          {
+            "CNPJ_Companhia": "03.467.321/0001-99",
+            "Data_Referencia": "2025-12-31",
+            "Versao": "12",
+            "ID_Documento": "157328",
+            "Nome_Companhia": "ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A",
+            "ID_Capital_Social": "351000",
+            "Tipo_Capital": "Capital Emitido",
+            "Data_Autorizacao_Aprovacao": "2022-04-27",
+            "Valor_Capital": "1677112703.58",
+            "Prazo_Integralizacao": "N/A",
+            "Quantidade_Acoes_Ordinarias": "75529774",
+            "Quantidade_Acoes_Preferenciais": "143412165",
+            "Quantidade_Total_Acoes": "218941939"
+          },
+          {
+            "CNPJ_Companhia": "03.467.321/0001-99",
+            "Data_Referencia": "2025-12-31",
+            "Versao": "12",
+            "ID_Documento": "157328",
+            "Nome_Companhia": "ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A",
+            "ID_Capital_Social": "351002",
+            "Tipo_Capital": "Capital Integralizado",
+            "Data_Autorizacao_Aprovacao": "2022-04-27",
+            "Valor_Capital": "1677112703.58",
+            "Prazo_Integralizacao": "N/A",
+            "Quantidade_Acoes_Ordinarias": "75529774",
+            "Quantidade_Acoes_Preferenciais": "143412165",
+            "Quantidade_Total_Acoes": "218941939"
+          }
+        ],
+        "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+        "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+      },
+      "position_date": "2025-12-31",
+      "position_valid_to": "2025-12-31",
+      "position_records": [
+        {
+          "cnpj": "03467321000199",
+          "document_id": "155319",
+          "reference": "2025-12-31",
+          "version": "1",
+          "position_date": "2025-12-31",
+          "valid_from": "2025-12-31",
+          "valid_to": "2025-12-31",
+          "class_id": "PN",
+          "kind": "PN",
+          "issued": 143412165,
+          "treasury": 0,
+          "scale": "1",
+          "precision": "exact_cross_source",
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155319 e FRE ID157328 / capital ID351000",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "03.467.321/0001-99",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "75529774",
+              "QT_ACAO_PREF_CAP_INTEGR": "143412165",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "218941939",
+              "QT_ACAO_ORDIN_TESOURO": "0",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "0"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "03.467.321/0001-99",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "12",
+                "ID_Documento": "157328",
+                "Nome_Companhia": "ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A",
+                "ID_Capital_Social": "351000",
+                "Tipo_Capital": "Capital Emitido",
+                "Data_Autorizacao_Aprovacao": "2022-04-27",
+                "Valor_Capital": "1677112703.58",
+                "Prazo_Integralizacao": "N/A",
+                "Quantidade_Acoes_Ordinarias": "75529774",
+                "Quantidade_Acoes_Preferenciais": "143412165",
+                "Quantidade_Total_Acoes": "218941939"
+              },
+              {
+                "CNPJ_Companhia": "03.467.321/0001-99",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "12",
+                "ID_Documento": "157328",
+                "Nome_Companhia": "ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A",
+                "ID_Capital_Social": "351002",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2022-04-27",
+                "Valor_Capital": "1677112703.58",
+                "Prazo_Integralizacao": "N/A",
+                "Quantidade_Acoes_Ordinarias": "75529774",
+                "Quantidade_Acoes_Preferenciais": "143412165",
+                "Quantidade_Total_Acoes": "218941939"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "ingestion_mode": "automatic_cvm_reconciliation",
+          "capital_record_id": "ee821470972cb324b766a82a578bc24477a07c9206077d1ee8084a70da265687"
+        }
+      ],
+      "position_sources": [
+        {
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155319 e FRE ID157328 / capital ID351000",
+          "record_id": "ee821470972cb324b766a82a578bc24477a07c9206077d1ee8084a70da265687",
+          "capital_document_id": null,
+          "source_reference": null
+        }
+      ],
+      "quantity_sources": [
+        {
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155319 e FRE ID157328 / capital ID351000",
+          "record_id": "ee821470972cb324b766a82a578bc24477a07c9206077d1ee8084a70da265687",
+          "capital_document_id": null,
+          "source_reference": null
+        }
+      ],
+      "price": 54.9900016784668,
+      "price_date": "2025-12-30",
+      "currency": "BRL",
+      "adjusted": false,
+      "price_source": "https://finance.yahoo.com/quote/ENMT4.SA/history/",
+      "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+      "price_evidence": {
+        "ticker": "ENMT4",
+        "symbol": "ENMT4.SA",
+        "date": "2025-12-30",
+        "price": 54.9900016784668,
+        "currency": "BRL",
+        "adjusted": "false",
+        "provider": "yfinance",
+        "collected_at": "2026-11-15T03:02:38.433480+00:00",
+        "source": "https://finance.yahoo.com/quote/ENMT4.SA/history/",
+        "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+        "yahoo_close": "54.9900016784668",
+        "split_factor_after_quote": "1",
+        "split_reconciliation_complete": true,
+        "adjustment_basis": "reconstructed_trade_date",
+        "events_observed_through": "2026-11-15",
+        "params": {
+          "start": "2025-12-17",
+          "end": "2026-11-16",
+          "interval": "1d",
+          "auto_adjust": false,
+          "back_adjust": false,
+          "actions": true,
+          "repair": false,
+          "keepna": true,
+          "rounding": false,
+          "prepost": false,
+          "timeout": 15
+        },
+        "ingestion_mode": "provider",
+        "exchange_timezone": "America/Sao_Paulo",
+        "collection_local_date": "2026-11-15",
+        "session_end_at": null,
+        "session_completed": true,
+        "library_version": "1.8.0",
+        "query_id": "ab73cd1a42636a3e2918e1b9fc7deb7b8701364d4000ec4a57c2be1b43c26f7f",
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\ab73cd1a42636a3e2918e1b9fc7deb7b8701364d4000ec4a57c2be1b43c26f7f_1794711758701966200.json.gz",
+        "snapshot_sha256": "b32dfdd80366c9c22fbf80c7982ed9a2ea1203829c84355b143ffcecb67f8b31",
+        "from_cache": false,
+        "requested_date": "2025-12-31",
+        "valuation_mode": "retrospective"
+      },
+      "price_provider": "yfinance",
+      "alternative_quotes": [],
+      "yfinance_status": "ok",
+      "outstanding": 143412165,
+      "issued_exact": "143412165",
+      "treasury_exact": "0",
+      "outstanding_exact": "143412165",
+      "value": 7886235194.062557,
+      "value_exact": "7886235194.0625576686220"
+    }
+  ],
+  "groups": {
+    "dmpl": [
+      {
+        "page": 16,
+        "snippets": [
+          "L G A Ç Ã O R E S U L T A D O S 2025 ENER G I SA MA TO GR O S SO 15 5 Demonstração das mutações do patrimônio líquido PARA O EXERCÍCIO FINDO EM 31 DE DEZEMBRO DE 2025 (Em milhares de reais) Nota Capital social Reservas de Capital Reservas de Lucros Dividen"
+        ]
+      },
+      {
+        "page": 88,
+        "snippets": [
+          "a da administração para a destinação dos resultados, de acordo com as demonstrações das mutações do patrimônio líquido, que faz parte integrante das demonstrações financeiras referentes ao exercício social encerrado em 31 de dezembro de 2025; tudo conforme aprese"
+        ]
+      },
+      {
+        "page": 92,
+        "snippets": [
+          "embro de 2025 e as respectivas demonstrações do resultado, do resultado abrangente, das mutações do patrimônio líquido e dos fluxos de caixa para o exercício findo nessa data, bem como as correspondentes notas explicativas, incluindo as políticas contábeis materia"
+        ]
+      }
+    ],
+    "dfc": [
+      {
+        "page": 18,
+        "snippets": [
+          "A Ç Ã O R E S U L T A D O S 2025 17 ENER G I SA MA TO GR O S SO 17 7 Demonstração dos fluxos de caixa PARA OS EXERCÍCIOS FINDOS EM 31 DE DEZEMBRO DE 2025 E 2024 (Em milhares de reais) Nota 2025 2024 Atividades operacionais Lucro líquido do exercí"
+        ]
+      },
+      {
+        "page": 26,
+        "snippets": [
+          "ativos através do valor em uso, utiliza-se o menor grupo de ativos para o qual existem fluxos de caixa identificáveis separadamente (unidades geradoras de caixa – UGC). Uma perda é reconhecida na demonstração do resultado, pelo montante em que o valo"
+        ]
+      },
+      {
+        "page": 28,
+        "snippets": [
+          "ificação dos ativos financeiros no reconhecimento inicial depende das características dos fluxos de caixa contratuais do ativo financeiro e do modelo de negócios para a gestão destes ativos financeiros. Para que um ativo financeiro seja classificado e",
+          "tizado ou pelo valor justo por meio de outros resultados abrangentes, ele precisa gerar fluxos de caixa que sejam “exclusivamente pagamentos de principal e de juros” sobre o valor do principal em aberto. Esta avaliação é executada a nível de cada in",
+          "r o ativo. Um ativo financeiro não é mais reconhecido quando os direitos contratuais aos fluxos de caixa do ativo expiram, ou quando a Companhia transfere os direitos ao recebimento dos fluxos de caixa contratuais sobre um ativo financeiro em uma tra"
+        ]
+      },
+      {
+        "page": 29,
+        "snippets": [
+          "de modelo de negócios cujo objetivo seja manter ativos financeiros com o fim de receber fluxos de caixa contratuais, e os termos contratuais do ativo financeiro derem origem, em datas especificadas, a fluxos de caixa que constituam, exclusivamente,",
+          "uais, e os termos contratuais do ativo financeiro derem origem, em datas especificadas, a fluxos de caixa que constituam, exclusivamente, pagamentos de principal e juros sobre o valor do principal em aberto. Os ativos financeiros ao custo amortizado sã",
+          "de modelo de negócios cujo objetivo seja manter ativos financeiros com o fim de receber fluxos de caixa contratuais, e se os termos contratuais do ativo financeiro derem origem, em determinadas datas específicas, a fluxos de caixa que constituam, excl"
+        ]
+      },
+      {
+        "page": 30,
+        "snippets": [
+          "valor justo são mensurados ao valor justo por meio do resultado. Avaliação sobre se os fluxos de caixa contratuais são somente pagamentos de principal e de juros Para fins de avaliação dos fluxos de caixa contratuais, o principal é definido como o val",
+          "xa contratuais são somente pagamentos de principal e de juros Para fins de avaliação dos fluxos de caixa contratuais, o principal é definido como o valor do custo do ativo financeiro no reconhecimento inicial. Os juros são definidos como uma contrapres",
+          "de lucro. A Companhia considera os termos contratuais do instrumento para avaliar se os fluxos de caixa contratuais são somente pagamentos do principal e de juros. Isso inclui a avaliação sobre se o ativo financeiro contém um termo contratual que po"
+        ]
+      },
+      {
+        "page": 31,
+        "snippets": [
+          "tra o resultado do exercício, exceto quando designadas em uma contabilidade de hedge de fluxo de caixa, cujas variações no valor justo são reconhecidas em “outros resultados abrangentes” no patrimônio líquido. O valor justo dos instrumentos finance"
+        ]
+      },
+      {
+        "page": 54,
+        "snippets": [
+          "a contábil alocar o pagamento de juros na atividade de financiamento na demonstração do fluxo de caixa. Os principais indicadores utilizados para a atualização dos empréstimos e financiamentos tiveram as seguintes variações percentuais e taxas efeti"
+        ]
+      },
+      {
+        "page": 64,
+        "snippets": [
+          "tica alocar o recebimento de dividendos na atividade de investimento na demonstração do fluxo de caixa. 25.7. Outros resultados abrangentes Refere-se à contabilização do plano de benefício a empregados líquidos de impostos. Os referidos saldos estão"
+        ]
+      },
+      {
+        "page": 70,
+        "snippets": [
+          "ado nas notas explicativas nº 18 e 19. b) Risco de liquidez A Administração, através do fluxo de caixa projetado, programa suas obrigações que geram passivos financeiros ao fluxo de seus recebimentos ou de fontes de financiamentos de forma a garantir"
+        ]
+      },
+      {
+        "page": 82,
+        "snippets": [
+          "36. Informações adicionais aos fluxos de caixa Em 31 de dezembro de 2025 e 2024, as movimentações patrimoniais que não afetaram o fluxo de caixa da Companhia, são: 2025 2024 Outras transações",
+          "caixa Em 31 de dezembro de 2025 e 2024, as movimentações patrimoniais que não afetaram o fluxo de caixa da Companhia, são: 2025 2024 Outras transações não caixa Ativo financeiro indenizável da concessão - Bifurcação de ativos 1.129.726 1.047.908 A"
+        ]
+      },
+      {
+        "page": 92,
+        "snippets": [
+          "ora de Energia S.A. em 31 de dezembro de 2025, o desempenho de suas operações e os seus fluxos de caixa para o exercício findo nessa data, de acordo com as práticas contábeis adotadas no Brasil e com as normas contábeis internacionais (IFRS Accounti"
+        ]
+      }
+    ],
+    "own": [
+      {
+        "page": 21,
+        "snippets": [
+          "na elaboração das suas demonstrações financeiras de forma que todas as informações relevantes próprias das demonstrações financeiras, estão divulgadas e correspondem ao que é utilizado na gestão da Companhia. A emissão das demonstrações financeiras"
+        ]
+      },
+      {
+        "page": 81,
+        "snippets": [
+          "de lâmpadas de vapor de sódio, vapor de mercúrio e fluorescente existentes em suas instalações próprias. Os resíduos são destinados por empresas especializadas e devidamente licenciadas. 10. Na Contratação de fornecedores: contrata fornecedores que c"
+        ]
+      }
+    ],
+    "incentive": [
+      {
+        "page": 45,
+        "snippets": [
+          "Programa de remuneração variável (Plano de Incentivo de Longo Prazo - ILP) A Companhia ofereceu aos seus executivos um plano de ILP. Este plano tem por objetivo (i) o alinhamento de interesses entre acionista"
+        ]
+      },
+      {
+        "page": 46,
+        "snippets": [
+          "expiradas em 31 de dezembro de 2025. Devido as características específicas do Plano de Incentivo de Longo Prazo da Companhia, divulgadas acima, não há preço de exercício ou limite para o exercício. Em atendimento ao IFRS 2/CPC 10, a empresa apurou o va"
+        ]
+      },
+      {
+        "page": 62,
+        "snippets": [
+          "ementação do Programa de Remuneração Variável através de concessão de ações, denominada Incentivo de Longo Prazo (ILP) (vide nota explicativa nº 11). 62"
+        ]
+      }
+    ],
+    "issue": [
+      {
+        "page": 10,
+        "snippets": [
+          "de educação, cultura e esporte. Esses investimentos contribuem para o fortalecimento do capital social nas comunidades atendidas, ampliando a inclusão, estimulando práticas sustentáveis e consolidando a atuação responsável da Companhia em suas áreas de concessão, em"
+        ]
+      },
+      {
+        "page": 20,
+        "snippets": [
+          "prazo de 30 anos, com vencimento em 10 de dezembro de 2027. O contrato de concessão foi homologado junto à ANEEL, podendo ser prorrogado por uma única vez, pelo mesmo período, a critério do Poder concedente. O contrato de concessão do serviço"
+        ]
+      },
+      {
+        "page": 23,
+        "snippets": [
+          "referem-se aos ativos e passivos decorrentes das diferenças temporárias entre os custos homologados da Parcela A e outros componentes financeiros, que são incluídos nas tarifas no início do período tarifário e aqueles que são efetivamente incor",
+          "tarifa. Essa diferença constitui um direito a receber da Companhia sempre que os custos homologados e incluídos na tarifa são inferiores aos custos efetivamente incorridos, ou uma obrigação quando os custos homologados são superiores aos custos",
+          "fa são inferiores aos custos efetivamente incorridos, ou uma obrigação quando os custos homologados são superiores aos custos incorridos. Esses valores são efetivamente liquidados por ocasião dos próximos períodos tarifários ou, em caso de exti"
+        ]
+      },
+      {
+        "page": 24,
+        "snippets": [
+          "tarifárias periódicas para cobrir os custos, amortizar investimentos e a remuneração do capital investido. Dispondo a parcela estimada dos investimentos realizados e não amortizados ou depreciados até o final da concessão classificada como um ativo financeiro por ser um direi",
+          "da parcela dos ativos que compõe a base de remuneração, inclusive da parcela ainda não homologada pela ANEEL, sendo que esta última é calculada com base em estimativas, considerando, além do IPCA, uma expectativa de glosas baseada na experiênc",
+          "pectativa de glosas baseada na experiência da Administração e no histórico de glosas em homologações anteriores, o que reflete a melhor estimativa de valor justo do ativo. A Companhia contabiliza a atualização do ativo financeiro indenizável"
+        ]
+      },
+      {
+        "page": 37,
+        "snippets": [
+          "riamente os custos gerenciáveis. Em 01 de abril de 2025 a ANEEL, através da Resolução Homologatória nº 3.440 e Nota Técnica nº 74/2025- STR/ANEEL, homologou o resultado do reajuste tarifário da Companhia, com efeito médio a ser percebido pelos"
+        ]
+      },
+      {
+        "page": 38,
+        "snippets": [
+          "Vermelha 2 9,80 7,88 (1) A ANEEL aprovou, em 5 de março de 2024, por meio da Resolução Homologatória nº 3.306, os novos adicionais da Bandeira Tarifária, em vigor a partir de 01 de abril de 2024. As bandeiras tarifárias vigoraram da seguinte",
+          "acho nº 4.395, de 10 de novembro de 2023. Dessa forma, os resultados conhecidos já foram homologados nos recentes eventos tarifários, enquanto os demais exercícios (2019-2024) estão contabilizados considerando as melhores estimativas, dada a met"
+        ]
+      },
+      {
+        "page": 40,
+        "snippets": [
+          "es valores estão sendo reconhecidos mensalmente 1/12 no resultado do exercício. O valor homologado em abril de 2025 foi de R$273.636 (R$266.970 em abril de 2024). (3.1) Recebimentos/pagamentos Reversão Efeito Decreto n° 10.665/2021 e DSP n° 4"
+        ]
+      },
+      {
+        "page": 42,
+        "snippets": [
+          "to os ressarcimentos, efetuados pela CCEE, são realizados na forma de duodécimos mensais, homologados nos ciclos tarifários. Os saldos correspondem às subvenções incorridas, deduzidas das parcelas recebidas. As diferenças integram os cálculos a"
+        ]
+      },
+      {
+        "page": 48,
+        "snippets": [
+          "ador nos processos de revisão tarifária, reduzido pelo percentual de glosas apurados em homologações anteriores, refletindo a melhor estimativa da Administração do valor justo do ativo. 14. Ativo contratual – infraestrutura em construção Saldos"
+        ]
+      },
+      {
+        "page": 61,
+        "snippets": [
+          "olvendo ICMS; (ii) Discussão sobre IRPJ, CSLL, PIS e COFINS e (iii) discussão sobre não homologação de DCTF; (iv) creditamento DIFAL; (v) imposto sobre serviços, entre outros. Principais processos: Processo Tipo Objeto 2025 2024 0010774-95.201",
+          "a pelo TRF. - 170.314 14094.720008/2018-36 Processo administrativo Relacionado a não homologação das alterações realizadas nas DCTF do período de 2014 a 2016. 132.990 116.669 14041.720061/2020-77 Processo administrativo Proposto pela Rec",
+          "nte 101.295 113.896 Não circulante 129.621 95.500 (1) Inclui o valor do Bônus de Itaipu homologado por meio da Resolução Homologatória nº 3.420, de 26 de novembro de 2024, nos quais foram repassados às Unidades Consumidoras elegíveis ao recebim"
+        ]
+      },
+      {
+        "page": 62,
+        "snippets": [
+          "5 foi aprovado o aumento do capital social da Companhia no valor de R$3.341, mediante a capitalização de parte do saldo da reserva de capital referente ao incentivo fiscal de redução do Imposto de Renda, sendo (i) R$1.755 referente a reserva de incentivos fiscais – reinves",
+          "a Superintendência de Desenvolvimento da Amazonia (SUDAM). O aumento de capital ocorreu sem a emissão de novas ações e não houve alteração do valor nominal das ações atualmente existentes, passando o capital social de R$1.677.113 para R$1.680.45",
+          "imento da Amazonia (SUDAM). O aumento de capital ocorreu sem a emissão de novas ações e não houve alteração do valor nominal das ações atualmente existentes, passando o capital social de R$1.677.113 para R$1.680.454. O capital social da Companhia poderá ser aumentado, por subscriç"
+        ]
+      },
+      {
+        "page": 63,
+        "snippets": [
+          "o de dividendos, tendo o pagamento ocorrido em 13 de maio de 2025. No exercício de 2025, não houve destinação de lucros para a reserva de retenção de lucros. 25.6. Dividendos O Estatuto Social determina a distribuição de um dividendo mínimo obrigatório de 25% do lucro líquido d"
+        ]
+      },
+      {
+        "page": 71,
+        "snippets": [
+          "setoriais referem-se aos ativos decorrentes das diferenças temporárias entre os custos homologados da Parcela A e outros componentes financeiros, constitui um direito a receber da Companhia. Esses valores são efetivamente liquidados por ocasiã"
+        ]
+      },
+      {
+        "page": 80,
+        "snippets": [
+          "pelo preço médio corrente do exercício findo em 31 de dezembro de 2025, os mesmos foram homologados pela ANEEL. 35. Meio Ambiente (*) A Companhia trata os impactos sociais e ambientais de seus serviços e instalações, através de programas e pr"
+        ]
+      }
+    ]
+  }
+}

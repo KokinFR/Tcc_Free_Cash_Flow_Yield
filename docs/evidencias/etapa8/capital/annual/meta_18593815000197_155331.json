@@ -1,0 +1,82 @@
+{
+  "cnpj": "18593815000197",
+  "name": "PRINER SERVIÇOS INDUSTRIAIS S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "18593815000197",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "PRINER SERVIÇOS INDUSTRIAIS S.A.",
+    "CD_CVM": "024236",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155331",
+    "DT_RECEB": "2026-03-12",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155331",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "024236"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:04:29.241642+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155331&numVersao=1&numProtocolo=024236DFP311220250100155331-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:04:29.725272+00:00",
+      "status": 200,
+      "bytes": 4261,
+      "sha256": "6bfdb52916e2472709364821ebbd6ffbf33b4c418a32b476b53c7b1ea30468d8",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_18593815000197_155331_attempt1_6bfdb52916e2.bin",
+      "issue": "resposta_nao_e_pacote_nativo_zip"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155331",
+      "collected_at": "2026-11-15T02:04:30.066557+00:00",
+      "status": 200,
+      "bytes": 297,
+      "sha256": "a3c50413490bac3046ecc1fb5d45a7c1b6c3ea164cc9ce59cd59acd92b75848e",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_18593815000197_155331_attempt2_a3c50413490b.bin",
+      "issue": "resposta_nao_e_pacote_nativo_zip"
+    }
+  ],
+  "expected": {
+    "cnpj": "18593815000197",
+    "cvm": "024236",
+    "document_id": "155331",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjQyMzYiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_18593815000197_2026.json",
+    "sha256": "24de986bb10c84b59feeabc3cbc7c1ff12e514cebd4fab9071a772da41b612f0"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "024236",
+      "companyName": "PRINER SERVIÇOS INDUSTRIAIS S.A.",
+      "tradingName": "PRINER"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "12/03/2026 20:06:21",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155331",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155331&numVersao=1&numProtocolo=024236DFP311220250100155331-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-12T20:06:21",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "PRINER SERVIÇOS INDUSTRIAIS S.A."
+  },
+  "status": "source_unavailable"
+}

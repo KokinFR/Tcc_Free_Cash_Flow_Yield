@@ -1,0 +1,1685 @@
+{
+  "current": {
+    "cnpj": "02635522000195",
+    "cvm": "025496",
+    "name": "JALLES MACHADO S.A.",
+    "sector": "Agricultura (Açúcar, Álcool e Cana)",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "02635522000195",
+      "DT_REFER": "2026-03-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "JALLES MACHADO S.A.",
+      "CD_CVM": "025496",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "159112",
+      "DT_RECEB": "2026-06-16",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=159112",
+      "archive": "dfp_cia_aberta_2026.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "025496"
+      ],
+      "exercise": "2026",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 819334000.0,
+      "capex": 674468000.0,
+      "fcf": 144866000.0,
+      "period": {
+        "start": "2025-04-01",
+        "end": "2026-03-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "819334.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 819334000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01"
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-664104.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -664104000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma"
+        },
+        {
+          "code": "6.02.01",
+          "description": "Aquisição de outros investimentos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.02",
+          "description": "Aquisição de ativo imobilizado",
+          "raw_value": "-340507.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -340507000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "capex_contribution": 340507000.0
+        },
+        {
+          "code": "6.02.03",
+          "description": "Aquisição de ativo intangível",
+          "raw_value": "-19301.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -19301000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "capex_contribution": 19301000.0
+        },
+        {
+          "code": "6.02.04",
+          "description": "Valor recebido por redução de capital em investida",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.05",
+          "description": "Dividendos recebidos",
+          "raw_value": "4937.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 4937000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.06",
+          "description": "Valor recebido em caixa por venda de imobilizado",
+          "raw_value": "5678.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 5678000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.07",
+          "description": "Plantações e aquisições de lavoura de cana-de-açúcar",
+          "raw_value": "-314660.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -314660000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "DFC identifica desembolso de plantio e aquisição de lavouras. Nota 9 classifica lavouras no imobilizado; nota 26 concilia 658120 - 2953 - 314660 = 340507 MIL, retirando o plantio da outra rubrica de aquisição de imobilizado. Incluir 314660 MIL uma vez, além de 340507 MIL e do intangível, sem usar adições sem caixa ou gastos de cultivo já refletidos no FCO.",
+          "review_source": "https://d169uzu5o4xu1k.cloudfront.net/7b06dc18-6b82-48a9-9389-7996b9988cc7/2026/77c43cb8-1934-4497-8a5a-ce99b6f67863.pdf",
+          "review": {
+            "decision": "include",
+            "reason": "DFC identifica desembolso de plantio e aquisição de lavouras. Nota 9 classifica lavouras no imobilizado; nota 26 concilia 658120 - 2953 - 314660 = 340507 MIL, retirando o plantio da outra rubrica de aquisição de imobilizado. Incluir 314660 MIL uma vez, além de 340507 MIL e do intangível, sem usar adições sem caixa ou gastos de cultivo já refletidos no FCO.",
+            "source": "https://d169uzu5o4xu1k.cloudfront.net/7b06dc18-6b82-48a9-9389-7996b9988cc7/2026/77c43cb8-1934-4497-8a5a-ce99b6f67863.pdf",
+            "location": "DFP anual 31/03/2026 v1; PDF físico 26/59 DFC, 99 nota 9, 155 nota 26; páginas CVM 24/57, 97, 153 de 172",
+            "description": "Plantações e aquisições de lavoura de cana-de-açúcar",
+            "raw_value": "-314660.0000000000",
+            "scale": "MIL",
+            "currency": "REAL",
+            "sign": "negative",
+            "reviewed_at": "2026-11-13",
+            "valid_until": "2027-11-13",
+            "revalidate_on": "qualquer mudança de documento, versão, conta, valor ou descrição; no máximo na validade"
+          },
+          "capex_contribution": 314660000.0
+        },
+        {
+          "code": "6.02.08",
+          "description": "Aumento de capital em investida",
+          "raw_value": "-251.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -251000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.03.05",
+          "description": "Amortização de arrendamentos",
+          "raw_value": "-150096.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -150096000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente"
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "02.635.522/0001-95",
+        "DT_REFER": "2026-03-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "JALLES MACHADO S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "303541864",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "303541864",
+        "QT_ACAO_ORDIN_TESOURO": "1994200",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "1994200"
+      }
+    ],
+    "market": {
+      "market_cap": 1076525140.3495216,
+      "partial_value": 1076525140.3495216,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "JALL3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 156767, referência 2026-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": 303541864,
+          "treasury": 1994200,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+          "quantity_location": "DFP composição de capital ID159112 e FRE ID160288 / capital ID356570",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "02.635.522/0001-95",
+              "DT_REFER": "2026-03-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "JALLES MACHADO S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "303541864",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "303541864",
+              "QT_ACAO_ORDIN_TESOURO": "1994200",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "1994200"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "02.635.522/0001-95",
+                "Data_Referencia": "2026-03-31",
+                "Versao": "9",
+                "ID_Documento": "160288",
+                "Nome_Companhia": "JALLES MACHADO S.A.",
+                "ID_Capital_Social": "356570",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2025-12-12",
+                "Valor_Capital": "1492562767.24",
+                "Prazo_Integralizacao": "N/A",
+                "Quantidade_Acoes_Ordinarias": "303541864",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "303541864"
+              },
+              {
+                "CNPJ_Companhia": "02.635.522/0001-95",
+                "Data_Referencia": "2026-03-31",
+                "Versao": "9",
+                "ID_Documento": "160288",
+                "Nome_Companhia": "JALLES MACHADO S.A.",
+                "ID_Capital_Social": "356571",
+                "Tipo_Capital": "Capital Emitido",
+                "Data_Autorizacao_Aprovacao": "2025-12-12",
+                "Valor_Capital": "1492562767.24",
+                "Prazo_Integralizacao": "N/A",
+                "Quantidade_Acoes_Ordinarias": "303541864",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "303541864"
+              }
+            ],
+            "fre_sha256": "265910f4bda88a4fa39d54132c5848555ccabcb5d9a3cd5d4af1e7032ec81f9b",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2026-03-31",
+          "position_valid_to": "2026-03-31",
+          "price": 3.569999933242798,
+          "price_date": "2026-03-31",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/JALL3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "JALL3",
+            "symbol": "JALL3.SA",
+            "date": "2026-03-31",
+            "price": 3.569999933242798,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-13T17:05:53.257708+00:00",
+            "source": "https://finance.yahoo.com/quote/JALL3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "3.569999933242798",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-13",
+            "params": {
+              "start": "2026-03-17",
+              "end": "2026-11-14",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "library_version": "1.8.0",
+            "query_id": "b6d6f4559e0d661c4fdbaf005ae16cc1ffe5a95fcfc4db4aa0d5a685155e734f",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\b6d6f4559e0d661c4fdbaf005ae16cc1ffe5a95fcfc4db4aa0d5a685155e734f_1794589553724809500.json.gz",
+            "snapshot_sha256": "4980caeacbf6aed503f7118bc751017e60dcf9d498ebb050586d58f3092f18e2",
+            "requested_date": "2026-03-31",
+            "valuation_mode": "retrospective"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [],
+          "yfinance_status": "ok",
+          "outstanding": 301547664,
+          "issued_exact": "303541864",
+          "treasury_exact": "1994200",
+          "outstanding_exact": "301547664",
+          "value": 1076525140.3495216,
+          "value_exact": "1076525140.349521681723872"
+        }
+      ],
+      "issues": [],
+      "warnings": [
+        "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+      ],
+      "evidence": {
+        "cnpj": "02635522000195",
+        "document_id": "159112",
+        "reference": "2026-03-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "JALL3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 156767, referência 2026-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": 303541864,
+            "treasury": 1994200,
+            "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+            "quantity_location": "DFP composição de capital ID159112 e FRE ID160288 / capital ID356570",
+            "precision": "exact_cross_source",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "02.635.522/0001-95",
+                "DT_REFER": "2026-03-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "JALLES MACHADO S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "303541864",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "303541864",
+                "QT_ACAO_ORDIN_TESOURO": "1994200",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "1994200"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "02.635.522/0001-95",
+                  "Data_Referencia": "2026-03-31",
+                  "Versao": "9",
+                  "ID_Documento": "160288",
+                  "Nome_Companhia": "JALLES MACHADO S.A.",
+                  "ID_Capital_Social": "356570",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-12-12",
+                  "Valor_Capital": "1492562767.24",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "303541864",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "303541864"
+                },
+                {
+                  "CNPJ_Companhia": "02.635.522/0001-95",
+                  "Data_Referencia": "2026-03-31",
+                  "Versao": "9",
+                  "ID_Documento": "160288",
+                  "Nome_Companhia": "JALLES MACHADO S.A.",
+                  "ID_Capital_Social": "356571",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-12-12",
+                  "Valor_Capital": "1492562767.24",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "303541864",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "303541864"
+                }
+              ],
+              "fre_sha256": "265910f4bda88a4fa39d54132c5848555ccabcb5d9a3cd5d4af1e7032ec81f9b",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "position_date": "2026-03-31",
+            "position_valid_to": "2026-03-31",
+            "price": 3.569999933242798,
+            "price_date": "2026-03-31",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/JALL3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "JALL3",
+              "symbol": "JALL3.SA",
+              "date": "2026-03-31",
+              "price": 3.569999933242798,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:05:53.257708+00:00",
+              "source": "https://finance.yahoo.com/quote/JALL3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "3.569999933242798",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2026-03-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "b6d6f4559e0d661c4fdbaf005ae16cc1ffe5a95fcfc4db4aa0d5a685155e734f",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\b6d6f4559e0d661c4fdbaf005ae16cc1ffe5a95fcfc4db4aa0d5a685155e734f_1794589553724809500.json.gz",
+              "snapshot_sha256": "4980caeacbf6aed503f7118bc751017e60dcf9d498ebb050586d58f3092f18e2",
+              "requested_date": "2026-03-31",
+              "valuation_mode": "retrospective"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "mode": "automatic_cvm_fca",
+            "coverage_policy": 2,
+            "assets": 423,
+            "companies": 316
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:33:07.886006+00:00",
+            "capital_rows": 46,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "15d7e2b66148511758a826583e5eb318bcfe34512390c6da51bccf9e4731a90f"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "02635522000195",
+            "document_id": "159112",
+            "reference": "2026-03-31",
+            "version": "1",
+            "position_date": "2026-03-31",
+            "valid_from": "2026-03-31",
+            "valid_to": "2026-03-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 303541864,
+            "treasury": 1994200,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+            "location": "DFP composição de capital ID159112 e FRE ID160288 / capital ID356570",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "02.635.522/0001-95",
+                "DT_REFER": "2026-03-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "JALLES MACHADO S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "303541864",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "303541864",
+                "QT_ACAO_ORDIN_TESOURO": "1994200",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "1994200"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "02.635.522/0001-95",
+                  "Data_Referencia": "2026-03-31",
+                  "Versao": "9",
+                  "ID_Documento": "160288",
+                  "Nome_Companhia": "JALLES MACHADO S.A.",
+                  "ID_Capital_Social": "356570",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-12-12",
+                  "Valor_Capital": "1492562767.24",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "303541864",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "303541864"
+                },
+                {
+                  "CNPJ_Companhia": "02.635.522/0001-95",
+                  "Data_Referencia": "2026-03-31",
+                  "Versao": "9",
+                  "ID_Documento": "160288",
+                  "Nome_Companhia": "JALLES MACHADO S.A.",
+                  "ID_Capital_Social": "356571",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-12-12",
+                  "Valor_Capital": "1492562767.24",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "303541864",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "303541864"
+                }
+              ],
+              "fre_sha256": "265910f4bda88a4fa39d54132c5848555ccabcb5d9a3cd5d4af1e7032ec81f9b",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2026-03-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2026-03-31"
+            ]
+          }
+        ],
+        "valuation_mode": "retrospective",
+        "valuation_date": "2026-03-31",
+        "position_date": "2026-03-31",
+        "position_valid_to": "2026-03-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "JALL3",
+            "from_date": "2026-03-31",
+            "to_date": "2026-03-31",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "JALL3",
+            "from_date": "2026-03-31",
+            "to_date": "2026-03-31",
+            "quote_date_basis": "class_price",
+            "verified": true,
+            "mode": "same_position",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2026-03-31",
+          "2026-03-31"
+        ],
+        "events_review": "Posições documentais e fechamentos na mesma data; sem transporte temporal de quantidades.",
+        "events_review_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+        "events_location": "DFP composição de capital ID159112 e FRE ID160288 / capital ID356570",
+        "events_interval": [
+          "2026-03-31",
+          "2026-03-31"
+        ],
+        "events_reviews_applicable": []
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": true,
+        "capital_date": true
+      },
+      "partial_value_exact": "1076525140.349521681723872",
+      "market_cap_exact": "1076525140.349521681723872",
+      "valuation_date": "2026-03-31",
+      "position_date": "2026-03-31",
+      "quote_dates": [
+        "2026-03-31"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "source_research": []
+    },
+    "trading_status": "equity_identified",
+    "valuation_mode": "retrospective",
+    "scenario": "current",
+    "yield_percent": 13.456815319051957,
+    "status": "calculado",
+    "issues": [],
+    "warnings": [
+      "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+    ],
+    "tickers": [
+      "JALL3"
+    ],
+    "rank": 6
+  },
+  "latest": {
+    "cnpj": "02635522000195",
+    "cvm": "025496",
+    "name": "JALLES MACHADO S.A.",
+    "sector": "Agricultura (Açúcar, Álcool e Cana)",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "02635522000195",
+      "DT_REFER": "2026-03-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "JALLES MACHADO S.A.",
+      "CD_CVM": "025496",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "159112",
+      "DT_RECEB": "2026-06-16",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=159112",
+      "archive": "dfp_cia_aberta_2026.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "025496"
+      ],
+      "exercise": "2026",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 819334000.0,
+      "capex": 674468000.0,
+      "fcf": 144866000.0,
+      "period": {
+        "start": "2025-04-01",
+        "end": "2026-03-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "819334.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 819334000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01"
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-664104.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -664104000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma"
+        },
+        {
+          "code": "6.02.01",
+          "description": "Aquisição de outros investimentos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.02",
+          "description": "Aquisição de ativo imobilizado",
+          "raw_value": "-340507.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -340507000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "capex_contribution": 340507000.0
+        },
+        {
+          "code": "6.02.03",
+          "description": "Aquisição de ativo intangível",
+          "raw_value": "-19301.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -19301000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "capex_contribution": 19301000.0
+        },
+        {
+          "code": "6.02.04",
+          "description": "Valor recebido por redução de capital em investida",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.05",
+          "description": "Dividendos recebidos",
+          "raw_value": "4937.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 4937000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.06",
+          "description": "Valor recebido em caixa por venda de imobilizado",
+          "raw_value": "5678.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 5678000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.07",
+          "description": "Plantações e aquisições de lavoura de cana-de-açúcar",
+          "raw_value": "-314660.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -314660000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "DFC identifica desembolso de plantio e aquisição de lavouras. Nota 9 classifica lavouras no imobilizado; nota 26 concilia 658120 - 2953 - 314660 = 340507 MIL, retirando o plantio da outra rubrica de aquisição de imobilizado. Incluir 314660 MIL uma vez, além de 340507 MIL e do intangível, sem usar adições sem caixa ou gastos de cultivo já refletidos no FCO.",
+          "review_source": "https://d169uzu5o4xu1k.cloudfront.net/7b06dc18-6b82-48a9-9389-7996b9988cc7/2026/77c43cb8-1934-4497-8a5a-ce99b6f67863.pdf",
+          "review": {
+            "decision": "include",
+            "reason": "DFC identifica desembolso de plantio e aquisição de lavouras. Nota 9 classifica lavouras no imobilizado; nota 26 concilia 658120 - 2953 - 314660 = 340507 MIL, retirando o plantio da outra rubrica de aquisição de imobilizado. Incluir 314660 MIL uma vez, além de 340507 MIL e do intangível, sem usar adições sem caixa ou gastos de cultivo já refletidos no FCO.",
+            "source": "https://d169uzu5o4xu1k.cloudfront.net/7b06dc18-6b82-48a9-9389-7996b9988cc7/2026/77c43cb8-1934-4497-8a5a-ce99b6f67863.pdf",
+            "location": "DFP anual 31/03/2026 v1; PDF físico 26/59 DFC, 99 nota 9, 155 nota 26; páginas CVM 24/57, 97, 153 de 172",
+            "description": "Plantações e aquisições de lavoura de cana-de-açúcar",
+            "raw_value": "-314660.0000000000",
+            "scale": "MIL",
+            "currency": "REAL",
+            "sign": "negative",
+            "reviewed_at": "2026-11-13",
+            "valid_until": "2027-11-13",
+            "revalidate_on": "qualquer mudança de documento, versão, conta, valor ou descrição; no máximo na validade"
+          },
+          "capex_contribution": 314660000.0
+        },
+        {
+          "code": "6.02.08",
+          "description": "Aumento de capital em investida",
+          "raw_value": "-251.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -251000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.03.05",
+          "description": "Amortização de arrendamentos",
+          "raw_value": "-150096.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -150096000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente"
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "02.635.522/0001-95",
+        "DT_REFER": "2026-03-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "JALLES MACHADO S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "303541864",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "303541864",
+        "QT_ACAO_ORDIN_TESOURO": "1994200",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "1994200"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "partial_value": 750853686.2357826,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "JALL3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 156767, referência 2026-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": "303541864",
+          "treasury": "1994200",
+          "quantity_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162410&numVersao=1&numProtocolo=025496ITR300920260100162410-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+          "quantity_location": "native\\itr_02635522000195_162410_v1.zip / 025496ITR30-09-2026v1.xml: ComposicaoCapital; PDF 162410_025496_13112026230032.pdf, página física 2, Número de Ações (Unidades)",
+          "precision": "exact_override",
+          "unit_evidence": {
+            "method": "native_cvm_xml_pdf_units",
+            "source_document": {
+              "cnpj": "02635522000195",
+              "cvm": "025496",
+              "document_id": "162410",
+              "type": "ITR",
+              "reference": "2026-09-30",
+              "version": "1"
+            },
+            "raw_values": {
+              "QT_ACAO_ORDIN_CAP_INTEGR": "303541864",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "303541864",
+              "QT_ACAO_ORDIN_TESOURO": "1994200",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "1994200"
+            },
+            "provenance": {
+              "package_sha256": "4b8aeed488a314bee27358443833486050bc9f0f9c2ae77f604d278834b8b6e5",
+              "xml_member": "025496ITR30-09-2026v1.xml",
+              "xml_sha256": "67e8ad757ba8537e46d61e927dd4ca4a2dd9ad47c5f524227ded43a018766b5c",
+              "pdf_member": "162410_025496_13112026230032.pdf",
+              "pdf_sha256": "84b3aeb22d8d5f1bcd7e417668f5e4cb4ee5eb7e5b5128aff1f12155c9c76bea",
+              "pdf_text_sha256": "b5cae4b367c1b84468e246f7418116358bcbc8df6e3dd2e57bcb4c4417ef3272",
+              "quantity_unit": "unidades",
+              "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>303541864</Ordinarias>\n            <Preferenciais>00</Preferenciais>\n            <QtdeTotalAcoes>303541864</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>1994200</Ordinarias>\n            <Preferenciais>00</Preferenciais>\n            <QtdeTotalAcoes>1994200</QtdeTotalAcoes>\n          </Tesouraria>\n          <ReceitaBruta>\n            <DataApuracaoReceitaBruta>30/09/2026</DataApuracaoReceitaBruta>\n            <DataApuracaoReceitaBrutaComparativo>30/09/2025</DataApuracaoReceitaBrutaComparativo>\n            <ValorReceitaBrutaConsolidada>778317</ValorReceitaBrutaConsolidada>\n            <ValorReceitaBrutaConsolidadaComparativo>1284797</ValorReceitaBrutaConsolidadaComparativo>\n          </ReceitaBruta>\n        </ComposicaoCapital>\n      "
+            },
+            "pdf_composition_page": 2,
+            "pdf_composition_text_file": "proofs/capital_pdf_02635522000195.txt",
+            "role": "market_capital_position_only",
+            "numerator_changed": false
+          },
+          "position_date": "2026-09-30",
+          "position_valid_to": "2026-09-30",
+          "position_basis": "period_end",
+          "price": 2.490000009536743,
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/JALL3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "JALL3",
+            "symbol": "JALL3.SA",
+            "date": "2026-11-13",
+            "price": 2.490000009536743,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-14T01:58:02.095034+00:00",
+            "source": "https://finance.yahoo.com/quote/JALL3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "2.490000009536743",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-13",
+            "params": {
+              "start": "2026-10-30",
+              "end": "2026-11-14",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "exchange_timezone": "America/Sao_Paulo",
+            "collection_local_date": "2026-11-13",
+            "session_end_at": "2026-11-13T17:00:00-03:00",
+            "session_completed": true,
+            "library_version": "1.8.0",
+            "query_id": "47401bcfa1f393fe687d832f6cd0473c973b695b877a1b0c19f2d1cb370138a9",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\47401bcfa1f393fe687d832f6cd0473c973b695b877a1b0c19f2d1cb370138a9_1794621482345182400.json.gz",
+            "snapshot_sha256": "d4a76e5753541439e6274e45a1999f3f4e792f4838379142e15ec28e38182ca5",
+            "from_cache": false,
+            "requested_date": "2026-11-13",
+            "valuation_mode": "latest"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [],
+          "yfinance_status": "ok",
+          "outstanding": 301547664,
+          "issued_exact": "303541864",
+          "treasury_exact": "1994200",
+          "outstanding_exact": "301547664",
+          "value": 750853686.2357826,
+          "value_exact": "750853686.235782573818352"
+        }
+      ],
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "warnings": [
+        "quantidades_de_posicao_posterior_com_fonte_propria"
+      ],
+      "evidence": {
+        "cnpj": "02635522000195",
+        "document_id": "159112",
+        "reference": "2026-03-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "JALL3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 156767, referência 2026-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": "303541864",
+            "treasury": "1994200",
+            "quantity_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162410&numVersao=1&numProtocolo=025496ITR300920260100162410-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+            "quantity_location": "native\\itr_02635522000195_162410_v1.zip / 025496ITR30-09-2026v1.xml: ComposicaoCapital; PDF 162410_025496_13112026230032.pdf, página física 2, Número de Ações (Unidades)",
+            "precision": "exact_override",
+            "unit_evidence": {
+              "method": "native_cvm_xml_pdf_units",
+              "source_document": {
+                "cnpj": "02635522000195",
+                "cvm": "025496",
+                "document_id": "162410",
+                "type": "ITR",
+                "reference": "2026-09-30",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "303541864",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "303541864",
+                "QT_ACAO_ORDIN_TESOURO": "1994200",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "1994200"
+              },
+              "provenance": {
+                "package_sha256": "4b8aeed488a314bee27358443833486050bc9f0f9c2ae77f604d278834b8b6e5",
+                "xml_member": "025496ITR30-09-2026v1.xml",
+                "xml_sha256": "67e8ad757ba8537e46d61e927dd4ca4a2dd9ad47c5f524227ded43a018766b5c",
+                "pdf_member": "162410_025496_13112026230032.pdf",
+                "pdf_sha256": "84b3aeb22d8d5f1bcd7e417668f5e4cb4ee5eb7e5b5128aff1f12155c9c76bea",
+                "pdf_text_sha256": "b5cae4b367c1b84468e246f7418116358bcbc8df6e3dd2e57bcb4c4417ef3272",
+                "quantity_unit": "unidades",
+                "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>303541864</Ordinarias>\n            <Preferenciais>00</Preferenciais>\n            <QtdeTotalAcoes>303541864</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>1994200</Ordinarias>\n            <Preferenciais>00</Preferenciais>\n            <QtdeTotalAcoes>1994200</QtdeTotalAcoes>\n          </Tesouraria>\n          <ReceitaBruta>\n            <DataApuracaoReceitaBruta>30/09/2026</DataApuracaoReceitaBruta>\n            <DataApuracaoReceitaBrutaComparativo>30/09/2025</DataApuracaoReceitaBrutaComparativo>\n            <ValorReceitaBrutaConsolidada>778317</ValorReceitaBrutaConsolidada>\n            <ValorReceitaBrutaConsolidadaComparativo>1284797</ValorReceitaBrutaConsolidadaComparativo>\n          </ReceitaBruta>\n        </ComposicaoCapital>\n      "
+              },
+              "pdf_composition_page": 2,
+              "pdf_composition_text_file": "proofs/capital_pdf_02635522000195.txt",
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "position_date": "2026-09-30",
+            "position_valid_to": "2026-09-30",
+            "position_basis": "period_end",
+            "price": 2.490000009536743,
+            "price_date": "2026-11-13",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/JALL3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "JALL3",
+              "symbol": "JALL3.SA",
+              "date": "2026-11-13",
+              "price": 2.490000009536743,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-14T01:58:02.095034+00:00",
+              "source": "https://finance.yahoo.com/quote/JALL3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "2.490000009536743",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2026-10-30",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-13",
+              "session_end_at": "2026-11-13T17:00:00-03:00",
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "47401bcfa1f393fe687d832f6cd0473c973b695b877a1b0c19f2d1cb370138a9",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\47401bcfa1f393fe687d832f6cd0473c973b695b877a1b0c19f2d1cb370138a9_1794621482345182400.json.gz",
+              "snapshot_sha256": "d4a76e5753541439e6274e45a1999f3f4e792f4838379142e15ec28e38182ca5",
+              "from_cache": false,
+              "requested_date": "2026-11-13",
+              "valuation_mode": "latest"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "mode": "automatic_cvm_fca",
+            "coverage_policy": 2,
+            "assets": 423,
+            "companies": 316
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "02635522000195",
+            "document_id": "159112",
+            "reference": "2026-03-31",
+            "version": "1",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "303541864",
+            "treasury": "1994200",
+            "scale": "1",
+            "precision": "exact_override",
+            "scenario": "latest",
+            "position_date": "2026-09-30",
+            "valid_from": "2026-09-30",
+            "valid_to": "2026-09-30",
+            "position_basis": "period_end",
+            "capital_document_id": "162410",
+            "capital_document_type": "ITR",
+            "capital_document_version": "1",
+            "source_reference": "2026-09-30",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162410&numVersao=1&numProtocolo=025496ITR300920260100162410-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+            "location": "native\\itr_02635522000195_162410_v1.zip / 025496ITR30-09-2026v1.xml: ComposicaoCapital; PDF 162410_025496_13112026230032.pdf, página física 2, Número de Ações (Unidades)",
+            "reconciliation_reason": "Posição acionária independente ITR 162410, versão 1, em 2026-09-30; PDF em unidades e XML concordam exatamente nas duas espécies e tesouraria. Associação à DFP anual identifica o numerador, que permanece inalterado. Não substitui o raw anual nem comprova vigência até novembro.",
+            "unit_evidence": {
+              "method": "native_cvm_xml_pdf_units",
+              "source_document": {
+                "cnpj": "02635522000195",
+                "cvm": "025496",
+                "document_id": "162410",
+                "type": "ITR",
+                "reference": "2026-09-30",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "303541864",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "303541864",
+                "QT_ACAO_ORDIN_TESOURO": "1994200",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "1994200"
+              },
+              "provenance": {
+                "package_sha256": "4b8aeed488a314bee27358443833486050bc9f0f9c2ae77f604d278834b8b6e5",
+                "xml_member": "025496ITR30-09-2026v1.xml",
+                "xml_sha256": "67e8ad757ba8537e46d61e927dd4ca4a2dd9ad47c5f524227ded43a018766b5c",
+                "pdf_member": "162410_025496_13112026230032.pdf",
+                "pdf_sha256": "84b3aeb22d8d5f1bcd7e417668f5e4cb4ee5eb7e5b5128aff1f12155c9c76bea",
+                "pdf_text_sha256": "b5cae4b367c1b84468e246f7418116358bcbc8df6e3dd2e57bcb4c4417ef3272",
+                "quantity_unit": "unidades",
+                "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>303541864</Ordinarias>\n            <Preferenciais>00</Preferenciais>\n            <QtdeTotalAcoes>303541864</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>1994200</Ordinarias>\n            <Preferenciais>00</Preferenciais>\n            <QtdeTotalAcoes>1994200</QtdeTotalAcoes>\n          </Tesouraria>\n          <ReceitaBruta>\n            <DataApuracaoReceitaBruta>30/09/2026</DataApuracaoReceitaBruta>\n            <DataApuracaoReceitaBrutaComparativo>30/09/2025</DataApuracaoReceitaBrutaComparativo>\n            <ValorReceitaBrutaConsolidada>778317</ValorReceitaBrutaConsolidada>\n            <ValorReceitaBrutaConsolidadaComparativo>1284797</ValorReceitaBrutaConsolidadaComparativo>\n          </ReceitaBruta>\n        </ComposicaoCapital>\n      "
+              },
+              "pdf_composition_page": 2,
+              "pdf_composition_text_file": "proofs/capital_pdf_02635522000195.txt",
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "review_group": "stage6"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2026-09-30",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2026-03-31",
+              "2026-09-30"
+            ]
+          }
+        ],
+        "valuation_mode": "latest",
+        "valuation_date": "2026-11-13",
+        "position_date": "2026-09-30",
+        "position_valid_to": "2026-09-30",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162410&numVersao=1&numProtocolo=025496ITR300920260100162410-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+        "exact_capital_override": {
+          "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162410&numVersao=1&numProtocolo=025496ITR300920260100162410-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+          "location": "native\\itr_02635522000195_162410_v1.zip / 025496ITR30-09-2026v1.xml: ComposicaoCapital; PDF 162410_025496_13112026230032.pdf, página física 2, Número de Ações (Unidades)",
+          "reason": "Posição acionária independente ITR 162410, versão 1, em 2026-09-30; PDF em unidades e XML concordam exatamente nas duas espécies e tesouraria. Associação à DFP anual identifica o numerador, que permanece inalterado. Não substitui o raw anual nem comprova vigência até novembro.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "303541864",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "303541864",
+            "QT_ACAO_ORDIN_TESOURO": "1994200",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "1994200"
+          }
+        },
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "JALL3",
+            "from_date": "2026-09-30",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "JALL3",
+            "from_date": "2026-09-30",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price",
+            "verified": false,
+            "mode": "missing",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2026-09-30",
+          "2026-11-13"
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "capital_reconciliation": {
+        "raw": [
+          {
+            "CNPJ_CIA": "02.635.522/0001-95",
+            "DT_REFER": "2026-03-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "JALLES MACHADO S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "303541864",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "303541864",
+            "QT_ACAO_ORDIN_TESOURO": "1994200",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "1994200"
+          }
+        ],
+        "exact_totals": {
+          "ON": [
+            303541864,
+            1994200
+          ],
+          "PN": [
+            0,
+            0
+          ]
+        },
+        "review": {
+          "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162410&numVersao=1&numProtocolo=025496ITR300920260100162410-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+          "location": "native\\itr_02635522000195_162410_v1.zip / 025496ITR30-09-2026v1.xml: ComposicaoCapital; PDF 162410_025496_13112026230032.pdf, página física 2, Número de Ações (Unidades)",
+          "reason": "Posição acionária independente ITR 162410, versão 1, em 2026-09-30; PDF em unidades e XML concordam exatamente nas duas espécies e tesouraria. Associação à DFP anual identifica o numerador, que permanece inalterado. Não substitui o raw anual nem comprova vigência até novembro.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "303541864",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "303541864",
+            "QT_ACAO_ORDIN_TESOURO": "1994200",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "1994200"
+          }
+        }
+      },
+      "partial_value_exact": "750853686.235782573818352",
+      "valuation_date": "2026-11-13",
+      "position_date": "2026-09-30",
+      "quote_dates": [
+        "2026-11-13"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "date_audit": [
+        {
+          "cnpj": "02635522000195",
+          "class_id": "ON",
+          "ticker": "JALL3",
+          "requested_date": "2026-11-13",
+          "quote_requested_date": "2026-11-13",
+          "effective_quote_date": "2026-11-13",
+          "collected_at": "2026-11-14T01:58:02.095034+00:00",
+          "collected_at_local": "2026-11-13T22:58:02.095034-03:00",
+          "collected_after_run_started": false,
+          "provider": "yfinance",
+          "quote_from_cache": false,
+          "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\47401bcfa1f393fe687d832f6cd0473c973b695b877a1b0c19f2d1cb370138a9_1794621482345182400.json.gz",
+          "snapshot_sha256": "d4a76e5753541439e6274e45a1999f3f4e792f4838379142e15ec28e38182ca5",
+          "requested_in_collection": true,
+          "same_collection": true,
+          "latest_attempt_status": "ok",
+          "latest_attempt_collected_at": "2026-11-14T01:58:02.095034+00:00",
+          "freshness_status": "requested_close_observed",
+          "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+        }
+      ],
+      "source_research": [
+        {
+          "cnpj": "02635522000195",
+          "name": "JALLES MACHADO S.A.",
+          "annual_document": {
+            "document_id": "159112",
+            "reference": "2026-03-31",
+            "version": "1"
+          },
+          "target_close": "2026-11-13",
+          "quotes_used": [
+            {
+              "class_id": "ON",
+              "ticker": "JALL3",
+              "date": "2026-11-13",
+              "price": 2.490000009536743,
+              "collected_at": "2026-11-14T01:58:02.095034+00:00"
+            }
+          ],
+          "status": "partial",
+          "latest_validity_proven": false,
+          "source_index": {
+            "cnpj": "02635522000195",
+            "name": "JALLES MACHADO S.A.",
+            "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjU0OTYiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiIzIn0=",
+            "collected_at": "2026-11-14T01:55:41.524745+00:00",
+            "status": 200,
+            "bytes": 2295,
+            "sha256": "419b778153f3bb7b21774c7391adf5311f7d6c530b1d4699f6618828c6376971",
+            "file": "b3_itr_index_02635522000195.json",
+            "latest": {
+              "company": {
+                "codeCVM": "025496",
+                "companyName": "Jalles Machado S.A.",
+                "tradingName": "JALLESMACHAD"
+              },
+              "dateReference": "30/09/2026",
+              "delivery": "Apresentação",
+              "deliveryDate": "12/11/2026 18:18:10",
+              "status": "Ativo",
+              "category": "ITR-Informações Trimestrais",
+              "type": "",
+              "kind": "",
+              "version": "1",
+              "subject": null,
+              "dateCancel": "",
+              "publishLocations": [],
+              "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=162410",
+              "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162410&numVersao=1&numProtocolo=025496ITR300920260100162410-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+              "deliveryDateTime": "2026-11-12T18:18:10",
+              "dateTimeReference": "2026-09-30T00:00:00",
+              "tradingName": "Jalles Machado S.A."
+            }
+          },
+          "native_source": {
+            "cnpj": "02635522000195",
+            "name": "JALLES MACHADO S.A.",
+            "index_source": {
+              "cnpj": "02635522000195",
+              "name": "JALLES MACHADO S.A.",
+              "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjU0OTYiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiIzIn0=",
+              "collected_at": "2026-11-14T01:55:41.524745+00:00",
+              "status": 200,
+              "bytes": 2295,
+              "sha256": "419b778153f3bb7b21774c7391adf5311f7d6c530b1d4699f6618828c6376971",
+              "file": "b3_itr_index_02635522000195.json",
+              "latest": {
+                "company": {
+                  "codeCVM": "025496",
+                  "companyName": "Jalles Machado S.A.",
+                  "tradingName": "JALLESMACHAD"
+                },
+                "dateReference": "30/09/2026",
+                "delivery": "Apresentação",
+                "deliveryDate": "12/11/2026 18:18:10",
+                "status": "Ativo",
+                "category": "ITR-Informações Trimestrais",
+                "type": "",
+                "kind": "",
+                "version": "1",
+                "subject": null,
+                "dateCancel": "",
+                "publishLocations": [],
+                "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=162410",
+                "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162410&numVersao=1&numProtocolo=025496ITR300920260100162410-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+                "deliveryDateTime": "2026-11-12T18:18:10",
+                "dateTimeReference": "2026-09-30T00:00:00",
+                "tradingName": "Jalles Machado S.A."
+              }
+            },
+            "used_for_fcf": false,
+            "file": "native\\itr_02635522000195_162410_v1.zip",
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162410&numVersao=1&numProtocolo=025496ITR300920260100162410-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+            "collected_at": "2026-11-14T01:59:55.940419+00:00",
+            "http_status": 200,
+            "bytes": 13454697,
+            "sha256": "4b8aeed488a314bee27358443833486050bc9f0f9c2ae77f604d278834b8b6e5",
+            "status": "position_found_gap_open",
+            "document_id": "162410",
+            "document_type": "ITR",
+            "document_reference": "2026-09-30",
+            "document_version": "1",
+            "document_delivery": "12/11/2026 18:18:10",
+            "company": {
+              "CodigoCvm": "025496",
+              "RazaoSocialEmpresa": "Jalles Machado S.A.",
+              "CnpjEmpresa": "02635522000195",
+              "TipoEmpresa": "1"
+            },
+            "xml_member": "025496ITR30-09-2026v1.xml",
+            "xml_sha256": "67e8ad757ba8537e46d61e927dd4ca4a2dd9ad47c5f524227ded43a018766b5c",
+            "capital_xml": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>303541864</Ordinarias>\n            <Preferenciais>00</Preferenciais>\n            <QtdeTotalAcoes>303541864</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>1994200</Ordinarias>\n            <Preferenciais>00</Preferenciais>\n            <QtdeTotalAcoes>1994200</QtdeTotalAcoes>\n          </Tesouraria>\n          <ReceitaBruta>\n            <DataApuracaoReceitaBruta>30/09/2026</DataApuracaoReceitaBruta>\n            <DataApuracaoReceitaBrutaComparativo>30/09/2025</DataApuracaoReceitaBrutaComparativo>\n            <ValorReceitaBrutaConsolidada>778317</ValorReceitaBrutaConsolidada>\n            <ValorReceitaBrutaConsolidadaComparativo>1284797</ValorReceitaBrutaConsolidadaComparativo>\n          </ReceitaBruta>\n        </ComposicaoCapital>\n      ",
+            "issued": {
+              "Ordinarias": "303541864",
+              "Preferenciais": "00",
+              "QtdeTotalAcoes": "303541864"
+            },
+            "treasury": {
+              "Ordinarias": "1994200",
+              "Preferenciais": "00",
+              "QtdeTotalAcoes": "1994200"
+            },
+            "pdf_members": [
+              {
+                "member": "162410_025496_13112026230032.pdf",
+                "bytes": 16777216,
+                "sha256": "84b3aeb22d8d5f1bcd7e417668f5e4cb4ee5eb7e5b5128aff1f12155c9c76bea"
+              }
+            ],
+            "latest_validity_proven": false,
+            "required_gap": [
+              "2026-09-30",
+              "2026-11-13"
+            ]
+          },
+          "previous_research": "docs/evidencias/etapa5/latest/findings.json",
+          "older_weekly_position": {
+            "cnpj": "02635522000195",
+            "name": "JALLES MACHADO S.A.",
+            "available": true,
+            "document": {
+              "CNPJ_CIA": "02.635.522/0001-95",
+              "DT_REFER": "2026-06-30",
+              "VERSAO": "1",
+              "DENOM_CIA": "JALLES MACHADO S.A.",
+              "CD_CVM": "025496",
+              "CATEG_DOC": "ITR",
+              "ID_DOC": "160842",
+              "DT_RECEB": "2026-08-14",
+              "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=160842"
+            },
+            "capital_rows": [
+              {
+                "CNPJ_CIA": "02.635.522/0001-95",
+                "DT_REFER": "2026-06-30",
+                "VERSAO": "1",
+                "DENOM_CIA": "JALLES MACHADO S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "3035418640",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "3035418640",
+                "QT_ACAO_ORDIN_TESOURO": "1994200",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "1994200"
+              }
+            ]
+          },
+          "missing": "Comprovar vigência de ambas as quantidades entre a posição pontual e o pregão efetivo: JALL3:2026-09-30→2026-11-13. A entrega/publicação não muda a referência.",
+          "position_document": {
+            "cnpj": "02635522000195",
+            "cvm": "025496",
+            "document_id": "162410",
+            "type": "ITR",
+            "reference": "2026-09-30",
+            "version": "1"
+          },
+          "position_date": "2026-09-30",
+          "position_proof": {
+            "file": "native\\itr_02635522000195_162410_v1.zip",
+            "source_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162410&numVersao=1&numProtocolo=025496ITR300920260100162410-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+            "provenance": {
+              "package_sha256": "4b8aeed488a314bee27358443833486050bc9f0f9c2ae77f604d278834b8b6e5",
+              "xml_member": "025496ITR30-09-2026v1.xml",
+              "xml_sha256": "67e8ad757ba8537e46d61e927dd4ca4a2dd9ad47c5f524227ded43a018766b5c",
+              "pdf_member": "162410_025496_13112026230032.pdf",
+              "pdf_sha256": "84b3aeb22d8d5f1bcd7e417668f5e4cb4ee5eb7e5b5128aff1f12155c9c76bea",
+              "pdf_text_sha256": "b5cae4b367c1b84468e246f7418116358bcbc8df6e3dd2e57bcb4c4417ef3272",
+              "quantity_unit": "unidades",
+              "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>303541864</Ordinarias>\n            <Preferenciais>00</Preferenciais>\n            <QtdeTotalAcoes>303541864</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>1994200</Ordinarias>\n            <Preferenciais>00</Preferenciais>\n            <QtdeTotalAcoes>1994200</QtdeTotalAcoes>\n          </Tesouraria>\n          <ReceitaBruta>\n            <DataApuracaoReceitaBruta>30/09/2026</DataApuracaoReceitaBruta>\n            <DataApuracaoReceitaBrutaComparativo>30/09/2025</DataApuracaoReceitaBrutaComparativo>\n            <ValorReceitaBrutaConsolidada>778317</ValorReceitaBrutaConsolidada>\n            <ValorReceitaBrutaConsolidadaComparativo>1284797</ValorReceitaBrutaConsolidadaComparativo>\n          </ReceitaBruta>\n        </ComposicaoCapital>\n      "
+            },
+            "pdf_composition_page": 2,
+            "pdf_composition_text_file": "proofs/capital_pdf_02635522000195.txt"
+          },
+          "required_intervals": [
+            {
+              "class_id": "ON",
+              "ticker": "JALL3",
+              "position_date": "2026-09-30",
+              "effective_quote_date": "2026-11-13",
+              "missing": "Ponte entre 2026-09-30 e 2026-11-13 para emitidas e tesouraria desta classe."
+            }
+          ],
+          "proposed_position_quantities": {
+            "ON": {
+              "kind": "ON",
+              "issued": "303541864",
+              "treasury": "1994200"
+            }
+          },
+          "missing_information": [
+            {
+              "requirement": "capital_date",
+              "missing": "Comprovar vigência de ambas as quantidades entre a posição pontual e o pregão efetivo: JALL3:2026-09-30→2026-11-13. A entrega/publicação não muda a referência."
+            },
+            {
+              "requirement": "events",
+              "missing": "Conciliação documental das emissões, cancelamentos, conversões, desdobramentos/grupamentos, bonificações e movimentos de tesouraria que afetem o intervalo JALL3:2026-09-30→2026-11-13. RespostaAPIvazia não comprova ausência; atos posteriores ao corte não integram a ponte."
+            }
+          ],
+          "financial_requirement_legitimate": true,
+          "implementation_error_detected_here": false,
+          "scenario": "latest",
+          "document_id": "159112",
+          "reference": "2026-03-31",
+          "version": "1"
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "valuation_mode": "latest",
+    "scenario": "latest",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [
+      "quantidades_de_posicao_posterior_com_fonte_propria"
+    ],
+    "tickers": [
+      "JALL3"
+    ],
+    "rank": null
+  }
+}

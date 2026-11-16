@@ -1,0 +1,3557 @@
+{
+  "run_id": "20261115T083740_ebceb69b",
+  "scenario": "latest",
+  "company": {
+    "cnpj": "88610126000129",
+    "cvm": "006211",
+    "name": "FRASLE MOBILITY S.A.",
+    "sector": "Máquinas, Equipamentos, Veículos e Peças",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "88610126000129",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "FRASLE MOBILITY S.A.",
+      "CD_CVM": "006211",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155265",
+      "DT_RECEB": "2026-03-11",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155265",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "006211"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 1530042000.0,
+      "capex": 190491000.0,
+      "fcf": 1339551000.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "1530042.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 1530042000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-2280815.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -2280815000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Aquisição de Ativo Imobilizado",
+          "raw_value": "-177457.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -177457000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 177457000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "Aquisição ao Ativo Intangível",
+          "raw_value": "-13034.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -13034000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 13034000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.03",
+          "description": "Combinação de Negócios",
+          "raw_value": "-2090324.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -2090324000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.04",
+          "description": "Integralização de Capital em Coligadas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.03.05",
+          "description": "Pagamento de Arrendamentos",
+          "raw_value": "-61662.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -61662000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente",
+          "economic_decision": "exclude",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "observations": [
+        {
+          "code": "6.02.04",
+          "description": "Integralização de Capital em Coligadas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        }
+      ],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "88.610.126/0001-29",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "FRASLE MOBILITY S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "277335",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "277335",
+        "QT_ACAO_ORDIN_TESOURO": "3000",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "3000"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "partial_value": 5876730726.402918,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "FRAS3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 158178, referência 2026-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": "280335091",
+          "treasury": "3000000",
+          "quantity_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+          "quantity_location": "PDF fisico[27, 63, 111, 113, 114];nota anual e fontes complementares preservadas",
+          "precision": "exact_override",
+          "unit_evidence": {
+            "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+            "source_document": {
+              "cnpj": "88610126000129",
+              "cvm": "006211",
+              "document_id": "1013807",
+              "type": "IPE",
+              "reference": "2025-12-31",
+              "version": "1"
+            },
+            "raw_values": {
+              "QT_ACAO_ORDIN_CAP_INTEGR": "277335",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "277335",
+              "QT_ACAO_ORDIN_TESOURO": "3000",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "3000"
+            },
+            "physical_pages": [
+              27,
+              63,
+              111,
+              113,
+              114
+            ],
+            "proof": "Nota5 da anual completa fornece270.016.343ON iniciais+10.318.748emitidas na oferta liquidada15Jul2025=280.335.091ON. Nota25.3 apresenta3.000sob contextoMIL; proprio998783v1, CNPJ88.610.126/0001-29, declara3.000.000ON exatas iniciais/finais e sem operacoes emDez. O quadroDFP277.335MIL coincide com o LIQUIDO(277.335.091), nao com total emitido; a nota25.2 confirma total280.335MIL. Nao transformar liquidas em emitidas nem descontar o tesouro duas vezes.",
+            "supporting_sources": [
+              {
+                "kind": "primary_complete_annual_notes",
+                "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+                "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/88610126000129_ipev1.pdf",
+                "sha256": "43544d86cc3374be70feee69bce5b1dfb307ee256dd1c2ee9f9874366047064d",
+                "pages": [
+                  27,
+                  63,
+                  111,
+                  113,
+                  114
+                ],
+                "source_document": {
+                  "cnpj": "88610126000129",
+                  "cvm": "006211",
+                  "document_id": "1013807",
+                  "type": "IPE",
+                  "reference": "2025-12-31",
+                  "version": "1"
+                },
+                "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/88610126000129_ipev1.txt",
+                "scope": [
+                  "2025-01-01",
+                  "2025-12-31"
+                ]
+              },
+              {
+                "kind": "own_company_december_securities_report",
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1474077&numSequencia=998783&numVersao=1",
+                "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/88610126000129_monthly_998783_v1.pdf",
+                "sha256": "67cfaacda3414bf110268c8997e513911e5f13f1c7fd82be02dcb781a71706f9",
+                "pages": [
+                  1
+                ],
+                "source_document": {
+                  "cnpj": "88610126000129",
+                  "cvm": "006211",
+                  "document_id": "998783",
+                  "type": "IPE",
+                  "reference": "2025-12-01",
+                  "version": "1"
+                },
+                "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/88610126000129_monthly_998783_v1.txt",
+                "scope": [
+                  "2025-12-01",
+                  "2025-12-31"
+                ]
+              }
+            ],
+            "quantity_unit": "unidades",
+            "package_sha256": "697f65e1ade28b0367baab651d42b6ab14c4f3eeb20e6070812d82a149cae87e",
+            "pdf_sha256": "43544d86cc3374be70feee69bce5b1dfb307ee256dd1c2ee9f9874366047064d",
+            "role": "market_capital_position_only",
+            "numerator_changed": false
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "88610126000129",
+              "cvm": "006211",
+              "document_id": "155265",
+              "reference": "2025-12-31",
+              "version": "1",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": "280335091",
+              "treasury": "3000000",
+              "scale": "1",
+              "precision": "exact_override",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "position_basis": "period_end",
+              "capital_document_id": "1013807",
+              "capital_document_type": "IPE",
+              "capital_document_version": "1",
+              "source_reference": "2025-12-31",
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+              "location": "PDF fisico[27, 63, 111, 113, 114];nota anual e fontes complementares preservadas",
+              "reconciliation_reason": "Nota5 da anual completa fornece270.016.343ON iniciais+10.318.748emitidas na oferta liquidada15Jul2025=280.335.091ON. Nota25.3 apresenta3.000sob contextoMIL; proprio998783v1, CNPJ88.610.126/0001-29, declara3.000.000ON exatas iniciais/finais e sem operacoes emDez. O quadroDFP277.335MIL coincide com o LIQUIDO(277.335.091), nao com total emitido; a nota25.2 confirma total280.335MIL. Nao transformar liquidas em emitidas nem descontar o tesouro duas vezes.",
+              "ingestion_mode": "documented_primary_annual_note",
+              "unit_evidence": {
+                "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+                "source_document": {
+                  "cnpj": "88610126000129",
+                  "cvm": "006211",
+                  "document_id": "1013807",
+                  "type": "IPE",
+                  "reference": "2025-12-31",
+                  "version": "1"
+                },
+                "raw_values": {
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "277335",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "277335",
+                  "QT_ACAO_ORDIN_TESOURO": "3000",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "3000"
+                },
+                "physical_pages": [
+                  27,
+                  63,
+                  111,
+                  113,
+                  114
+                ],
+                "proof": "Nota5 da anual completa fornece270.016.343ON iniciais+10.318.748emitidas na oferta liquidada15Jul2025=280.335.091ON. Nota25.3 apresenta3.000sob contextoMIL; proprio998783v1, CNPJ88.610.126/0001-29, declara3.000.000ON exatas iniciais/finais e sem operacoes emDez. O quadroDFP277.335MIL coincide com o LIQUIDO(277.335.091), nao com total emitido; a nota25.2 confirma total280.335MIL. Nao transformar liquidas em emitidas nem descontar o tesouro duas vezes.",
+                "supporting_sources": [
+                  {
+                    "kind": "primary_complete_annual_notes",
+                    "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+                    "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/88610126000129_ipev1.pdf",
+                    "sha256": "43544d86cc3374be70feee69bce5b1dfb307ee256dd1c2ee9f9874366047064d",
+                    "pages": [
+                      27,
+                      63,
+                      111,
+                      113,
+                      114
+                    ],
+                    "source_document": {
+                      "cnpj": "88610126000129",
+                      "cvm": "006211",
+                      "document_id": "1013807",
+                      "type": "IPE",
+                      "reference": "2025-12-31",
+                      "version": "1"
+                    },
+                    "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/88610126000129_ipev1.txt",
+                    "scope": [
+                      "2025-01-01",
+                      "2025-12-31"
+                    ]
+                  },
+                  {
+                    "kind": "own_company_december_securities_report",
+                    "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1474077&numSequencia=998783&numVersao=1",
+                    "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/88610126000129_monthly_998783_v1.pdf",
+                    "sha256": "67cfaacda3414bf110268c8997e513911e5f13f1c7fd82be02dcb781a71706f9",
+                    "pages": [
+                      1
+                    ],
+                    "source_document": {
+                      "cnpj": "88610126000129",
+                      "cvm": "006211",
+                      "document_id": "998783",
+                      "type": "IPE",
+                      "reference": "2025-12-01",
+                      "version": "1"
+                    },
+                    "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/88610126000129_monthly_998783_v1.txt",
+                    "scope": [
+                      "2025-12-01",
+                      "2025-12-31"
+                    ]
+                  }
+                ],
+                "quantity_unit": "unidades",
+                "package_sha256": "697f65e1ade28b0367baab651d42b6ab14c4f3eeb20e6070812d82a149cae87e",
+                "pdf_sha256": "43544d86cc3374be70feee69bce5b1dfb307ee256dd1c2ee9f9874366047064d",
+                "role": "market_capital_position_only",
+                "numerator_changed": false
+              },
+              "capital_record_id": "74a05ce4fc4e2f40daa558b706fff0e75552a42fc85dd642deabfe296dc358f2"
+            }
+          ],
+          "position_basis": "period_end",
+          "capital_document_id": "1013807",
+          "capital_document_type": "IPE",
+          "capital_document_version": "1",
+          "source_reference": "2025-12-31",
+          "position_sources": [
+            {
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+              "location": "PDF fisico[27, 63, 111, 113, 114];nota anual e fontes complementares preservadas",
+              "record_id": "74a05ce4fc4e2f40daa558b706fff0e75552a42fc85dd642deabfe296dc358f2",
+              "capital_document_id": "1013807",
+              "source_reference": "2025-12-31"
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+              "location": "PDF fisico[27, 63, 111, 113, 114];nota anual e fontes complementares preservadas",
+              "record_id": "74a05ce4fc4e2f40daa558b706fff0e75552a42fc85dd642deabfe296dc358f2",
+              "capital_document_id": "1013807",
+              "source_reference": "2025-12-31"
+            }
+          ],
+          "price": 21.190000534057617,
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/FRAS3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "FRAS3",
+            "symbol": "FRAS3.SA",
+            "date": "2026-11-13",
+            "price": 21.190000534057617,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-15T03:02:45.392697+00:00",
+            "source": "https://finance.yahoo.com/quote/FRAS3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "21.190000534057617",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-15",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-16",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "exchange_timezone": "America/Sao_Paulo",
+            "collection_local_date": "2026-11-15",
+            "session_end_at": "2026-11-13T17:00:00-03:00",
+            "session_completed": true,
+            "library_version": "1.8.0",
+            "query_id": "dc44d2fc5c49089f4b63e60af2e3a89c53ea31a00097da1dcf33358e8f1f482f",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\dc44d2fc5c49089f4b63e60af2e3a89c53ea31a00097da1dcf33358e8f1f482f_1794711765667238000.json.gz",
+            "snapshot_sha256": "ba2787f8fcb379b88a68f764fa5b29940c7825d7ad31eff9177265ebaff43c7b",
+            "from_cache": true,
+            "requested_date": "2026-11-15",
+            "valuation_mode": "latest"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [
+            {
+              "ticker": "FRAS3",
+              "symbol": "FRAS3.SA",
+              "date": "2026-11-12",
+              "price": 20.790000915527344,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:05:13.538183+00:00",
+              "source": "https://finance.yahoo.com/quote/FRAS3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "20.790000915527344",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "562a68f47d08cbb740561d94d6e491352b3d61a3c0d1c5c9da647b9e77b7dead",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\562a68f47d08cbb740561d94d6e491352b3d61a3c0d1c5c9da647b9e77b7dead_1794589514047353400.json.gz",
+              "snapshot_sha256": "e98bcc1a9715b55000358d948f736b26c7b86865f72695b2a7ecdcc1487c5f78",
+              "requested_date": "2026-11-13",
+              "valuation_mode": "latest"
+            }
+          ],
+          "yfinance_status": "ok",
+          "outstanding": 277335091,
+          "issued_exact": "280335091",
+          "treasury_exact": "3000000",
+          "outstanding_exact": "277335091",
+          "value": 5876730726.402918,
+          "value_exact": "5876730726.402917809938147"
+        }
+      ],
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "warnings": [
+        "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+      ],
+      "evidence": {
+        "cnpj": "88610126000129",
+        "document_id": "155265",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "FRAS3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 158178, referência 2026-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": "280335091",
+            "treasury": "3000000",
+            "quantity_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+            "quantity_location": "PDF fisico[27, 63, 111, 113, 114];nota anual e fontes complementares preservadas",
+            "precision": "exact_override",
+            "unit_evidence": {
+              "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+              "source_document": {
+                "cnpj": "88610126000129",
+                "cvm": "006211",
+                "document_id": "1013807",
+                "type": "IPE",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "277335",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "277335",
+                "QT_ACAO_ORDIN_TESOURO": "3000",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "3000"
+              },
+              "physical_pages": [
+                27,
+                63,
+                111,
+                113,
+                114
+              ],
+              "proof": "Nota5 da anual completa fornece270.016.343ON iniciais+10.318.748emitidas na oferta liquidada15Jul2025=280.335.091ON. Nota25.3 apresenta3.000sob contextoMIL; proprio998783v1, CNPJ88.610.126/0001-29, declara3.000.000ON exatas iniciais/finais e sem operacoes emDez. O quadroDFP277.335MIL coincide com o LIQUIDO(277.335.091), nao com total emitido; a nota25.2 confirma total280.335MIL. Nao transformar liquidas em emitidas nem descontar o tesouro duas vezes.",
+              "supporting_sources": [
+                {
+                  "kind": "primary_complete_annual_notes",
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/88610126000129_ipev1.pdf",
+                  "sha256": "43544d86cc3374be70feee69bce5b1dfb307ee256dd1c2ee9f9874366047064d",
+                  "pages": [
+                    27,
+                    63,
+                    111,
+                    113,
+                    114
+                  ],
+                  "source_document": {
+                    "cnpj": "88610126000129",
+                    "cvm": "006211",
+                    "document_id": "1013807",
+                    "type": "IPE",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/88610126000129_ipev1.txt",
+                  "scope": [
+                    "2025-01-01",
+                    "2025-12-31"
+                  ]
+                },
+                {
+                  "kind": "own_company_december_securities_report",
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1474077&numSequencia=998783&numVersao=1",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/88610126000129_monthly_998783_v1.pdf",
+                  "sha256": "67cfaacda3414bf110268c8997e513911e5f13f1c7fd82be02dcb781a71706f9",
+                  "pages": [
+                    1
+                  ],
+                  "source_document": {
+                    "cnpj": "88610126000129",
+                    "cvm": "006211",
+                    "document_id": "998783",
+                    "type": "IPE",
+                    "reference": "2025-12-01",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/88610126000129_monthly_998783_v1.txt",
+                  "scope": [
+                    "2025-12-01",
+                    "2025-12-31"
+                  ]
+                }
+              ],
+              "quantity_unit": "unidades",
+              "package_sha256": "697f65e1ade28b0367baab651d42b6ab14c4f3eeb20e6070812d82a149cae87e",
+              "pdf_sha256": "43544d86cc3374be70feee69bce5b1dfb307ee256dd1c2ee9f9874366047064d",
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "position_records": [
+              {
+                "cnpj": "88610126000129",
+                "cvm": "006211",
+                "document_id": "155265",
+                "reference": "2025-12-31",
+                "version": "1",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "280335091",
+                "treasury": "3000000",
+                "scale": "1",
+                "precision": "exact_override",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "position_basis": "period_end",
+                "capital_document_id": "1013807",
+                "capital_document_type": "IPE",
+                "capital_document_version": "1",
+                "source_reference": "2025-12-31",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+                "location": "PDF fisico[27, 63, 111, 113, 114];nota anual e fontes complementares preservadas",
+                "reconciliation_reason": "Nota5 da anual completa fornece270.016.343ON iniciais+10.318.748emitidas na oferta liquidada15Jul2025=280.335.091ON. Nota25.3 apresenta3.000sob contextoMIL; proprio998783v1, CNPJ88.610.126/0001-29, declara3.000.000ON exatas iniciais/finais e sem operacoes emDez. O quadroDFP277.335MIL coincide com o LIQUIDO(277.335.091), nao com total emitido; a nota25.2 confirma total280.335MIL. Nao transformar liquidas em emitidas nem descontar o tesouro duas vezes.",
+                "ingestion_mode": "documented_primary_annual_note",
+                "unit_evidence": {
+                  "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+                  "source_document": {
+                    "cnpj": "88610126000129",
+                    "cvm": "006211",
+                    "document_id": "1013807",
+                    "type": "IPE",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "277335",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "277335",
+                    "QT_ACAO_ORDIN_TESOURO": "3000",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "3000"
+                  },
+                  "physical_pages": [
+                    27,
+                    63,
+                    111,
+                    113,
+                    114
+                  ],
+                  "proof": "Nota5 da anual completa fornece270.016.343ON iniciais+10.318.748emitidas na oferta liquidada15Jul2025=280.335.091ON. Nota25.3 apresenta3.000sob contextoMIL; proprio998783v1, CNPJ88.610.126/0001-29, declara3.000.000ON exatas iniciais/finais e sem operacoes emDez. O quadroDFP277.335MIL coincide com o LIQUIDO(277.335.091), nao com total emitido; a nota25.2 confirma total280.335MIL. Nao transformar liquidas em emitidas nem descontar o tesouro duas vezes.",
+                  "supporting_sources": [
+                    {
+                      "kind": "primary_complete_annual_notes",
+                      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+                      "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/88610126000129_ipev1.pdf",
+                      "sha256": "43544d86cc3374be70feee69bce5b1dfb307ee256dd1c2ee9f9874366047064d",
+                      "pages": [
+                        27,
+                        63,
+                        111,
+                        113,
+                        114
+                      ],
+                      "source_document": {
+                        "cnpj": "88610126000129",
+                        "cvm": "006211",
+                        "document_id": "1013807",
+                        "type": "IPE",
+                        "reference": "2025-12-31",
+                        "version": "1"
+                      },
+                      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/88610126000129_ipev1.txt",
+                      "scope": [
+                        "2025-01-01",
+                        "2025-12-31"
+                      ]
+                    },
+                    {
+                      "kind": "own_company_december_securities_report",
+                      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1474077&numSequencia=998783&numVersao=1",
+                      "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/88610126000129_monthly_998783_v1.pdf",
+                      "sha256": "67cfaacda3414bf110268c8997e513911e5f13f1c7fd82be02dcb781a71706f9",
+                      "pages": [
+                        1
+                      ],
+                      "source_document": {
+                        "cnpj": "88610126000129",
+                        "cvm": "006211",
+                        "document_id": "998783",
+                        "type": "IPE",
+                        "reference": "2025-12-01",
+                        "version": "1"
+                      },
+                      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/88610126000129_monthly_998783_v1.txt",
+                      "scope": [
+                        "2025-12-01",
+                        "2025-12-31"
+                      ]
+                    }
+                  ],
+                  "quantity_unit": "unidades",
+                  "package_sha256": "697f65e1ade28b0367baab651d42b6ab14c4f3eeb20e6070812d82a149cae87e",
+                  "pdf_sha256": "43544d86cc3374be70feee69bce5b1dfb307ee256dd1c2ee9f9874366047064d",
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "capital_record_id": "74a05ce4fc4e2f40daa558b706fff0e75552a42fc85dd642deabfe296dc358f2"
+              }
+            ],
+            "position_basis": "period_end",
+            "capital_document_id": "1013807",
+            "capital_document_type": "IPE",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "position_sources": [
+              {
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+                "location": "PDF fisico[27, 63, 111, 113, 114];nota anual e fontes complementares preservadas",
+                "record_id": "74a05ce4fc4e2f40daa558b706fff0e75552a42fc85dd642deabfe296dc358f2",
+                "capital_document_id": "1013807",
+                "source_reference": "2025-12-31"
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+                "location": "PDF fisico[27, 63, 111, 113, 114];nota anual e fontes complementares preservadas",
+                "record_id": "74a05ce4fc4e2f40daa558b706fff0e75552a42fc85dd642deabfe296dc358f2",
+                "capital_document_id": "1013807",
+                "source_reference": "2025-12-31"
+              }
+            ],
+            "price": 21.190000534057617,
+            "price_date": "2026-11-13",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/FRAS3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "FRAS3",
+              "symbol": "FRAS3.SA",
+              "date": "2026-11-13",
+              "price": 21.190000534057617,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-15T03:02:45.392697+00:00",
+              "source": "https://finance.yahoo.com/quote/FRAS3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "21.190000534057617",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-15",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-16",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-15",
+              "session_end_at": "2026-11-13T17:00:00-03:00",
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "dc44d2fc5c49089f4b63e60af2e3a89c53ea31a00097da1dcf33358e8f1f482f",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\dc44d2fc5c49089f4b63e60af2e3a89c53ea31a00097da1dcf33358e8f1f482f_1794711765667238000.json.gz",
+              "snapshot_sha256": "ba2787f8fcb379b88a68f764fa5b29940c7825d7ad31eff9177265ebaff43c7b",
+              "from_cache": true,
+              "requested_date": "2026-11-15",
+              "valuation_mode": "latest"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [
+              {
+                "ticker": "FRAS3",
+                "symbol": "FRAS3.SA",
+                "date": "2026-11-12",
+                "price": 20.790000915527344,
+                "currency": "BRL",
+                "adjusted": "false",
+                "provider": "yfinance",
+                "collected_at": "2026-11-13T17:05:13.538183+00:00",
+                "source": "https://finance.yahoo.com/quote/FRAS3.SA/history/",
+                "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+                "yahoo_close": "20.790000915527344",
+                "split_factor_after_quote": "1",
+                "split_reconciliation_complete": true,
+                "adjustment_basis": "reconstructed_trade_date",
+                "events_observed_through": "2026-11-13",
+                "params": {
+                  "start": "2025-12-17",
+                  "end": "2026-11-14",
+                  "interval": "1d",
+                  "auto_adjust": false,
+                  "back_adjust": false,
+                  "actions": true,
+                  "repair": false,
+                  "keepna": true,
+                  "rounding": false,
+                  "prepost": false,
+                  "timeout": 15
+                },
+                "ingestion_mode": "provider",
+                "library_version": "1.8.0",
+                "query_id": "562a68f47d08cbb740561d94d6e491352b3d61a3c0d1c5c9da647b9e77b7dead",
+                "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\562a68f47d08cbb740561d94d6e491352b3d61a3c0d1c5c9da647b9e77b7dead_1794589514047353400.json.gz",
+                "snapshot_sha256": "e98bcc1a9715b55000358d948f736b26c7b86865f72695b2a7ecdcc1487c5f78",
+                "requested_date": "2026-11-13",
+                "valuation_mode": "latest"
+              }
+            ],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "88610126000129",
+            "cvm": "006211",
+            "document_id": "155265",
+            "reference": "2025-12-31",
+            "version": "1",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "280335091",
+            "treasury": "3000000",
+            "scale": "1",
+            "precision": "exact_override",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "position_basis": "period_end",
+            "capital_document_id": "1013807",
+            "capital_document_type": "IPE",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+            "location": "PDF fisico[27, 63, 111, 113, 114];nota anual e fontes complementares preservadas",
+            "reconciliation_reason": "Nota5 da anual completa fornece270.016.343ON iniciais+10.318.748emitidas na oferta liquidada15Jul2025=280.335.091ON. Nota25.3 apresenta3.000sob contextoMIL; proprio998783v1, CNPJ88.610.126/0001-29, declara3.000.000ON exatas iniciais/finais e sem operacoes emDez. O quadroDFP277.335MIL coincide com o LIQUIDO(277.335.091), nao com total emitido; a nota25.2 confirma total280.335MIL. Nao transformar liquidas em emitidas nem descontar o tesouro duas vezes.",
+            "ingestion_mode": "documented_primary_annual_note",
+            "unit_evidence": {
+              "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+              "source_document": {
+                "cnpj": "88610126000129",
+                "cvm": "006211",
+                "document_id": "1013807",
+                "type": "IPE",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "277335",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "277335",
+                "QT_ACAO_ORDIN_TESOURO": "3000",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "3000"
+              },
+              "physical_pages": [
+                27,
+                63,
+                111,
+                113,
+                114
+              ],
+              "proof": "Nota5 da anual completa fornece270.016.343ON iniciais+10.318.748emitidas na oferta liquidada15Jul2025=280.335.091ON. Nota25.3 apresenta3.000sob contextoMIL; proprio998783v1, CNPJ88.610.126/0001-29, declara3.000.000ON exatas iniciais/finais e sem operacoes emDez. O quadroDFP277.335MIL coincide com o LIQUIDO(277.335.091), nao com total emitido; a nota25.2 confirma total280.335MIL. Nao transformar liquidas em emitidas nem descontar o tesouro duas vezes.",
+              "supporting_sources": [
+                {
+                  "kind": "primary_complete_annual_notes",
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/88610126000129_ipev1.pdf",
+                  "sha256": "43544d86cc3374be70feee69bce5b1dfb307ee256dd1c2ee9f9874366047064d",
+                  "pages": [
+                    27,
+                    63,
+                    111,
+                    113,
+                    114
+                  ],
+                  "source_document": {
+                    "cnpj": "88610126000129",
+                    "cvm": "006211",
+                    "document_id": "1013807",
+                    "type": "IPE",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/88610126000129_ipev1.txt",
+                  "scope": [
+                    "2025-01-01",
+                    "2025-12-31"
+                  ]
+                },
+                {
+                  "kind": "own_company_december_securities_report",
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1474077&numSequencia=998783&numVersao=1",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/88610126000129_monthly_998783_v1.pdf",
+                  "sha256": "67cfaacda3414bf110268c8997e513911e5f13f1c7fd82be02dcb781a71706f9",
+                  "pages": [
+                    1
+                  ],
+                  "source_document": {
+                    "cnpj": "88610126000129",
+                    "cvm": "006211",
+                    "document_id": "998783",
+                    "type": "IPE",
+                    "reference": "2025-12-01",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/88610126000129_monthly_998783_v1.txt",
+                  "scope": [
+                    "2025-12-01",
+                    "2025-12-31"
+                  ]
+                }
+              ],
+              "quantity_unit": "unidades",
+              "package_sha256": "697f65e1ade28b0367baab651d42b6ab14c4f3eeb20e6070812d82a149cae87e",
+              "pdf_sha256": "43544d86cc3374be70feee69bce5b1dfb307ee256dd1c2ee9f9874366047064d",
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "capital_record_id": "74a05ce4fc4e2f40daa558b706fff0e75552a42fc85dd642deabfe296dc358f2"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ],
+            "records": [
+              {
+                "cnpj": "88610126000129",
+                "cvm": "006211",
+                "document_id": "155265",
+                "reference": "2025-12-31",
+                "version": "1",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "280335091",
+                "treasury": "3000000",
+                "scale": "1",
+                "precision": "exact_override",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "position_basis": "period_end",
+                "capital_document_id": "1013807",
+                "capital_document_type": "IPE",
+                "capital_document_version": "1",
+                "source_reference": "2025-12-31",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+                "location": "PDF fisico[27, 63, 111, 113, 114];nota anual e fontes complementares preservadas",
+                "reconciliation_reason": "Nota5 da anual completa fornece270.016.343ON iniciais+10.318.748emitidas na oferta liquidada15Jul2025=280.335.091ON. Nota25.3 apresenta3.000sob contextoMIL; proprio998783v1, CNPJ88.610.126/0001-29, declara3.000.000ON exatas iniciais/finais e sem operacoes emDez. O quadroDFP277.335MIL coincide com o LIQUIDO(277.335.091), nao com total emitido; a nota25.2 confirma total280.335MIL. Nao transformar liquidas em emitidas nem descontar o tesouro duas vezes.",
+                "ingestion_mode": "documented_primary_annual_note",
+                "unit_evidence": {
+                  "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+                  "source_document": {
+                    "cnpj": "88610126000129",
+                    "cvm": "006211",
+                    "document_id": "1013807",
+                    "type": "IPE",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "277335",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "277335",
+                    "QT_ACAO_ORDIN_TESOURO": "3000",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "3000"
+                  },
+                  "physical_pages": [
+                    27,
+                    63,
+                    111,
+                    113,
+                    114
+                  ],
+                  "proof": "Nota5 da anual completa fornece270.016.343ON iniciais+10.318.748emitidas na oferta liquidada15Jul2025=280.335.091ON. Nota25.3 apresenta3.000sob contextoMIL; proprio998783v1, CNPJ88.610.126/0001-29, declara3.000.000ON exatas iniciais/finais e sem operacoes emDez. O quadroDFP277.335MIL coincide com o LIQUIDO(277.335.091), nao com total emitido; a nota25.2 confirma total280.335MIL. Nao transformar liquidas em emitidas nem descontar o tesouro duas vezes.",
+                  "supporting_sources": [
+                    {
+                      "kind": "primary_complete_annual_notes",
+                      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+                      "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/88610126000129_ipev1.pdf",
+                      "sha256": "43544d86cc3374be70feee69bce5b1dfb307ee256dd1c2ee9f9874366047064d",
+                      "pages": [
+                        27,
+                        63,
+                        111,
+                        113,
+                        114
+                      ],
+                      "source_document": {
+                        "cnpj": "88610126000129",
+                        "cvm": "006211",
+                        "document_id": "1013807",
+                        "type": "IPE",
+                        "reference": "2025-12-31",
+                        "version": "1"
+                      },
+                      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/88610126000129_ipev1.txt",
+                      "scope": [
+                        "2025-01-01",
+                        "2025-12-31"
+                      ]
+                    },
+                    {
+                      "kind": "own_company_december_securities_report",
+                      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1474077&numSequencia=998783&numVersao=1",
+                      "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/88610126000129_monthly_998783_v1.pdf",
+                      "sha256": "67cfaacda3414bf110268c8997e513911e5f13f1c7fd82be02dcb781a71706f9",
+                      "pages": [
+                        1
+                      ],
+                      "source_document": {
+                        "cnpj": "88610126000129",
+                        "cvm": "006211",
+                        "document_id": "998783",
+                        "type": "IPE",
+                        "reference": "2025-12-01",
+                        "version": "1"
+                      },
+                      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/88610126000129_monthly_998783_v1.txt",
+                      "scope": [
+                        "2025-12-01",
+                        "2025-12-31"
+                      ]
+                    }
+                  ],
+                  "quantity_unit": "unidades",
+                  "package_sha256": "697f65e1ade28b0367baab651d42b6ab14c4f3eeb20e6070812d82a149cae87e",
+                  "pdf_sha256": "43544d86cc3374be70feee69bce5b1dfb307ee256dd1c2ee9f9874366047064d",
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "capital_record_id": "74a05ce4fc4e2f40daa558b706fff0e75552a42fc85dd642deabfe296dc358f2"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "74a05ce4fc4e2f40daa558b706fff0e75552a42fc85dd642deabfe296dc358f2"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "latest",
+        "valuation_date": "2026-11-15",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+        "capital_scale_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+            "location": "PDF fisico[27, 63, 111, 113, 114];nota anual e fontes complementares preservadas",
+            "record_id": "74a05ce4fc4e2f40daa558b706fff0e75552a42fc85dd642deabfe296dc358f2"
+          }
+        ],
+        "capital_scale_basis": "documented_sources_agree_on_units",
+        "exact_capital_override": {
+          "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+          "location": "PDF fisico[27, 63, 111, 113, 114];nota anual e fontes complementares preservadas",
+          "reason": "Nota5 da anual completa fornece270.016.343ON iniciais+10.318.748emitidas na oferta liquidada15Jul2025=280.335.091ON. Nota25.3 apresenta3.000sob contextoMIL; proprio998783v1, CNPJ88.610.126/0001-29, declara3.000.000ON exatas iniciais/finais e sem operacoes emDez. O quadroDFP277.335MIL coincide com o LIQUIDO(277.335.091), nao com total emitido; a nota25.2 confirma total280.335MIL. Nao transformar liquidas em emitidas nem descontar o tesouro duas vezes.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "277335",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "277335",
+            "QT_ACAO_ORDIN_TESOURO": "3000",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "3000"
+          }
+        },
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "FRAS3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "FRAS3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price",
+            "verified": false,
+            "mode": "missing",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-31",
+          "2026-11-13"
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "valuation_state": "partial",
+      "reconstruction_state": "complete",
+      "component_coverage": {
+        "expected_classes": 1,
+        "valued_classes": 1,
+        "invalid_component": false
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "capital_reconciliation": {
+        "raw": [
+          {
+            "CNPJ_CIA": "88.610.126/0001-29",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "FRASLE MOBILITY S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "277335",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "277335",
+            "QT_ACAO_ORDIN_TESOURO": "3000",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "3000"
+          }
+        ],
+        "exact_totals": {
+          "ON": [
+            280335091,
+            3000000
+          ],
+          "PN": [
+            0,
+            0
+          ]
+        },
+        "review": {
+          "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+          "location": "PDF fisico[27, 63, 111, 113, 114];nota anual e fontes complementares preservadas",
+          "reason": "Nota5 da anual completa fornece270.016.343ON iniciais+10.318.748emitidas na oferta liquidada15Jul2025=280.335.091ON. Nota25.3 apresenta3.000sob contextoMIL; proprio998783v1, CNPJ88.610.126/0001-29, declara3.000.000ON exatas iniciais/finais e sem operacoes emDez. O quadroDFP277.335MIL coincide com o LIQUIDO(277.335.091), nao com total emitido; a nota25.2 confirma total280.335MIL. Nao transformar liquidas em emitidas nem descontar o tesouro duas vezes.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "277335",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "277335",
+            "QT_ACAO_ORDIN_TESOURO": "3000",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "3000"
+          }
+        }
+      },
+      "partial_value_exact": "5876730726.402917809938147",
+      "valuation_date": "2026-11-15",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2026-11-13"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "date_audit": [
+        {
+          "cnpj": "88610126000129",
+          "class_id": "ON",
+          "ticker": "FRAS3",
+          "requested_date": "2026-11-15",
+          "quote_requested_date": "2026-11-15",
+          "effective_quote_date": "2026-11-13",
+          "collected_at": "2026-11-15T03:02:45.392697+00:00",
+          "collected_at_local": "2026-11-15T00:02:45.392697-03:00",
+          "collected_after_run_started": false,
+          "provider": "yfinance",
+          "quote_from_cache": true,
+          "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\dc44d2fc5c49089f4b63e60af2e3a89c53ea31a00097da1dcf33358e8f1f482f_1794711765667238000.json.gz",
+          "snapshot_sha256": "ba2787f8fcb379b88a68f764fa5b29940c7825d7ad31eff9177265ebaff43c7b",
+          "requested_in_collection": true,
+          "same_collection": true,
+          "latest_attempt_status": "ok",
+          "latest_attempt_collected_at": "2026-11-15T03:02:45.392697+00:00",
+          "freshness_status": "prior_close_after_refresh",
+          "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+        }
+      ],
+      "source_research": [
+        {
+          "cnpj": "88610126000129",
+          "scenario": "latest",
+          "document_id": "155265",
+          "reference": "2025-12-31",
+          "version": "1",
+          "status": "partial",
+          "checked_at": "2026-11-15T11:28:09.049394+00:00",
+          "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+          "missing_information": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 3000000 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ],
+          "supporting_sources": [
+            {
+              "cnpj": "88610126000129",
+              "ipe": {
+                "CNPJ_Companhia": "88.610.126/0001-29",
+                "Nome_Companhia": "FRASLE MOBILITY S.A.",
+                "Codigo_CVM": "6211",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Consolidada",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-09",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "006211IPE011020260161461989-25",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585960&numSequencia=1110666&numVersao=1",
+                "cnpj": "88610126000129"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585960&numSequencia=1110666&numVersao=1",
+              "started_at": "2026-11-15T11:07:45.896965+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585960&numSequencia=1110666&numVersao=1",
+                  "status": 200,
+                  "bytes": 123980,
+                  "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110666_v1_05cdb5542457.pdf",
+                  "sha256": "05cdb5542457f3b8504a0fc58f385a4099a52d1837e162cf107fa38244c2f2bb",
+                  "collected_at": "2026-11-15T11:07:46.547844+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110666_v1_05cdb5542457.pdf",
+              "sha256": "05cdb5542457f3b8504a0fc58f385a4099a52d1837e162cf107fa38244c2f2bb",
+              "status": "retrieved",
+              "pages": 5,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/88610126000129_1110666_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:46.595627+00:00"
+            },
+            {
+              "cnpj": "88610126000129",
+              "ipe": {
+                "CNPJ_Companhia": "88.610.126/0001-29",
+                "Nome_Companhia": "FRASLE MOBILITY S.A.",
+                "Codigo_CVM": "6211",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-09",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "006211IPE011020260175394022-05",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585927&numSequencia=1110633&numVersao=1",
+                "cnpj": "88610126000129"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585927&numSequencia=1110633&numVersao=1",
+              "started_at": "2026-11-15T11:07:46.019372+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585927&numSequencia=1110633&numVersao=1",
+                  "status": 200,
+                  "bytes": 27200,
+                  "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110633_v1_0c5458a21f6d.pdf",
+                  "sha256": "0c5458a21f6dae12373b87f542ae0ca3e185e822fea9f35c30231d3bab92f3d7",
+                  "collected_at": "2026-11-15T11:07:46.418214+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110633_v1_0c5458a21f6d.pdf",
+              "sha256": "0c5458a21f6dae12373b87f542ae0ca3e185e822fea9f35c30231d3bab92f3d7",
+              "status": "retrieved",
+              "pages": 1,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/88610126000129_1110633_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:46.433642+00:00"
+            }
+          ],
+          "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+          "active_market_records_modified": false
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "FRAS3",
+            "ticker_original": "FRAS3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 158178, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "1977-07-20",
+            "DT_CANCEL": "",
+            "DT_REG": "1977-07-20",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": null,
+    "valuation_mode": "latest",
+    "scenario": "latest",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [
+      "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+    ],
+    "tickers": [
+      "FRAS3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": null
+  },
+  "requirements": {
+    "cnpj": "88610126000129",
+    "cvm": "006211",
+    "name": "FRASLE MOBILITY S.A.",
+    "scenario": "latest",
+    "valuation_date": "2026-11-15",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "88610126000129",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "FRASLE MOBILITY S.A.",
+      "CD_CVM": "006211",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155265",
+      "DT_RECEB": "2026-03-11",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155265",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "006211"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": 1530042000.0,
+    "capex": 190491000.0,
+    "fcf": 1339551000.0,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": true,
+    "accounting_status": "validated",
+    "accounting_issues": [],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "1530042.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 1530042000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "-2280815.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -2280815000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Aquisição de Ativo Imobilizado",
+        "raw_value": "-177457.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -177457000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 177457000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.02",
+        "description": "Aquisição ao Ativo Intangível",
+        "raw_value": "-13034.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -13034000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 13034000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.03",
+        "description": "Combinação de Negócios",
+        "raw_value": "-2090324.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -2090324000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.04",
+        "description": "Integralização de Capital em Coligadas",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.03.05",
+        "description": "Pagamento de Arrendamentos",
+        "raw_value": "-61662.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -61662000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Arrendamento não incorporado automaticamente",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "FRAS3",
+            "ticker_original": "FRAS3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 158178, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "1977-07-20",
+            "DT_CANCEL": "",
+            "DT_REG": "1977-07-20",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "events",
+    "valuation_state": "partial",
+    "reconstruction_state": "complete",
+    "component_coverage": {
+      "expected_classes": 1,
+      "valued_classes": 1,
+      "invalid_component": false
+    },
+    "accounting_observations": [
+      {
+        "code": "6.02.04",
+        "description": "Integralização de Capital em Coligadas",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      }
+    ],
+    "accounting_observation_count": 1,
+    "accounting_blocking_item_count": 0,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": true,
+      "identity": true,
+      "quantities": true,
+      "prices": true,
+      "events": false,
+      "capital_date": false
+    },
+    "scale_valid": true,
+    "capital_scale": 1.0,
+    "capital_position_date": "2025-12-31",
+    "capital_valid_to": "2025-12-31",
+    "capital_scale_sources": [
+      {
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+        "location": "PDF fisico[27, 63, 111, 113, 114];nota anual e fontes complementares preservadas",
+        "record_id": "74a05ce4fc4e2f40daa558b706fff0e75552a42fc85dd642deabfe296dc358f2"
+      }
+    ],
+    "capital_scale_basis": "documented_sources_agree_on_units",
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "88.610.126/0001-29",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "FRASLE MOBILITY S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "277335",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "277335",
+        "QT_ACAO_ORDIN_TESOURO": "3000",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "3000"
+      }
+    ],
+    "capital_reconciliation": {
+      "raw": [
+        {
+          "CNPJ_CIA": "88.610.126/0001-29",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "FRASLE MOBILITY S.A.",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "277335",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "277335",
+          "QT_ACAO_ORDIN_TESOURO": "3000",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "3000"
+        }
+      ],
+      "exact_totals": {
+        "ON": [
+          280335091,
+          3000000
+        ],
+        "PN": [
+          0,
+          0
+        ]
+      },
+      "review": {
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+        "location": "PDF fisico[27, 63, 111, 113, 114];nota anual e fontes complementares preservadas",
+        "reason": "Nota5 da anual completa fornece270.016.343ON iniciais+10.318.748emitidas na oferta liquidada15Jul2025=280.335.091ON. Nota25.3 apresenta3.000sob contextoMIL; proprio998783v1, CNPJ88.610.126/0001-29, declara3.000.000ON exatas iniciais/finais e sem operacoes emDez. O quadroDFP277.335MIL coincide com o LIQUIDO(277.335.091), nao com total emitido; a nota25.2 confirma total280.335MIL. Nao transformar liquidas em emitidas nem descontar o tesouro duas vezes.",
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "277335",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "277335",
+          "QT_ACAO_ORDIN_TESOURO": "3000",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "3000"
+        }
+      }
+    },
+    "assets": [
+      {
+        "cnpj": "88610126000129",
+        "cvm": "006211",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "FRAS3",
+        "ticker_original": "FRAS3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "154106",
+        "source_reference": "2025-01-01",
+        "source_version": "2",
+        "source_trading_from": "2010-01-01",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 154106, referência 2025-01-01, versão 2",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "88610126000129",
+        "cvm": "006211",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "FRAS3",
+        "ticker_original": "FRAS3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "158178",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2010-01-01",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 158178, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "88610126000129",
+        "cvm": "006211",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "FRAS3",
+        "ticker_original": "FRAS3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "158178",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2010-01-01",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 158178, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "FRAS3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "identity_conflict": false,
+        "issued": "280335091",
+        "issued_exact": "280335091",
+        "treasury": "3000000",
+        "treasury_exact": "3000000",
+        "outstanding": 277335091,
+        "outstanding_exact": "277335091",
+        "precision": "exact_override",
+        "quantity_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+        "quantity_location": "PDF fisico[27, 63, 111, 113, 114];nota anual e fontes complementares preservadas",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "position_basis": "period_end",
+        "position_time": null,
+        "position_timezone": null,
+        "price": 21.190000534057617,
+        "price_date": "2026-11-13",
+        "price_provider": "yfinance",
+        "price_source": "https://finance.yahoo.com/quote/FRAS3.SA/history/",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": "5876730726.402917809938147",
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": "2026-11-15",
+        "quote_collected_at": "2026-11-15T03:02:45.392697+00:00",
+        "adjustment_basis": "reconstructed_trade_date",
+        "unit_evidence": {
+          "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+          "source_document": {
+            "cnpj": "88610126000129",
+            "cvm": "006211",
+            "document_id": "1013807",
+            "type": "IPE",
+            "reference": "2025-12-31",
+            "version": "1"
+          },
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "277335",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "277335",
+            "QT_ACAO_ORDIN_TESOURO": "3000",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "3000"
+          },
+          "physical_pages": [
+            27,
+            63,
+            111,
+            113,
+            114
+          ],
+          "proof": "Nota5 da anual completa fornece270.016.343ON iniciais+10.318.748emitidas na oferta liquidada15Jul2025=280.335.091ON. Nota25.3 apresenta3.000sob contextoMIL; proprio998783v1, CNPJ88.610.126/0001-29, declara3.000.000ON exatas iniciais/finais e sem operacoes emDez. O quadroDFP277.335MIL coincide com o LIQUIDO(277.335.091), nao com total emitido; a nota25.2 confirma total280.335MIL. Nao transformar liquidas em emitidas nem descontar o tesouro duas vezes.",
+          "supporting_sources": [
+            {
+              "kind": "primary_complete_annual_notes",
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+              "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/88610126000129_ipev1.pdf",
+              "sha256": "43544d86cc3374be70feee69bce5b1dfb307ee256dd1c2ee9f9874366047064d",
+              "pages": [
+                27,
+                63,
+                111,
+                113,
+                114
+              ],
+              "source_document": {
+                "cnpj": "88610126000129",
+                "cvm": "006211",
+                "document_id": "1013807",
+                "type": "IPE",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/88610126000129_ipev1.txt",
+              "scope": [
+                "2025-01-01",
+                "2025-12-31"
+              ]
+            },
+            {
+              "kind": "own_company_december_securities_report",
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1474077&numSequencia=998783&numVersao=1",
+              "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/88610126000129_monthly_998783_v1.pdf",
+              "sha256": "67cfaacda3414bf110268c8997e513911e5f13f1c7fd82be02dcb781a71706f9",
+              "pages": [
+                1
+              ],
+              "source_document": {
+                "cnpj": "88610126000129",
+                "cvm": "006211",
+                "document_id": "998783",
+                "type": "IPE",
+                "reference": "2025-12-01",
+                "version": "1"
+              },
+              "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/88610126000129_monthly_998783_v1.txt",
+              "scope": [
+                "2025-12-01",
+                "2025-12-31"
+              ]
+            }
+          ],
+          "quantity_unit": "unidades",
+          "package_sha256": "697f65e1ade28b0367baab651d42b6ab14c4f3eeb20e6070812d82a149cae87e",
+          "pdf_sha256": "43544d86cc3374be70feee69bce5b1dfb307ee256dd1c2ee9f9874366047064d",
+          "role": "market_capital_position_only",
+          "numerator_changed": false
+        },
+        "position_records": [
+          {
+            "cnpj": "88610126000129",
+            "cvm": "006211",
+            "document_id": "155265",
+            "reference": "2025-12-31",
+            "version": "1",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "280335091",
+            "treasury": "3000000",
+            "scale": "1",
+            "precision": "exact_override",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "position_basis": "period_end",
+            "capital_document_id": "1013807",
+            "capital_document_type": "IPE",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+            "location": "PDF fisico[27, 63, 111, 113, 114];nota anual e fontes complementares preservadas",
+            "reconciliation_reason": "Nota5 da anual completa fornece270.016.343ON iniciais+10.318.748emitidas na oferta liquidada15Jul2025=280.335.091ON. Nota25.3 apresenta3.000sob contextoMIL; proprio998783v1, CNPJ88.610.126/0001-29, declara3.000.000ON exatas iniciais/finais e sem operacoes emDez. O quadroDFP277.335MIL coincide com o LIQUIDO(277.335.091), nao com total emitido; a nota25.2 confirma total280.335MIL. Nao transformar liquidas em emitidas nem descontar o tesouro duas vezes.",
+            "ingestion_mode": "documented_primary_annual_note",
+            "unit_evidence": {
+              "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+              "source_document": {
+                "cnpj": "88610126000129",
+                "cvm": "006211",
+                "document_id": "1013807",
+                "type": "IPE",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "277335",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "277335",
+                "QT_ACAO_ORDIN_TESOURO": "3000",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "3000"
+              },
+              "physical_pages": [
+                27,
+                63,
+                111,
+                113,
+                114
+              ],
+              "proof": "Nota5 da anual completa fornece270.016.343ON iniciais+10.318.748emitidas na oferta liquidada15Jul2025=280.335.091ON. Nota25.3 apresenta3.000sob contextoMIL; proprio998783v1, CNPJ88.610.126/0001-29, declara3.000.000ON exatas iniciais/finais e sem operacoes emDez. O quadroDFP277.335MIL coincide com o LIQUIDO(277.335.091), nao com total emitido; a nota25.2 confirma total280.335MIL. Nao transformar liquidas em emitidas nem descontar o tesouro duas vezes.",
+              "supporting_sources": [
+                {
+                  "kind": "primary_complete_annual_notes",
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/88610126000129_ipev1.pdf",
+                  "sha256": "43544d86cc3374be70feee69bce5b1dfb307ee256dd1c2ee9f9874366047064d",
+                  "pages": [
+                    27,
+                    63,
+                    111,
+                    113,
+                    114
+                  ],
+                  "source_document": {
+                    "cnpj": "88610126000129",
+                    "cvm": "006211",
+                    "document_id": "1013807",
+                    "type": "IPE",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/88610126000129_ipev1.txt",
+                  "scope": [
+                    "2025-01-01",
+                    "2025-12-31"
+                  ]
+                },
+                {
+                  "kind": "own_company_december_securities_report",
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1474077&numSequencia=998783&numVersao=1",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/88610126000129_monthly_998783_v1.pdf",
+                  "sha256": "67cfaacda3414bf110268c8997e513911e5f13f1c7fd82be02dcb781a71706f9",
+                  "pages": [
+                    1
+                  ],
+                  "source_document": {
+                    "cnpj": "88610126000129",
+                    "cvm": "006211",
+                    "document_id": "998783",
+                    "type": "IPE",
+                    "reference": "2025-12-01",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/88610126000129_monthly_998783_v1.txt",
+                  "scope": [
+                    "2025-12-01",
+                    "2025-12-31"
+                  ]
+                }
+              ],
+              "quantity_unit": "unidades",
+              "package_sha256": "697f65e1ade28b0367baab651d42b6ab14c4f3eeb20e6070812d82a149cae87e",
+              "pdf_sha256": "43544d86cc3374be70feee69bce5b1dfb307ee256dd1c2ee9f9874366047064d",
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "capital_record_id": "74a05ce4fc4e2f40daa558b706fff0e75552a42fc85dd642deabfe296dc358f2"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": "2025-12-31",
+        "capital_document_id": "1013807",
+        "capital_document_type": "IPE",
+        "capital_document_version": "1",
+        "position_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+            "location": "PDF fisico[27, 63, 111, 113, 114];nota anual e fontes complementares preservadas",
+            "record_id": "74a05ce4fc4e2f40daa558b706fff0e75552a42fc85dd642deabfe296dc358f2",
+            "capital_document_id": "1013807",
+            "source_reference": "2025-12-31"
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489101&numSequencia=1013807&numVersao=1",
+            "location": "PDF fisico[27, 63, 111, 113, 114];nota anual e fontes complementares preservadas",
+            "record_id": "74a05ce4fc4e2f40daa558b706fff0e75552a42fc85dd642deabfe296dc358f2",
+            "capital_document_id": "1013807",
+            "source_reference": "2025-12-31"
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": "ok"
+      }
+    ],
+    "quote_dates": [
+      "2026-11-13"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [],
+    "events": {
+      "verified": false,
+      "reason": null,
+      "source": null,
+      "interval": null,
+      "required_interval": [
+        "2025-12-31",
+        "2026-11-13"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "FRAS3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "FRAS3",
+          "from_date": "2025-12-31",
+          "to_date": "2026-11-13",
+          "quote_date_basis": "class_price",
+          "verified": false,
+          "mode": "missing",
+          "reviews": [],
+          "capital_invariance_verified": false,
+          "capital_invariance_reviews": []
+        }
+      ],
+      "location": null,
+      "reviews": []
+    },
+    "missing_evidence": [
+      {
+        "requirement": "events",
+        "code": "eventos_societarios_nao_verificados",
+        "class_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "FRAS3",
+            "position_date": "2025-12-31",
+            "quote_date": "2026-11-13",
+            "required_interval": [
+              "2025-12-31",
+              "2026-11-13"
+            ],
+            "direction": "forward",
+            "needs_reconciliation": true
+          }
+        ],
+        "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+      },
+      {
+        "requirement": "capital_date",
+        "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+        "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+      },
+      {
+        "requirement": "capital_date",
+        "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+        "origin": "source_research"
+      },
+      {
+        "requirement": "events",
+        "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 3000000 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+        "origin": "source_research"
+      }
+    ],
+    "source_research": [
+      {
+        "cnpj": "88610126000129",
+        "scenario": "latest",
+        "document_id": "155265",
+        "reference": "2025-12-31",
+        "version": "1",
+        "status": "partial",
+        "checked_at": "2026-11-15T11:28:09.049394+00:00",
+        "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+        "missing_information": [
+          {
+            "requirement": "capital_date",
+            "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+          },
+          {
+            "requirement": "events",
+            "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 3000000 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+          }
+        ],
+        "supporting_sources": [
+          {
+            "cnpj": "88610126000129",
+            "ipe": {
+              "CNPJ_Companhia": "88.610.126/0001-29",
+              "Nome_Companhia": "FRASLE MOBILITY S.A.",
+              "Codigo_CVM": "6211",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Consolidada",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-09",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "006211IPE011020260161461989-25",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585960&numSequencia=1110666&numVersao=1",
+              "cnpj": "88610126000129"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585960&numSequencia=1110666&numVersao=1",
+            "started_at": "2026-11-15T11:07:45.896965+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585960&numSequencia=1110666&numVersao=1",
+                "status": 200,
+                "bytes": 123980,
+                "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110666_v1_05cdb5542457.pdf",
+                "sha256": "05cdb5542457f3b8504a0fc58f385a4099a52d1837e162cf107fa38244c2f2bb",
+                "collected_at": "2026-11-15T11:07:46.547844+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110666_v1_05cdb5542457.pdf",
+            "sha256": "05cdb5542457f3b8504a0fc58f385a4099a52d1837e162cf107fa38244c2f2bb",
+            "status": "retrieved",
+            "pages": 5,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/88610126000129_1110666_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:46.595627+00:00"
+          },
+          {
+            "cnpj": "88610126000129",
+            "ipe": {
+              "CNPJ_Companhia": "88.610.126/0001-29",
+              "Nome_Companhia": "FRASLE MOBILITY S.A.",
+              "Codigo_CVM": "6211",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-09",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "006211IPE011020260175394022-05",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585927&numSequencia=1110633&numVersao=1",
+              "cnpj": "88610126000129"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585927&numSequencia=1110633&numVersao=1",
+            "started_at": "2026-11-15T11:07:46.019372+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585927&numSequencia=1110633&numVersao=1",
+                "status": 200,
+                "bytes": 27200,
+                "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110633_v1_0c5458a21f6d.pdf",
+                "sha256": "0c5458a21f6dae12373b87f542ae0ca3e185e822fea9f35c30231d3bab92f3d7",
+                "collected_at": "2026-11-15T11:07:46.418214+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110633_v1_0c5458a21f6d.pdf",
+            "sha256": "0c5458a21f6dae12373b87f542ae0ca3e185e822fea9f35c30231d3bab92f3d7",
+            "status": "retrieved",
+            "pages": 1,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/88610126000129_1110633_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:46.433642+00:00"
+          }
+        ],
+        "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+        "active_market_records_modified": false
+      }
+    ],
+    "quote_date_audit": [
+      {
+        "cnpj": "88610126000129",
+        "class_id": "ON",
+        "ticker": "FRAS3",
+        "requested_date": "2026-11-15",
+        "quote_requested_date": "2026-11-15",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-15T03:02:45.392697+00:00",
+        "collected_at_local": "2026-11-15T00:02:45.392697-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": true,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\dc44d2fc5c49089f4b63e60af2e3a89c53ea31a00097da1dcf33358e8f1f482f_1794711765667238000.json.gz",
+        "snapshot_sha256": "ba2787f8fcb379b88a68f764fa5b29940c7825d7ad31eff9177265ebaff43c7b",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-15T03:02:45.392697+00:00",
+        "freshness_status": "prior_close_after_refresh",
+        "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+      }
+    ],
+    "market_cap": null,
+    "partial_value": 5876730726.402918,
+    "yield_percent": null,
+    "supplier_estimates": [],
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [
+      "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+    ]
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false,
+  "stage10_supplementary_research": [
+    {
+      "cnpj": "88610126000129",
+      "name": "FRASLE MOBILITY S.A.",
+      "run_id": "20261115T034006_58923370",
+      "annual_document": {
+        "CNPJ_CIA": "88610126000129",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "FRASLE MOBILITY S.A.",
+        "CD_CVM": "006211",
+        "CATEG_DOC": "DFP",
+        "ID_DOC": "155265",
+        "DT_RECEB": "2026-03-11",
+        "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155265",
+        "archive": "dfp_cia_aberta_2025.zip",
+        "selection_issues": [],
+        "cvm_codes_observed": [
+          "006211"
+        ],
+        "exercise": "2025",
+        "older_reference_restatement": false
+      },
+      "fcf": 1339551000.0,
+      "requested_date": "2026-11-15",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "FRAS3",
+          "issued": "280335091",
+          "treasury": "3000000",
+          "position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false
+        }
+      ],
+      "position_earliest": "2025-12-31",
+      "price_latest": "2026-11-13",
+      "monthly_reference_latest": "2026-10",
+      "monthly_documents": [
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Consolidada",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-09",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE011020260161461989-25",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585960&numSequencia=1110666&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-09",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE011020260175394022-05",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585927&numSequencia=1110633&numVersao=1",
+          "cnpj": "88610126000129"
+        }
+      ],
+      "event_documents": [
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-04-28",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO",
+          "Especie": "Ata",
+          "Assunto": "Estabelecer o número de membros do Conselho de Administração||Deliberação sobre a caracterização de independência de conselheiros de administração eleitos||Deliberação sobre a destinação do lucro líquido do exercício de 2025||Eleição de Membros dos Conselhos de Administração e Fiscal||Remuneração dos Administradores e Conselheiros||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-04-28",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE280420260185350181-25",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1510180&numSequencia=1034886&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-04-28",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO",
+          "Especie": "Edital de Convocação",
+          "Assunto": "Deliberar sobre a caracterização de independência de conselheiros de administração eleitos||Deliberar sobre a destinação do lucro líquido do exercício de 2025||Eleição de Membros dos Conselhos de Administração e Fiscal||Remuneração dos Administradores e Conselheiros||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-03-27",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE280420260105293860-15",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1497118&numSequencia=1021824&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-04-28",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO",
+          "Especie": "Proposta da Administração",
+          "Assunto": "Deliberar sobre a caracterização de independência de conselheiros de administração eleitos||Deliberar sobre a destinação do lucro líquido do exercício de 2025||Eleição de Membros dos Conselhos de Administração e Fiscal||Remuneração dos Administradores e Conselheiros||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-03-27",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE280420260134708515-28",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1497124&numSequencia=1021830&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-07-13",
+          "Categoria": "Fato Relevante",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "Pagamento de Juros Sobre o Capital Próprio (\"JCP\")",
+          "Data_Entrega": "2026-07-13",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE130720260161804669-43",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1544412&numSequencia=1069118&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-07-13",
+          "Categoria": "Fato Relevante",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "Pagamento de Juros Sobre o Capital Próprio (\"JCP\")",
+          "Data_Entrega": "2026-07-15",
+          "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+          "Protocolo_Entrega": "006211IPE130720260255402673-55",
+          "Versao": "2",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1545311&numSequencia=1070017&numVersao=2",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-07-31",
+          "Categoria": "Fato Relevante",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "Oferta Pública de Aquisição de Ações",
+          "Data_Entrega": "2026-07-31",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE310720260127403133-92",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1550576&numSequencia=1075282&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-10-23",
+          "Categoria": "Fato Relevante",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "Oferta Pública de Aquisição de Ações - Lançamento",
+          "Data_Entrega": "2026-10-23",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE231020260184894622-64",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1579948&numSequencia=1104654&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-03-11",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Aprovação da proposta de remuneração global aos administradores e fiscais para o exercício de 2026||Aprovação de políticas corporativas:Política Global de Sanções Privacidade de Dados Pessoais Sustentabilidade e Consequências e Compliance||Aprovação dos Conselheiros Fiscais das Demonstrações Financeiras da Controladora e Consolidadas  Relatório Anual dos Administradores de 2025 e Proposta de Destinação do Lucro Líquido||Os Conselheiros Renata Faber Rocha Ribeiro e Antonio Sergio Riede, confirmaram sua condição de independência",
+          "Data_Entrega": "2026-03-11",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE110320260174400575-20",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489094&numSequencia=1013800&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-05-06",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Aprovação da Política de Governança e a revisão e modificação do Regimento Interno do Conselho de Administração e do Regimento Interno da Diretoria||Aprovação das Demonstrações Financeiras e Release Trimestral, relativos ao primeiro trimestre do exercício  em curso, findo em 31 de março de 2026||Eleição de Diretor(es)||Tomar conhecimento sobre Políticas corporativas da Randoncorp",
+          "Data_Entrega": "2026-05-06",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE060520260151609965-05",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1516955&numSequencia=1041661&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-07-13",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Distribuição de Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-07-13",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE130720260180552648-30",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1544413&numSequencia=1069119&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-07-13",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Distribuição de Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-07-15",
+          "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+          "Protocolo_Entrega": "006211IPE130720260249279777-20",
+          "Versao": "2",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1545303&numSequencia=1070009&numVersao=2",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-07-20",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Contratação de operações financeiras: Programa BNDES Brasil Soberano e operação de derivativos (SWAP)",
+          "Data_Entrega": "2026-07-21",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE200720260107737074-83",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1546646&numSequencia=1071352&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-08-11",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Aprovação das Demonstrações Financeiras e Release Trimestral||Revisão e modificação da Política de Remuneração da Companhia",
+          "Data_Entrega": "2026-08-11",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE110820260165649576-93",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1555890&numSequencia=1080596&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-09-30",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Transferência da totalidade das quotas detidas pela Fras-le Panamericana S.A.S. no  capital social da Fras-le México para uma das sócias remanescentes FNAI ou Frasle Mobility S.A.||A distribuição de lucros pela controlada Dacomsa S.A. de C.V. (\"Dacomsa\") às suas sócias||Destinação dos recursos recebidos pela FNAI, para o pagamento de faturas/invoices perante a Companhia||Redução do capital social da Fras-le México",
+          "Data_Entrega": "2026-10-08",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE300920260121801333-98",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1575508&numSequencia=1100214&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-11-11",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Encerramento das controladas Fanacif S.A e Fras-le Andina Comércio Y Representaciones Limitada||Aprovação da revisão e modificação da Política de Remuneração da Companhia||Aprovação das Demonstrações Financeiras e Release 3T26 e 9M26",
+          "Data_Entrega": "2026-11-11",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE111120260149333321-13",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587842&numSequencia=1112548&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-03-11",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho Fiscal",
+          "Especie": "Ata",
+          "Assunto": "Parecer acerca das Demonstrações Financeiras",
+          "Data_Entrega": "2026-03-11",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE110320260176843942-83",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489075&numSequencia=1013781&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-03-11",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Diretoria",
+          "Especie": "Ata",
+          "Assunto": "Aprovação das Demonstrações Financeiras e do Relatório dos Auditores Independentes",
+          "Data_Entrega": "2026-03-11",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE110320260190149385-33",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489082&numSequencia=1013788&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-03-09",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Diretoria",
+          "Especie": "Ata",
+          "Assunto": "Elaboração da Proposta de Destinação do Lucro Líquido de 2025||Os Diretores autorizaram a conclusão da elaboração das demonstrações financeiras relativo ao exercício social encerrado em 31 de dezembro de 2025.",
+          "Data_Entrega": "2026-03-11",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE090320260194825037-02",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489085&numSequencia=1013791&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-05-06",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Diretoria",
+          "Especie": "Ata",
+          "Assunto": "Os Diretores reviram as Demonstrações Financeiras  (\"DFs\"), individuais e consolidadas, relativas ao primeiro trimestre de 2026 (1T2026)",
+          "Data_Entrega": "2026-05-06",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE060520260188026910-61",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1516956&numSequencia=1041662&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-05-04",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Diretoria",
+          "Especie": "Ata",
+          "Assunto": "Os Diretores autorizaram a conclusão da elaboração das demonstrações financeiras, individuais e consolidadas, relativas ao primeiro trimestre deste exercício de 2026 (1T2026)",
+          "Data_Entrega": "2026-05-06",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE040520260142425559-90",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1516961&numSequencia=1041667&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-08-07",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Diretoria",
+          "Especie": "Ata",
+          "Assunto": "Os Diretores autorizaram a conclusão das Demonstrações Financeiras individuais e consolidadas, relativas ao segundo trimestre de 2026 (2T2026)",
+          "Data_Entrega": "2026-08-11",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE070820260198782514-81",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1555891&numSequencia=1080597&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-08-11",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Diretoria",
+          "Especie": "Ata",
+          "Assunto": "Os Diretores reviram as Demonstrações Financeiras, individuais e consolidadas, relativas ao segundo trimestre de 2026 (2T2026)",
+          "Data_Entrega": "2026-08-11",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE110820260198070029-47",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1555893&numSequencia=1080599&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-11-09",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Diretoria",
+          "Especie": "Ata",
+          "Assunto": "Os Diretores autorizaram a conclusão das Demonstrações Financeiras individuais e consolidadas, relativas ao 3T26 e 9M26",
+          "Data_Entrega": "2026-11-11",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE091120260113051869-97",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587830&numSequencia=1112536&numVersao=1",
+          "cnpj": "88610126000129"
+        },
+        {
+          "CNPJ_Companhia": "88.610.126/0001-29",
+          "Nome_Companhia": "FRASLE MOBILITY S.A.",
+          "Codigo_CVM": "6211",
+          "Data_Referencia": "2026-11-11",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Diretoria",
+          "Especie": "Ata",
+          "Assunto": "Os Diretores reviram as Demonstrações Financeiras, individuais e consolidadas, relativas ao 3T26 e 9M26",
+          "Data_Entrega": "2026-11-11",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "006211IPE111120260156027196-11",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587834&numSequencia=1112540&numVersao=1",
+          "cnpj": "88610126000129"
+        }
+      ],
+      "source_limitation": "Mês do formulário, entrega e aprovação não são data da quantidade. Não se afirma invariância por índice vazio; documentos ainda exigem associação, escopo e vigência.",
+      "active_records_modified": false,
+      "class_audit": [
+        {
+          "class_id": "ON",
+          "ticker": "FRAS3",
+          "annual_selected": {
+            "CNPJ_CIA": "88610126000129",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "FRASLE MOBILITY S.A.",
+            "CD_CVM": "006211",
+            "CATEG_DOC": "DFP",
+            "ID_DOC": "155265",
+            "DT_RECEB": "2026-03-11",
+            "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155265",
+            "archive": "dfp_cia_aberta_2025.zip",
+            "selection_issues": [],
+            "cvm_codes_observed": [
+              "006211"
+            ],
+            "exercise": "2025",
+            "older_reference_restatement": false
+          },
+          "baseline_issued": "280335091",
+          "baseline_treasury": "3000000",
+          "baseline_position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "price": 21.190000534057617,
+          "currency": "BRL",
+          "adjusted": false,
+          "monthly_treasury": 3000000,
+          "monthly_position_date": "2026-10-31",
+          "monthly_source": {
+            "cnpj": "88610126000129",
+            "ipe": {
+              "CNPJ_Companhia": "88.610.126/0001-29",
+              "Nome_Companhia": "FRASLE MOBILITY S.A.",
+              "Codigo_CVM": "6211",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-09",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "006211IPE011020260175394022-05",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585927&numSequencia=1110633&numVersao=1",
+              "cnpj": "88610126000129"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585927&numSequencia=1110633&numVersao=1",
+            "started_at": "2026-11-15T11:07:46.019372+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585927&numSequencia=1110633&numVersao=1",
+                "status": 200,
+                "bytes": 27200,
+                "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110633_v1_0c5458a21f6d.pdf",
+                "sha256": "0c5458a21f6dae12373b87f542ae0ca3e185e822fea9f35c30231d3bab92f3d7",
+                "collected_at": "2026-11-15T11:07:46.418214+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110633_v1_0c5458a21f6d.pdf",
+            "sha256": "0c5458a21f6dae12373b87f542ae0ca3e185e822fea9f35c30231d3bab92f3d7",
+            "status": "retrieved",
+            "pages": 1,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/88610126000129_1110633_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:46.433642+00:00"
+          },
+          "issued_supported_by_monthly": false,
+          "monthly_covers_original_interval": false,
+          "active_market_records_modified": false,
+          "needed": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 3000000 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ]
+        }
+      ],
+      "monthly_issuer_forms": 1,
+      "sources": [
+        {
+          "cnpj": "88610126000129",
+          "ipe": {
+            "CNPJ_Companhia": "88.610.126/0001-29",
+            "Nome_Companhia": "FRASLE MOBILITY S.A.",
+            "Codigo_CVM": "6211",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "006211IPE011020260161461989-25",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585960&numSequencia=1110666&numVersao=1",
+            "cnpj": "88610126000129"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585960&numSequencia=1110666&numVersao=1",
+          "started_at": "2026-11-15T11:07:45.896965+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585960&numSequencia=1110666&numVersao=1",
+              "status": 200,
+              "bytes": 123980,
+              "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110666_v1_05cdb5542457.pdf",
+              "sha256": "05cdb5542457f3b8504a0fc58f385a4099a52d1837e162cf107fa38244c2f2bb",
+              "collected_at": "2026-11-15T11:07:46.547844+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110666_v1_05cdb5542457.pdf",
+          "sha256": "05cdb5542457f3b8504a0fc58f385a4099a52d1837e162cf107fa38244c2f2bb",
+          "status": "retrieved",
+          "pages": 5,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/88610126000129_1110666_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:46.595627+00:00"
+        },
+        {
+          "cnpj": "88610126000129",
+          "ipe": {
+            "CNPJ_Companhia": "88.610.126/0001-29",
+            "Nome_Companhia": "FRASLE MOBILITY S.A.",
+            "Codigo_CVM": "6211",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "006211IPE011020260175394022-05",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585927&numSequencia=1110633&numVersao=1",
+            "cnpj": "88610126000129"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585927&numSequencia=1110633&numVersao=1",
+          "started_at": "2026-11-15T11:07:46.019372+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585927&numSequencia=1110633&numVersao=1",
+              "status": 200,
+              "bytes": 27200,
+              "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110633_v1_0c5458a21f6d.pdf",
+              "sha256": "0c5458a21f6dae12373b87f542ae0ca3e185e822fea9f35c30231d3bab92f3d7",
+              "collected_at": "2026-11-15T11:07:46.418214+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110633_v1_0c5458a21f6d.pdf",
+          "sha256": "0c5458a21f6dae12373b87f542ae0ca3e185e822fea9f35c30231d3bab92f3d7",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/88610126000129_1110633_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:46.433642+00:00"
+        }
+      ],
+      "recent_acts": [],
+      "specific_missing": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 3000000 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "status": "partial_monthly_treasury",
+      "findings_limit": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "source_attempts_recorded": 2,
+      "scenario": "latest",
+      "binding": {
+        "cnpj": "88610126000129",
+        "document_id": "155265",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 3000000 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "88610126000129",
+          "ipe": {
+            "CNPJ_Companhia": "88.610.126/0001-29",
+            "Nome_Companhia": "FRASLE MOBILITY S.A.",
+            "Codigo_CVM": "6211",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "006211IPE011020260161461989-25",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585960&numSequencia=1110666&numVersao=1",
+            "cnpj": "88610126000129"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585960&numSequencia=1110666&numVersao=1",
+          "started_at": "2026-11-15T11:07:45.896965+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585960&numSequencia=1110666&numVersao=1",
+              "status": 200,
+              "bytes": 123980,
+              "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110666_v1_05cdb5542457.pdf",
+              "sha256": "05cdb5542457f3b8504a0fc58f385a4099a52d1837e162cf107fa38244c2f2bb",
+              "collected_at": "2026-11-15T11:07:46.547844+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110666_v1_05cdb5542457.pdf",
+          "sha256": "05cdb5542457f3b8504a0fc58f385a4099a52d1837e162cf107fa38244c2f2bb",
+          "status": "retrieved",
+          "pages": 5,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/88610126000129_1110666_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:46.595627+00:00"
+        },
+        {
+          "cnpj": "88610126000129",
+          "ipe": {
+            "CNPJ_Companhia": "88.610.126/0001-29",
+            "Nome_Companhia": "FRASLE MOBILITY S.A.",
+            "Codigo_CVM": "6211",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "006211IPE011020260175394022-05",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585927&numSequencia=1110633&numVersao=1",
+            "cnpj": "88610126000129"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585927&numSequencia=1110633&numVersao=1",
+          "started_at": "2026-11-15T11:07:46.019372+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585927&numSequencia=1110633&numVersao=1",
+              "status": 200,
+              "bytes": 27200,
+              "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110633_v1_0c5458a21f6d.pdf",
+              "sha256": "0c5458a21f6dae12373b87f542ae0ca3e185e822fea9f35c30231d3bab92f3d7",
+              "collected_at": "2026-11-15T11:07:46.418214+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110633_v1_0c5458a21f6d.pdf",
+          "sha256": "0c5458a21f6dae12373b87f542ae0ca3e185e822fea9f35c30231d3bab92f3d7",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/88610126000129_1110633_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:46.433642+00:00"
+        }
+      ],
+      "finding": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "report_source_sha256": "ef905ae9c57b2695ab3f63c47c1b4cb8ed09b746983fea391cc7b7302e9f6646",
+      "report_supplementary_context_only": true
+    },
+    {
+      "cnpj": "88610126000129",
+      "scenario": "latest",
+      "document_id": "155265",
+      "reference": "2025-12-31",
+      "version": "1",
+      "status": "partial",
+      "checked_at": "2026-11-15T11:28:09.049394+00:00",
+      "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 3000000 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "88610126000129",
+          "ipe": {
+            "CNPJ_Companhia": "88.610.126/0001-29",
+            "Nome_Companhia": "FRASLE MOBILITY S.A.",
+            "Codigo_CVM": "6211",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "006211IPE011020260161461989-25",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585960&numSequencia=1110666&numVersao=1",
+            "cnpj": "88610126000129"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585960&numSequencia=1110666&numVersao=1",
+          "started_at": "2026-11-15T11:07:45.896965+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585960&numSequencia=1110666&numVersao=1",
+              "status": 200,
+              "bytes": 123980,
+              "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110666_v1_05cdb5542457.pdf",
+              "sha256": "05cdb5542457f3b8504a0fc58f385a4099a52d1837e162cf107fa38244c2f2bb",
+              "collected_at": "2026-11-15T11:07:46.547844+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110666_v1_05cdb5542457.pdf",
+          "sha256": "05cdb5542457f3b8504a0fc58f385a4099a52d1837e162cf107fa38244c2f2bb",
+          "status": "retrieved",
+          "pages": 5,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/88610126000129_1110666_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:46.595627+00:00"
+        },
+        {
+          "cnpj": "88610126000129",
+          "ipe": {
+            "CNPJ_Companhia": "88.610.126/0001-29",
+            "Nome_Companhia": "FRASLE MOBILITY S.A.",
+            "Codigo_CVM": "6211",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "006211IPE011020260175394022-05",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585927&numSequencia=1110633&numVersao=1",
+            "cnpj": "88610126000129"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585927&numSequencia=1110633&numVersao=1",
+          "started_at": "2026-11-15T11:07:46.019372+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585927&numSequencia=1110633&numVersao=1",
+              "status": 200,
+              "bytes": 27200,
+              "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110633_v1_0c5458a21f6d.pdf",
+              "sha256": "0c5458a21f6dae12373b87f542ae0ca3e185e822fea9f35c30231d3bab92f3d7",
+              "collected_at": "2026-11-15T11:07:46.418214+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/88610126000129_1110633_v1_0c5458a21f6d.pdf",
+          "sha256": "0c5458a21f6dae12373b87f542ae0ca3e185e822fea9f35c30231d3bab92f3d7",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/88610126000129_1110633_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:46.433642+00:00"
+        }
+      ],
+      "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "active_market_records_modified": false,
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json",
+      "report_source_sha256": "a02e177affbd3d402a79134dc9b955b54bb9b43d417d3d97cdad775aa981f35b",
+      "report_supplementary_context_only": true
+    }
+  ],
+  "active_information_missing": [
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 3000000 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 3000000 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "code": "eventos_societarios_nao_verificados",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "FRAS3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+    },
+    {
+      "requirement": "capital_date",
+      "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+      "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 3000000 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "cnpj": "33958695000178",
+  "name": "UNIPAR CARBOCLORO S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "33958695000178",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "UNIPAR CARBOCLORO S.A.",
+    "CD_CVM": "011592",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155510",
+    "DT_RECEB": "2026-03-19",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155510",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "011592"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:04:58.032379+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155510&numVersao=1&numProtocolo=011592DFP311220250100155510-70&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:04:58.460978+00:00",
+      "status": 200,
+      "bytes": 9256159,
+      "sha256": "9df2302e79745f5b8eab60c52f3094ec05fdae49fff9f33546c978cc1193cb0f",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_33958695000178_155510_attempt1_9df2302e7974.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "33958695000178",
+    "cvm": "011592",
+    "document_id": "155510",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMTE1OTIiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_33958695000178_2026.json",
+    "sha256": "8f4e493c9dae08e9ef5a9be14829997ccc96ca24ecb415e67e65a5305373aee5"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "011592",
+      "companyName": "UNIPAR CARBOCLORO S.A.",
+      "tradingName": "UNIPAR"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "19/03/2026 20:30:49",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155510",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155510&numVersao=1&numProtocolo=011592DFP311220250100155510-70&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-19T20:30:49",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "UNIPAR CARBOCLORO S.A."
+  },
+  "members": [
+    "011592DFP31-12-2025v1.xml",
+    "155510_011592_14112026230529.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_33958695000178_155510_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155510&numVersao=1&numProtocolo=011592DFP311220250100155510-70&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "9df2302e79745f5b8eab60c52f3094ec05fdae49fff9f33546c978cc1193cb0f",
+  "bytes": 9256159
+}

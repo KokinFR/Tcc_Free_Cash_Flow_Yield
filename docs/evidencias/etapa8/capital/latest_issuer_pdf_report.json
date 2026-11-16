@@ -1,0 +1,61 @@
+{
+  "finished_at": "2026-11-15T02:39:58.565450+00:00",
+  "parser_policy": "primary_dfp_itr_exact_units_v2",
+  "sources_received": 3,
+  "class_positions_generated": 0,
+  "positions_before": 291,
+  "positions_after": 291,
+  "processed": [],
+  "diagnostics": [
+    {
+      "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\docs\\evidencias\\etapa8\\capital\\latest_issuer_pdf\\itr_07206816000115_162435_de2e6e68e51a.pdf",
+      "source": "https://filemanager-cdn.mziq.com/published/fcf0301a-c792-45d6-a615-fc81722c9abe/8970f77f-862f-4a99-812b-4180e4860b85",
+      "expected": {
+        "cnpj": "07206816000115",
+        "cvm": "020338",
+        "document_id": "162435",
+        "type": "ITR",
+        "reference": "2026-09-30",
+        "version": "1",
+        "name": "M.DIAS BRANCO S.A. IND COM DE ALIMENTOS"
+      },
+      "status": "parser_failure",
+      "issue": "falha_extracao_pdf:NameError",
+      "sha256": "de2e6e68e51a7accaa4f8558f6f252583ab026e2f21f00f40c57a82afbfcd247"
+    },
+    {
+      "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\docs\\evidencias\\etapa8\\capital\\latest_issuer_pdf\\itr_16590234000176_162339_eef2de8821ca.pdf",
+      "source": "https://filemanager-cdn.mziq.com/published/2edfd667-eaa1-4187-9777-1528284720de/fd3ee755-07fb-4152-afc8-99581fe18678",
+      "expected": {
+        "cnpj": "16590234000176",
+        "cvm": "022349",
+        "document_id": "162339",
+        "type": "ITR",
+        "reference": "2026-09-30",
+        "version": "1",
+        "name": "AZZAS 2154 S.A."
+      },
+      "status": "parser_failure",
+      "issue": "falha_extracao_pdf:NameError",
+      "sha256": "eef2de8821ca83939196487f6153b95fbe688724a845b782a06e239c5920d2c4"
+    },
+    {
+      "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\docs\\evidencias\\etapa8\\capital\\latest_issuer_pdf\\itr_12528708000107_162247_08ab6891460d.pdf",
+      "source": "https://d169uzu5o4xu1k.cloudfront.net/7d17322d-a2f2-4c4a-891e-8453846b7acc/2026/a73c02a7-eaf6-4e7d-9bc1-03a999c9e70a.pdf",
+      "expected": {
+        "cnpj": "12528708000107",
+        "cvm": "025283",
+        "document_id": "162247",
+        "type": "ITR",
+        "reference": "2026-09-30",
+        "version": "1",
+        "name": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A."
+      },
+      "status": "parser_failure",
+      "issue": "pagina_capital_ausente_ou_nao_univoca",
+      "sha256": "08ab6891460d5cb3c49a144bbde15b4505f0e22d1734221ac99060194a6ef97e"
+    }
+  ],
+  "numerator_role": "annual_dfp_only",
+  "temporal_transport_proven": false
+}

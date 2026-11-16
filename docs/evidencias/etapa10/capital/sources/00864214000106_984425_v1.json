@@ -1,0 +1,43 @@
+{
+  "cnpj": "00864214000106",
+  "ipe": {
+    "CNPJ_Companhia": "00.864.214/0001-06",
+    "Nome_Companhia": "ENERGISA SA",
+    "Codigo_CVM": "15253",
+    "Data_Referencia": "2025-12-19",
+    "Categoria": "Comunicado ao Mercado",
+    "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+    "Especie": "",
+    "Assunto": "Boletim de Relações com Investidores, base novembro 2025",
+    "Data_Entrega": "2025-12-19",
+    "Tipo_Apresentacao": "AP - Apresentação",
+    "Protocolo_Entrega": "015253IPE191220250131650292-98",
+    "Versao": "1",
+    "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1459719&numSequencia=984425&numVersao=1",
+    "cnpj": "00864214000106",
+    "index_archive": "docs/evidencias/etapa5/historical/ipe2025.zip",
+    "index_archive_sha256": "fdde2726b0986783f4a55fb7943a66d6b00a623ca443931447481c0be766d05d"
+  },
+  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1459719&numSequencia=984425&numVersao=1",
+  "started_at": "2026-11-15T11:00:25.923729+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1459719&numSequencia=984425&numVersao=1",
+      "status": 200,
+      "bytes": 86535,
+      "sha256": "c03bd01f4b6503042efdf9c84a68701a18cfcb96df123a46375d7083fdfb1e24",
+      "file": "docs/evidencias/etapa10/capital/sources/00864214000106_984425_v1_c03bd01f4b65.response",
+      "collected_at": "2026-11-15T11:00:26.573868+00:00"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1459719&numSequencia=984425&numVersao=1",
+      "status": 200,
+      "bytes": 4195,
+      "sha256": "f2fef7de3b3e7146ae2338b676d197e3e0d5c63331df31649a633533a58a4546",
+      "file": "docs/evidencias/etapa10/capital/sources/00864214000106_984425_v1_f2fef7de3b3e.response",
+      "collected_at": "2026-11-15T11:00:32.441081+00:00"
+    }
+  ],
+  "status": "source_unavailable",
+  "finished_at": "2026-11-15T11:00:32.441118+00:00"
+}

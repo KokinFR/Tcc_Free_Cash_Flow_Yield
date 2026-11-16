@@ -1,0 +1,81 @@
+{
+  "cnpj": "09295063000197",
+  "name": "TECHNOS S.A.",
+  "index_source": {
+    "cnpj": "09295063000197",
+    "name": "TECHNOS S.A.",
+    "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjI1MTkiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiIzIn0=",
+    "collected_at": "2026-11-14T01:55:39.273736+00:00",
+    "status": 200,
+    "bytes": 2238,
+    "sha256": "03a22d9b8866c819d3e8e6aed3d61701691e026acb32f442a75a422a8c0ab1ce",
+    "file": "b3_itr_index_09295063000197.json",
+    "latest": {
+      "company": {
+        "codeCVM": "022519",
+        "companyName": "TECHNOS S.A.",
+        "tradingName": "TECHNOS"
+      },
+      "dateReference": "30/09/2026",
+      "delivery": "Apresentação",
+      "deliveryDate": "09/11/2026 20:12:30",
+      "status": "Ativo",
+      "category": "ITR-Informações Trimestrais",
+      "type": "",
+      "kind": "",
+      "version": "1",
+      "subject": null,
+      "dateCancel": "",
+      "publishLocations": [],
+      "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=162184",
+      "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162184&numVersao=1&numProtocolo=022519ITR300920260100162184-78&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+      "deliveryDateTime": "2026-11-09T20:12:30",
+      "dateTimeReference": "2026-09-30T00:00:00",
+      "tradingName": "TECHNOS S.A."
+    }
+  },
+  "used_for_fcf": false,
+  "file": "native\\itr_09295063000197_162184_v1.zip",
+  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162184&numVersao=1&numProtocolo=022519ITR300920260100162184-78&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+  "collected_at": "2026-11-14T01:57:05.237120+00:00",
+  "http_status": 200,
+  "bytes": 6418914,
+  "sha256": "ee018816a6d57ac920da0478d62fd3560753d2384079024a6ce97d3c88d0934a",
+  "status": "position_found_gap_open",
+  "document_id": "162184",
+  "document_type": "ITR",
+  "document_reference": "2026-09-30",
+  "document_version": "1",
+  "document_delivery": "09/11/2026 20:12:30",
+  "company": {
+    "CodigoCvm": "022519",
+    "RazaoSocialEmpresa": "TECHNOS S.A.",
+    "CnpjEmpresa": "09295063000197",
+    "TipoEmpresa": "1"
+  },
+  "xml_member": "022519ITR30-09-2026v1.xml",
+  "xml_sha256": "ed8c864f0a08625df5841584a556ee1dae0622521fb5037f2a7ee929908546ab",
+  "capital_xml": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>60176215</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>60176215</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>790428</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>790428</QtdeTotalAcoes>\n          </Tesouraria>\n          <ReceitaBruta>\n            <DataApuracaoReceitaBruta>30/09/2026</DataApuracaoReceitaBruta>\n            <DataApuracaoReceitaBrutaComparativo>30/09/2025</DataApuracaoReceitaBrutaComparativo>\n            <ValorReceitaBrutaConsolidada>146077</ValorReceitaBrutaConsolidada>\n            <ValorReceitaBrutaConsolidadaComparativo>130881</ValorReceitaBrutaConsolidadaComparativo>\n          </ReceitaBruta>\n        </ComposicaoCapital>\n      ",
+  "issued": {
+    "Ordinarias": "60176215",
+    "Preferenciais": "0",
+    "QtdeTotalAcoes": "60176215"
+  },
+  "treasury": {
+    "Ordinarias": "790428",
+    "Preferenciais": "0",
+    "QtdeTotalAcoes": "790428"
+  },
+  "pdf_members": [
+    {
+      "member": "162184_022519_13112026225802.pdf",
+      "bytes": 8388608,
+      "sha256": "c2d573b7138c79dd0ce29355cc594673807dc4adcbb06bf287a96e62ba9a8a3d"
+    }
+  ],
+  "latest_validity_proven": false,
+  "required_gap": [
+    "2026-09-30",
+    "2026-11-13"
+  ]
+}

@@ -1,0 +1,76 @@
+[
+  {
+    "cnpj": "02387241000160",
+    "reference": "2025-12-31",
+    "version": "1",
+    "document_id": "155068",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.08": {
+        "decision": "include",
+        "reason": "A DFC anual completa de Rumo, entregue na CVM como IPE1010388v1 no mesmo dia da DFP155068v1, identifica o valor exato−6.096.341MIL como Adições ao imobilizado e intangível, sem a expressão e investimentos do rótulo abreviado padronizado. A DFC consolidada separa−15.000MIL de aumento de capital em controladas/coligadas,45.660MIL de dividendos e545.107MIL de títulos e valores mobiliários, excluídos doCAPEX. A natureza operacional não decorre de preservar um yield anterior; decorre da abertura descritiva documental da mesma linha de caixa, referência/escopo/unidade/valor eFCO7.141.811MIL. Não somar adições patrimoniais das notas nemCAPEXgerencial do release.",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485682&numSequencia=1010388&numVersao=1",
+        "source_sha256": "ed34eb3cd60505dd2b1024afd613cd9a06a36c075d472c4a66c1b7f28952e982",
+        "location": "Anual completa IPE1010388v1, página física29 DFC, coluna Consolidado2025; vinculada à DFP155068v1,6.02.08",
+        "description": "Adições ao imobilizado, intangível e investimentos",
+        "raw_value": "-6096341.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "negative",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Qualquer mudança de documento, versão, período, escopo, rubrica, descrição, valor, escala ou moeda; e validade."
+      }
+    },
+    "supporting_sources": [
+      {
+        "kind": "complete_annual_cvm_financial_statements",
+        "file": "docs/evidencias/etapa8/capital/annual_pdf/annual_02387241000160_155068_ipev1_ed34eb3cd605.pdf",
+        "sha256": "ed34eb3cd60505dd2b1024afd613cd9a06a36c075d472c4a66c1b7f28952e982",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485682&numSequencia=1010388&numVersao=1",
+        "pages": [
+          1,
+          29
+        ],
+        "source_ipe": {
+          "CNPJ_Companhia": "02.387.241/0001-60",
+          "Nome_Companhia": "RUMO S.A.",
+          "Codigo_CVM": "17450",
+          "Data_Referencia": "2025-12-31",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Anuais Completas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-03-04",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "017450IPE311220250134500676-22",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485682&numSequencia=1010388&numVersao=1"
+        },
+        "selected_annual_document": {
+          "CNPJ_CIA": "02387241000160",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "RUMO S.A.",
+          "CD_CVM": "017450",
+          "CATEG_DOC": "DFP",
+          "ID_DOC": "155068",
+          "DT_RECEB": "2026-03-04",
+          "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155068",
+          "archive": "dfp_cia_aberta_2025.zip",
+          "selection_issues": [],
+          "cvm_codes_observed": [
+            "017450"
+          ],
+          "exercise": "2025",
+          "older_reference_restatement": false
+        },
+        "scope": "consolidated",
+        "period_start": "2025-01-01",
+        "period_end": "2025-12-31",
+        "scale": "MIL",
+        "currency": "REAL"
+      }
+    ]
+  }
+]

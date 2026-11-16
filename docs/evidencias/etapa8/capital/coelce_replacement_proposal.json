@@ -1,0 +1,211 @@
+{
+  "capital": [
+    {
+      "cnpj": "07047251000170",
+      "cvm": "014869",
+      "document_id": "154867",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "kind": "ON",
+      "issued": "53402024",
+      "treasury": "0",
+      "scale": "1",
+      "precision": "exact_override",
+      "position_date": "2025-12-31",
+      "valid_from": "2025-12-31",
+      "valid_to": "2025-12-31",
+      "position_basis": "period_end",
+      "capital_document_id": "154867",
+      "capital_document_type": "DFP",
+      "capital_document_version": "1",
+      "source_reference": "2025-12-31",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154867&numVersao=1&numProtocolo=014869DFP311220250100154867-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "location": "DFP 154867 v1: composição na página física 2; nota 22.1, tabela em unidades na página física 104; descrição das classes na página física 105.",
+      "reconciliation_reason": "A nota 22.1 declara ON 53.402.024, PNA 31.210.514 e PNB 1.689.481 em 31/12/2025; os totais conciliam o quadro CVM. O agregado PN 32.899.995 não corresponde à PNA. Tesouraria ON zero e PN agregado zero estão explícitos em unidades. Como as tesourarias por subclasse são não negativas, PNA + PNB = 0 implica ambas zero. É dedução aritmética exata, sem rateio e sem converter null em zero.",
+      "unit_evidence": {
+        "method": "primary_annual_note_exact_quantities",
+        "source_document": {
+          "cnpj": "07047251000170",
+          "cvm": "014869",
+          "document_id": "154867",
+          "type": "DFP",
+          "reference": "2025-12-31",
+          "version": "1"
+        },
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "53402024",
+          "QT_ACAO_PREF_CAP_INTEGR": "32899995",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "86302019",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        },
+        "provenance": {
+          "package_sha256": "500079104e8d0032d2b41ea6f61e400b60c72023e8982e4227f98153c85b89a7",
+          "xml_member": "014869DFP31-12-2025v1.xml",
+          "xml_sha256": "44c21e272d32ecbb661846a2df3862a80aef26d8b380b5e69513b22866c55751",
+          "pdf_member": "154867_014869_14112026230047.pdf",
+          "pdf_sha256": "b670ca5ddd7fb6be4b0ea8573822db7fe921da929656004df39d66dde34d6e45",
+          "pdf_text_sha256": "7755c167810dab02ca402ce3ceb209c700fbad8e98d3ce4d16321e9c2137d050",
+          "quantity_unit": "unidades",
+          "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>53402024</Ordinarias>\n            <Preferenciais>32899995</Preferenciais>\n            <QtdeTotalAcoes>86302019</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0000</Ordinarias>\n            <Preferenciais>0000</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+        },
+        "physical_pages": [
+          2,
+          104,
+          105
+        ],
+        "class_proof": "A nota 22.1 distingue expressamente preferenciais Classe A e Classe B e suas quantidades integrais.",
+        "treasury_proof": "Quadro CVM em unidades: ON 0, PN 0, total 0. PNA e PNB são partições não negativas do PN zero.",
+        "arithmetic_judgment": "Se x >= 0, y >= 0 e x + y = 0, então x = y = 0. Não há distribuição proporcional de quantidade positiva.",
+        "role": "market_capital_position_only",
+        "numerator_changed": false
+      },
+      "ingestion_mode": "documented_primary_class_decomposition"
+    },
+    {
+      "cnpj": "07047251000170",
+      "cvm": "014869",
+      "document_id": "154867",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "PNA",
+      "kind": "PN",
+      "issued": "31210514",
+      "treasury": "0",
+      "scale": "1",
+      "precision": "exact_override",
+      "position_date": "2025-12-31",
+      "valid_from": "2025-12-31",
+      "valid_to": "2025-12-31",
+      "position_basis": "period_end",
+      "capital_document_id": "154867",
+      "capital_document_type": "DFP",
+      "capital_document_version": "1",
+      "source_reference": "2025-12-31",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154867&numVersao=1&numProtocolo=014869DFP311220250100154867-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "location": "DFP 154867 v1: composição na página física 2; nota 22.1, tabela em unidades na página física 104; descrição das classes na página física 105.",
+      "reconciliation_reason": "A nota 22.1 declara ON 53.402.024, PNA 31.210.514 e PNB 1.689.481 em 31/12/2025; os totais conciliam o quadro CVM. O agregado PN 32.899.995 não corresponde à PNA. Tesouraria ON zero e PN agregado zero estão explícitos em unidades. Como as tesourarias por subclasse são não negativas, PNA + PNB = 0 implica ambas zero. É dedução aritmética exata, sem rateio e sem converter null em zero.",
+      "unit_evidence": {
+        "method": "primary_annual_note_exact_quantities",
+        "source_document": {
+          "cnpj": "07047251000170",
+          "cvm": "014869",
+          "document_id": "154867",
+          "type": "DFP",
+          "reference": "2025-12-31",
+          "version": "1"
+        },
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "53402024",
+          "QT_ACAO_PREF_CAP_INTEGR": "32899995",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "86302019",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        },
+        "provenance": {
+          "package_sha256": "500079104e8d0032d2b41ea6f61e400b60c72023e8982e4227f98153c85b89a7",
+          "xml_member": "014869DFP31-12-2025v1.xml",
+          "xml_sha256": "44c21e272d32ecbb661846a2df3862a80aef26d8b380b5e69513b22866c55751",
+          "pdf_member": "154867_014869_14112026230047.pdf",
+          "pdf_sha256": "b670ca5ddd7fb6be4b0ea8573822db7fe921da929656004df39d66dde34d6e45",
+          "pdf_text_sha256": "7755c167810dab02ca402ce3ceb209c700fbad8e98d3ce4d16321e9c2137d050",
+          "quantity_unit": "unidades",
+          "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>53402024</Ordinarias>\n            <Preferenciais>32899995</Preferenciais>\n            <QtdeTotalAcoes>86302019</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0000</Ordinarias>\n            <Preferenciais>0000</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+        },
+        "physical_pages": [
+          2,
+          104,
+          105
+        ],
+        "class_proof": "A nota 22.1 distingue expressamente preferenciais Classe A e Classe B e suas quantidades integrais.",
+        "treasury_proof": "Quadro CVM em unidades: ON 0, PN 0, total 0. PNA e PNB são partições não negativas do PN zero.",
+        "arithmetic_judgment": "Se x >= 0, y >= 0 e x + y = 0, então x = y = 0. Não há distribuição proporcional de quantidade positiva.",
+        "role": "market_capital_position_only",
+        "numerator_changed": false
+      },
+      "ingestion_mode": "documented_primary_class_decomposition"
+    },
+    {
+      "cnpj": "07047251000170",
+      "cvm": "014869",
+      "document_id": "154867",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "PNB",
+      "kind": "PN",
+      "issued": "1689481",
+      "treasury": "0",
+      "scale": "1",
+      "precision": "exact_override",
+      "position_date": "2025-12-31",
+      "valid_from": "2025-12-31",
+      "valid_to": "2025-12-31",
+      "position_basis": "period_end",
+      "capital_document_id": "154867",
+      "capital_document_type": "DFP",
+      "capital_document_version": "1",
+      "source_reference": "2025-12-31",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154867&numVersao=1&numProtocolo=014869DFP311220250100154867-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "location": "DFP 154867 v1: composição na página física 2; nota 22.1, tabela em unidades na página física 104; descrição das classes na página física 105.",
+      "reconciliation_reason": "A nota 22.1 declara ON 53.402.024, PNA 31.210.514 e PNB 1.689.481 em 31/12/2025; os totais conciliam o quadro CVM. O agregado PN 32.899.995 não corresponde à PNA. Tesouraria ON zero e PN agregado zero estão explícitos em unidades. Como as tesourarias por subclasse são não negativas, PNA + PNB = 0 implica ambas zero. É dedução aritmética exata, sem rateio e sem converter null em zero.",
+      "unit_evidence": {
+        "method": "primary_annual_note_exact_quantities",
+        "source_document": {
+          "cnpj": "07047251000170",
+          "cvm": "014869",
+          "document_id": "154867",
+          "type": "DFP",
+          "reference": "2025-12-31",
+          "version": "1"
+        },
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "53402024",
+          "QT_ACAO_PREF_CAP_INTEGR": "32899995",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "86302019",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        },
+        "provenance": {
+          "package_sha256": "500079104e8d0032d2b41ea6f61e400b60c72023e8982e4227f98153c85b89a7",
+          "xml_member": "014869DFP31-12-2025v1.xml",
+          "xml_sha256": "44c21e272d32ecbb661846a2df3862a80aef26d8b380b5e69513b22866c55751",
+          "pdf_member": "154867_014869_14112026230047.pdf",
+          "pdf_sha256": "b670ca5ddd7fb6be4b0ea8573822db7fe921da929656004df39d66dde34d6e45",
+          "pdf_text_sha256": "7755c167810dab02ca402ce3ceb209c700fbad8e98d3ce4d16321e9c2137d050",
+          "quantity_unit": "unidades",
+          "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>53402024</Ordinarias>\n            <Preferenciais>32899995</Preferenciais>\n            <QtdeTotalAcoes>86302019</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0000</Ordinarias>\n            <Preferenciais>0000</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+        },
+        "physical_pages": [
+          2,
+          104,
+          105
+        ],
+        "class_proof": "A nota 22.1 distingue expressamente preferenciais Classe A e Classe B e suas quantidades integrais.",
+        "treasury_proof": "Quadro CVM em unidades: ON 0, PN 0, total 0. PNA e PNB são partições não negativas do PN zero.",
+        "arithmetic_judgment": "Se x >= 0, y >= 0 e x + y = 0, então x = y = 0. Não há distribuição proporcional de quantidade positiva.",
+        "role": "market_capital_position_only",
+        "numerator_changed": false
+      },
+      "ingestion_mode": "documented_primary_class_decomposition"
+    }
+  ],
+  "source_files": [
+    {
+      "file": "docs/evidencias/etapa8/capital/annual/dfp_07047251000170_154867_v1.zip",
+      "sha256": "500079104e8d0032d2b41ea6f61e400b60c72023e8982e4227f98153c85b89a7"
+    },
+    {
+      "file": "docs/evidencias/etapa8/capital/coelce_note22_1_extract.json",
+      "sha256": "8e184d09bf671bfa740011ac33a2d6e83935bd738ab7f440eaf128b2c78792dc"
+    }
+  ],
+  "rejected_aggregate_remains_rejected": true,
+  "historical_ticker_identity_inferred": false,
+  "temporal_transport_proven": false,
+  "numerator_changed": false,
+  "pending": "Identidade e preço histórico da PNB continuam requisitos separados; a proposta não cria ticker nem cotação."
+}

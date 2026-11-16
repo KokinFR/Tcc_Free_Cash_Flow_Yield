@@ -1,0 +1,41 @@
+{
+  "cnpj": "10807374000177",
+  "ipe": {
+    "CNPJ_Companhia": "10.807.374/0001-77",
+    "Nome_Companhia": "BOA SAFRA SEMENTES S.A",
+    "Codigo_CVM": "25704",
+    "Data_Referencia": "2026-10-27",
+    "Categoria": "Fato Relevante",
+    "Tipo": "",
+    "Especie": "",
+    "Assunto": "Quinto Plano de Recompra",
+    "Data_Entrega": "2026-10-27",
+    "Tipo_Apresentacao": "AP - Apresentação",
+    "Protocolo_Entrega": "025704IPE271020260187944662-47",
+    "Versao": "1",
+    "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580679&numSequencia=1105385&numVersao=1",
+    "cnpj": "10807374000177"
+  },
+  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580679&numSequencia=1105385&numVersao=1",
+  "started_at": "2026-11-15T11:14:56.612993+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580679&numSequencia=1105385&numVersao=1",
+      "status": 200,
+      "bytes": 86534,
+      "file": "docs/evidencias/etapa10/latest/sources/10807374000177_1105385_v1_3c6b07974a11.response",
+      "sha256": "3c6b07974a11c14dd63f5401ca73f64a4ecb2b05c6a7a45777b6a58ed8111ae6",
+      "collected_at": "2026-11-15T11:14:57.026891+00:00"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580679&numSequencia=1105385&numVersao=1",
+      "status": 200,
+      "bytes": 4196,
+      "file": "docs/evidencias/etapa10/latest/sources/10807374000177_1105385_v1_5673745a2e55.response",
+      "sha256": "5673745a2e556192d3a7b76831058247169b8ccf3d2efba7f1350b917f795522",
+      "collected_at": "2026-11-15T11:14:57.326181+00:00"
+    }
+  ],
+  "status": "source_unavailable",
+  "finished_at": "2026-11-15T11:14:57.326218+00:00"
+}

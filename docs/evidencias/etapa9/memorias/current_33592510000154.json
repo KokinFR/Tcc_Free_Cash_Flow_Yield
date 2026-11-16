@@ -1,0 +1,3753 @@
+{
+  "run_id": "20261115T033937_36481ffc",
+  "scenario": "current",
+  "company": {
+    "cnpj": "33592510000154",
+    "cvm": "004170",
+    "name": "VALE S.A.",
+    "sector": "Extração Mineral",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "33592510000154",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "2",
+      "DENOM_CIA": "VALE S.A.",
+      "CD_CVM": "004170",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155313",
+      "DT_RECEB": "2026-03-12",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155313",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "004170"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 48765000000.0,
+      "capex": 33390000000.0,
+      "fcf": null,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "48765000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 48765000000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-38463000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -38463000000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Investimentos a Curto Prazo",
+          "raw_value": "1865000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 1865000000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Aplicações financeiras líquidas explicitadas na DFC do PDF, não aquisição operacional.",
+          "review_source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+          "review": {
+            "decision": "exclude",
+            "reason": "Aplicações financeiras líquidas explicitadas na DFC do PDF, não aquisição operacional.",
+            "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+            "location": "PDF físico5 DFC: Aplicações financeiras, líquido",
+            "description": "Investimentos a Curto Prazo",
+            "raw_value": "1865000.0000000000",
+            "scale": "MIL",
+            "currency": "REAL",
+            "sign": "positive",
+            "reviewed_at": "2026-11-13",
+            "valid_until": "2027-11-13",
+            "revalidate_on": "qualquer mudança de documento, versão, conta, valor ou descrição; no máximo na validade"
+          },
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "Empréstimos e Adiantamentos concedidos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.03",
+          "description": "Bloqueios e depósitos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.04",
+          "description": "Adições em Investimentos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.05",
+          "description": "Adições ao Imobilizado",
+          "raw_value": "-33390000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -33390000000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Investimento de caixa em imobilizado e intangível explicitado na DFC; não confundir com adições patrimoniais sem caixa.",
+          "review_source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+          "review": {
+            "decision": "include",
+            "reason": "Investimento de caixa em imobilizado e intangível explicitado na DFC; não confundir com adições patrimoniais sem caixa.",
+            "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+            "location": "PDF físico5 DFC: Investimentos em imobilizado e intangível",
+            "description": "Adições ao Imobilizado",
+            "raw_value": "-33390000.0000000000",
+            "scale": "MIL",
+            "currency": "REAL",
+            "sign": "negative",
+            "reviewed_at": "2026-11-13",
+            "valid_until": "2027-11-13",
+            "revalidate_on": "qualquer mudança de documento, versão, conta, valor ou descrição; no máximo na validade"
+          },
+          "economic_decision": "include",
+          "capex_contribution": 33390000000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.06",
+          "description": "Desembolso relacionado à venda da VNC",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.07",
+          "description": "Recursos provenientes (desembolsos) da alienação de investimentos, líquidos",
+          "raw_value": "4674000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 4674000000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.08",
+          "description": "Dividendos/JCP Recebidos",
+          "raw_value": "1719000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 1719000000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.09",
+          "description": "Aquisição de subsidiária",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.10",
+          "description": "Outras atividades de investimentos",
+          "raw_value": "-605000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -605000000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "ambiguous",
+          "reason": "Outras atividades de investimento líquidas de 605000 MIL (R$ 605 milhões): composição não localizada. Não equiparar a aplicação financeira ou CAPEX. Mantida pendência material.",
+          "review_source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+          "review": {
+            "decision": "ambiguous",
+            "reason": "Outras atividades de investimento líquidas de 605000 MIL (R$ 605 milhões): composição não localizada. Não equiparar a aplicação financeira ou CAPEX. Mantida pendência material.",
+            "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+            "location": "PDF físico5 DFC; detalhe econômico não localizado",
+            "description": "Outras atividades de investimentos",
+            "raw_value": "-605000.0000000000",
+            "scale": "MIL",
+            "currency": "REAL",
+            "sign": "negative",
+            "reviewed_at": "2026-11-13",
+            "valid_until": "2027-11-13",
+            "revalidate_on": "qualquer mudança de documento, versão, conta, valor ou descrição; no máximo na validade"
+          },
+          "economic_decision": "ambiguous",
+          "capex_contribution": null,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "classification_pending",
+          "calculation_message": "Classificação pendente",
+          "blocks_fcf": true,
+          "blocking_issues": [
+            "capex_ambiguo:6.02.10"
+          ]
+        },
+        {
+          "code": "6.02.11",
+          "description": "Aplicações em fundos de investimento",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.12",
+          "description": "Operações descontinuadas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.13",
+          "description": "Pagamentos relacionados ao rompimento da barragem de Samarco",
+          "raw_value": "-12726000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -12726000000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Desembolsos de reparação/provisão relativos a Samarco; divulgar separadamente. Não são aquisições operacionais do período.",
+          "review_source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+          "review": {
+            "decision": "exclude",
+            "reason": "Desembolsos de reparação/provisão relativos a Samarco; divulgar separadamente. Não são aquisições operacionais do período.",
+            "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+            "location": "PDF físico5 DFC e físico72 nota26(a)",
+            "description": "Pagamentos relacionados ao rompimento da barragem de Samarco",
+            "raw_value": "-12726000.0000000000",
+            "scale": "MIL",
+            "currency": "REAL",
+            "sign": "negative",
+            "reviewed_at": "2026-11-13",
+            "valid_until": "2027-11-13",
+            "revalidate_on": "qualquer mudança de documento, versão, conta, valor ou descrição; no máximo na validade"
+          },
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.14",
+          "description": "Pagamento antecipado relacionado à repactuação dos contratos de concessão ferroviária",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.03.05",
+          "description": "Arrendamentos - pagamentos",
+          "raw_value": "-971000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -971000000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente",
+          "economic_decision": "exclude",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [
+        "capex_ambiguo:6.02.10"
+      ],
+      "warnings": [],
+      "observations": [
+        {
+          "code": "6.02.02",
+          "description": "Empréstimos e Adiantamentos concedidos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.03",
+          "description": "Bloqueios e depósitos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.04",
+          "description": "Adições em Investimentos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.06",
+          "description": "Desembolso relacionado à venda da VNC",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Receita de alienação não é desembolso de aquisição"
+        },
+        {
+          "code": "6.02.09",
+          "description": "Aquisição de subsidiária",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.11",
+          "description": "Aplicações em fundos de investimento",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.12",
+          "description": "Operações descontinuadas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.14",
+          "description": "Pagamento antecipado relacionado à repactuação dos contratos de concessão ferroviária",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        }
+      ],
+      "provisional_fcf": 15375000000.0,
+      "status": "pending"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "33.592.510/0001-54",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "2",
+        "DENOM_CIA": "VALE S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "4539007",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "4539007",
+        "QT_ACAO_ORDIN_TESOURO": "270228",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "270228"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "partial_value": 307181418946.36,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "VALE3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 146330, referência 2025-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": "4539007568",
+          "treasury": "270227427",
+          "quantity_source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+          "quantity_location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+          "precision": "exact_override",
+          "unit_evidence": null,
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "33592510000154",
+              "document_id": "155313",
+              "reference": "2025-12-31",
+              "version": "2",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": "4539007568",
+              "treasury": "270227427",
+              "scale": "",
+              "precision": "exact_override",
+              "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+              "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+              "reconciliation_reason": "Nota29(a) comprova contagens exatas em unidades e12 golden PN. CSV original4539007ON/270228tesouraria/PN0 não recupera precisão por multiplicador. Preservam-se ambos; total de mercado bloqueado por classe sem preço.",
+              "ingestion_mode": "file_import",
+              "capital_record_id": "70054c0e3c16623316a0dc7cc988c047a96f45acace8c6b1543dc0e0fcba912e"
+            }
+          ],
+          "position_sources": [
+            {
+              "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+              "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+              "record_id": "70054c0e3c16623316a0dc7cc988c047a96f45acace8c6b1543dc0e0fcba912e",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+              "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+              "record_id": "70054c0e3c16623316a0dc7cc988c047a96f45acace8c6b1543dc0e0fcba912e",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "price": "71.96",
+          "price_date": "2025-12-30",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://vale.com/documents/d/guest/relatorio-anual-2025_14042026",
+          "price_location": "PDF físico10 tabela1.6 cotação de fechamento2025; data efetiva inferida do último pregão B3; sem série retroajustada",
+          "price_evidence": {
+            "ticker": "VALE3",
+            "date": "2025-12-30",
+            "price": "71.96",
+            "currency": "BRL",
+            "adjusted": "false",
+            "source": "https://vale.com/documents/d/guest/relatorio-anual-2025_14042026",
+            "location": "PDF físico10 tabela1.6 cotação de fechamento2025; data efetiva inferida do último pregão B3; sem série retroajustada",
+            "ingestion_mode": "file_import"
+          },
+          "price_provider": "documented_import",
+          "alternative_quotes": [
+            {
+              "ticker": "VALE3",
+              "date": "2025-12-29",
+              "price": 72.12,
+              "currency": "BRL",
+              "adjusted": "false",
+              "source": "https://brapi.dev/api/v2/stocks/historical?symbols=VALE3&startDate=2025-12-24&endDate=2025-12-31&interval=1d&includeRaw=true",
+              "location": "results[].data.historicalDataPrice[].rawClose"
+            },
+            {
+              "ticker": "VALE3",
+              "date": "2025-12-26",
+              "price": 73.12,
+              "currency": "BRL",
+              "adjusted": "false",
+              "source": "https://brapi.dev/api/v2/stocks/historical?symbols=VALE3&startDate=2025-12-24&endDate=2025-12-31&interval=1d&includeRaw=true",
+              "location": "results[].data.historicalDataPrice[].rawClose"
+            },
+            {
+              "ticker": "VALE3",
+              "symbol": "VALE3.SA",
+              "date": "2025-12-30",
+              "price": 71.95999908447266,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:08:58.794292+00:00",
+              "source": "https://finance.yahoo.com/quote/VALE3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "71.95999908447266",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "76106977ca1d3dc8a365bfe55043ec2e75ae0effcc5090981850d34b4372a708",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\76106977ca1d3dc8a365bfe55043ec2e75ae0effcc5090981850d34b4372a708_1794589739285798100.json.gz",
+              "snapshot_sha256": "fe51edb2599d8c1d21ab88f2753adbaa2ed5cf1277ecc3904e49ce49e37111dd",
+              "requested_date": "2025-12-31",
+              "valuation_mode": "retrospective"
+            }
+          ],
+          "provider_status": "ok",
+          "outstanding": 4268780141,
+          "issued_exact": "4539007568",
+          "treasury_exact": "270227427",
+          "outstanding_exact": "4268780141",
+          "value": 307181418946.36,
+          "value_exact": "307181418946.36"
+        },
+        {
+          "class_id": "PNE_GOLDEN",
+          "kind": "PN",
+          "ticker": null,
+          "identity_source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+          "identity_location": "PDF físico81 nota29(a):12 ações golden preferenciais, sem cotação independente",
+          "identity_conflict": false,
+          "tradable": false,
+          "issued": "12",
+          "treasury": "0",
+          "quantity_source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+          "quantity_location": "PDF físico81 nota29(a):12 ações golden preferenciais, sem cotação independente",
+          "precision": "exact_override",
+          "unit_evidence": null,
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "33592510000154",
+              "document_id": "155313",
+              "reference": "2025-12-31",
+              "version": "2",
+              "class_id": "PNE_GOLDEN",
+              "kind": "PN",
+              "issued": "12",
+              "treasury": "0",
+              "scale": "",
+              "precision": "exact_override",
+              "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+              "location": "PDF físico81 nota29(a):12 ações golden preferenciais, sem cotação independente",
+              "reconciliation_reason": "Nota29(a) comprova contagens exatas em unidades e12 golden PN. CSV original4539007ON/270228tesouraria/PN0 não recupera precisão por multiplicador. Preservam-se ambos; total de mercado bloqueado por classe sem preço.",
+              "ingestion_mode": "file_import",
+              "capital_record_id": "441abb5c7e34b9c6420a5101cdc73ca9c4ef8b80dea8f4c15b519a13b4040e2f"
+            }
+          ],
+          "position_sources": [
+            {
+              "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+              "location": "PDF físico81 nota29(a):12 ações golden preferenciais, sem cotação independente",
+              "record_id": "441abb5c7e34b9c6420a5101cdc73ca9c4ef8b80dea8f4c15b519a13b4040e2f",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+              "location": "PDF físico81 nota29(a):12 ações golden preferenciais, sem cotação independente",
+              "record_id": "441abb5c7e34b9c6420a5101cdc73ca9c4ef8b80dea8f4c15b519a13b4040e2f",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "outstanding": 12,
+          "issued_exact": "12",
+          "treasury_exact": "0",
+          "outstanding_exact": "12"
+        }
+      ],
+      "issues": [
+        "classe:PNE_GOLDEN:classe_sem_preco_negociado",
+        "valor_mercado_incompleto_precos"
+      ],
+      "warnings": [
+        "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+      ],
+      "evidence": {
+        "cnpj": "33592510000154",
+        "document_id": "155313",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "VALE3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 146330, referência 2025-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": "4539007568",
+            "treasury": "270227427",
+            "quantity_source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+            "quantity_location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+            "precision": "exact_override",
+            "unit_evidence": null,
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "position_records": [
+              {
+                "cnpj": "33592510000154",
+                "document_id": "155313",
+                "reference": "2025-12-31",
+                "version": "2",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "4539007568",
+                "treasury": "270227427",
+                "scale": "",
+                "precision": "exact_override",
+                "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+                "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+                "reconciliation_reason": "Nota29(a) comprova contagens exatas em unidades e12 golden PN. CSV original4539007ON/270228tesouraria/PN0 não recupera precisão por multiplicador. Preservam-se ambos; total de mercado bloqueado por classe sem preço.",
+                "ingestion_mode": "file_import",
+                "capital_record_id": "70054c0e3c16623316a0dc7cc988c047a96f45acace8c6b1543dc0e0fcba912e"
+              }
+            ],
+            "position_sources": [
+              {
+                "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+                "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+                "record_id": "70054c0e3c16623316a0dc7cc988c047a96f45acace8c6b1543dc0e0fcba912e",
+                "capital_document_id": null,
+                "source_reference": null
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+                "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+                "record_id": "70054c0e3c16623316a0dc7cc988c047a96f45acace8c6b1543dc0e0fcba912e",
+                "capital_document_id": null,
+                "source_reference": null
+              }
+            ],
+            "price": "71.96",
+            "price_date": "2025-12-30",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://vale.com/documents/d/guest/relatorio-anual-2025_14042026",
+            "price_location": "PDF físico10 tabela1.6 cotação de fechamento2025; data efetiva inferida do último pregão B3; sem série retroajustada",
+            "price_evidence": {
+              "ticker": "VALE3",
+              "date": "2025-12-30",
+              "price": "71.96",
+              "currency": "BRL",
+              "adjusted": "false",
+              "source": "https://vale.com/documents/d/guest/relatorio-anual-2025_14042026",
+              "location": "PDF físico10 tabela1.6 cotação de fechamento2025; data efetiva inferida do último pregão B3; sem série retroajustada",
+              "ingestion_mode": "file_import"
+            },
+            "price_provider": "documented_import",
+            "alternative_quotes": [
+              {
+                "ticker": "VALE3",
+                "date": "2025-12-29",
+                "price": 72.12,
+                "currency": "BRL",
+                "adjusted": "false",
+                "source": "https://brapi.dev/api/v2/stocks/historical?symbols=VALE3&startDate=2025-12-24&endDate=2025-12-31&interval=1d&includeRaw=true",
+                "location": "results[].data.historicalDataPrice[].rawClose"
+              },
+              {
+                "ticker": "VALE3",
+                "date": "2025-12-26",
+                "price": 73.12,
+                "currency": "BRL",
+                "adjusted": "false",
+                "source": "https://brapi.dev/api/v2/stocks/historical?symbols=VALE3&startDate=2025-12-24&endDate=2025-12-31&interval=1d&includeRaw=true",
+                "location": "results[].data.historicalDataPrice[].rawClose"
+              },
+              {
+                "ticker": "VALE3",
+                "symbol": "VALE3.SA",
+                "date": "2025-12-30",
+                "price": 71.95999908447266,
+                "currency": "BRL",
+                "adjusted": "false",
+                "provider": "yfinance",
+                "collected_at": "2026-11-13T17:08:58.794292+00:00",
+                "source": "https://finance.yahoo.com/quote/VALE3.SA/history/",
+                "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+                "yahoo_close": "71.95999908447266",
+                "split_factor_after_quote": "1",
+                "split_reconciliation_complete": true,
+                "adjustment_basis": "reconstructed_trade_date",
+                "events_observed_through": "2026-11-13",
+                "params": {
+                  "start": "2025-12-17",
+                  "end": "2026-11-14",
+                  "interval": "1d",
+                  "auto_adjust": false,
+                  "back_adjust": false,
+                  "actions": true,
+                  "repair": false,
+                  "keepna": true,
+                  "rounding": false,
+                  "prepost": false,
+                  "timeout": 15
+                },
+                "ingestion_mode": "provider",
+                "library_version": "1.8.0",
+                "query_id": "76106977ca1d3dc8a365bfe55043ec2e75ae0effcc5090981850d34b4372a708",
+                "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\76106977ca1d3dc8a365bfe55043ec2e75ae0effcc5090981850d34b4372a708_1794589739285798100.json.gz",
+                "snapshot_sha256": "fe51edb2599d8c1d21ab88f2753adbaa2ed5cf1277ecc3904e49ce49e37111dd",
+                "requested_date": "2025-12-31",
+                "valuation_mode": "retrospective"
+              }
+            ],
+            "provider_status": "ok"
+          },
+          {
+            "class_id": "PNE_GOLDEN",
+            "kind": "PN",
+            "ticker": null,
+            "identity_source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+            "identity_location": "PDF físico81 nota29(a):12 ações golden preferenciais, sem cotação independente",
+            "identity_conflict": false,
+            "tradable": false,
+            "issued": "12",
+            "treasury": "0",
+            "quantity_source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+            "quantity_location": "PDF físico81 nota29(a):12 ações golden preferenciais, sem cotação independente",
+            "precision": "exact_override",
+            "unit_evidence": null,
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "position_records": [
+              {
+                "cnpj": "33592510000154",
+                "document_id": "155313",
+                "reference": "2025-12-31",
+                "version": "2",
+                "class_id": "PNE_GOLDEN",
+                "kind": "PN",
+                "issued": "12",
+                "treasury": "0",
+                "scale": "",
+                "precision": "exact_override",
+                "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+                "location": "PDF físico81 nota29(a):12 ações golden preferenciais, sem cotação independente",
+                "reconciliation_reason": "Nota29(a) comprova contagens exatas em unidades e12 golden PN. CSV original4539007ON/270228tesouraria/PN0 não recupera precisão por multiplicador. Preservam-se ambos; total de mercado bloqueado por classe sem preço.",
+                "ingestion_mode": "file_import",
+                "capital_record_id": "441abb5c7e34b9c6420a5101cdc73ca9c4ef8b80dea8f4c15b519a13b4040e2f"
+              }
+            ],
+            "position_sources": [
+              {
+                "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+                "location": "PDF físico81 nota29(a):12 ações golden preferenciais, sem cotação independente",
+                "record_id": "441abb5c7e34b9c6420a5101cdc73ca9c4ef8b80dea8f4c15b519a13b4040e2f",
+                "capital_document_id": null,
+                "source_reference": null
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+                "location": "PDF físico81 nota29(a):12 ações golden preferenciais, sem cotação independente",
+                "record_id": "441abb5c7e34b9c6420a5101cdc73ca9c4ef8b80dea8f4c15b519a13b4040e2f",
+                "capital_document_id": null,
+                "source_reference": null
+              }
+            ]
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "33592510000154",
+            "document_id": "155313",
+            "reference": "2025-12-31",
+            "version": "2",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "4539007568",
+            "treasury": "270227427",
+            "scale": "",
+            "precision": "exact_override",
+            "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+            "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+            "reconciliation_reason": "Nota29(a) comprova contagens exatas em unidades e12 golden PN. CSV original4539007ON/270228tesouraria/PN0 não recupera precisão por multiplicador. Preservam-se ambos; total de mercado bloqueado por classe sem preço.",
+            "ingestion_mode": "file_import",
+            "capital_record_id": "70054c0e3c16623316a0dc7cc988c047a96f45acace8c6b1543dc0e0fcba912e"
+          },
+          {
+            "cnpj": "33592510000154",
+            "document_id": "155313",
+            "reference": "2025-12-31",
+            "version": "2",
+            "class_id": "PNE_GOLDEN",
+            "kind": "PN",
+            "issued": "12",
+            "treasury": "0",
+            "scale": "",
+            "precision": "exact_override",
+            "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+            "location": "PDF físico81 nota29(a):12 ações golden preferenciais, sem cotação independente",
+            "reconciliation_reason": "Nota29(a) comprova contagens exatas em unidades e12 golden PN. CSV original4539007ON/270228tesouraria/PN0 não recupera precisão por multiplicador. Preservam-se ambos; total de mercado bloqueado por classe sem preço.",
+            "ingestion_mode": "file_import",
+            "capital_record_id": "441abb5c7e34b9c6420a5101cdc73ca9c4ef8b80dea8f4c15b519a13b4040e2f"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ],
+            "records": [
+              {
+                "cnpj": "33592510000154",
+                "document_id": "155313",
+                "reference": "2025-12-31",
+                "version": "2",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "4539007568",
+                "treasury": "270227427",
+                "scale": "",
+                "precision": "exact_override",
+                "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+                "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+                "reconciliation_reason": "Nota29(a) comprova contagens exatas em unidades e12 golden PN. CSV original4539007ON/270228tesouraria/PN0 não recupera precisão por multiplicador. Preservam-se ambos; total de mercado bloqueado por classe sem preço.",
+                "ingestion_mode": "file_import",
+                "capital_record_id": "70054c0e3c16623316a0dc7cc988c047a96f45acace8c6b1543dc0e0fcba912e"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "70054c0e3c16623316a0dc7cc988c047a96f45acace8c6b1543dc0e0fcba912e"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          },
+          {
+            "class_id": "PNE_GOLDEN",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ],
+            "records": [
+              {
+                "cnpj": "33592510000154",
+                "document_id": "155313",
+                "reference": "2025-12-31",
+                "version": "2",
+                "class_id": "PNE_GOLDEN",
+                "kind": "PN",
+                "issued": "12",
+                "treasury": "0",
+                "scale": "",
+                "precision": "exact_override",
+                "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+                "location": "PDF físico81 nota29(a):12 ações golden preferenciais, sem cotação independente",
+                "reconciliation_reason": "Nota29(a) comprova contagens exatas em unidades e12 golden PN. CSV original4539007ON/270228tesouraria/PN0 não recupera precisão por multiplicador. Preservam-se ambos; total de mercado bloqueado por classe sem preço.",
+                "ingestion_mode": "file_import",
+                "capital_record_id": "441abb5c7e34b9c6420a5101cdc73ca9c4ef8b80dea8f4c15b519a13b4040e2f"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "441abb5c7e34b9c6420a5101cdc73ca9c4ef8b80dea8f4c15b519a13b4040e2f"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31"
+          },
+          "PNE_GOLDEN": {
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "retrospective",
+        "valuation_date": "2025-12-31",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "exact_capital_override": {
+          "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+          "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+          "reason": "Nota29(a) comprova contagens exatas em unidades e12 golden PN. CSV original4539007ON/270228tesouraria/PN0 não recupera precisão por multiplicador. Preservam-se ambos; total de mercado bloqueado por classe sem preço.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "4539007",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "4539007",
+            "QT_ACAO_ORDIN_TESOURO": "270228",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "270228"
+          }
+        },
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "VALE3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "class_price"
+          },
+          {
+            "class_id": "PNE_GOLDEN",
+            "ticker": null,
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "common_valuation_date_without_class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "VALE3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "class_price",
+            "verified": true,
+            "mode": "documented_review",
+            "reviews": [
+              {
+                "cnpj": "33592510000154",
+                "document_id": "155313",
+                "reference": "2025-12-31",
+                "from_date": "2025-12-30",
+                "to_date": "2025-12-31",
+                "status": "verified",
+                "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+                "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+                "reason": "Revisão retrospectiva na referência: capital de31/12 conciliado ao relatório anual e preço de fechamento do mesmo exercício. Cancelamentos/recompras do exercício já refletidos na posição final; não se empregam quantidades atuais. Data30/12 inferida do calendário B3. Não é auditoria independente do livro intradiário.",
+                "ingestion_mode": "file_import",
+                "version": "",
+                "class_id": "",
+                "ticker": "",
+                "evidence_kind": "",
+                "quantities": "",
+                "supporting_sources": "",
+                "observed_events": "",
+                "expected_issued": "",
+                "expected_treasury": "",
+                "review_group": ""
+              }
+            ],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          },
+          {
+            "class_id": "PNE_GOLDEN",
+            "ticker": null,
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "common_valuation_date_without_class_price",
+            "verified": true,
+            "mode": "documented_review",
+            "reviews": [
+              {
+                "cnpj": "33592510000154",
+                "document_id": "155313",
+                "reference": "2025-12-31",
+                "from_date": "2025-12-30",
+                "to_date": "2025-12-31",
+                "status": "verified",
+                "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+                "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+                "reason": "Revisão retrospectiva na referência: capital de31/12 conciliado ao relatório anual e preço de fechamento do mesmo exercício. Cancelamentos/recompras do exercício já refletidos na posição final; não se empregam quantidades atuais. Data30/12 inferida do calendário B3. Não é auditoria independente do livro intradiário.",
+                "ingestion_mode": "file_import",
+                "version": "",
+                "class_id": "",
+                "ticker": "",
+                "evidence_kind": "",
+                "quantities": "",
+                "supporting_sources": "",
+                "observed_events": "",
+                "expected_issued": "",
+                "expected_treasury": "",
+                "review_group": ""
+              }
+            ],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-30",
+          "2025-12-31"
+        ],
+        "events_review": "Cobertura documental completa dos intervalos efetivos por classe.",
+        "events_review_source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+        "events_location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+        "events_interval": [
+          "2025-12-30",
+          "2025-12-31"
+        ],
+        "events_reviews_applicable": [
+          {
+            "cnpj": "33592510000154",
+            "document_id": "155313",
+            "reference": "2025-12-31",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "status": "verified",
+            "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+            "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+            "reason": "Revisão retrospectiva na referência: capital de31/12 conciliado ao relatório anual e preço de fechamento do mesmo exercício. Cancelamentos/recompras do exercício já refletidos na posição final; não se empregam quantidades atuais. Data30/12 inferida do calendário B3. Não é auditoria independente do livro intradiário.",
+            "ingestion_mode": "file_import",
+            "version": "",
+            "class_id": "",
+            "ticker": "",
+            "evidence_kind": "",
+            "quantities": "",
+            "supporting_sources": "",
+            "observed_events": "",
+            "expected_issued": "",
+            "expected_treasury": "",
+            "review_group": ""
+          },
+          {
+            "cnpj": "33592510000154",
+            "document_id": "155313",
+            "reference": "2025-12-31",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "status": "verified",
+            "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+            "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+            "reason": "Revisão retrospectiva na referência: capital de31/12 conciliado ao relatório anual e preço de fechamento do mesmo exercício. Cancelamentos/recompras do exercício já refletidos na posição final; não se empregam quantidades atuais. Data30/12 inferida do calendário B3. Não é auditoria independente do livro intradiário.",
+            "ingestion_mode": "file_import",
+            "version": "",
+            "class_id": "",
+            "ticker": "",
+            "evidence_kind": "",
+            "quantities": "",
+            "supporting_sources": "",
+            "observed_events": "",
+            "expected_issued": "",
+            "expected_treasury": "",
+            "review_group": ""
+          }
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": false,
+        "events": true,
+        "capital_date": true
+      },
+      "valuation_state": "partial",
+      "reconstruction_state": "partial",
+      "component_coverage": {
+        "expected_classes": 2,
+        "valued_classes": 1,
+        "invalid_component": false
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "capital_reconciliation": {
+        "raw": [
+          {
+            "CNPJ_CIA": "33.592.510/0001-54",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "2",
+            "DENOM_CIA": "VALE S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "4539007",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "4539007",
+            "QT_ACAO_ORDIN_TESOURO": "270228",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "270228"
+          }
+        ],
+        "exact_totals": {
+          "ON": [
+            4539007568,
+            270227427
+          ],
+          "PN": [
+            12,
+            0
+          ]
+        },
+        "review": {
+          "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+          "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+          "reason": "Nota29(a) comprova contagens exatas em unidades e12 golden PN. CSV original4539007ON/270228tesouraria/PN0 não recupera precisão por multiplicador. Preservam-se ambos; total de mercado bloqueado por classe sem preço.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "4539007",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "4539007",
+            "QT_ACAO_ORDIN_TESOURO": "270228",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "270228"
+          }
+        }
+      },
+      "partial_value_exact": "307181418946.36",
+      "valuation_date": "2025-12-31",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2025-12-30"
+      ],
+      "price_sources": [
+        "documented_import"
+      ],
+      "supplier_observations": [
+        {
+          "query": {
+            "symbol": "VALE3.SA",
+            "start": "2024-11-13",
+            "end": "2026-11-14",
+            "library_version": "1.8.0"
+          },
+          "collected_at": "2026-11-13T17:09:27.675429+00:00",
+          "used_in_valuation": false,
+          "scope": "supplier_estimate_unverified_company_vs_class",
+          "info": {
+            "symbol": "VALE3.SA",
+            "currency": "BRL",
+            "marketCap": 269347291136,
+            "sharesOutstanding": 4255763713,
+            "floatShares": 3964157917
+          },
+          "shares_full": [
+            {
+              "date": "2024-11-14T00:00:00-03:00",
+              "shares": "4268720128"
+            },
+            {
+              "date": "2024-11-26T00:00:00-03:00",
+              "shares": "4268720128"
+            },
+            {
+              "date": "2024-11-26T00:00:00-03:00",
+              "shares": "4269449984"
+            },
+            {
+              "date": "2024-12-04T00:00:00-03:00",
+              "shares": "4301570048"
+            },
+            {
+              "date": "2024-12-04T00:00:00-03:00",
+              "shares": "4268720128"
+            },
+            {
+              "date": "2024-12-11T00:00:00-03:00",
+              "shares": "4268720128"
+            },
+            {
+              "date": "2024-12-11T00:00:00-03:00",
+              "shares": "4273009920"
+            },
+            {
+              "date": "2024-12-13T00:00:00-03:00",
+              "shares": "4429049856"
+            },
+            {
+              "date": "2024-12-14T00:00:00-03:00",
+              "shares": "4268720128"
+            },
+            {
+              "date": "2024-12-14T00:00:00-03:00",
+              "shares": "4333680128"
+            },
+            {
+              "date": "2024-12-31T00:00:00-03:00",
+              "shares": "4268720128"
+            },
+            {
+              "date": "2024-12-31T00:00:00-03:00",
+              "shares": "4283589888"
+            },
+            {
+              "date": "2025-01-04T00:00:00-03:00",
+              "shares": "4268720128"
+            },
+            {
+              "date": "2025-01-04T00:00:00-03:00",
+              "shares": "4349700096"
+            },
+            {
+              "date": "2025-01-22T00:00:00-03:00",
+              "shares": "4268720128"
+            },
+            {
+              "date": "2025-01-22T00:00:00-03:00",
+              "shares": "4290060032"
+            },
+            {
+              "date": "2025-02-08T00:00:00-03:00",
+              "shares": "4268720128"
+            },
+            {
+              "date": "2025-02-08T00:00:00-03:00",
+              "shares": "4292080128"
+            },
+            {
+              "date": "2025-02-11T00:00:00-03:00",
+              "shares": "4274020096"
+            },
+            {
+              "date": "2025-02-12T00:00:00-03:00",
+              "shares": "4274020096"
+            },
+            {
+              "date": "2025-02-13T00:00:00-03:00",
+              "shares": "4274020096"
+            },
+            {
+              "date": "2025-02-14T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-02-23T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-02-25T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-02-25T00:00:00-03:00",
+              "shares": "4308040192"
+            },
+            {
+              "date": "2025-03-06T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-03-11T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-03-11T00:00:00-03:00",
+              "shares": "4508349952"
+            },
+            {
+              "date": "2025-03-20T00:00:00-03:00",
+              "shares": "4276209920"
+            },
+            {
+              "date": "2025-03-20T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-03-28T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-04-01T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-04-01T00:00:00-03:00",
+              "shares": "4333530112"
+            },
+            {
+              "date": "2025-04-04T00:00:00-03:00",
+              "shares": "4429040128"
+            },
+            {
+              "date": "2025-04-04T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-04-11T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-04-15T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-04-24T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-04-25T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-04-26T00:00:00-03:00",
+              "shares": "4384520192"
+            },
+            {
+              "date": "2025-04-29T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-04-29T00:00:00-03:00",
+              "shares": "4369099776"
+            },
+            {
+              "date": "2025-04-30T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-05-07T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-05-09T00:00:00-03:00",
+              "shares": "4281730048"
+            },
+            {
+              "date": "2025-05-09T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-05-10T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-05-11T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-05-13T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-05-14T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-05-15T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-05-15T00:00:00-03:00",
+              "shares": "4289769984"
+            },
+            {
+              "date": "2025-05-16T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-05-17T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-05-21T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-05-22T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-05-23T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-05-24T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-05-27T00:00:00-03:00",
+              "shares": "4293280000"
+            },
+            {
+              "date": "2025-05-27T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-05-28T00:00:00-03:00",
+              "shares": "4282259968"
+            },
+            {
+              "date": "2025-05-28T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-05-29T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-05-30T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-05-31T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-05-31T00:00:00-03:00",
+              "shares": "4379389952"
+            },
+            {
+              "date": "2025-06-04T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-06-05T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-06-06T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-06-07T00:00:00-03:00",
+              "shares": "4274429952"
+            },
+            {
+              "date": "2025-06-08T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-06-10T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-06-11T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-06-13T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-06-13T00:00:00-03:00",
+              "shares": "4297059840"
+            },
+            {
+              "date": "2025-06-14T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-06-17T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-06-18T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-06-19T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-06-19T00:00:00-03:00",
+              "shares": "4282939904"
+            },
+            {
+              "date": "2025-06-21T00:00:00-03:00",
+              "shares": "4381660160"
+            },
+            {
+              "date": "2025-06-21T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-06-24T00:00:00-03:00",
+              "shares": "4322650112"
+            },
+            {
+              "date": "2025-06-24T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-06-28T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-07-01T00:00:00-03:00",
+              "shares": "4286619904"
+            },
+            {
+              "date": "2025-07-01T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-07-02T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-07-03T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-07-04T00:00:00-03:00",
+              "shares": "4288940032"
+            },
+            {
+              "date": "2025-07-04T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-07-08T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-07-09T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-07-10T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-07-12T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-07-15T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-07-17T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-07-23T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-07-24T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-07-24T00:00:00-03:00",
+              "shares": "4274729984"
+            },
+            {
+              "date": "2025-07-25T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-07-25T00:00:00-03:00",
+              "shares": "4335989760"
+            },
+            {
+              "date": "2025-07-26T00:00:00-03:00",
+              "shares": "4332389888"
+            },
+            {
+              "date": "2025-07-26T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-07-31T00:00:00-03:00",
+              "shares": "4346480128"
+            },
+            {
+              "date": "2025-07-31T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-08-01T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-08-05T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-08-12T00:00:00-03:00",
+              "shares": "4273410048"
+            },
+            {
+              "date": "2025-08-12T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-08-13T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-08-14T00:00:00-03:00",
+              "shares": "4412409856"
+            },
+            {
+              "date": "2025-08-14T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-08-15T00:00:00-03:00",
+              "shares": "4322319872"
+            },
+            {
+              "date": "2025-08-15T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-08-20T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-08-21T00:00:00-03:00",
+              "shares": "4288110080"
+            },
+            {
+              "date": "2025-08-21T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-08-27T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-09-02T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-09-10T00:00:00-03:00",
+              "shares": "4281690112"
+            },
+            {
+              "date": "2025-09-10T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-09-17T00:00:00-03:00",
+              "shares": "4268780032"
+            },
+            {
+              "date": "2025-09-17T00:00:00-03:00",
+              "shares": "4268778787"
+            },
+            {
+              "date": "2025-09-24T00:00:00-03:00",
+              "shares": "4293205647"
+            },
+            {
+              "date": "2025-09-24T00:00:00-03:00",
+              "shares": "4268778787"
+            },
+            {
+              "date": "2025-09-25T00:00:00-03:00",
+              "shares": "4268778775"
+            },
+            {
+              "date": "2025-09-25T00:00:00-03:00",
+              "shares": "4268778787"
+            },
+            {
+              "date": "2025-09-27T00:00:00-03:00",
+              "shares": "4352524316"
+            },
+            {
+              "date": "2025-09-27T00:00:00-03:00",
+              "shares": "4268778787"
+            },
+            {
+              "date": "2025-10-02T00:00:00-03:00",
+              "shares": "4268778775"
+            },
+            {
+              "date": "2025-10-02T00:00:00-03:00",
+              "shares": "4268778787"
+            },
+            {
+              "date": "2025-10-03T00:00:00-03:00",
+              "shares": "4268778775"
+            },
+            {
+              "date": "2025-10-03T00:00:00-03:00",
+              "shares": "4268778787"
+            },
+            {
+              "date": "2025-10-09T00:00:00-03:00",
+              "shares": "4268778775"
+            },
+            {
+              "date": "2025-10-09T00:00:00-03:00",
+              "shares": "4268778787"
+            },
+            {
+              "date": "2025-10-16T00:00:00-03:00",
+              "shares": "4268778775"
+            },
+            {
+              "date": "2025-10-16T00:00:00-03:00",
+              "shares": "4268778787"
+            },
+            {
+              "date": "2025-10-21T00:00:00-03:00",
+              "shares": "4268778775"
+            },
+            {
+              "date": "2025-10-22T00:00:00-03:00",
+              "shares": "4268778787"
+            },
+            {
+              "date": "2025-10-25T00:00:00-03:00",
+              "shares": "4268778787"
+            },
+            {
+              "date": "2025-10-25T00:00:00-03:00",
+              "shares": "4270853360"
+            },
+            {
+              "date": "2025-10-28T00:00:00-03:00",
+              "shares": "4268778787"
+            },
+            {
+              "date": "2025-10-28T00:00:00-03:00",
+              "shares": "4273624952"
+            },
+            {
+              "date": "2025-10-29T00:00:00-03:00",
+              "shares": "4268778775"
+            },
+            {
+              "date": "2025-10-29T00:00:00-03:00",
+              "shares": "4268778787"
+            },
+            {
+              "date": "2025-11-01T00:00:00-03:00",
+              "shares": "4268780153"
+            },
+            {
+              "date": "2025-11-05T00:00:00-03:00",
+              "shares": "4268780153"
+            },
+            {
+              "date": "2025-11-06T00:00:00-03:00",
+              "shares": "4268780141"
+            },
+            {
+              "date": "2025-11-06T00:00:00-03:00",
+              "shares": "4268780153"
+            },
+            {
+              "date": "2025-11-07T00:00:00-03:00",
+              "shares": "4283769763"
+            },
+            {
+              "date": "2025-11-07T00:00:00-03:00",
+              "shares": "4268780153"
+            },
+            {
+              "date": "2025-11-08T00:00:00-03:00",
+              "shares": "4316225687"
+            },
+            {
+              "date": "2025-11-08T00:00:00-03:00",
+              "shares": "4268780153"
+            },
+            {
+              "date": "2025-11-14T00:00:00-03:00",
+              "shares": "4274630468"
+            },
+            {
+              "date": "2025-11-15T00:00:00-03:00",
+              "shares": "4300827070"
+            },
+            {
+              "date": "2025-11-17T00:00:00-03:00",
+              "shares": "4268780154"
+            },
+            {
+              "date": "2026-01-13T00:00:00-03:00",
+              "shares": "4268780153"
+            },
+            {
+              "date": "2026-03-19T00:00:00-03:00",
+              "shares": "4268780154"
+            },
+            {
+              "date": "2026-03-31T00:00:00-03:00",
+              "shares": "4269514365"
+            },
+            {
+              "date": "2026-04-14T00:00:00-03:00",
+              "shares": "4365115793"
+            },
+            {
+              "date": "2026-04-16T00:00:00-03:00",
+              "shares": "4269514365"
+            },
+            {
+              "date": "2026-05-12T00:00:00-03:00",
+              "shares": "4263150965"
+            },
+            {
+              "date": "2026-06-12T00:00:00-03:00",
+              "shares": "4257407065"
+            },
+            {
+              "date": "2026-07-14T00:00:00-03:00",
+              "shares": "4255762765"
+            },
+            {
+              "date": "2026-07-22T00:00:00-03:00",
+              "shares": "4255762807"
+            },
+            {
+              "date": "2026-09-29T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-09-30T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-01T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-02T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-03T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-04T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-05T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-06T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-07T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-08T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-09T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-10T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-11T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-12T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-13T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-14T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-15T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-16T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-17T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-18T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-19T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-20T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-21T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-22T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-23T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-24T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-25T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-26T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-27T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-28T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-29T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-30T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-10-31T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-11-01T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-11-02T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-11-03T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-11-04T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-11-05T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-11-06T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-11-07T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-11-08T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-11-09T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-11-10T00:00:00-03:00",
+              "shares": "4255763725"
+            },
+            {
+              "date": "2026-11-10T00:00:00-03:00",
+              "shares": "4255762795"
+            },
+            {
+              "date": "2026-11-11T00:00:00-03:00",
+              "shares": "4255763725"
+            },
+            {
+              "date": "2026-11-12T00:00:00-03:00",
+              "shares": "4255763725"
+            },
+            {
+              "date": "2026-11-13T00:00:00-03:00",
+              "shares": "4255763725"
+            }
+          ],
+          "from_cache": true
+        }
+      ],
+      "source_research": []
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "current",
+      "requested_date": "2025-12-31",
+      "assessment_date": "2025-12-31",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2025-12-31",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "source_reference": "2025-01-01",
+            "valid_from": "2025-01-01",
+            "valid_to": "2025-12-31",
+            "ticker": "VALE3",
+            "ticker_original": "VALE3",
+            "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+            "location": "valor_mobiliario + geral; FCA ID 146330, referência 2025-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2025-12-31",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "1970-01-02",
+            "DT_CANCEL": "",
+            "DT_REG": "1970-01-02",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": null,
+    "valuation_mode": "retrospective",
+    "scenario": "current",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "capex_ambiguo:6.02.10",
+      "classe:PNE_GOLDEN:classe_sem_preco_negociado",
+      "valor_mercado_incompleto_precos"
+    ],
+    "warnings": [
+      "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+    ],
+    "tickers": [
+      "VALE3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "fcf",
+        "label": "FCO e CAPEX anuais",
+        "codes": [
+          "capex_ambiguo:6.02.10"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "fcf",
+          "label": "FCO e CAPEX anuais",
+          "codes": [
+            "capex_ambiguo:6.02.10"
+          ]
+        },
+        {
+          "requirement": "prices",
+          "label": "Preços compatíveis",
+          "codes": [
+            "classe:PNE_GOLDEN:classe_sem_preco_negociado"
+          ]
+        }
+      ],
+      "consequences": [
+        "valor_mercado_incompleto_precos"
+      ],
+      "all_issues": [
+        "capex_ambiguo:6.02.10",
+        "classe:PNE_GOLDEN:classe_sem_preco_negociado",
+        "valor_mercado_incompleto_precos"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": null
+  },
+  "requirements": {
+    "cnpj": "33592510000154",
+    "cvm": "004170",
+    "name": "VALE S.A.",
+    "scenario": "current",
+    "valuation_date": "2025-12-31",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "33592510000154",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "2",
+      "DENOM_CIA": "VALE S.A.",
+      "CD_CVM": "004170",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155313",
+      "DT_RECEB": "2026-03-12",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155313",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "004170"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": 48765000000.0,
+    "capex": 33390000000.0,
+    "fcf": null,
+    "provisional_fcf": 15375000000.0,
+    "fco_valid": true,
+    "capex_valid": false,
+    "accounting_status": "pending",
+    "accounting_issues": [
+      "capex_ambiguo:6.02.10"
+    ],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "48765000.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 48765000000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "-38463000.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -38463000000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Investimentos a Curto Prazo",
+        "raw_value": "1865000.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 1865000000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aplicações financeiras líquidas explicitadas na DFC do PDF, não aquisição operacional.",
+        "normalization_issue": null,
+        "review_source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2"
+      },
+      {
+        "code": "6.02.02",
+        "description": "Empréstimos e Adiantamentos concedidos",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.03",
+        "description": "Bloqueios e depósitos",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.04",
+        "description": "Adições em Investimentos",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.05",
+        "description": "Adições ao Imobilizado",
+        "raw_value": "-33390000.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -33390000000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 33390000000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento de caixa em imobilizado e intangível explicitado na DFC; não confundir com adições patrimoniais sem caixa.",
+        "normalization_issue": null,
+        "review_source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2"
+      },
+      {
+        "code": "6.02.06",
+        "description": "Desembolso relacionado à venda da VNC",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Receita de alienação não é desembolso de aquisição",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.07",
+        "description": "Recursos provenientes (desembolsos) da alienação de investimentos, líquidos",
+        "raw_value": "4674000.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 4674000000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Receita de alienação não é desembolso de aquisição",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.08",
+        "description": "Dividendos/JCP Recebidos",
+        "raw_value": "1719000.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 1719000000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.09",
+        "description": "Aquisição de subsidiária",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.10",
+        "description": "Outras atividades de investimentos",
+        "raw_value": "-605000.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -605000000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "classification_pending",
+        "calculation_message": "Classificação pendente",
+        "blocks_fcf": true,
+        "blocking_issues": [
+          "capex_ambiguo:6.02.10"
+        ],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Outras atividades de investimento líquidas de 605000 MIL (R$ 605 milhões): composição não localizada. Não equiparar a aplicação financeira ou CAPEX. Mantida pendência material.",
+        "normalization_issue": null,
+        "review_source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2"
+      },
+      {
+        "code": "6.02.11",
+        "description": "Aplicações em fundos de investimento",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.12",
+        "description": "Operações descontinuadas",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.13",
+        "description": "Pagamentos relacionados ao rompimento da barragem de Samarco",
+        "raw_value": "-12726000.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -12726000000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Desembolsos de reparação/provisão relativos a Samarco; divulgar separadamente. Não são aquisições operacionais do período.",
+        "normalization_issue": null,
+        "review_source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2"
+      },
+      {
+        "code": "6.02.14",
+        "description": "Pagamento antecipado relacionado à repactuação dos contratos de concessão ferroviária",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.03.05",
+        "description": "Arrendamentos - pagamentos",
+        "raw_value": "-971000.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -971000000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Arrendamento não incorporado automaticamente",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "current",
+      "requested_date": "2025-12-31",
+      "assessment_date": "2025-12-31",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2025-12-31",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "source_reference": "2025-01-01",
+            "valid_from": "2025-01-01",
+            "valid_to": "2025-12-31",
+            "ticker": "VALE3",
+            "ticker_original": "VALE3",
+            "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+            "location": "valor_mobiliario + geral; FCA ID 146330, referência 2025-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2025-12-31",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "1970-01-02",
+            "DT_CANCEL": "",
+            "DT_REG": "1970-01-02",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "fcf",
+        "label": "FCO e CAPEX anuais",
+        "codes": [
+          "capex_ambiguo:6.02.10"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "fcf",
+          "label": "FCO e CAPEX anuais",
+          "codes": [
+            "capex_ambiguo:6.02.10"
+          ]
+        },
+        {
+          "requirement": "prices",
+          "label": "Preços compatíveis",
+          "codes": [
+            "classe:PNE_GOLDEN:classe_sem_preco_negociado"
+          ]
+        }
+      ],
+      "consequences": [
+        "valor_mercado_incompleto_precos"
+      ],
+      "all_issues": [
+        "capex_ambiguo:6.02.10",
+        "classe:PNE_GOLDEN:classe_sem_preco_negociado",
+        "valor_mercado_incompleto_precos"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "fcf",
+    "valuation_state": "partial",
+    "reconstruction_state": "partial",
+    "component_coverage": {
+      "expected_classes": 2,
+      "valued_classes": 1,
+      "invalid_component": false
+    },
+    "accounting_observations": [
+      {
+        "code": "6.02.02",
+        "description": "Empréstimos e Adiantamentos concedidos",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.03",
+        "description": "Bloqueios e depósitos",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.04",
+        "description": "Adições em Investimentos",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      },
+      {
+        "code": "6.02.06",
+        "description": "Desembolso relacionado à venda da VNC",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Receita de alienação não é desembolso de aquisição"
+      },
+      {
+        "code": "6.02.09",
+        "description": "Aquisição de subsidiária",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      },
+      {
+        "code": "6.02.11",
+        "description": "Aplicações em fundos de investimento",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.12",
+        "description": "Operações descontinuadas",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      },
+      {
+        "code": "6.02.14",
+        "description": "Pagamento antecipado relacionado à repactuação dos contratos de concessão ferroviária",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      }
+    ],
+    "accounting_observation_count": 8,
+    "accounting_blocking_item_count": 1,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": false,
+      "identity": true,
+      "quantities": true,
+      "prices": false,
+      "events": true,
+      "capital_date": true
+    },
+    "scale_valid": true,
+    "capital_scale": null,
+    "capital_position_date": "2025-12-31",
+    "capital_valid_to": "2025-12-31",
+    "capital_scale_sources": null,
+    "capital_scale_basis": null,
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31"
+      },
+      "PNE_GOLDEN": {
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "33.592.510/0001-54",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "2",
+        "DENOM_CIA": "VALE S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "4539007",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "4539007",
+        "QT_ACAO_ORDIN_TESOURO": "270228",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "270228"
+      }
+    ],
+    "capital_reconciliation": {
+      "raw": [
+        {
+          "CNPJ_CIA": "33.592.510/0001-54",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "2",
+          "DENOM_CIA": "VALE S.A.",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "4539007",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "4539007",
+          "QT_ACAO_ORDIN_TESOURO": "270228",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "270228"
+        }
+      ],
+      "exact_totals": {
+        "ON": [
+          4539007568,
+          270227427
+        ],
+        "PN": [
+          12,
+          0
+        ]
+      },
+      "review": {
+        "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+        "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+        "reason": "Nota29(a) comprova contagens exatas em unidades e12 golden PN. CSV original4539007ON/270228tesouraria/PN0 não recupera precisão por multiplicador. Preservam-se ambos; total de mercado bloqueado por classe sem preço.",
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "4539007",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "4539007",
+          "QT_ACAO_ORDIN_TESOURO": "270228",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "270228"
+        }
+      }
+    },
+    "assets": [
+      {
+        "cnpj": "33592510000154",
+        "cvm": "004170",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "VALE3",
+        "ticker_original": "VALE3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "146330",
+        "source_reference": "2025-01-01",
+        "source_version": "1",
+        "source_trading_from": "2017-12-22",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 146330, referência 2025-01-01, versão 1",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "33592510000154",
+        "cvm": "004170",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "VALE3",
+        "ticker_original": "VALE3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "156281",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2017-12-22",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 156281, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "33592510000154",
+        "cvm": "004170",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "VALE3",
+        "ticker_original": "VALE3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "146330",
+        "source_reference": "2025-01-01",
+        "source_version": "1",
+        "source_trading_from": "2017-12-22",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 146330, referência 2025-01-01, versão 1",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "VALE3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "identity_conflict": false,
+        "issued": "4539007568",
+        "issued_exact": "4539007568",
+        "treasury": "270227427",
+        "treasury_exact": "270227427",
+        "outstanding": 4268780141,
+        "outstanding_exact": "4268780141",
+        "precision": "exact_override",
+        "quantity_source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+        "quantity_location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "position_basis": null,
+        "position_time": null,
+        "position_timezone": null,
+        "price": "71.96",
+        "price_date": "2025-12-30",
+        "price_provider": "documented_import",
+        "price_source": "https://vale.com/documents/d/guest/relatorio-anual-2025_14042026",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": "307181418946.36",
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": null,
+        "quote_collected_at": null,
+        "adjustment_basis": null,
+        "unit_evidence": null,
+        "position_records": [
+          {
+            "cnpj": "33592510000154",
+            "document_id": "155313",
+            "reference": "2025-12-31",
+            "version": "2",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "4539007568",
+            "treasury": "270227427",
+            "scale": "",
+            "precision": "exact_override",
+            "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+            "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+            "reconciliation_reason": "Nota29(a) comprova contagens exatas em unidades e12 golden PN. CSV original4539007ON/270228tesouraria/PN0 não recupera precisão por multiplicador. Preservam-se ambos; total de mercado bloqueado por classe sem preço.",
+            "ingestion_mode": "file_import",
+            "capital_record_id": "70054c0e3c16623316a0dc7cc988c047a96f45acace8c6b1543dc0e0fcba912e"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": null,
+        "capital_document_id": null,
+        "capital_document_type": null,
+        "capital_document_version": null,
+        "position_sources": [
+          {
+            "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+            "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+            "record_id": "70054c0e3c16623316a0dc7cc988c047a96f45acace8c6b1543dc0e0fcba912e",
+            "capital_document_id": null,
+            "source_reference": null
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+            "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+            "record_id": "70054c0e3c16623316a0dc7cc988c047a96f45acace8c6b1543dc0e0fcba912e",
+            "capital_document_id": null,
+            "source_reference": null
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": "ok"
+      },
+      {
+        "class_id": "PNE_GOLDEN",
+        "kind": "PN",
+        "ticker": null,
+        "tradable": false,
+        "identity_source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+        "identity_conflict": false,
+        "issued": "12",
+        "issued_exact": "12",
+        "treasury": "0",
+        "treasury_exact": "0",
+        "outstanding": 12,
+        "outstanding_exact": "12",
+        "precision": "exact_override",
+        "quantity_source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+        "quantity_location": "PDF físico81 nota29(a):12 ações golden preferenciais, sem cotação independente",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "position_basis": null,
+        "position_time": null,
+        "position_timezone": null,
+        "price": null,
+        "price_date": null,
+        "price_provider": null,
+        "price_source": null,
+        "currency": null,
+        "adjusted": null,
+        "value_exact": null,
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": null,
+        "quote_collected_at": null,
+        "adjustment_basis": null,
+        "unit_evidence": null,
+        "position_records": [
+          {
+            "cnpj": "33592510000154",
+            "document_id": "155313",
+            "reference": "2025-12-31",
+            "version": "2",
+            "class_id": "PNE_GOLDEN",
+            "kind": "PN",
+            "issued": "12",
+            "treasury": "0",
+            "scale": "",
+            "precision": "exact_override",
+            "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+            "location": "PDF físico81 nota29(a):12 ações golden preferenciais, sem cotação independente",
+            "reconciliation_reason": "Nota29(a) comprova contagens exatas em unidades e12 golden PN. CSV original4539007ON/270228tesouraria/PN0 não recupera precisão por multiplicador. Preservam-se ambos; total de mercado bloqueado por classe sem preço.",
+            "ingestion_mode": "file_import",
+            "capital_record_id": "441abb5c7e34b9c6420a5101cdc73ca9c4ef8b80dea8f4c15b519a13b4040e2f"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": null,
+        "capital_document_id": null,
+        "capital_document_type": null,
+        "capital_document_version": null,
+        "position_sources": [
+          {
+            "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+            "location": "PDF físico81 nota29(a):12 ações golden preferenciais, sem cotação independente",
+            "record_id": "441abb5c7e34b9c6420a5101cdc73ca9c4ef8b80dea8f4c15b519a13b4040e2f",
+            "capital_document_id": null,
+            "source_reference": null
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+            "location": "PDF físico81 nota29(a):12 ações golden preferenciais, sem cotação independente",
+            "record_id": "441abb5c7e34b9c6420a5101cdc73ca9c4ef8b80dea8f4c15b519a13b4040e2f",
+            "capital_document_id": null,
+            "source_reference": null
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": null
+      }
+    ],
+    "quote_dates": [
+      "2025-12-30"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [
+      "PNE_GOLDEN"
+    ],
+    "events": {
+      "verified": true,
+      "reason": "Cobertura documental completa dos intervalos efetivos por classe.",
+      "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+      "interval": [
+        "2025-12-30",
+        "2025-12-31"
+      ],
+      "required_interval": [
+        "2025-12-30",
+        "2025-12-31"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "VALE3",
+          "position_date": "2025-12-31",
+          "quote_date": "2025-12-30",
+          "required_interval": [
+            "2025-12-30",
+            "2025-12-31"
+          ],
+          "direction": "backward",
+          "needs_reconciliation": true
+        },
+        {
+          "class_id": "PNE_GOLDEN",
+          "ticker": null,
+          "position_date": "2025-12-31",
+          "quote_date": null,
+          "required_interval": null,
+          "direction": "unknown",
+          "needs_reconciliation": null
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "VALE3",
+          "from_date": "2025-12-30",
+          "to_date": "2025-12-31",
+          "quote_date_basis": "class_price",
+          "verified": true,
+          "mode": "documented_review",
+          "reviews": [
+            {
+              "cnpj": "33592510000154",
+              "document_id": "155313",
+              "reference": "2025-12-31",
+              "from_date": "2025-12-30",
+              "to_date": "2025-12-31",
+              "status": "verified",
+              "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+              "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+              "reason": "Revisão retrospectiva na referência: capital de31/12 conciliado ao relatório anual e preço de fechamento do mesmo exercício. Cancelamentos/recompras do exercício já refletidos na posição final; não se empregam quantidades atuais. Data30/12 inferida do calendário B3. Não é auditoria independente do livro intradiário.",
+              "ingestion_mode": "file_import",
+              "version": "",
+              "class_id": "",
+              "ticker": "",
+              "evidence_kind": "",
+              "quantities": "",
+              "supporting_sources": "",
+              "observed_events": "",
+              "expected_issued": "",
+              "expected_treasury": "",
+              "review_group": ""
+            }
+          ],
+          "capital_invariance_verified": false,
+          "capital_invariance_reviews": []
+        },
+        {
+          "class_id": "PNE_GOLDEN",
+          "ticker": null,
+          "from_date": "2025-12-30",
+          "to_date": "2025-12-31",
+          "quote_date_basis": "common_valuation_date_without_class_price",
+          "verified": true,
+          "mode": "documented_review",
+          "reviews": [
+            {
+              "cnpj": "33592510000154",
+              "document_id": "155313",
+              "reference": "2025-12-31",
+              "from_date": "2025-12-30",
+              "to_date": "2025-12-31",
+              "status": "verified",
+              "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+              "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+              "reason": "Revisão retrospectiva na referência: capital de31/12 conciliado ao relatório anual e preço de fechamento do mesmo exercício. Cancelamentos/recompras do exercício já refletidos na posição final; não se empregam quantidades atuais. Data30/12 inferida do calendário B3. Não é auditoria independente do livro intradiário.",
+              "ingestion_mode": "file_import",
+              "version": "",
+              "class_id": "",
+              "ticker": "",
+              "evidence_kind": "",
+              "quantities": "",
+              "supporting_sources": "",
+              "observed_events": "",
+              "expected_issued": "",
+              "expected_treasury": "",
+              "review_group": ""
+            }
+          ],
+          "capital_invariance_verified": false,
+          "capital_invariance_reviews": []
+        }
+      ],
+      "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+      "reviews": [
+        {
+          "cnpj": "33592510000154",
+          "document_id": "155313",
+          "reference": "2025-12-31",
+          "from_date": "2025-12-30",
+          "to_date": "2025-12-31",
+          "status": "verified",
+          "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+          "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+          "reason": "Revisão retrospectiva na referência: capital de31/12 conciliado ao relatório anual e preço de fechamento do mesmo exercício. Cancelamentos/recompras do exercício já refletidos na posição final; não se empregam quantidades atuais. Data30/12 inferida do calendário B3. Não é auditoria independente do livro intradiário.",
+          "ingestion_mode": "file_import",
+          "version": "",
+          "class_id": "",
+          "ticker": "",
+          "evidence_kind": "",
+          "quantities": "",
+          "supporting_sources": "",
+          "observed_events": "",
+          "expected_issued": "",
+          "expected_treasury": "",
+          "review_group": ""
+        },
+        {
+          "cnpj": "33592510000154",
+          "document_id": "155313",
+          "reference": "2025-12-31",
+          "from_date": "2025-12-30",
+          "to_date": "2025-12-31",
+          "status": "verified",
+          "source": "https://api.mziq.com/mzfilemanager/v2/d/53207d1c-63b4-48f1-96b7-19869fae19fe/a07481cc-5a25-5356-cffa-99bdb817cb90?origin=2",
+          "location": "PDF físico81 nota29(a): contagens exatas por classe e tesouraria",
+          "reason": "Revisão retrospectiva na referência: capital de31/12 conciliado ao relatório anual e preço de fechamento do mesmo exercício. Cancelamentos/recompras do exercício já refletidos na posição final; não se empregam quantidades atuais. Data30/12 inferida do calendário B3. Não é auditoria independente do livro intradiário.",
+          "ingestion_mode": "file_import",
+          "version": "",
+          "class_id": "",
+          "ticker": "",
+          "evidence_kind": "",
+          "quantities": "",
+          "supporting_sources": "",
+          "observed_events": "",
+          "expected_issued": "",
+          "expected_treasury": "",
+          "review_group": ""
+        }
+      ]
+    },
+    "missing_evidence": [],
+    "source_research": [],
+    "quote_date_audit": [],
+    "market_cap": null,
+    "partial_value": 307181418946.36,
+    "yield_percent": null,
+    "supplier_estimates": [
+      {
+        "symbol": "VALE3.SA",
+        "collected_at": "2026-11-13T17:09:27.675429+00:00",
+        "market_cap": 269347291136,
+        "used_in_valuation": false
+      }
+    ],
+    "issues": [
+      "capex_ambiguo:6.02.10",
+      "classe:PNE_GOLDEN:classe_sem_preco_negociado",
+      "valor_mercado_incompleto_precos"
+    ],
+    "warnings": [
+      "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+    ]
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false
+}

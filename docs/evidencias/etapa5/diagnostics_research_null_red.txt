@@ -1,0 +1,18 @@
+test_source_with_no_missing_information_does_not_abort_real_processing (test_stage5_diagnostics.TemporalMatrixTests.test_source_with_no_missing_information_does_not_abort_real_processing) ... ERROR
+
+======================================================================
+ERROR: test_source_with_no_missing_information_does_not_abort_real_processing (test_stage5_diagnostics.TemporalMatrixTests.test_source_with_no_missing_information_does_not_abort_real_processing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage5_diagnostics.py", line 19, in test_source_with_no_missing_information_does_not_abort_real_processing
+    row=requirements_audit([company],bundle)['rows'][0]
+        ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\src\fcf\diagnostics.py", line 64, in requirements_audit
+    missing.extend({**gap,'origin':'source_research'} for gap in finding.get('missing_information',[])
+                                                                 ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'NoneType' object is not iterable
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+FAILED (errors=1)

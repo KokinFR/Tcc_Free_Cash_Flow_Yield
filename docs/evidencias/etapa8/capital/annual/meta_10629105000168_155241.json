@@ -1,0 +1,82 @@
+{
+  "cnpj": "10629105000168",
+  "name": "PRIO S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "10629105000168",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "PRIO S.A.",
+    "CD_CVM": "022187",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155241",
+    "DT_RECEB": "2026-03-10",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155241",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "022187"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:02:25.894397+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155241&numVersao=1&numProtocolo=022187DFP311220250100155241-70&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:02:26.403277+00:00",
+      "status": 200,
+      "bytes": 4263,
+      "sha256": "e62431e3f759b3c944f33718b800c1bf00dcd10ba8dd7c23e23a6fdb8c349bd7",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_10629105000168_155241_attempt1_e62431e3f759.bin",
+      "issue": "resposta_nao_e_pacote_nativo_zip"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155241",
+      "collected_at": "2026-11-15T02:02:26.759745+00:00",
+      "status": 200,
+      "bytes": 162,
+      "sha256": "e15e3a98fde5cb4b4b853cf158ab12d5211dfda5b782a98175dc436e04efded4",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_10629105000168_155241_attempt2_e15e3a98fde5.bin",
+      "issue": "resposta_nao_e_pacote_nativo_zip"
+    }
+  ],
+  "expected": {
+    "cnpj": "10629105000168",
+    "cvm": "022187",
+    "document_id": "155241",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjIxODciLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_10629105000168_2026.json",
+    "sha256": "e70c6bb01649e859435d393b4fa830ce10a12797e6d2bf748c17b8e349b5c48f"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "022187",
+      "companyName": "PRIO S.A.",
+      "tradingName": "PRIO"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "10/03/2026 22:46:25",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155241",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155241&numVersao=1&numProtocolo=022187DFP311220250100155241-70&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-10T22:46:25",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "PRIO S.A."
+  },
+  "status": "source_unavailable"
+}

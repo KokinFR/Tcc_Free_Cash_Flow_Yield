@@ -1,0 +1,189 @@
+{
+  "operation": "local_parser_migration",
+  "before_assets": 868,
+  "after_assets": 873,
+  "before_companies": 339,
+  "after_companies": 341,
+  "report": {
+    "checked_at": "2026-11-14T04:04:03.229539+00:00",
+    "years": [
+      {
+        "year": 2025,
+        "action": "reprocessed",
+        "network_attempted": false,
+        "refresh_status": "not_requested",
+        "parser_version": "fca-identity-v3",
+        "coverage_policy": 3,
+        "checked_at": "2026-11-14T04:04:03.229539+00:00",
+        "before_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "source_check_age_days": null,
+        "refresh_due": true,
+        "refresh_max_age_days": 7,
+        "after_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "collected_at": null,
+        "source_changed": false,
+        "parsed_at": "2026-11-14T04:04:03.229539+00:00",
+        "last_checked_at": null,
+        "source_validity": {
+          "references": [
+            "2025-01-01"
+          ],
+          "coverage_from": "2025-01-01",
+          "coverage_to": "2025-12-31",
+          "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+        },
+        "available": true
+      },
+      {
+        "year": 2026,
+        "action": "reprocessed",
+        "network_attempted": false,
+        "refresh_status": "not_requested",
+        "parser_version": "fca-identity-v3",
+        "coverage_policy": 3,
+        "checked_at": "2026-11-14T04:04:03.229539+00:00",
+        "before_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "source_check_age_days": null,
+        "refresh_due": true,
+        "refresh_max_age_days": 7,
+        "after_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "collected_at": null,
+        "source_changed": false,
+        "parsed_at": "2026-11-14T04:04:03.229539+00:00",
+        "last_checked_at": null,
+        "source_validity": {
+          "references": [
+            "2026-01-01"
+          ],
+          "coverage_from": "2026-01-01",
+          "coverage_to": "2026-12-31",
+          "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+        },
+        "available": true
+      }
+    ],
+    "errors": [],
+    "refresh_requested": false,
+    "network_allowed": false,
+    "max_age_days": 7,
+    "policy": "Parser migration reuses preserved bytes; source refresh is explicit, TTL controlled and limited to one request per year."
+  },
+  "restored_companies": {
+    "09346601000125": [
+      {
+        "cnpj": "09346601000125",
+        "cvm": "021610",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "B3SA3",
+        "ticker_original": "B3SA3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "144895",
+        "source_reference": "2025-01-01",
+        "source_version": "1",
+        "source_trading_from": "2008-08-20",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 144895, referência 2025-01-01, versão 1",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false
+      },
+      {
+        "cnpj": "09346601000125",
+        "cvm": "021610",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "B3SA3",
+        "ticker_original": "B3SA3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "158175",
+        "source_reference": "2026-01-01",
+        "source_version": "2",
+        "source_trading_from": "2008-08-20",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 158175, referência 2026-01-01, versão 2",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false
+      }
+    ],
+    "02351144000118": [
+      {
+        "cnpj": "02351144000118",
+        "cvm": "020800",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "TGMA3",
+        "ticker_original": "tgma3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "148769",
+        "source_reference": "2025-01-01",
+        "source_version": "1",
+        "source_trading_from": "2007-08-03",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 148769, referência 2025-01-01, versão 1",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false
+      },
+      {
+        "cnpj": "02351144000118",
+        "cvm": "020800",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "TGMA3",
+        "ticker_original": "tgma3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "156431",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2007-08-03",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 156431, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false
+      }
+    ]
+  },
+  "source_checks": [
+    {
+      "year": "2025",
+      "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+      "snapshot": "data/market/identity_snapshots/62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+      "preserved": true
+    },
+    {
+      "year": "2026",
+      "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+      "snapshot": "data/market/identity_snapshots/b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+      "preserved": true
+    }
+  ],
+  "capital_and_quotes_unchanged": true,
+  "note": "Cadastro reprocessado com os mesmos bytes; collected_at permanece desconhecido no legado, sem afirmar uma coleta nova."
+}

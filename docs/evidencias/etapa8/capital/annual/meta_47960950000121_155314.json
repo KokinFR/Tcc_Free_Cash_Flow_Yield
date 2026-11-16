@@ -1,0 +1,92 @@
+{
+  "cnpj": "47960950000121",
+  "name": "MAGAZINE LUIZA S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "47960950000121",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "MAGAZINE LUIZA S.A.",
+    "CD_CVM": "022470",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155314",
+    "DT_RECEB": "2026-03-12",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155314",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "022470"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:05:40.816680+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155314&numVersao=1&numProtocolo=022470DFP311220250100155314-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:05:41.269157+00:00",
+      "status": 200,
+      "bytes": 4261,
+      "sha256": "adf623fde4d65def892400c198bcc301478ab01782fbcb7363b6bfb8cc811b77",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_47960950000121_155314_attempt1_adf623fde4d6.bin",
+      "issue": "resposta_nao_e_pacote_nativo_zip"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155314",
+      "collected_at": "2026-11-15T02:05:42.147854+00:00",
+      "status": 200,
+      "bytes": 8270448,
+      "sha256": "8a073ad7a490489c4c4ae5b80f51cc25e019091d053e5482acb5940f8da742e5",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_47960950000121_155314_attempt2_8a073ad7a490.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "47960950000121",
+    "cvm": "022470",
+    "document_id": "155314",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjI0NzAiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_47960950000121_2026.json",
+    "sha256": "25de8b8c3e031530c4dd19cc81214366c50da8cba77838a1a93fe6fd271a12f7"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "022470",
+      "companyName": "MAGAZINE LUIZA S.A.",
+      "tradingName": "MAGAZ LUIZA"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "12/03/2026 18:57:56",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155314",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155314&numVersao=1&numProtocolo=022470DFP311220250100155314-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-12T18:57:56",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "MAGAZINE LUIZA S.A."
+  },
+  "members": [
+    "022470DFP31-12-2025v1.xml",
+    "155314_022470_14112026230608.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_47960950000121_155314_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155314",
+  "sha256": "8a073ad7a490489c4c4ae5b80f51cc25e019091d053e5482acb5940f8da742e5",
+  "bytes": 8270448
+}

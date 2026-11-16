@@ -1,0 +1,3986 @@
+{
+  "run_id": "20261115T083740_ebceb69b",
+  "scenario": "latest",
+  "company": {
+    "cnpj": "02800026000140",
+    "cvm": "017973",
+    "name": "COGNA EDUCAÇÃO S.A.",
+    "sector": "Emp. Adm. Part. - Educação",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "02800026000140",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "2",
+      "DENOM_CIA": "COGNA EDUCAÇÃO S.A.",
+      "CD_CVM": "017973",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155805",
+      "DT_RECEB": "2026-03-27",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155805",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "017973"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 1285616000.0,
+      "capex": 515606000.0,
+      "fcf": 770010000.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "1285616.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 1285616000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-753101.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -753101000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Resgate de Títulos e Valores Mobiliários",
+          "raw_value": "190011.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 190011000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "Adições de Imobilizado",
+          "raw_value": "-146462.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -146462000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 146462000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.03",
+          "description": "Adições de Intangível",
+          "raw_value": "-369144.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -369144000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 369144000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.04",
+          "description": "Adiantamento e empréstimo a terceiros",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.05",
+          "description": "Aquisições de Controle Líquidas dos Caixas Adquiridos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.06",
+          "description": "Aquisição de Controladas",
+          "raw_value": "-19095.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -19095000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.07",
+          "description": "Recebimento de Valores Cedidos em Caixa",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.08",
+          "description": "Recebimento pela venda de controladas",
+          "raw_value": "9903.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 9903000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.09",
+          "description": "Recebimento de valores na venda de imóveis",
+          "raw_value": "5585.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 5585000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.10",
+          "description": "Caixa adquirido em combinação de negócio",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.11",
+          "description": "Recebimento de dividendos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.12",
+          "description": "Caixa cedido em operação descontinuada",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.13",
+          "description": "Aquisição de cotas de investimento (FIDC)",
+          "raw_value": "-2000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -2000000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.14",
+          "description": "Aquisição participação de não controladores",
+          "raw_value": "-421670.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -421670000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.15",
+          "description": "Pagamento de dividendos a não controladores",
+          "raw_value": "-229.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -229000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.03.08",
+          "description": "Pagamento de arrendamento por direito de uso",
+          "raw_value": "-209622.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -209622000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente",
+          "economic_decision": "exclude",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "observations": [
+        {
+          "code": "6.02.04",
+          "description": "Adiantamento e empréstimo a terceiros",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.05",
+          "description": "Aquisições de Controle Líquidas dos Caixas Adquiridos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.07",
+          "description": "Recebimento de Valores Cedidos em Caixa",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Receita de alienação não é desembolso de aquisição"
+        },
+        {
+          "code": "6.02.10",
+          "description": "Caixa adquirido em combinação de negócio",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.11",
+          "description": "Recebimento de dividendos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.12",
+          "description": "Caixa cedido em operação descontinuada",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        }
+      ],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "02.800.026/0001-40",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "2",
+        "DENOM_CIA": "COGNA EDUCAÇÃO S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "2064266831",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "2064266831",
+        "QT_ACAO_ORDIN_TESOURO": "68678656",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "68678656"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "partial_value": 3133073539.4227653,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "COGN3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 156605, referência 2026-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": 2064266831,
+          "treasury": 68678656,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "quantity_location": "DFP composição de capital ID155805 e FRE ID157048 / capital ID350594",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "02.800.026/0001-40",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "2",
+              "DENOM_CIA": "COGNA EDUCAÇÃO S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "2064266831",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "2064266831",
+              "QT_ACAO_ORDIN_TESOURO": "68678656",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "68678656"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "02.800.026/0001-40",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "14",
+                "ID_Documento": "157048",
+                "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+                "ID_Capital_Social": "350594",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2025-12-18",
+                "Valor_Capital": "8294523742.78",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "2064266831",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "2064266831"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "02800026000140",
+              "document_id": "155805",
+              "reference": "2025-12-31",
+              "version": "2",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": 2064266831,
+              "treasury": 68678656,
+              "scale": "1",
+              "precision": "exact_cross_source",
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155805 e FRE ID157048 / capital ID350594",
+              "unit_evidence": {
+                "method": "exact_cross_source_counts",
+                "dfp_raw": {
+                  "CNPJ_CIA": "02.800.026/0001-40",
+                  "DT_REFER": "2025-12-31",
+                  "VERSAO": "2",
+                  "DENOM_CIA": "COGNA EDUCAÇÃO S.A.",
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "2064266831",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "2064266831",
+                  "QT_ACAO_ORDIN_TESOURO": "68678656",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "68678656"
+                },
+                "fre_records": [
+                  {
+                    "CNPJ_Companhia": "02.800.026/0001-40",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "14",
+                    "ID_Documento": "157048",
+                    "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+                    "ID_Capital_Social": "350594",
+                    "Tipo_Capital": "Capital Integralizado",
+                    "Data_Autorizacao_Aprovacao": "2025-12-18",
+                    "Valor_Capital": "8294523742.78",
+                    "Prazo_Integralizacao": "",
+                    "Quantidade_Acoes_Ordinarias": "2064266831",
+                    "Quantidade_Acoes_Preferenciais": "0",
+                    "Quantidade_Total_Acoes": "2064266831"
+                  }
+                ],
+                "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+              },
+              "ingestion_mode": "automatic_cvm_reconciliation",
+              "capital_record_id": "0bf75ecda6e64b6dd24f5ea8f7ab30b0b103a64711770773fd01003f1e41da43"
+            }
+          ],
+          "position_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155805 e FRE ID157048 / capital ID350594",
+              "record_id": "0bf75ecda6e64b6dd24f5ea8f7ab30b0b103a64711770773fd01003f1e41da43",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155805 e FRE ID157048 / capital ID350594",
+              "record_id": "0bf75ecda6e64b6dd24f5ea8f7ab30b0b103a64711770773fd01003f1e41da43",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "price": 1.5700000524520874,
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/COGN3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "COGN3",
+            "symbol": "COGN3.SA",
+            "date": "2026-11-13",
+            "price": 1.5700000524520874,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-15T03:02:23.209110+00:00",
+            "source": "https://finance.yahoo.com/quote/COGN3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "1.5700000524520874",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-15",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-16",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "exchange_timezone": "America/Sao_Paulo",
+            "collection_local_date": "2026-11-15",
+            "session_end_at": "2026-11-13T17:00:00-03:00",
+            "session_completed": true,
+            "library_version": "1.8.0",
+            "query_id": "2cf2b83fc6add153c1c3e6e5beb1b4051ba9d3ae98f10d691600c199f5020df2",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\2cf2b83fc6add153c1c3e6e5beb1b4051ba9d3ae98f10d691600c199f5020df2_1794711743582436600.json.gz",
+            "snapshot_sha256": "990d51d048f6864d5b54bd65a96469c9ee29682d4699de225c91a3b3fb257189",
+            "from_cache": true,
+            "requested_date": "2026-11-15",
+            "valuation_mode": "latest"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [
+            {
+              "ticker": "COGN3",
+              "symbol": "COGN3.SA",
+              "date": "2026-11-12",
+              "price": 1.5800000429153442,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:04:08.098899+00:00",
+              "source": "https://finance.yahoo.com/quote/COGN3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "1.5800000429153442",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "b03d732b90e575b56ac6defd142e32f4b5595eecbce9abb798c9d312b0c8affa",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\b03d732b90e575b56ac6defd142e32f4b5595eecbce9abb798c9d312b0c8affa_1794589448672041700.json.gz",
+              "snapshot_sha256": "5ed1c651234a948c827f162285faaa7de223495e0d2482cd17552e3ea050442d",
+              "requested_date": "2026-11-13",
+              "valuation_mode": "latest"
+            }
+          ],
+          "yfinance_status": "ok",
+          "outstanding": 1995588175,
+          "issued_exact": "2064266831",
+          "treasury_exact": "68678656",
+          "outstanding_exact": "1995588175",
+          "value": 3133073539.4227653,
+          "value_exact": "3133073539.4227653695064950"
+        }
+      ],
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "warnings": [],
+      "evidence": {
+        "cnpj": "02800026000140",
+        "document_id": "155805",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "COGN3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 156605, referência 2026-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": 2064266831,
+            "treasury": 68678656,
+            "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "quantity_location": "DFP composição de capital ID155805 e FRE ID157048 / capital ID350594",
+            "precision": "exact_cross_source",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "02.800.026/0001-40",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "2",
+                "DENOM_CIA": "COGNA EDUCAÇÃO S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "2064266831",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "2064266831",
+                "QT_ACAO_ORDIN_TESOURO": "68678656",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "68678656"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "02.800.026/0001-40",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "14",
+                  "ID_Documento": "157048",
+                  "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+                  "ID_Capital_Social": "350594",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-12-18",
+                  "Valor_Capital": "8294523742.78",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "2064266831",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "2064266831"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "position_records": [
+              {
+                "cnpj": "02800026000140",
+                "document_id": "155805",
+                "reference": "2025-12-31",
+                "version": "2",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": 2064266831,
+                "treasury": 68678656,
+                "scale": "1",
+                "precision": "exact_cross_source",
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155805 e FRE ID157048 / capital ID350594",
+                "unit_evidence": {
+                  "method": "exact_cross_source_counts",
+                  "dfp_raw": {
+                    "CNPJ_CIA": "02.800.026/0001-40",
+                    "DT_REFER": "2025-12-31",
+                    "VERSAO": "2",
+                    "DENOM_CIA": "COGNA EDUCAÇÃO S.A.",
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "2064266831",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "2064266831",
+                    "QT_ACAO_ORDIN_TESOURO": "68678656",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "68678656"
+                  },
+                  "fre_records": [
+                    {
+                      "CNPJ_Companhia": "02.800.026/0001-40",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "14",
+                      "ID_Documento": "157048",
+                      "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+                      "ID_Capital_Social": "350594",
+                      "Tipo_Capital": "Capital Integralizado",
+                      "Data_Autorizacao_Aprovacao": "2025-12-18",
+                      "Valor_Capital": "8294523742.78",
+                      "Prazo_Integralizacao": "",
+                      "Quantidade_Acoes_Ordinarias": "2064266831",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "2064266831"
+                    }
+                  ],
+                  "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                  "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+                },
+                "ingestion_mode": "automatic_cvm_reconciliation",
+                "capital_record_id": "0bf75ecda6e64b6dd24f5ea8f7ab30b0b103a64711770773fd01003f1e41da43"
+              }
+            ],
+            "position_sources": [
+              {
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155805 e FRE ID157048 / capital ID350594",
+                "record_id": "0bf75ecda6e64b6dd24f5ea8f7ab30b0b103a64711770773fd01003f1e41da43",
+                "capital_document_id": null,
+                "source_reference": null
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155805 e FRE ID157048 / capital ID350594",
+                "record_id": "0bf75ecda6e64b6dd24f5ea8f7ab30b0b103a64711770773fd01003f1e41da43",
+                "capital_document_id": null,
+                "source_reference": null
+              }
+            ],
+            "price": 1.5700000524520874,
+            "price_date": "2026-11-13",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/COGN3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "COGN3",
+              "symbol": "COGN3.SA",
+              "date": "2026-11-13",
+              "price": 1.5700000524520874,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-15T03:02:23.209110+00:00",
+              "source": "https://finance.yahoo.com/quote/COGN3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "1.5700000524520874",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-15",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-16",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-15",
+              "session_end_at": "2026-11-13T17:00:00-03:00",
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "2cf2b83fc6add153c1c3e6e5beb1b4051ba9d3ae98f10d691600c199f5020df2",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\2cf2b83fc6add153c1c3e6e5beb1b4051ba9d3ae98f10d691600c199f5020df2_1794711743582436600.json.gz",
+              "snapshot_sha256": "990d51d048f6864d5b54bd65a96469c9ee29682d4699de225c91a3b3fb257189",
+              "from_cache": true,
+              "requested_date": "2026-11-15",
+              "valuation_mode": "latest"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [
+              {
+                "ticker": "COGN3",
+                "symbol": "COGN3.SA",
+                "date": "2026-11-12",
+                "price": 1.5800000429153442,
+                "currency": "BRL",
+                "adjusted": "false",
+                "provider": "yfinance",
+                "collected_at": "2026-11-13T17:04:08.098899+00:00",
+                "source": "https://finance.yahoo.com/quote/COGN3.SA/history/",
+                "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+                "yahoo_close": "1.5800000429153442",
+                "split_factor_after_quote": "1",
+                "split_reconciliation_complete": true,
+                "adjustment_basis": "reconstructed_trade_date",
+                "events_observed_through": "2026-11-13",
+                "params": {
+                  "start": "2025-12-17",
+                  "end": "2026-11-14",
+                  "interval": "1d",
+                  "auto_adjust": false,
+                  "back_adjust": false,
+                  "actions": true,
+                  "repair": false,
+                  "keepna": true,
+                  "rounding": false,
+                  "prepost": false,
+                  "timeout": 15
+                },
+                "ingestion_mode": "provider",
+                "library_version": "1.8.0",
+                "query_id": "b03d732b90e575b56ac6defd142e32f4b5595eecbce9abb798c9d312b0c8affa",
+                "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\b03d732b90e575b56ac6defd142e32f4b5595eecbce9abb798c9d312b0c8affa_1794589448672041700.json.gz",
+                "snapshot_sha256": "5ed1c651234a948c827f162285faaa7de223495e0d2482cd17552e3ea050442d",
+                "requested_date": "2026-11-13",
+                "valuation_mode": "latest"
+              }
+            ],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "02800026000140",
+            "document_id": "155805",
+            "reference": "2025-12-31",
+            "version": "2",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 2064266831,
+            "treasury": 68678656,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155805 e FRE ID157048 / capital ID350594",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "02.800.026/0001-40",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "2",
+                "DENOM_CIA": "COGNA EDUCAÇÃO S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "2064266831",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "2064266831",
+                "QT_ACAO_ORDIN_TESOURO": "68678656",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "68678656"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "02.800.026/0001-40",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "14",
+                  "ID_Documento": "157048",
+                  "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+                  "ID_Capital_Social": "350594",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-12-18",
+                  "Valor_Capital": "8294523742.78",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "2064266831",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "2064266831"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation",
+            "capital_record_id": "0bf75ecda6e64b6dd24f5ea8f7ab30b0b103a64711770773fd01003f1e41da43"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ],
+            "records": [
+              {
+                "cnpj": "02800026000140",
+                "document_id": "155805",
+                "reference": "2025-12-31",
+                "version": "2",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": 2064266831,
+                "treasury": 68678656,
+                "scale": "1",
+                "precision": "exact_cross_source",
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155805 e FRE ID157048 / capital ID350594",
+                "unit_evidence": {
+                  "method": "exact_cross_source_counts",
+                  "dfp_raw": {
+                    "CNPJ_CIA": "02.800.026/0001-40",
+                    "DT_REFER": "2025-12-31",
+                    "VERSAO": "2",
+                    "DENOM_CIA": "COGNA EDUCAÇÃO S.A.",
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "2064266831",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "2064266831",
+                    "QT_ACAO_ORDIN_TESOURO": "68678656",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "68678656"
+                  },
+                  "fre_records": [
+                    {
+                      "CNPJ_Companhia": "02.800.026/0001-40",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "14",
+                      "ID_Documento": "157048",
+                      "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+                      "ID_Capital_Social": "350594",
+                      "Tipo_Capital": "Capital Integralizado",
+                      "Data_Autorizacao_Aprovacao": "2025-12-18",
+                      "Valor_Capital": "8294523742.78",
+                      "Prazo_Integralizacao": "",
+                      "Quantidade_Acoes_Ordinarias": "2064266831",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "2064266831"
+                    }
+                  ],
+                  "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                  "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+                },
+                "ingestion_mode": "automatic_cvm_reconciliation",
+                "capital_record_id": "0bf75ecda6e64b6dd24f5ea8f7ab30b0b103a64711770773fd01003f1e41da43"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "0bf75ecda6e64b6dd24f5ea8f7ab30b0b103a64711770773fd01003f1e41da43"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "latest",
+        "valuation_date": "2026-11-15",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "capital_scale_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155805 e FRE ID157048 / capital ID350594",
+            "record_id": "0bf75ecda6e64b6dd24f5ea8f7ab30b0b103a64711770773fd01003f1e41da43"
+          }
+        ],
+        "capital_scale_basis": "documented_sources_agree_on_units",
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "COGN3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "COGN3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price",
+            "verified": false,
+            "mode": "missing",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-31",
+          "2026-11-13"
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "valuation_state": "partial",
+      "reconstruction_state": "complete",
+      "component_coverage": {
+        "expected_classes": 1,
+        "valued_classes": 1,
+        "invalid_component": false
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "partial_value_exact": "3133073539.4227653695064950",
+      "valuation_date": "2026-11-15",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2026-11-13"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "date_audit": [
+        {
+          "cnpj": "02800026000140",
+          "class_id": "ON",
+          "ticker": "COGN3",
+          "requested_date": "2026-11-15",
+          "quote_requested_date": "2026-11-15",
+          "effective_quote_date": "2026-11-13",
+          "collected_at": "2026-11-15T03:02:23.209110+00:00",
+          "collected_at_local": "2026-11-15T00:02:23.209110-03:00",
+          "collected_after_run_started": false,
+          "provider": "yfinance",
+          "quote_from_cache": true,
+          "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\2cf2b83fc6add153c1c3e6e5beb1b4051ba9d3ae98f10d691600c199f5020df2_1794711743582436600.json.gz",
+          "snapshot_sha256": "990d51d048f6864d5b54bd65a96469c9ee29682d4699de225c91a3b3fb257189",
+          "requested_in_collection": true,
+          "same_collection": true,
+          "latest_attempt_status": "ok",
+          "latest_attempt_collected_at": "2026-11-15T03:02:23.209110+00:00",
+          "freshness_status": "prior_close_after_refresh",
+          "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+        }
+      ],
+      "source_research": [
+        {
+          "cnpj": "02800026000140",
+          "scenario": "latest",
+          "document_id": "155805",
+          "reference": "2025-12-31",
+          "version": "2",
+          "status": "partial",
+          "checked_at": "2026-11-15T11:28:09.041056+00:00",
+          "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 2 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+          "missing_information": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 58779453 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ],
+          "supporting_sources": [
+            {
+              "cnpj": "02800026000140",
+              "ipe": {
+                "CNPJ_Companhia": "02.800.026/0001-40",
+                "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+                "Codigo_CVM": "17973",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Consolidada",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-10",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "017973IPE011020260112205193-92",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587384&numSequencia=1112090&numVersao=1",
+                "cnpj": "02800026000140"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587384&numSequencia=1112090&numVersao=1",
+              "started_at": "2026-11-15T11:07:27.877686+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587384&numSequencia=1112090&numVersao=1",
+                  "status": 200,
+                  "bytes": 102646,
+                  "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112090_v1_9573b908f6be.pdf",
+                  "sha256": "9573b908f6beb8f31b8c4e20b950d579b0b4c274d1398fdbde420998e533df95",
+                  "collected_at": "2026-11-15T11:07:28.386896+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112090_v1_9573b908f6be.pdf",
+              "sha256": "9573b908f6beb8f31b8c4e20b950d579b0b4c274d1398fdbde420998e533df95",
+              "status": "retrieved",
+              "pages": 4,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112090_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:28.465429+00:00"
+            },
+            {
+              "cnpj": "02800026000140",
+              "ipe": {
+                "CNPJ_Companhia": "02.800.026/0001-40",
+                "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+                "Codigo_CVM": "17973",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-10",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "017973IPE011020260142981288-60",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587344&numSequencia=1112050&numVersao=1",
+                "cnpj": "02800026000140"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587344&numSequencia=1112050&numVersao=1",
+              "started_at": "2026-11-15T11:07:27.893698+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587344&numSequencia=1112050&numVersao=1",
+                  "status": 200,
+                  "bytes": 558363,
+                  "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112050_v1_bffd10d7a4cb.pdf",
+                  "sha256": "bffd10d7a4cb045c1ee8513b3ef5d5ada6e80f387cff89dabe47a134ae2fa2ea",
+                  "collected_at": "2026-11-15T11:07:29.275690+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112050_v1_bffd10d7a4cb.pdf",
+              "sha256": "bffd10d7a4cb045c1ee8513b3ef5d5ada6e80f387cff89dabe47a134ae2fa2ea",
+              "status": "retrieved",
+              "pages": 25,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112050_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:29.425694+00:00"
+            },
+            {
+              "cnpj": "02800026000140",
+              "ipe": {
+                "CNPJ_Companhia": "02.800.026/0001-40",
+                "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+                "Codigo_CVM": "17973",
+                "Data_Referencia": "2026-11-11",
+                "Categoria": "Fato Relevante",
+                "Tipo": "",
+                "Especie": "",
+                "Assunto": "Programa de Recompra de Ações",
+                "Data_Entrega": "2026-11-11",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "017973IPE111120260179786188-70",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587991&numSequencia=1112697&numVersao=1",
+                "cnpj": "02800026000140"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587991&numSequencia=1112697&numVersao=1",
+              "started_at": "2026-11-15T11:14:53.410857+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587991&numSequencia=1112697&numVersao=1",
+                  "status": 200,
+                  "bytes": 232181,
+                  "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112697_v1_2ab933566db5.pdf",
+                  "sha256": "2ab933566db5ec727b74ec7f3a3dea9aceb45b766eb3fc89777ddd1077a77196",
+                  "collected_at": "2026-11-15T11:14:54.631908+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112697_v1_2ab933566db5.pdf",
+              "sha256": "2ab933566db5ec727b74ec7f3a3dea9aceb45b766eb3fc89777ddd1077a77196",
+              "status": "retrieved",
+              "pages": 4,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112697_v1_pages.json",
+              "finished_at": "2026-11-15T11:14:54.702076+00:00"
+            },
+            {
+              "cnpj": "02800026000140",
+              "ipe": {
+                "CNPJ_Companhia": "02.800.026/0001-40",
+                "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+                "Codigo_CVM": "17973",
+                "Data_Referencia": "2026-11-11",
+                "Categoria": "Reunião da Administração",
+                "Tipo": "Conselho de Administração",
+                "Especie": "Ata",
+                "Assunto": "Programa de Recompra de Ações",
+                "Data_Entrega": "2026-11-11",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "017973IPE111120260122966563-05",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587985&numSequencia=1112691&numVersao=1",
+                "cnpj": "02800026000140"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587985&numSequencia=1112691&numVersao=1",
+              "started_at": "2026-11-15T11:14:53.421244+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587985&numSequencia=1112691&numVersao=1",
+                  "status": 200,
+                  "bytes": 135826,
+                  "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112691_v1_677e326c8106.pdf",
+                  "sha256": "677e326c8106d54a3d5d65ad3741297a047b9b37fa66956032234cfa5e497344",
+                  "collected_at": "2026-11-15T11:14:54.569861+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112691_v1_677e326c8106.pdf",
+              "sha256": "677e326c8106d54a3d5d65ad3741297a047b9b37fa66956032234cfa5e497344",
+              "status": "retrieved",
+              "pages": 8,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112691_v1_pages.json",
+              "finished_at": "2026-11-15T11:14:54.627892+00:00"
+            }
+          ],
+          "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+          "active_market_records_modified": false
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "COGN3",
+            "ticker_original": "COGN3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 156605, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "1998-12-01",
+            "DT_CANCEL": "",
+            "DT_REG": "1998-12-01",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": null,
+    "valuation_mode": "latest",
+    "scenario": "latest",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [],
+    "tickers": [
+      "COGN3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": null
+  },
+  "requirements": {
+    "cnpj": "02800026000140",
+    "cvm": "017973",
+    "name": "COGNA EDUCAÇÃO S.A.",
+    "scenario": "latest",
+    "valuation_date": "2026-11-15",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "02800026000140",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "2",
+      "DENOM_CIA": "COGNA EDUCAÇÃO S.A.",
+      "CD_CVM": "017973",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155805",
+      "DT_RECEB": "2026-03-27",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155805",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "017973"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": 1285616000.0,
+    "capex": 515606000.0,
+    "fcf": 770010000.0,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": true,
+    "accounting_status": "validated",
+    "accounting_issues": [],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "1285616.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 1285616000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "-753101.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -753101000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Resgate de Títulos e Valores Mobiliários",
+        "raw_value": "190011.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 190011000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.02",
+        "description": "Adições de Imobilizado",
+        "raw_value": "-146462.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -146462000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 146462000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.03",
+        "description": "Adições de Intangível",
+        "raw_value": "-369144.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -369144000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 369144000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.04",
+        "description": "Adiantamento e empréstimo a terceiros",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.05",
+        "description": "Aquisições de Controle Líquidas dos Caixas Adquiridos",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.06",
+        "description": "Aquisição de Controladas",
+        "raw_value": "-19095.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -19095000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.07",
+        "description": "Recebimento de Valores Cedidos em Caixa",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Receita de alienação não é desembolso de aquisição",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.08",
+        "description": "Recebimento pela venda de controladas",
+        "raw_value": "9903.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 9903000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.09",
+        "description": "Recebimento de valores na venda de imóveis",
+        "raw_value": "5585.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 5585000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Receita de alienação não é desembolso de aquisição",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.10",
+        "description": "Caixa adquirido em combinação de negócio",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.11",
+        "description": "Recebimento de dividendos",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.12",
+        "description": "Caixa cedido em operação descontinuada",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.13",
+        "description": "Aquisição de cotas de investimento (FIDC)",
+        "raw_value": "-2000.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -2000000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.14",
+        "description": "Aquisição participação de não controladores",
+        "raw_value": "-421670.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -421670000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.15",
+        "description": "Pagamento de dividendos a não controladores",
+        "raw_value": "-229.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -229000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.03.08",
+        "description": "Pagamento de arrendamento por direito de uso",
+        "raw_value": "-209622.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -209622000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Arrendamento não incorporado automaticamente",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "COGN3",
+            "ticker_original": "COGN3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 156605, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "1998-12-01",
+            "DT_CANCEL": "",
+            "DT_REG": "1998-12-01",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "events",
+    "valuation_state": "partial",
+    "reconstruction_state": "complete",
+    "component_coverage": {
+      "expected_classes": 1,
+      "valued_classes": 1,
+      "invalid_component": false
+    },
+    "accounting_observations": [
+      {
+        "code": "6.02.04",
+        "description": "Adiantamento e empréstimo a terceiros",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.05",
+        "description": "Aquisições de Controle Líquidas dos Caixas Adquiridos",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      },
+      {
+        "code": "6.02.07",
+        "description": "Recebimento de Valores Cedidos em Caixa",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Receita de alienação não é desembolso de aquisição"
+      },
+      {
+        "code": "6.02.10",
+        "description": "Caixa adquirido em combinação de negócio",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.11",
+        "description": "Recebimento de dividendos",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.12",
+        "description": "Caixa cedido em operação descontinuada",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      }
+    ],
+    "accounting_observation_count": 6,
+    "accounting_blocking_item_count": 0,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": true,
+      "identity": true,
+      "quantities": true,
+      "prices": true,
+      "events": false,
+      "capital_date": false
+    },
+    "scale_valid": true,
+    "capital_scale": 1.0,
+    "capital_position_date": "2025-12-31",
+    "capital_valid_to": "2025-12-31",
+    "capital_scale_sources": [
+      {
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "location": "DFP composição de capital ID155805 e FRE ID157048 / capital ID350594",
+        "record_id": "0bf75ecda6e64b6dd24f5ea8f7ab30b0b103a64711770773fd01003f1e41da43"
+      }
+    ],
+    "capital_scale_basis": "documented_sources_agree_on_units",
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "02.800.026/0001-40",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "2",
+        "DENOM_CIA": "COGNA EDUCAÇÃO S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "2064266831",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "2064266831",
+        "QT_ACAO_ORDIN_TESOURO": "68678656",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "68678656"
+      }
+    ],
+    "capital_reconciliation": null,
+    "assets": [
+      {
+        "cnpj": "02800026000140",
+        "cvm": "017973",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "COGN3",
+        "ticker_original": "COGN3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "144296",
+        "source_reference": "2025-01-01",
+        "source_version": "1",
+        "source_trading_from": "2012-11-30",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 144296, referência 2025-01-01, versão 1",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "02800026000140",
+        "cvm": "017973",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "COGN3",
+        "ticker_original": "COGN3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "156605",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2012-11-30",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 156605, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "02800026000140",
+        "cvm": "017973",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "COGN3",
+        "ticker_original": "COGN3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "156605",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2012-11-30",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 156605, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "COGN3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "identity_conflict": false,
+        "issued": 2064266831,
+        "issued_exact": "2064266831",
+        "treasury": 68678656,
+        "treasury_exact": "68678656",
+        "outstanding": 1995588175,
+        "outstanding_exact": "1995588175",
+        "precision": "exact_cross_source",
+        "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "quantity_location": "DFP composição de capital ID155805 e FRE ID157048 / capital ID350594",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "position_basis": null,
+        "position_time": null,
+        "position_timezone": null,
+        "price": 1.5700000524520874,
+        "price_date": "2026-11-13",
+        "price_provider": "yfinance",
+        "price_source": "https://finance.yahoo.com/quote/COGN3.SA/history/",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": "3133073539.4227653695064950",
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": "2026-11-15",
+        "quote_collected_at": "2026-11-15T03:02:23.209110+00:00",
+        "adjustment_basis": "reconstructed_trade_date",
+        "unit_evidence": {
+          "method": "exact_cross_source_counts",
+          "dfp_raw": {
+            "CNPJ_CIA": "02.800.026/0001-40",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "2",
+            "DENOM_CIA": "COGNA EDUCAÇÃO S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "2064266831",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "2064266831",
+            "QT_ACAO_ORDIN_TESOURO": "68678656",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "68678656"
+          },
+          "fre_records": [
+            {
+              "CNPJ_Companhia": "02.800.026/0001-40",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "14",
+              "ID_Documento": "157048",
+              "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+              "ID_Capital_Social": "350594",
+              "Tipo_Capital": "Capital Integralizado",
+              "Data_Autorizacao_Aprovacao": "2025-12-18",
+              "Valor_Capital": "8294523742.78",
+              "Prazo_Integralizacao": "",
+              "Quantidade_Acoes_Ordinarias": "2064266831",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "2064266831"
+            }
+          ],
+          "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+          "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+        },
+        "position_records": [
+          {
+            "cnpj": "02800026000140",
+            "document_id": "155805",
+            "reference": "2025-12-31",
+            "version": "2",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 2064266831,
+            "treasury": 68678656,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155805 e FRE ID157048 / capital ID350594",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "02.800.026/0001-40",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "2",
+                "DENOM_CIA": "COGNA EDUCAÇÃO S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "2064266831",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "2064266831",
+                "QT_ACAO_ORDIN_TESOURO": "68678656",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "68678656"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "02.800.026/0001-40",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "14",
+                  "ID_Documento": "157048",
+                  "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+                  "ID_Capital_Social": "350594",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-12-18",
+                  "Valor_Capital": "8294523742.78",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "2064266831",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "2064266831"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation",
+            "capital_record_id": "0bf75ecda6e64b6dd24f5ea8f7ab30b0b103a64711770773fd01003f1e41da43"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": null,
+        "capital_document_id": null,
+        "capital_document_type": null,
+        "capital_document_version": null,
+        "position_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155805 e FRE ID157048 / capital ID350594",
+            "record_id": "0bf75ecda6e64b6dd24f5ea8f7ab30b0b103a64711770773fd01003f1e41da43",
+            "capital_document_id": null,
+            "source_reference": null
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155805 e FRE ID157048 / capital ID350594",
+            "record_id": "0bf75ecda6e64b6dd24f5ea8f7ab30b0b103a64711770773fd01003f1e41da43",
+            "capital_document_id": null,
+            "source_reference": null
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": "ok"
+      }
+    ],
+    "quote_dates": [
+      "2026-11-13"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [],
+    "events": {
+      "verified": false,
+      "reason": null,
+      "source": null,
+      "interval": null,
+      "required_interval": [
+        "2025-12-31",
+        "2026-11-13"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "COGN3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "COGN3",
+          "from_date": "2025-12-31",
+          "to_date": "2026-11-13",
+          "quote_date_basis": "class_price",
+          "verified": false,
+          "mode": "missing",
+          "reviews": [],
+          "capital_invariance_verified": false,
+          "capital_invariance_reviews": []
+        }
+      ],
+      "location": null,
+      "reviews": []
+    },
+    "missing_evidence": [
+      {
+        "requirement": "events",
+        "code": "eventos_societarios_nao_verificados",
+        "class_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "COGN3",
+            "position_date": "2025-12-31",
+            "quote_date": "2026-11-13",
+            "required_interval": [
+              "2025-12-31",
+              "2026-11-13"
+            ],
+            "direction": "forward",
+            "needs_reconciliation": true
+          }
+        ],
+        "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+      },
+      {
+        "requirement": "capital_date",
+        "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+        "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+      },
+      {
+        "requirement": "capital_date",
+        "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+        "origin": "source_research"
+      },
+      {
+        "requirement": "events",
+        "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 58779453 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+        "origin": "source_research"
+      }
+    ],
+    "source_research": [
+      {
+        "cnpj": "02800026000140",
+        "scenario": "latest",
+        "document_id": "155805",
+        "reference": "2025-12-31",
+        "version": "2",
+        "status": "partial",
+        "checked_at": "2026-11-15T11:28:09.041056+00:00",
+        "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 2 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+        "missing_information": [
+          {
+            "requirement": "capital_date",
+            "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+          },
+          {
+            "requirement": "events",
+            "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 58779453 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+          }
+        ],
+        "supporting_sources": [
+          {
+            "cnpj": "02800026000140",
+            "ipe": {
+              "CNPJ_Companhia": "02.800.026/0001-40",
+              "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+              "Codigo_CVM": "17973",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Consolidada",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-10",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "017973IPE011020260112205193-92",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587384&numSequencia=1112090&numVersao=1",
+              "cnpj": "02800026000140"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587384&numSequencia=1112090&numVersao=1",
+            "started_at": "2026-11-15T11:07:27.877686+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587384&numSequencia=1112090&numVersao=1",
+                "status": 200,
+                "bytes": 102646,
+                "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112090_v1_9573b908f6be.pdf",
+                "sha256": "9573b908f6beb8f31b8c4e20b950d579b0b4c274d1398fdbde420998e533df95",
+                "collected_at": "2026-11-15T11:07:28.386896+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112090_v1_9573b908f6be.pdf",
+            "sha256": "9573b908f6beb8f31b8c4e20b950d579b0b4c274d1398fdbde420998e533df95",
+            "status": "retrieved",
+            "pages": 4,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112090_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:28.465429+00:00"
+          },
+          {
+            "cnpj": "02800026000140",
+            "ipe": {
+              "CNPJ_Companhia": "02.800.026/0001-40",
+              "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+              "Codigo_CVM": "17973",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-10",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "017973IPE011020260142981288-60",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587344&numSequencia=1112050&numVersao=1",
+              "cnpj": "02800026000140"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587344&numSequencia=1112050&numVersao=1",
+            "started_at": "2026-11-15T11:07:27.893698+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587344&numSequencia=1112050&numVersao=1",
+                "status": 200,
+                "bytes": 558363,
+                "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112050_v1_bffd10d7a4cb.pdf",
+                "sha256": "bffd10d7a4cb045c1ee8513b3ef5d5ada6e80f387cff89dabe47a134ae2fa2ea",
+                "collected_at": "2026-11-15T11:07:29.275690+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112050_v1_bffd10d7a4cb.pdf",
+            "sha256": "bffd10d7a4cb045c1ee8513b3ef5d5ada6e80f387cff89dabe47a134ae2fa2ea",
+            "status": "retrieved",
+            "pages": 25,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112050_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:29.425694+00:00"
+          },
+          {
+            "cnpj": "02800026000140",
+            "ipe": {
+              "CNPJ_Companhia": "02.800.026/0001-40",
+              "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+              "Codigo_CVM": "17973",
+              "Data_Referencia": "2026-11-11",
+              "Categoria": "Fato Relevante",
+              "Tipo": "",
+              "Especie": "",
+              "Assunto": "Programa de Recompra de Ações",
+              "Data_Entrega": "2026-11-11",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "017973IPE111120260179786188-70",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587991&numSequencia=1112697&numVersao=1",
+              "cnpj": "02800026000140"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587991&numSequencia=1112697&numVersao=1",
+            "started_at": "2026-11-15T11:14:53.410857+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587991&numSequencia=1112697&numVersao=1",
+                "status": 200,
+                "bytes": 232181,
+                "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112697_v1_2ab933566db5.pdf",
+                "sha256": "2ab933566db5ec727b74ec7f3a3dea9aceb45b766eb3fc89777ddd1077a77196",
+                "collected_at": "2026-11-15T11:14:54.631908+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112697_v1_2ab933566db5.pdf",
+            "sha256": "2ab933566db5ec727b74ec7f3a3dea9aceb45b766eb3fc89777ddd1077a77196",
+            "status": "retrieved",
+            "pages": 4,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112697_v1_pages.json",
+            "finished_at": "2026-11-15T11:14:54.702076+00:00"
+          },
+          {
+            "cnpj": "02800026000140",
+            "ipe": {
+              "CNPJ_Companhia": "02.800.026/0001-40",
+              "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+              "Codigo_CVM": "17973",
+              "Data_Referencia": "2026-11-11",
+              "Categoria": "Reunião da Administração",
+              "Tipo": "Conselho de Administração",
+              "Especie": "Ata",
+              "Assunto": "Programa de Recompra de Ações",
+              "Data_Entrega": "2026-11-11",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "017973IPE111120260122966563-05",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587985&numSequencia=1112691&numVersao=1",
+              "cnpj": "02800026000140"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587985&numSequencia=1112691&numVersao=1",
+            "started_at": "2026-11-15T11:14:53.421244+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587985&numSequencia=1112691&numVersao=1",
+                "status": 200,
+                "bytes": 135826,
+                "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112691_v1_677e326c8106.pdf",
+                "sha256": "677e326c8106d54a3d5d65ad3741297a047b9b37fa66956032234cfa5e497344",
+                "collected_at": "2026-11-15T11:14:54.569861+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112691_v1_677e326c8106.pdf",
+            "sha256": "677e326c8106d54a3d5d65ad3741297a047b9b37fa66956032234cfa5e497344",
+            "status": "retrieved",
+            "pages": 8,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112691_v1_pages.json",
+            "finished_at": "2026-11-15T11:14:54.627892+00:00"
+          }
+        ],
+        "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+        "active_market_records_modified": false
+      }
+    ],
+    "quote_date_audit": [
+      {
+        "cnpj": "02800026000140",
+        "class_id": "ON",
+        "ticker": "COGN3",
+        "requested_date": "2026-11-15",
+        "quote_requested_date": "2026-11-15",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-15T03:02:23.209110+00:00",
+        "collected_at_local": "2026-11-15T00:02:23.209110-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": true,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\2cf2b83fc6add153c1c3e6e5beb1b4051ba9d3ae98f10d691600c199f5020df2_1794711743582436600.json.gz",
+        "snapshot_sha256": "990d51d048f6864d5b54bd65a96469c9ee29682d4699de225c91a3b3fb257189",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-15T03:02:23.209110+00:00",
+        "freshness_status": "prior_close_after_refresh",
+        "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+      }
+    ],
+    "market_cap": null,
+    "partial_value": 3133073539.4227653,
+    "yield_percent": null,
+    "supplier_estimates": [],
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": []
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false,
+  "stage10_supplementary_research": [
+    {
+      "cnpj": "02800026000140",
+      "name": "COGNA EDUCAÇÃO S.A.",
+      "run_id": "20261115T034006_58923370",
+      "annual_document": {
+        "CNPJ_CIA": "02800026000140",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "2",
+        "DENOM_CIA": "COGNA EDUCAÇÃO S.A.",
+        "CD_CVM": "017973",
+        "CATEG_DOC": "DFP",
+        "ID_DOC": "155805",
+        "DT_RECEB": "2026-03-27",
+        "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155805",
+        "archive": "dfp_cia_aberta_2025.zip",
+        "selection_issues": [],
+        "cvm_codes_observed": [
+          "017973"
+        ],
+        "exercise": "2025",
+        "older_reference_restatement": false
+      },
+      "fcf": 770010000.0,
+      "requested_date": "2026-11-15",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "COGN3",
+          "issued": 2064266831,
+          "treasury": 68678656,
+          "position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false
+        }
+      ],
+      "position_earliest": "2025-12-31",
+      "price_latest": "2026-11-13",
+      "monthly_reference_latest": "2026-10",
+      "monthly_documents": [
+        {
+          "CNPJ_Companhia": "02.800.026/0001-40",
+          "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+          "Codigo_CVM": "17973",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Consolidada",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-10",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "017973IPE011020260112205193-92",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587384&numSequencia=1112090&numVersao=1",
+          "cnpj": "02800026000140"
+        },
+        {
+          "CNPJ_Companhia": "02.800.026/0001-40",
+          "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+          "Codigo_CVM": "17973",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-10",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "017973IPE011020260142981288-60",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587344&numSequencia=1112050&numVersao=1",
+          "cnpj": "02800026000140"
+        }
+      ],
+      "event_documents": [
+        {
+          "CNPJ_Companhia": "02.800.026/0001-40",
+          "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+          "Codigo_CVM": "17973",
+          "Data_Referencia": "2026-05-08",
+          "Categoria": "Assembleia",
+          "Tipo": "AGE",
+          "Especie": "Ata",
+          "Assunto": "Alterar a redação do caput do artigo 5º do Estatuto Social da Companhia para refletir o novo capital social e a subsequente consolidação do Estatuto Social da Companhia.",
+          "Data_Entrega": "2026-05-08",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "017973IPE080520260164270296-55",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1518998&numSequencia=1043704&numVersao=1",
+          "cnpj": "02800026000140"
+        },
+        {
+          "CNPJ_Companhia": "02.800.026/0001-40",
+          "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+          "Codigo_CVM": "17973",
+          "Data_Referencia": "2026-05-08",
+          "Categoria": "Assembleia",
+          "Tipo": "AGE",
+          "Especie": "Edital de Convocação",
+          "Assunto": "Alteração Estatuto Social para refletir novo capital social e consolidação",
+          "Data_Entrega": "2026-04-28",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "017973IPE080520260145205193-02",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1509559&numSequencia=1034265&numVersao=1",
+          "cnpj": "02800026000140"
+        },
+        {
+          "CNPJ_Companhia": "02.800.026/0001-40",
+          "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+          "Codigo_CVM": "17973",
+          "Data_Referencia": "2026-05-08",
+          "Categoria": "Assembleia",
+          "Tipo": "AGE",
+          "Especie": "Proposta da Administração",
+          "Assunto": "Alteração Estatuto Social para refletir novo capital social e consolidação",
+          "Data_Entrega": "2026-04-28",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "017973IPE080520260147493089-45",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1509560&numSequencia=1034266&numVersao=1",
+          "cnpj": "02800026000140"
+        },
+        {
+          "CNPJ_Companhia": "02.800.026/0001-40",
+          "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+          "Codigo_CVM": "17973",
+          "Data_Referencia": "2026-04-27",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Ata",
+          "Assunto": "Destinação dos Resultados||Distribuição de Dividendos/Juros sobre Capital Próprio||Eleição de Membros dos Conselhos de Administração e Fiscal||Remuneração dos Administradores e Conselheiros||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-04-27",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "017973IPE270420260187359754-31",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1509142&numSequencia=1033848&numVersao=1",
+          "cnpj": "02800026000140"
+        },
+        {
+          "CNPJ_Companhia": "02.800.026/0001-40",
+          "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+          "Codigo_CVM": "17973",
+          "Data_Referencia": "2026-04-27",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Edital de Convocação",
+          "Assunto": "Destinação dos Resultados||Eleição de Membros dos Conselhos de Administração e Fiscal||Remuneração dos Administradores e Conselheiros||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-03-27",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "017973IPE270420260128725897-07",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1496288&numSequencia=1020994&numVersao=1",
+          "cnpj": "02800026000140"
+        },
+        {
+          "CNPJ_Companhia": "02.800.026/0001-40",
+          "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+          "Codigo_CVM": "17973",
+          "Data_Referencia": "2026-04-27",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Proposta da Administração",
+          "Assunto": "Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras Remuneração dos Administradores e Conselheiros Destinação dos Resultados Eleição de Membros do Conselho Fiscal",
+          "Data_Entrega": "2026-03-27",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "017973IPE270420260186103142-08",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1496292&numSequencia=1020998&numVersao=1",
+          "cnpj": "02800026000140"
+        },
+        {
+          "CNPJ_Companhia": "02.800.026/0001-40",
+          "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+          "Codigo_CVM": "17973",
+          "Data_Referencia": "2026-03-16",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Bonificação/Desdobramento",
+          "Data_Entrega": "2026-03-16",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "017973IPE160320260108169639-81",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1490977&numSequencia=1015683&numVersao=1",
+          "cnpj": "02800026000140"
+        },
+        {
+          "CNPJ_Companhia": "02.800.026/0001-40",
+          "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+          "Codigo_CVM": "17973",
+          "Data_Referencia": "2026-04-27",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-04-27",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "017973IPE270420260194423642-71",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1509216&numSequencia=1033922&numVersao=1",
+          "cnpj": "02800026000140"
+        },
+        {
+          "CNPJ_Companhia": "02.800.026/0001-40",
+          "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+          "Codigo_CVM": "17973",
+          "Data_Referencia": "2026-04-27",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-04-27",
+          "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+          "Protocolo_Entrega": "017973IPE270420260213702876-72",
+          "Versao": "2",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1509388&numSequencia=1034094&numVersao=2",
+          "cnpj": "02800026000140"
+        },
+        {
+          "CNPJ_Companhia": "02.800.026/0001-40",
+          "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+          "Codigo_CVM": "17973",
+          "Data_Referencia": "2026-01-16",
+          "Categoria": "Comunicado ao Mercado",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Especie": "",
+          "Assunto": "Encerramento do Programa de Recompra de Ações",
+          "Data_Entrega": "2026-01-16",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "017973IPE160120260184102531-59",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1468050&numSequencia=992756&numVersao=1",
+          "cnpj": "02800026000140"
+        },
+        {
+          "CNPJ_Companhia": "02.800.026/0001-40",
+          "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+          "Codigo_CVM": "17973",
+          "Data_Referencia": "2025-12-31",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Adicionais",
+          "Especie": "Demonstrações Financeiras em Padrões Internacionais",
+          "Assunto": "Demonstrações Financeiras em Padrões Internacionais",
+          "Data_Entrega": "2026-05-22",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "017973IPE311220250129507256-39",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1526071&numSequencia=1050777&numVersao=1",
+          "cnpj": "02800026000140"
+        },
+        {
+          "CNPJ_Companhia": "02.800.026/0001-40",
+          "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+          "Codigo_CVM": "17973",
+          "Data_Referencia": "2026-11-11",
+          "Categoria": "Fato Relevante",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "Programa de Recompra de Ações",
+          "Data_Entrega": "2026-11-11",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "017973IPE111120260179786188-70",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587991&numSequencia=1112697&numVersao=1",
+          "cnpj": "02800026000140"
+        },
+        {
+          "CNPJ_Companhia": "02.800.026/0001-40",
+          "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+          "Codigo_CVM": "17973",
+          "Data_Referencia": "2026-03-06",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Comitê de Auditoria",
+          "Especie": "Ata",
+          "Assunto": "Parecer acerca das Demonstrações Financeiras",
+          "Data_Entrega": "2026-03-11",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "017973IPE060320260178735561-48",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489123&numSequencia=1013829&numVersao=1",
+          "cnpj": "02800026000140"
+        },
+        {
+          "CNPJ_Companhia": "02.800.026/0001-40",
+          "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+          "Codigo_CVM": "17973",
+          "Data_Referencia": "2026-03-26",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Aprovação do valor da remuneração dos administradores Aprovação da proposta de um novo plano de Performance Shares Autorização convocação AGE Autorização à Administração para atos das deliberações",
+          "Data_Entrega": "2026-03-26",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "017973IPE260320260118744552-70",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1495837&numSequencia=1020543&numVersao=1",
+          "cnpj": "02800026000140"
+        },
+        {
+          "CNPJ_Companhia": "02.800.026/0001-40",
+          "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+          "Codigo_CVM": "17973",
+          "Data_Referencia": "2026-11-11",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Programa de Recompra de Ações",
+          "Data_Entrega": "2026-11-11",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "017973IPE111120260122966563-05",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587985&numSequencia=1112691&numVersao=1",
+          "cnpj": "02800026000140"
+        },
+        {
+          "CNPJ_Companhia": "02.800.026/0001-40",
+          "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+          "Codigo_CVM": "17973",
+          "Data_Referencia": "2026-03-06",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho Fiscal",
+          "Especie": "Ata",
+          "Assunto": "Parecer acerca das Demonstrações Financeiras",
+          "Data_Entrega": "2026-03-11",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "017973IPE060320260188639674-23",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489121&numSequencia=1013827&numVersao=1",
+          "cnpj": "02800026000140"
+        }
+      ],
+      "source_limitation": "Mês do formulário, entrega e aprovação não são data da quantidade. Não se afirma invariância por índice vazio; documentos ainda exigem associação, escopo e vigência.",
+      "active_records_modified": false,
+      "class_audit": [
+        {
+          "class_id": "ON",
+          "ticker": "COGN3",
+          "annual_selected": {
+            "CNPJ_CIA": "02800026000140",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "2",
+            "DENOM_CIA": "COGNA EDUCAÇÃO S.A.",
+            "CD_CVM": "017973",
+            "CATEG_DOC": "DFP",
+            "ID_DOC": "155805",
+            "DT_RECEB": "2026-03-27",
+            "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155805",
+            "archive": "dfp_cia_aberta_2025.zip",
+            "selection_issues": [],
+            "cvm_codes_observed": [
+              "017973"
+            ],
+            "exercise": "2025",
+            "older_reference_restatement": false
+          },
+          "baseline_issued": 2064266831,
+          "baseline_treasury": 68678656,
+          "baseline_position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "price": 1.5700000524520874,
+          "currency": "BRL",
+          "adjusted": false,
+          "monthly_treasury": 58779453,
+          "monthly_position_date": "2026-10-31",
+          "monthly_source": {
+            "cnpj": "02800026000140",
+            "ipe": {
+              "CNPJ_Companhia": "02.800.026/0001-40",
+              "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+              "Codigo_CVM": "17973",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-10",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "017973IPE011020260142981288-60",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587344&numSequencia=1112050&numVersao=1",
+              "cnpj": "02800026000140"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587344&numSequencia=1112050&numVersao=1",
+            "started_at": "2026-11-15T11:07:27.893698+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587344&numSequencia=1112050&numVersao=1",
+                "status": 200,
+                "bytes": 558363,
+                "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112050_v1_bffd10d7a4cb.pdf",
+                "sha256": "bffd10d7a4cb045c1ee8513b3ef5d5ada6e80f387cff89dabe47a134ae2fa2ea",
+                "collected_at": "2026-11-15T11:07:29.275690+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112050_v1_bffd10d7a4cb.pdf",
+            "sha256": "bffd10d7a4cb045c1ee8513b3ef5d5ada6e80f387cff89dabe47a134ae2fa2ea",
+            "status": "retrieved",
+            "pages": 25,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112050_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:29.425694+00:00"
+          },
+          "issued_supported_by_monthly": false,
+          "monthly_covers_original_interval": false,
+          "active_market_records_modified": false,
+          "needed": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 58779453 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ]
+        }
+      ],
+      "monthly_issuer_forms": 1,
+      "sources": [
+        {
+          "cnpj": "02800026000140",
+          "ipe": {
+            "CNPJ_Companhia": "02.800.026/0001-40",
+            "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+            "Codigo_CVM": "17973",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "017973IPE011020260112205193-92",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587384&numSequencia=1112090&numVersao=1",
+            "cnpj": "02800026000140"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587384&numSequencia=1112090&numVersao=1",
+          "started_at": "2026-11-15T11:07:27.877686+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587384&numSequencia=1112090&numVersao=1",
+              "status": 200,
+              "bytes": 102646,
+              "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112090_v1_9573b908f6be.pdf",
+              "sha256": "9573b908f6beb8f31b8c4e20b950d579b0b4c274d1398fdbde420998e533df95",
+              "collected_at": "2026-11-15T11:07:28.386896+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112090_v1_9573b908f6be.pdf",
+          "sha256": "9573b908f6beb8f31b8c4e20b950d579b0b4c274d1398fdbde420998e533df95",
+          "status": "retrieved",
+          "pages": 4,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112090_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:28.465429+00:00"
+        },
+        {
+          "cnpj": "02800026000140",
+          "ipe": {
+            "CNPJ_Companhia": "02.800.026/0001-40",
+            "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+            "Codigo_CVM": "17973",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "017973IPE011020260142981288-60",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587344&numSequencia=1112050&numVersao=1",
+            "cnpj": "02800026000140"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587344&numSequencia=1112050&numVersao=1",
+          "started_at": "2026-11-15T11:07:27.893698+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587344&numSequencia=1112050&numVersao=1",
+              "status": 200,
+              "bytes": 558363,
+              "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112050_v1_bffd10d7a4cb.pdf",
+              "sha256": "bffd10d7a4cb045c1ee8513b3ef5d5ada6e80f387cff89dabe47a134ae2fa2ea",
+              "collected_at": "2026-11-15T11:07:29.275690+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112050_v1_bffd10d7a4cb.pdf",
+          "sha256": "bffd10d7a4cb045c1ee8513b3ef5d5ada6e80f387cff89dabe47a134ae2fa2ea",
+          "status": "retrieved",
+          "pages": 25,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112050_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:29.425694+00:00"
+        },
+        {
+          "cnpj": "02800026000140",
+          "ipe": {
+            "CNPJ_Companhia": "02.800.026/0001-40",
+            "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+            "Codigo_CVM": "17973",
+            "Data_Referencia": "2026-11-11",
+            "Categoria": "Fato Relevante",
+            "Tipo": "",
+            "Especie": "",
+            "Assunto": "Programa de Recompra de Ações",
+            "Data_Entrega": "2026-11-11",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "017973IPE111120260179786188-70",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587991&numSequencia=1112697&numVersao=1",
+            "cnpj": "02800026000140"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587991&numSequencia=1112697&numVersao=1",
+          "started_at": "2026-11-15T11:14:53.410857+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587991&numSequencia=1112697&numVersao=1",
+              "status": 200,
+              "bytes": 232181,
+              "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112697_v1_2ab933566db5.pdf",
+              "sha256": "2ab933566db5ec727b74ec7f3a3dea9aceb45b766eb3fc89777ddd1077a77196",
+              "collected_at": "2026-11-15T11:14:54.631908+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112697_v1_2ab933566db5.pdf",
+          "sha256": "2ab933566db5ec727b74ec7f3a3dea9aceb45b766eb3fc89777ddd1077a77196",
+          "status": "retrieved",
+          "pages": 4,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112697_v1_pages.json",
+          "finished_at": "2026-11-15T11:14:54.702076+00:00"
+        },
+        {
+          "cnpj": "02800026000140",
+          "ipe": {
+            "CNPJ_Companhia": "02.800.026/0001-40",
+            "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+            "Codigo_CVM": "17973",
+            "Data_Referencia": "2026-11-11",
+            "Categoria": "Reunião da Administração",
+            "Tipo": "Conselho de Administração",
+            "Especie": "Ata",
+            "Assunto": "Programa de Recompra de Ações",
+            "Data_Entrega": "2026-11-11",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "017973IPE111120260122966563-05",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587985&numSequencia=1112691&numVersao=1",
+            "cnpj": "02800026000140"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587985&numSequencia=1112691&numVersao=1",
+          "started_at": "2026-11-15T11:14:53.421244+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587985&numSequencia=1112691&numVersao=1",
+              "status": 200,
+              "bytes": 135826,
+              "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112691_v1_677e326c8106.pdf",
+              "sha256": "677e326c8106d54a3d5d65ad3741297a047b9b37fa66956032234cfa5e497344",
+              "collected_at": "2026-11-15T11:14:54.569861+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112691_v1_677e326c8106.pdf",
+          "sha256": "677e326c8106d54a3d5d65ad3741297a047b9b37fa66956032234cfa5e497344",
+          "status": "retrieved",
+          "pages": 8,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112691_v1_pages.json",
+          "finished_at": "2026-11-15T11:14:54.627892+00:00"
+        }
+      ],
+      "recent_acts": [
+        {
+          "ipe": {
+            "CNPJ_Companhia": "02.800.026/0001-40",
+            "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+            "Codigo_CVM": "17973",
+            "Data_Referencia": "2026-11-11",
+            "Categoria": "Fato Relevante",
+            "Tipo": "",
+            "Especie": "",
+            "Assunto": "Programa de Recompra de Ações",
+            "Data_Entrega": "2026-11-11",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "017973IPE111120260179786188-70",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587991&numSequencia=1112697&numVersao=1",
+            "cnpj": "02800026000140"
+          },
+          "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112697_v1_2ab933566db5.pdf",
+          "sha256": "2ab933566db5ec727b74ec7f3a3dea9aceb45b766eb3fc89777ddd1077a77196",
+          "status": "retrieved",
+          "interpretation": "Assunto/data do índice localizam o ato; a aprovação não prova subscrição, crédito, cancelamento efetivo nem data da posição."
+        },
+        {
+          "ipe": {
+            "CNPJ_Companhia": "02.800.026/0001-40",
+            "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+            "Codigo_CVM": "17973",
+            "Data_Referencia": "2026-11-11",
+            "Categoria": "Reunião da Administração",
+            "Tipo": "Conselho de Administração",
+            "Especie": "Ata",
+            "Assunto": "Programa de Recompra de Ações",
+            "Data_Entrega": "2026-11-11",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "017973IPE111120260122966563-05",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587985&numSequencia=1112691&numVersao=1",
+            "cnpj": "02800026000140"
+          },
+          "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112691_v1_677e326c8106.pdf",
+          "sha256": "677e326c8106d54a3d5d65ad3741297a047b9b37fa66956032234cfa5e497344",
+          "status": "retrieved",
+          "interpretation": "Assunto/data do índice localizam o ato; a aprovação não prova subscrição, crédito, cancelamento efetivo nem data da posição."
+        }
+      ],
+      "specific_missing": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 58779453 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "status": "partial_monthly_treasury",
+      "findings_limit": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "source_attempts_recorded": 4,
+      "scenario": "latest",
+      "binding": {
+        "cnpj": "02800026000140",
+        "document_id": "155805",
+        "reference": "2025-12-31",
+        "version": "2"
+      },
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 58779453 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "02800026000140",
+          "ipe": {
+            "CNPJ_Companhia": "02.800.026/0001-40",
+            "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+            "Codigo_CVM": "17973",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "017973IPE011020260112205193-92",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587384&numSequencia=1112090&numVersao=1",
+            "cnpj": "02800026000140"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587384&numSequencia=1112090&numVersao=1",
+          "started_at": "2026-11-15T11:07:27.877686+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587384&numSequencia=1112090&numVersao=1",
+              "status": 200,
+              "bytes": 102646,
+              "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112090_v1_9573b908f6be.pdf",
+              "sha256": "9573b908f6beb8f31b8c4e20b950d579b0b4c274d1398fdbde420998e533df95",
+              "collected_at": "2026-11-15T11:07:28.386896+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112090_v1_9573b908f6be.pdf",
+          "sha256": "9573b908f6beb8f31b8c4e20b950d579b0b4c274d1398fdbde420998e533df95",
+          "status": "retrieved",
+          "pages": 4,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112090_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:28.465429+00:00"
+        },
+        {
+          "cnpj": "02800026000140",
+          "ipe": {
+            "CNPJ_Companhia": "02.800.026/0001-40",
+            "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+            "Codigo_CVM": "17973",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "017973IPE011020260142981288-60",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587344&numSequencia=1112050&numVersao=1",
+            "cnpj": "02800026000140"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587344&numSequencia=1112050&numVersao=1",
+          "started_at": "2026-11-15T11:07:27.893698+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587344&numSequencia=1112050&numVersao=1",
+              "status": 200,
+              "bytes": 558363,
+              "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112050_v1_bffd10d7a4cb.pdf",
+              "sha256": "bffd10d7a4cb045c1ee8513b3ef5d5ada6e80f387cff89dabe47a134ae2fa2ea",
+              "collected_at": "2026-11-15T11:07:29.275690+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112050_v1_bffd10d7a4cb.pdf",
+          "sha256": "bffd10d7a4cb045c1ee8513b3ef5d5ada6e80f387cff89dabe47a134ae2fa2ea",
+          "status": "retrieved",
+          "pages": 25,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112050_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:29.425694+00:00"
+        },
+        {
+          "cnpj": "02800026000140",
+          "ipe": {
+            "CNPJ_Companhia": "02.800.026/0001-40",
+            "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+            "Codigo_CVM": "17973",
+            "Data_Referencia": "2026-11-11",
+            "Categoria": "Fato Relevante",
+            "Tipo": "",
+            "Especie": "",
+            "Assunto": "Programa de Recompra de Ações",
+            "Data_Entrega": "2026-11-11",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "017973IPE111120260179786188-70",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587991&numSequencia=1112697&numVersao=1",
+            "cnpj": "02800026000140"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587991&numSequencia=1112697&numVersao=1",
+          "started_at": "2026-11-15T11:14:53.410857+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587991&numSequencia=1112697&numVersao=1",
+              "status": 200,
+              "bytes": 232181,
+              "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112697_v1_2ab933566db5.pdf",
+              "sha256": "2ab933566db5ec727b74ec7f3a3dea9aceb45b766eb3fc89777ddd1077a77196",
+              "collected_at": "2026-11-15T11:14:54.631908+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112697_v1_2ab933566db5.pdf",
+          "sha256": "2ab933566db5ec727b74ec7f3a3dea9aceb45b766eb3fc89777ddd1077a77196",
+          "status": "retrieved",
+          "pages": 4,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112697_v1_pages.json",
+          "finished_at": "2026-11-15T11:14:54.702076+00:00"
+        },
+        {
+          "cnpj": "02800026000140",
+          "ipe": {
+            "CNPJ_Companhia": "02.800.026/0001-40",
+            "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+            "Codigo_CVM": "17973",
+            "Data_Referencia": "2026-11-11",
+            "Categoria": "Reunião da Administração",
+            "Tipo": "Conselho de Administração",
+            "Especie": "Ata",
+            "Assunto": "Programa de Recompra de Ações",
+            "Data_Entrega": "2026-11-11",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "017973IPE111120260122966563-05",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587985&numSequencia=1112691&numVersao=1",
+            "cnpj": "02800026000140"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587985&numSequencia=1112691&numVersao=1",
+          "started_at": "2026-11-15T11:14:53.421244+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587985&numSequencia=1112691&numVersao=1",
+              "status": 200,
+              "bytes": 135826,
+              "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112691_v1_677e326c8106.pdf",
+              "sha256": "677e326c8106d54a3d5d65ad3741297a047b9b37fa66956032234cfa5e497344",
+              "collected_at": "2026-11-15T11:14:54.569861+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112691_v1_677e326c8106.pdf",
+          "sha256": "677e326c8106d54a3d5d65ad3741297a047b9b37fa66956032234cfa5e497344",
+          "status": "retrieved",
+          "pages": 8,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112691_v1_pages.json",
+          "finished_at": "2026-11-15T11:14:54.627892+00:00"
+        }
+      ],
+      "finding": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "report_source_sha256": "ef905ae9c57b2695ab3f63c47c1b4cb8ed09b746983fea391cc7b7302e9f6646",
+      "report_supplementary_context_only": true
+    },
+    {
+      "cnpj": "02800026000140",
+      "scenario": "latest",
+      "document_id": "155805",
+      "reference": "2025-12-31",
+      "version": "2",
+      "status": "partial",
+      "checked_at": "2026-11-15T11:28:09.041056+00:00",
+      "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 2 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 58779453 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "02800026000140",
+          "ipe": {
+            "CNPJ_Companhia": "02.800.026/0001-40",
+            "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+            "Codigo_CVM": "17973",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "017973IPE011020260112205193-92",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587384&numSequencia=1112090&numVersao=1",
+            "cnpj": "02800026000140"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587384&numSequencia=1112090&numVersao=1",
+          "started_at": "2026-11-15T11:07:27.877686+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587384&numSequencia=1112090&numVersao=1",
+              "status": 200,
+              "bytes": 102646,
+              "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112090_v1_9573b908f6be.pdf",
+              "sha256": "9573b908f6beb8f31b8c4e20b950d579b0b4c274d1398fdbde420998e533df95",
+              "collected_at": "2026-11-15T11:07:28.386896+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112090_v1_9573b908f6be.pdf",
+          "sha256": "9573b908f6beb8f31b8c4e20b950d579b0b4c274d1398fdbde420998e533df95",
+          "status": "retrieved",
+          "pages": 4,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112090_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:28.465429+00:00"
+        },
+        {
+          "cnpj": "02800026000140",
+          "ipe": {
+            "CNPJ_Companhia": "02.800.026/0001-40",
+            "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+            "Codigo_CVM": "17973",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "017973IPE011020260142981288-60",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587344&numSequencia=1112050&numVersao=1",
+            "cnpj": "02800026000140"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587344&numSequencia=1112050&numVersao=1",
+          "started_at": "2026-11-15T11:07:27.893698+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587344&numSequencia=1112050&numVersao=1",
+              "status": 200,
+              "bytes": 558363,
+              "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112050_v1_bffd10d7a4cb.pdf",
+              "sha256": "bffd10d7a4cb045c1ee8513b3ef5d5ada6e80f387cff89dabe47a134ae2fa2ea",
+              "collected_at": "2026-11-15T11:07:29.275690+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112050_v1_bffd10d7a4cb.pdf",
+          "sha256": "bffd10d7a4cb045c1ee8513b3ef5d5ada6e80f387cff89dabe47a134ae2fa2ea",
+          "status": "retrieved",
+          "pages": 25,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112050_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:29.425694+00:00"
+        },
+        {
+          "cnpj": "02800026000140",
+          "ipe": {
+            "CNPJ_Companhia": "02.800.026/0001-40",
+            "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+            "Codigo_CVM": "17973",
+            "Data_Referencia": "2026-11-11",
+            "Categoria": "Fato Relevante",
+            "Tipo": "",
+            "Especie": "",
+            "Assunto": "Programa de Recompra de Ações",
+            "Data_Entrega": "2026-11-11",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "017973IPE111120260179786188-70",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587991&numSequencia=1112697&numVersao=1",
+            "cnpj": "02800026000140"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587991&numSequencia=1112697&numVersao=1",
+          "started_at": "2026-11-15T11:14:53.410857+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587991&numSequencia=1112697&numVersao=1",
+              "status": 200,
+              "bytes": 232181,
+              "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112697_v1_2ab933566db5.pdf",
+              "sha256": "2ab933566db5ec727b74ec7f3a3dea9aceb45b766eb3fc89777ddd1077a77196",
+              "collected_at": "2026-11-15T11:14:54.631908+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112697_v1_2ab933566db5.pdf",
+          "sha256": "2ab933566db5ec727b74ec7f3a3dea9aceb45b766eb3fc89777ddd1077a77196",
+          "status": "retrieved",
+          "pages": 4,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112697_v1_pages.json",
+          "finished_at": "2026-11-15T11:14:54.702076+00:00"
+        },
+        {
+          "cnpj": "02800026000140",
+          "ipe": {
+            "CNPJ_Companhia": "02.800.026/0001-40",
+            "Nome_Companhia": "COGNA EDUCAÇÃO S.A.",
+            "Codigo_CVM": "17973",
+            "Data_Referencia": "2026-11-11",
+            "Categoria": "Reunião da Administração",
+            "Tipo": "Conselho de Administração",
+            "Especie": "Ata",
+            "Assunto": "Programa de Recompra de Ações",
+            "Data_Entrega": "2026-11-11",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "017973IPE111120260122966563-05",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587985&numSequencia=1112691&numVersao=1",
+            "cnpj": "02800026000140"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587985&numSequencia=1112691&numVersao=1",
+          "started_at": "2026-11-15T11:14:53.421244+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587985&numSequencia=1112691&numVersao=1",
+              "status": 200,
+              "bytes": 135826,
+              "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112691_v1_677e326c8106.pdf",
+              "sha256": "677e326c8106d54a3d5d65ad3741297a047b9b37fa66956032234cfa5e497344",
+              "collected_at": "2026-11-15T11:14:54.569861+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02800026000140_1112691_v1_677e326c8106.pdf",
+          "sha256": "677e326c8106d54a3d5d65ad3741297a047b9b37fa66956032234cfa5e497344",
+          "status": "retrieved",
+          "pages": 8,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02800026000140_1112691_v1_pages.json",
+          "finished_at": "2026-11-15T11:14:54.627892+00:00"
+        }
+      ],
+      "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "active_market_records_modified": false,
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json",
+      "report_source_sha256": "a02e177affbd3d402a79134dc9b955b54bb9b43d417d3d97cdad775aa981f35b",
+      "report_supplementary_context_only": true
+    }
+  ],
+  "active_information_missing": [
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 58779453 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 58779453 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "code": "eventos_societarios_nao_verificados",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "COGN3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+    },
+    {
+      "requirement": "capital_date",
+      "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+      "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 58779453 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    }
+  ]
+}

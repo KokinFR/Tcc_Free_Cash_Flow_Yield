@@ -1,0 +1,378 @@
+[
+  {
+    "cnpj": "08170849000115",
+    "cvm": "026026",
+    "document_id": "155444",
+    "reference": "2025-12-31",
+    "version": "1",
+    "class_id": "ON",
+    "ticker": "DESK3",
+    "from_date": "2025-12-30",
+    "to_date": "2025-12-31",
+    "status": "verified",
+    "evidence_kind": "capital_invariance",
+    "quantities": [
+      "issued",
+      "treasury"
+    ],
+    "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155444",
+    "source_sha256": "e750efcff1a95d5df382a94436dde9bc6a1f2355d80c9125f1cbeef0b8d6d425",
+    "location": "Anual páginas físicas 17,68,69,70; informe próprio dezembroIPE988993v1p1.",
+    "reason": "A nota17a apresenta tabela completa de movimentos efetivos de emitidas, com datas04/02,18/03,20/06,21/07,13/11/2025 e soma exata340408ON, conciliando115625360+340408=115965768. O informe próprio de dezembro registra somente transferência248ON em08/12, fecha12471ON igual à nota17b. As quantidades do fechamento30/12 permanecem válidas31/12; não se converte aprovação em vigência, pois a fonte rotula a tabela como movimentações e dá saldos acumulados após cada movimento.",
+    "expected_position": {
+      "issued": "115965768",
+      "treasury": "12471",
+      "position_date": "2025-12-31"
+    },
+    "classification": "primary_complete_annual_rollforward_and_own_ledger",
+    "financial_components_not_modified": true,
+    "supporting_sources": [
+      {
+        "kind": "complete_annual_equity_reconciliation",
+        "component": "issued",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155444",
+        "file": "docs/evidencias/etapa8/capital/annual_pdf/annual_08170849000115_155444_ipev2_e750efcff1a9.pdf",
+        "sha256": "e750efcff1a95d5df382a94436dde9bc6a1f2355d80c9125f1cbeef0b8d6d425",
+        "pages": [
+          17,
+          68,
+          69,
+          70
+        ],
+        "facts": {
+          "issued_opening": "115625360",
+          "issued_increases": [
+            "23340",
+            "217640",
+            "11670",
+            "29175",
+            "58583"
+          ],
+          "issued_closing": "115965768",
+          "residual": "0",
+          "last_issued_movement_date": "2025-11-13",
+          "annual_treasury_rollforward": "116094-103623=12471"
+        },
+        "scope": [
+          "2025-01-01",
+          "2025-12-31"
+        ]
+      },
+      {
+        "kind": "individual_own_monthly_treasury_ledger",
+        "component": "treasury",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464287&numSequencia=988993&numVersao=1",
+        "file": "docs/evidencias/etapa8/events/extra_batch3/08170849000115_monthly_988993_v1.pdf",
+        "sha256": "e86bd141bb4da4b731b82608abc88620338d6fcc5511912c9b97ecf8cfaedf08",
+        "pages": [
+          1
+        ],
+        "ipe": {
+          "CNPJ_Companhia": "08.170.849/0001-15",
+          "Nome_Companhia": "DESKTOP S.A",
+          "Codigo_CVM": "26026",
+          "Data_Referencia": "2025-12-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-01-06",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "026026IPE011220250114317106-50",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464287&numSequencia=988993&numVersao=1"
+        },
+        "opening": "12719",
+        "closing": "12471",
+        "movements": [
+          {
+            "date": "2025-12-08",
+            "quantity": "-248",
+            "kind": "ILP_transfer"
+          }
+        ],
+        "scope": [
+          "2025-12-01",
+          "2025-12-31"
+        ]
+      }
+    ]
+  },
+  {
+    "cnpj": "04986320000113",
+    "cvm": "023221",
+    "document_id": "155688",
+    "reference": "2025-12-31",
+    "version": "1",
+    "class_id": "ON",
+    "ticker": "SEER3",
+    "from_date": "2025-12-30",
+    "to_date": "2025-12-31",
+    "status": "verified",
+    "evidence_kind": "capital_invariance",
+    "quantities": [
+      "issued",
+      "treasury"
+    ],
+    "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155688&numVersao=1&numProtocolo=023221DFP311220250100155688-77&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "source_sha256": "6372c4935d4556931a24882829ad49e8458c76d94af8cb964379bc885a226c20",
+    "location": "Anual páginas físicas 18,70,71,72; informe próprio dezembroIPE990127v1p1.",
+    "reason": "A DMPL completa mantém a coluna capital inalterada em2025; nota17a fixa128721560ON e distingue limite autorizado de emissão efetiva. Notas17b/e conciliam o plano por transferência de tesouraria:2100900-604479(fevereiro)-389498(agosto)=1106923. O informe próprio de dezembro marca ausência de operações e repete1106923ON inicial/final. A conclusão decorre da conciliação anual completa mais o livro próprio do mês, não apenas de saldos iguais ou consulta vazia.",
+    "expected_position": {
+      "issued": "128721560",
+      "treasury": "1106923",
+      "position_date": "2025-12-31"
+    },
+    "classification": "primary_complete_annual_rollforward_and_own_ledger",
+    "financial_components_not_modified": true,
+    "supporting_sources": [
+      {
+        "kind": "complete_annual_equity_reconciliation",
+        "component": "issued",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155688&numVersao=1&numProtocolo=023221DFP311220250100155688-77&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "file": "docs/evidencias/etapa8/events/extra_batch3/04986320000113_annual_155688_native.pdf",
+        "sha256": "9e27385983ae933329965d8cd85c69f6b5f42d7166716ef6eff72983db8cb221",
+        "pages": [
+          18,
+          70,
+          71,
+          72
+        ],
+        "facts": {
+          "issued": "128721560",
+          "capital_gross_mil": "991644",
+          "capital_costs_mil": "4095",
+          "capital_net_mil": "987549",
+          "annual_capital_movement_mil": "0",
+          "treasury_rollforward": "2100900-604479-389498=1106923"
+        },
+        "scope": [
+          "2025-01-01",
+          "2025-12-31"
+        ],
+        "container_file": "docs/evidencias/etapa8/capital/annual/dfp_04986320000113_155688_v1.zip",
+        "container_sha256": "6372c4935d4556931a24882829ad49e8458c76d94af8cb964379bc885a226c20",
+        "member": "155688_023221_14112026230051.pdf"
+      },
+      {
+        "kind": "individual_own_monthly_treasury_ledger",
+        "component": "treasury",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465421&numSequencia=990127&numVersao=1",
+        "file": "docs/evidencias/etapa8/events/extra_batch3/04986320000113_monthly_990127_v1.pdf",
+        "sha256": "fa8a71d981c80849f3cb73470f899f98be2e61628045b6d69d49f54533df2129",
+        "pages": [
+          1
+        ],
+        "ipe": {
+          "CNPJ_Companhia": "04.986.320/0001-13",
+          "Nome_Companhia": "SER EDUCACIONAL S.A.",
+          "Codigo_CVM": "23221",
+          "Data_Referencia": "2025-12-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-01-09",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023221IPE011220250166067979-17",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465421&numSequencia=990127&numVersao=1"
+        },
+        "opening": "1106923",
+        "closing": "1106923",
+        "movements": [],
+        "scope": [
+          "2025-12-01",
+          "2025-12-31"
+        ]
+      }
+    ]
+  },
+  {
+    "cnpj": "52548435000179",
+    "cvm": "022020",
+    "document_id": "155651",
+    "reference": "2025-12-31",
+    "version": "1",
+    "class_id": "ON",
+    "ticker": "JSLG3",
+    "from_date": "2025-12-30",
+    "to_date": "2025-12-31",
+    "status": "verified",
+    "evidence_kind": "capital_invariance",
+    "quantities": [
+      "issued",
+      "treasury"
+    ],
+    "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "source_sha256": "46795a5cf37982cb51a4a626fdb8664b4093ed7e3b197969b84e420eeb3a0744",
+    "location": "Anual páginas físicas 27,31,32,101,102; informe próprio dezembroIPE990030v1p1.",
+    "reason": "A nota25.1 fixa286431078ON em2025/2024; a DMPL completa mantém capital806688MIL sem movimento. O plano descrito na nota25.2 utiliza ações da controladoraSimpar, não cria açõesJSL. Reorganização aprovada30/12 tem eficácia explicitamente01/01/2026 e não impacta capital, conforme nota1.2(p31-32), portanto não se antecipa esse evento ao corte. O informe próprio de dezembro marca nenhuma operação emON, mantendo1986132ON. O saldoCRA1000 é outro instrumento e não integra o valor de mercado do capital.",
+    "expected_position": {
+      "issued": "286431078",
+      "treasury": "1986132",
+      "position_date": "2025-12-31"
+    },
+    "classification": "primary_complete_annual_rollforward_and_own_ledger",
+    "financial_components_not_modified": true,
+    "supporting_sources": [
+      {
+        "kind": "complete_annual_equity_reconciliation",
+        "component": "issued",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "file": "docs/evidencias/etapa8/capital/annual_pdf/annual_52548435000179_155651_ipev1_46795a5cf379.pdf",
+        "sha256": "46795a5cf37982cb51a4a626fdb8664b4093ed7e3b197969b84e420eeb3a0744",
+        "pages": [
+          27,
+          31,
+          32,
+          101,
+          102
+        ],
+        "facts": {
+          "issued": "286431078",
+          "capital_net_mil": "806688",
+          "annual_capital_movement_mil": "0",
+          "treasury": "1986132",
+          "reorganization_approval_date": "2025-12-30",
+          "reorganization_effective_date": "2026-01-01",
+          "reorganization_capital_impact": "none_explicit"
+        },
+        "scope": [
+          "2025-01-01",
+          "2025-12-31"
+        ]
+      },
+      {
+        "kind": "individual_own_monthly_treasury_ledger",
+        "component": "treasury",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465324&numSequencia=990030&numVersao=1",
+        "file": "docs/evidencias/etapa8/events/extra_batch3/52548435000179_monthly_990030_v1.pdf",
+        "sha256": "f32037ce222a9b0e5ce434b7ea4ffd299906ea7a9caac25531a41b8f29828407",
+        "pages": [
+          1
+        ],
+        "ipe": {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2025-12-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-01-08",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE011220250134089685-89",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465324&numSequencia=990030&numVersao=1"
+        },
+        "opening": "1986132",
+        "closing": "1986132",
+        "movements": [],
+        "scope": [
+          "2025-12-01",
+          "2025-12-31"
+        ]
+      }
+    ]
+  },
+  {
+    "cnpj": "16676520000159",
+    "cvm": "025690",
+    "document_id": "155569",
+    "reference": "2025-12-31",
+    "version": "2",
+    "class_id": "ON",
+    "ticker": "MATD3",
+    "from_date": "2025-12-30",
+    "to_date": "2025-12-31",
+    "status": "verified",
+    "evidence_kind": "capital_invariance",
+    "quantities": [
+      "issued",
+      "treasury"
+    ],
+    "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155569&numVersao=2&numProtocolo=025690DFP311220250200155569-64&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "source_sha256": "78f2c1c50b9e301d4355ed87122ffd4cf292ee9676c38d18f082f02aa1db895f",
+    "location": "Anual páginas físicas 33,84,85,87; informe próprio dezembroIPE989362v1p1.",
+    "reason": "A nota21 apresenta333548825ON e o rollforward completo das próprias. A redução de emitidas345157525-5729500-5879200=333548825 é conciliada pelos cancelamentos apresentados; as datas de aprovação19/03 e10/09 permanecem identificadas como aprovação, sem serem rotuladas como eficácia. O informe próprio declara ser a recompra50000ON em30/12 a única operação de dezembro, saldo1372400→1422400, igual à anual. A compra ocorre no pregão30/12 e está refletida na posição de fechamento; a revisão cobre esse fechamento e31/12, não um momento anterior à execução. Nota21b também informa que nenhum beneficiário exerceu opções disponíveis, sem inventar emissão em2025.",
+    "expected_position": {
+      "issued": "333548825",
+      "treasury": "1422400",
+      "position_date": "2025-12-31"
+    },
+    "classification": "primary_complete_annual_rollforward_and_own_ledger",
+    "financial_components_not_modified": true,
+    "supporting_sources": [
+      {
+        "kind": "complete_annual_equity_reconciliation",
+        "component": "issued",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155569&numVersao=2&numProtocolo=025690DFP311220250200155569-64&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "file": "docs/evidencias/etapa8/capital/annual_pdf/annual_16676520000159_155569_ipev1_78f2c1c50b9e.pdf",
+        "sha256": "78f2c1c50b9e301d4355ed87122ffd4cf292ee9676c38d18f082f02aa1db895f",
+        "pages": [
+          33,
+          84,
+          85,
+          87
+        ],
+        "facts": {
+          "issued_opening": "345157525",
+          "cancellations": [
+            "5729500",
+            "5879200"
+          ],
+          "issued_closing": "333548825",
+          "issued_residual": "0",
+          "treasury_opening_december": "1372400",
+          "treasury_close": "1422400",
+          "only_december_operation": "50000ON purchase on30Dec"
+        },
+        "scope": [
+          "2025-01-01",
+          "2025-12-31"
+        ]
+      },
+      {
+        "kind": "individual_own_monthly_treasury_ledger",
+        "component": "treasury",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464656&numSequencia=989362&numVersao=1",
+        "file": "docs/evidencias/etapa8/events/extra_batch3/16676520000159_monthly_989362_v1.pdf",
+        "sha256": "b9a53b07d2e3996910c142543458432127ede139e1d33aab9e1fcc7f8d6b89d1",
+        "pages": [
+          1
+        ],
+        "ipe": {
+          "CNPJ_Companhia": "16.676.520/0001-59",
+          "Nome_Companhia": "HOSPITAL MATER DEI S.A.",
+          "Codigo_CVM": "25690",
+          "Data_Referencia": "2025-12-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-01-07",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "025690IPE011220250185973488-70",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464656&numSequencia=989362&numVersao=1"
+        },
+        "opening": "1372400",
+        "closing": "1422400",
+        "movements": [
+          {
+            "date": "2025-12-30",
+            "quantity": "50000",
+            "kind": "market_repurchase",
+            "boundary": "completed_in_price_trading_day_before_close"
+          }
+        ],
+        "scope": [
+          "2025-12-01",
+          "2025-12-31"
+        ]
+      }
+    ]
+  }
+]

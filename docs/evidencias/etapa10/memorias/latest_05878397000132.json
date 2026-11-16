@@ -1,0 +1,3979 @@
+{
+  "run_id": "20261115T083740_ebceb69b",
+  "scenario": "latest",
+  "company": {
+    "cnpj": "05878397000132",
+    "cvm": "022357",
+    "name": "ALLOS S.A.",
+    "sector": "Emp. Adm. Part. - Comércio (Atacado e Varejo)",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "05878397000132",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "ALLOS S.A.",
+      "CD_CVM": "022357",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155236",
+      "DT_RECEB": "2026-03-10",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155236",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "022357"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 1726228000.0,
+      "capex": 514218000.0,
+      "fcf": 1212010000.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "1726228.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 1726228000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "1363778.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 1363778000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Pagamentos para aquisição de ativo imobilizado",
+          "raw_value": "-26310.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -26310000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 26310000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "Pagamentos para aquisição de propriedades para  investimentos (shopping centers)",
+          "raw_value": "-386081.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -386081000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "A DFC consolidada anual identifica pagamento de caixa por propriedades para investimento, separado de participação societária, alienações e aplicações financeiras. Nota2.16 comprova que são shopping centers físicos em operação/desenvolvimento mantidos para receita de aluguel, ativos operacionais de longo prazo ao custo com depreciação. Deduzir386081MIL uma vez, junto a26310MIL de imobilizado e101827MIL de intangível; não usar o CAPEX gerencial de483,3milhões, de outro escopo, nem as adições patrimoniais sem caixa.",
+          "review_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155236",
+          "review": {
+            "decision": "include",
+            "reason": "A DFC consolidada anual identifica pagamento de caixa por propriedades para investimento, separado de participação societária, alienações e aplicações financeiras. Nota2.16 comprova que são shopping centers físicos em operação/desenvolvimento mantidos para receita de aluguel, ativos operacionais de longo prazo ao custo com depreciação. Deduzir386081MIL uma vez, junto a26310MIL de imobilizado e101827MIL de intangível; não usar o CAPEX gerencial de483,3milhões, de outro escopo, nem as adições patrimoniais sem caixa.",
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155236",
+            "source_sha256": "7fac55ae53e42baa6079740e8e153e9dbdccb3c95449222b14ff350743c570dc",
+            "source_pdf_sha256": "33aeef595d3172f6918d219486eece491b8be84220ec6177e074a71f94601199",
+            "location": "DFP155236v1; PDF físico23 DFC padronizada, físico44 DFC completa (CVM42), físico57 nota2.16 (CVM55)",
+            "description": "Pagamentos para aquisição de propriedades para  investimentos (shopping centers)",
+            "raw_value": "-386081.0000000000",
+            "scale": "MIL",
+            "currency": "REAL",
+            "sign": "negative",
+            "reviewed_at": "2026-11-14",
+            "valid_until": "2027-11-14",
+            "revalidate_on": "qualquer mudança de documento, versão, rubrica, descrição, valor, escala ou moeda; no máximo na validade"
+          },
+          "economic_decision": "include",
+          "capex_contribution": 386081000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.03",
+          "description": "Venda de propriedade para investimento",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.04",
+          "description": "Recebimento pela alienação de participação societária e/ou  imobiliária em shopping centers",
+          "raw_value": "172416.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 172416000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.05",
+          "description": "Aplicações financeiras",
+          "raw_value": "1622730.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 1622730000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.06",
+          "description": "Pagamento em obrigações com compra de ativos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.07",
+          "description": "Pagamentos para aquisição de ativo intangível",
+          "raw_value": "-101827.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -101827000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 101827000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.08",
+          "description": "Dividendos e juros sobre o capital próprio recebidos",
+          "raw_value": "85134.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 85134000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.09",
+          "description": "Aumento de capital em controladas e coligadas",
+          "raw_value": "-2284.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -2284000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.10",
+          "description": "Efeito da combinação de negócios",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.11",
+          "description": "Efeito do caixa dos eventos societários",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.12",
+          "description": "Redução de capital em controladas/coligadas/amortização de cotas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.13",
+          "description": "Aumento de capital de não controladores",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.14",
+          "description": "Pagamentos para aquisição de participação societária",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.03.20",
+          "description": "Pagamento de juros e principal sobre passivo de arrendamento",
+          "raw_value": "-38685.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -38685000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente",
+          "economic_decision": "exclude",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "observations": [
+        {
+          "code": "6.02.03",
+          "description": "Venda de propriedade para investimento",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Receita de alienação não é desembolso de aquisição"
+        },
+        {
+          "code": "6.02.06",
+          "description": "Pagamento em obrigações com compra de ativos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.10",
+          "description": "Efeito da combinação de negócios",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.11",
+          "description": "Efeito do caixa dos eventos societários",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.12",
+          "description": "Redução de capital em controladas/coligadas/amortização de cotas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional"
+        },
+        {
+          "code": "6.02.13",
+          "description": "Aumento de capital de não controladores",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.14",
+          "description": "Pagamentos para aquisição de participação societária",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        }
+      ],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "05.878.397/0001-32",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "ALLOS S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "504190947",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "504190947",
+        "QT_ACAO_ORDIN_TESOURO": "5010167",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "5010167"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "partial_value": 13502839718.155289,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "ALOS3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 155836, referência 2026-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": 504190947,
+          "treasury": 5010167,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "quantity_location": "DFP composição de capital ID155236 e FRE ID156680 / capital ID350039",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "05.878.397/0001-32",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "ALLOS S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "504190947",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "504190947",
+              "QT_ACAO_ORDIN_TESOURO": "5010167",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "5010167"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "05.878.397/0001-32",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "16",
+                "ID_Documento": "156680",
+                "Nome_Companhia": "ALLOS S.A.",
+                "ID_Capital_Social": "350039",
+                "Tipo_Capital": "Capital Emitido",
+                "Data_Autorizacao_Aprovacao": "2025-09-16",
+                "Valor_Capital": "15092136244.00",
+                "Prazo_Integralizacao": "Totalmente integralizado",
+                "Quantidade_Acoes_Ordinarias": "504190947",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "504190947"
+              },
+              {
+                "CNPJ_Companhia": "05.878.397/0001-32",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "16",
+                "ID_Documento": "156680",
+                "Nome_Companhia": "ALLOS S.A.",
+                "ID_Capital_Social": "350041",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2025-09-16",
+                "Valor_Capital": "15092136244.00",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "504190947",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "504190947"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "05878397000132",
+              "document_id": "155236",
+              "reference": "2025-12-31",
+              "version": "1",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": 504190947,
+              "treasury": 5010167,
+              "scale": "1",
+              "precision": "exact_cross_source",
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155236 e FRE ID156680 / capital ID350039",
+              "unit_evidence": {
+                "method": "exact_cross_source_counts",
+                "dfp_raw": {
+                  "CNPJ_CIA": "05.878.397/0001-32",
+                  "DT_REFER": "2025-12-31",
+                  "VERSAO": "1",
+                  "DENOM_CIA": "ALLOS S.A.",
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "504190947",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "504190947",
+                  "QT_ACAO_ORDIN_TESOURO": "5010167",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "5010167"
+                },
+                "fre_records": [
+                  {
+                    "CNPJ_Companhia": "05.878.397/0001-32",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "16",
+                    "ID_Documento": "156680",
+                    "Nome_Companhia": "ALLOS S.A.",
+                    "ID_Capital_Social": "350039",
+                    "Tipo_Capital": "Capital Emitido",
+                    "Data_Autorizacao_Aprovacao": "2025-09-16",
+                    "Valor_Capital": "15092136244.00",
+                    "Prazo_Integralizacao": "Totalmente integralizado",
+                    "Quantidade_Acoes_Ordinarias": "504190947",
+                    "Quantidade_Acoes_Preferenciais": "0",
+                    "Quantidade_Total_Acoes": "504190947"
+                  },
+                  {
+                    "CNPJ_Companhia": "05.878.397/0001-32",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "16",
+                    "ID_Documento": "156680",
+                    "Nome_Companhia": "ALLOS S.A.",
+                    "ID_Capital_Social": "350041",
+                    "Tipo_Capital": "Capital Integralizado",
+                    "Data_Autorizacao_Aprovacao": "2025-09-16",
+                    "Valor_Capital": "15092136244.00",
+                    "Prazo_Integralizacao": "",
+                    "Quantidade_Acoes_Ordinarias": "504190947",
+                    "Quantidade_Acoes_Preferenciais": "0",
+                    "Quantidade_Total_Acoes": "504190947"
+                  }
+                ],
+                "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+              },
+              "ingestion_mode": "automatic_cvm_reconciliation",
+              "capital_record_id": "27249b658704922cc5ad06ea3ff9e1ee185964241d5f9e662c9c66f79a06646d"
+            }
+          ],
+          "position_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155236 e FRE ID156680 / capital ID350039",
+              "record_id": "27249b658704922cc5ad06ea3ff9e1ee185964241d5f9e662c9c66f79a06646d",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155236 e FRE ID156680 / capital ID350039",
+              "record_id": "27249b658704922cc5ad06ea3ff9e1ee185964241d5f9e662c9c66f79a06646d",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "price": 27.049999237060547,
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/ALOS3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "ALOS3",
+            "symbol": "ALOS3.SA",
+            "date": "2026-11-13",
+            "price": 27.049999237060547,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-15T03:01:44.933793+00:00",
+            "source": "https://finance.yahoo.com/quote/ALOS3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "27.049999237060547",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-15",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-16",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "exchange_timezone": "America/Sao_Paulo",
+            "collection_local_date": "2026-11-15",
+            "session_end_at": "2026-11-13T17:00:00-03:00",
+            "session_completed": true,
+            "library_version": "1.8.0",
+            "query_id": "6beff4e43bfb3f002b7581d3c8e50f3414a30642dc36b0f364db7fe5f821d5e3",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\6beff4e43bfb3f002b7581d3c8e50f3414a30642dc36b0f364db7fe5f821d5e3_1794711705333853800.json.gz",
+            "snapshot_sha256": "61bce74fba0ba3c7e7d277cb755024db19f53ba3cd85738c32111d7d288ffb37",
+            "from_cache": true,
+            "requested_date": "2026-11-15",
+            "valuation_mode": "latest"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [
+            {
+              "ticker": "ALOS3",
+              "symbol": "ALOS3.SA",
+              "date": "2026-11-12",
+              "price": 26.700000762939453,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:02:23.922880+00:00",
+              "source": "https://finance.yahoo.com/quote/ALOS3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "26.700000762939453",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "7da3022cecdea2aec82e478f85c7282b3f63e40af7b0b301ba33b49d38823b3d",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\7da3022cecdea2aec82e478f85c7282b3f63e40af7b0b301ba33b49d38823b3d_1794589344499539600.json.gz",
+              "snapshot_sha256": "66e61b5c023559bcfd36a3a9f51779646c80544187802c3324f4084d5daf5613",
+              "requested_date": "2026-11-13",
+              "valuation_mode": "latest"
+            }
+          ],
+          "yfinance_status": "ok",
+          "outstanding": 499180780,
+          "issued_exact": "504190947",
+          "treasury_exact": "5010167",
+          "outstanding_exact": "499180780",
+          "value": 13502839718.155289,
+          "value_exact": "13502839718.155288758686660"
+        }
+      ],
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "warnings": [],
+      "evidence": {
+        "cnpj": "05878397000132",
+        "document_id": "155236",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "ALOS3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 155836, referência 2026-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": 504190947,
+            "treasury": 5010167,
+            "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "quantity_location": "DFP composição de capital ID155236 e FRE ID156680 / capital ID350039",
+            "precision": "exact_cross_source",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "05.878.397/0001-32",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "ALLOS S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "504190947",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "504190947",
+                "QT_ACAO_ORDIN_TESOURO": "5010167",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "5010167"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "05.878.397/0001-32",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "16",
+                  "ID_Documento": "156680",
+                  "Nome_Companhia": "ALLOS S.A.",
+                  "ID_Capital_Social": "350039",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-09-16",
+                  "Valor_Capital": "15092136244.00",
+                  "Prazo_Integralizacao": "Totalmente integralizado",
+                  "Quantidade_Acoes_Ordinarias": "504190947",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "504190947"
+                },
+                {
+                  "CNPJ_Companhia": "05.878.397/0001-32",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "16",
+                  "ID_Documento": "156680",
+                  "Nome_Companhia": "ALLOS S.A.",
+                  "ID_Capital_Social": "350041",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-09-16",
+                  "Valor_Capital": "15092136244.00",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "504190947",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "504190947"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "position_records": [
+              {
+                "cnpj": "05878397000132",
+                "document_id": "155236",
+                "reference": "2025-12-31",
+                "version": "1",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": 504190947,
+                "treasury": 5010167,
+                "scale": "1",
+                "precision": "exact_cross_source",
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155236 e FRE ID156680 / capital ID350039",
+                "unit_evidence": {
+                  "method": "exact_cross_source_counts",
+                  "dfp_raw": {
+                    "CNPJ_CIA": "05.878.397/0001-32",
+                    "DT_REFER": "2025-12-31",
+                    "VERSAO": "1",
+                    "DENOM_CIA": "ALLOS S.A.",
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "504190947",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "504190947",
+                    "QT_ACAO_ORDIN_TESOURO": "5010167",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "5010167"
+                  },
+                  "fre_records": [
+                    {
+                      "CNPJ_Companhia": "05.878.397/0001-32",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "16",
+                      "ID_Documento": "156680",
+                      "Nome_Companhia": "ALLOS S.A.",
+                      "ID_Capital_Social": "350039",
+                      "Tipo_Capital": "Capital Emitido",
+                      "Data_Autorizacao_Aprovacao": "2025-09-16",
+                      "Valor_Capital": "15092136244.00",
+                      "Prazo_Integralizacao": "Totalmente integralizado",
+                      "Quantidade_Acoes_Ordinarias": "504190947",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "504190947"
+                    },
+                    {
+                      "CNPJ_Companhia": "05.878.397/0001-32",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "16",
+                      "ID_Documento": "156680",
+                      "Nome_Companhia": "ALLOS S.A.",
+                      "ID_Capital_Social": "350041",
+                      "Tipo_Capital": "Capital Integralizado",
+                      "Data_Autorizacao_Aprovacao": "2025-09-16",
+                      "Valor_Capital": "15092136244.00",
+                      "Prazo_Integralizacao": "",
+                      "Quantidade_Acoes_Ordinarias": "504190947",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "504190947"
+                    }
+                  ],
+                  "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                  "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+                },
+                "ingestion_mode": "automatic_cvm_reconciliation",
+                "capital_record_id": "27249b658704922cc5ad06ea3ff9e1ee185964241d5f9e662c9c66f79a06646d"
+              }
+            ],
+            "position_sources": [
+              {
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155236 e FRE ID156680 / capital ID350039",
+                "record_id": "27249b658704922cc5ad06ea3ff9e1ee185964241d5f9e662c9c66f79a06646d",
+                "capital_document_id": null,
+                "source_reference": null
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155236 e FRE ID156680 / capital ID350039",
+                "record_id": "27249b658704922cc5ad06ea3ff9e1ee185964241d5f9e662c9c66f79a06646d",
+                "capital_document_id": null,
+                "source_reference": null
+              }
+            ],
+            "price": 27.049999237060547,
+            "price_date": "2026-11-13",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/ALOS3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "ALOS3",
+              "symbol": "ALOS3.SA",
+              "date": "2026-11-13",
+              "price": 27.049999237060547,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-15T03:01:44.933793+00:00",
+              "source": "https://finance.yahoo.com/quote/ALOS3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "27.049999237060547",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-15",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-16",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-15",
+              "session_end_at": "2026-11-13T17:00:00-03:00",
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "6beff4e43bfb3f002b7581d3c8e50f3414a30642dc36b0f364db7fe5f821d5e3",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\6beff4e43bfb3f002b7581d3c8e50f3414a30642dc36b0f364db7fe5f821d5e3_1794711705333853800.json.gz",
+              "snapshot_sha256": "61bce74fba0ba3c7e7d277cb755024db19f53ba3cd85738c32111d7d288ffb37",
+              "from_cache": true,
+              "requested_date": "2026-11-15",
+              "valuation_mode": "latest"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [
+              {
+                "ticker": "ALOS3",
+                "symbol": "ALOS3.SA",
+                "date": "2026-11-12",
+                "price": 26.700000762939453,
+                "currency": "BRL",
+                "adjusted": "false",
+                "provider": "yfinance",
+                "collected_at": "2026-11-13T17:02:23.922880+00:00",
+                "source": "https://finance.yahoo.com/quote/ALOS3.SA/history/",
+                "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+                "yahoo_close": "26.700000762939453",
+                "split_factor_after_quote": "1",
+                "split_reconciliation_complete": true,
+                "adjustment_basis": "reconstructed_trade_date",
+                "events_observed_through": "2026-11-13",
+                "params": {
+                  "start": "2025-12-17",
+                  "end": "2026-11-14",
+                  "interval": "1d",
+                  "auto_adjust": false,
+                  "back_adjust": false,
+                  "actions": true,
+                  "repair": false,
+                  "keepna": true,
+                  "rounding": false,
+                  "prepost": false,
+                  "timeout": 15
+                },
+                "ingestion_mode": "provider",
+                "library_version": "1.8.0",
+                "query_id": "7da3022cecdea2aec82e478f85c7282b3f63e40af7b0b301ba33b49d38823b3d",
+                "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\7da3022cecdea2aec82e478f85c7282b3f63e40af7b0b301ba33b49d38823b3d_1794589344499539600.json.gz",
+                "snapshot_sha256": "66e61b5c023559bcfd36a3a9f51779646c80544187802c3324f4084d5daf5613",
+                "requested_date": "2026-11-13",
+                "valuation_mode": "latest"
+              }
+            ],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "05878397000132",
+            "document_id": "155236",
+            "reference": "2025-12-31",
+            "version": "1",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 504190947,
+            "treasury": 5010167,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155236 e FRE ID156680 / capital ID350039",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "05.878.397/0001-32",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "ALLOS S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "504190947",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "504190947",
+                "QT_ACAO_ORDIN_TESOURO": "5010167",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "5010167"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "05.878.397/0001-32",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "16",
+                  "ID_Documento": "156680",
+                  "Nome_Companhia": "ALLOS S.A.",
+                  "ID_Capital_Social": "350039",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-09-16",
+                  "Valor_Capital": "15092136244.00",
+                  "Prazo_Integralizacao": "Totalmente integralizado",
+                  "Quantidade_Acoes_Ordinarias": "504190947",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "504190947"
+                },
+                {
+                  "CNPJ_Companhia": "05.878.397/0001-32",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "16",
+                  "ID_Documento": "156680",
+                  "Nome_Companhia": "ALLOS S.A.",
+                  "ID_Capital_Social": "350041",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-09-16",
+                  "Valor_Capital": "15092136244.00",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "504190947",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "504190947"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation",
+            "capital_record_id": "27249b658704922cc5ad06ea3ff9e1ee185964241d5f9e662c9c66f79a06646d"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ],
+            "records": [
+              {
+                "cnpj": "05878397000132",
+                "document_id": "155236",
+                "reference": "2025-12-31",
+                "version": "1",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": 504190947,
+                "treasury": 5010167,
+                "scale": "1",
+                "precision": "exact_cross_source",
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155236 e FRE ID156680 / capital ID350039",
+                "unit_evidence": {
+                  "method": "exact_cross_source_counts",
+                  "dfp_raw": {
+                    "CNPJ_CIA": "05.878.397/0001-32",
+                    "DT_REFER": "2025-12-31",
+                    "VERSAO": "1",
+                    "DENOM_CIA": "ALLOS S.A.",
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "504190947",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "504190947",
+                    "QT_ACAO_ORDIN_TESOURO": "5010167",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "5010167"
+                  },
+                  "fre_records": [
+                    {
+                      "CNPJ_Companhia": "05.878.397/0001-32",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "16",
+                      "ID_Documento": "156680",
+                      "Nome_Companhia": "ALLOS S.A.",
+                      "ID_Capital_Social": "350039",
+                      "Tipo_Capital": "Capital Emitido",
+                      "Data_Autorizacao_Aprovacao": "2025-09-16",
+                      "Valor_Capital": "15092136244.00",
+                      "Prazo_Integralizacao": "Totalmente integralizado",
+                      "Quantidade_Acoes_Ordinarias": "504190947",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "504190947"
+                    },
+                    {
+                      "CNPJ_Companhia": "05.878.397/0001-32",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "16",
+                      "ID_Documento": "156680",
+                      "Nome_Companhia": "ALLOS S.A.",
+                      "ID_Capital_Social": "350041",
+                      "Tipo_Capital": "Capital Integralizado",
+                      "Data_Autorizacao_Aprovacao": "2025-09-16",
+                      "Valor_Capital": "15092136244.00",
+                      "Prazo_Integralizacao": "",
+                      "Quantidade_Acoes_Ordinarias": "504190947",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "504190947"
+                    }
+                  ],
+                  "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                  "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+                },
+                "ingestion_mode": "automatic_cvm_reconciliation",
+                "capital_record_id": "27249b658704922cc5ad06ea3ff9e1ee185964241d5f9e662c9c66f79a06646d"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "27249b658704922cc5ad06ea3ff9e1ee185964241d5f9e662c9c66f79a06646d"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "latest",
+        "valuation_date": "2026-11-15",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "capital_scale_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155236 e FRE ID156680 / capital ID350039",
+            "record_id": "27249b658704922cc5ad06ea3ff9e1ee185964241d5f9e662c9c66f79a06646d"
+          }
+        ],
+        "capital_scale_basis": "documented_sources_agree_on_units",
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "ALOS3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "ALOS3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price",
+            "verified": false,
+            "mode": "missing",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-31",
+          "2026-11-13"
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "valuation_state": "partial",
+      "reconstruction_state": "complete",
+      "component_coverage": {
+        "expected_classes": 1,
+        "valued_classes": 1,
+        "invalid_component": false
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "partial_value_exact": "13502839718.155288758686660",
+      "valuation_date": "2026-11-15",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2026-11-13"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "date_audit": [
+        {
+          "cnpj": "05878397000132",
+          "class_id": "ON",
+          "ticker": "ALOS3",
+          "requested_date": "2026-11-15",
+          "quote_requested_date": "2026-11-15",
+          "effective_quote_date": "2026-11-13",
+          "collected_at": "2026-11-15T03:01:44.933793+00:00",
+          "collected_at_local": "2026-11-15T00:01:44.933793-03:00",
+          "collected_after_run_started": false,
+          "provider": "yfinance",
+          "quote_from_cache": true,
+          "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\6beff4e43bfb3f002b7581d3c8e50f3414a30642dc36b0f364db7fe5f821d5e3_1794711705333853800.json.gz",
+          "snapshot_sha256": "61bce74fba0ba3c7e7d277cb755024db19f53ba3cd85738c32111d7d288ffb37",
+          "requested_in_collection": true,
+          "same_collection": true,
+          "latest_attempt_status": "ok",
+          "latest_attempt_collected_at": "2026-11-15T03:01:44.933793+00:00",
+          "freshness_status": "prior_close_after_refresh",
+          "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+        }
+      ],
+      "source_research": [
+        {
+          "cnpj": "05878397000132",
+          "scenario": "latest",
+          "document_id": "155236",
+          "reference": "2025-12-31",
+          "version": "1",
+          "status": "partial",
+          "checked_at": "2026-11-15T11:28:09.042071+00:00",
+          "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+          "missing_information": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 4051589 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ],
+          "supporting_sources": [
+            {
+              "cnpj": "05878397000132",
+              "ipe": {
+                "CNPJ_Companhia": "05.878.397/0001-32",
+                "Nome_Companhia": "ALLOS S.A.",
+                "Codigo_CVM": "22357",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Consolidada",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-05",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "022357IPE011020260132687034-25",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584384&numSequencia=1109090&numVersao=1",
+                "cnpj": "05878397000132"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584384&numSequencia=1109090&numVersao=1",
+              "started_at": "2026-11-15T11:07:30.832755+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584384&numSequencia=1109090&numVersao=1",
+                  "status": 200,
+                  "bytes": 73520,
+                  "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109090_v1_394f6033fc28.pdf",
+                  "sha256": "394f6033fc2877d09f7ec2f8c60e42ebbe31dd973008ec5e67a8e9fb45cc0c00",
+                  "collected_at": "2026-11-15T11:07:31.379551+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109090_v1_394f6033fc28.pdf",
+              "sha256": "394f6033fc2877d09f7ec2f8c60e42ebbe31dd973008ec5e67a8e9fb45cc0c00",
+              "status": "retrieved",
+              "pages": 3,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/05878397000132_1109090_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:31.413477+00:00"
+            },
+            {
+              "cnpj": "05878397000132",
+              "ipe": {
+                "CNPJ_Companhia": "05.878.397/0001-32",
+                "Nome_Companhia": "ALLOS S.A.",
+                "Codigo_CVM": "22357",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-05",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "022357IPE011020260106422698-59",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584385&numSequencia=1109091&numVersao=1",
+                "cnpj": "05878397000132"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584385&numSequencia=1109091&numVersao=1",
+              "started_at": "2026-11-15T11:07:31.099699+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584385&numSequencia=1109091&numVersao=1",
+                  "status": 200,
+                  "bytes": 48392,
+                  "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109091_v1_cd781004a616.pdf",
+                  "sha256": "cd781004a616e1c2f81a14df8c9fc3eab7c028f35086b8d2eceba26c2e046cde",
+                  "collected_at": "2026-11-15T11:07:31.853671+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109091_v1_cd781004a616.pdf",
+              "sha256": "cd781004a616e1c2f81a14df8c9fc3eab7c028f35086b8d2eceba26c2e046cde",
+              "status": "retrieved",
+              "pages": 2,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/05878397000132_1109091_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:31.878106+00:00"
+            }
+          ],
+          "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+          "active_market_records_modified": false
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "ALOS3",
+            "ticker_original": "ALOS3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 155836, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2011-02-01",
+            "DT_CANCEL": "",
+            "DT_REG": "2011-02-01",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2011-02-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": null,
+    "valuation_mode": "latest",
+    "scenario": "latest",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [],
+    "tickers": [
+      "ALOS3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": null
+  },
+  "requirements": {
+    "cnpj": "05878397000132",
+    "cvm": "022357",
+    "name": "ALLOS S.A.",
+    "scenario": "latest",
+    "valuation_date": "2026-11-15",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "05878397000132",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "ALLOS S.A.",
+      "CD_CVM": "022357",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155236",
+      "DT_RECEB": "2026-03-10",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155236",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "022357"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": 1726228000.0,
+    "capex": 514218000.0,
+    "fcf": 1212010000.0,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": true,
+    "accounting_status": "validated",
+    "accounting_issues": [],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "1726228.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 1726228000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "1363778.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 1363778000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Pagamentos para aquisição de ativo imobilizado",
+        "raw_value": "-26310.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -26310000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 26310000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.02",
+        "description": "Pagamentos para aquisição de propriedades para  investimentos (shopping centers)",
+        "raw_value": "-386081.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -386081000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 386081000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "A DFC consolidada anual identifica pagamento de caixa por propriedades para investimento, separado de participação societária, alienações e aplicações financeiras. Nota2.16 comprova que são shopping centers físicos em operação/desenvolvimento mantidos para receita de aluguel, ativos operacionais de longo prazo ao custo com depreciação. Deduzir386081MIL uma vez, junto a26310MIL de imobilizado e101827MIL de intangível; não usar o CAPEX gerencial de483,3milhões, de outro escopo, nem as adições patrimoniais sem caixa.",
+        "normalization_issue": null,
+        "review_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155236"
+      },
+      {
+        "code": "6.02.03",
+        "description": "Venda de propriedade para investimento",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Receita de alienação não é desembolso de aquisição",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.04",
+        "description": "Recebimento pela alienação de participação societária e/ou  imobiliária em shopping centers",
+        "raw_value": "172416.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 172416000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.05",
+        "description": "Aplicações financeiras",
+        "raw_value": "1622730.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 1622730000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.06",
+        "description": "Pagamento em obrigações com compra de ativos",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.07",
+        "description": "Pagamentos para aquisição de ativo intangível",
+        "raw_value": "-101827.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -101827000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 101827000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.08",
+        "description": "Dividendos e juros sobre o capital próprio recebidos",
+        "raw_value": "85134.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 85134000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.09",
+        "description": "Aumento de capital em controladas e coligadas",
+        "raw_value": "-2284.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -2284000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.10",
+        "description": "Efeito da combinação de negócios",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.11",
+        "description": "Efeito do caixa dos eventos societários",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.12",
+        "description": "Redução de capital em controladas/coligadas/amortização de cotas",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.13",
+        "description": "Aumento de capital de não controladores",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.14",
+        "description": "Pagamentos para aquisição de participação societária",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.03.20",
+        "description": "Pagamento de juros e principal sobre passivo de arrendamento",
+        "raw_value": "-38685.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -38685000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Arrendamento não incorporado automaticamente",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "ALOS3",
+            "ticker_original": "ALOS3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 155836, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2011-02-01",
+            "DT_CANCEL": "",
+            "DT_REG": "2011-02-01",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2011-02-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "events",
+    "valuation_state": "partial",
+    "reconstruction_state": "complete",
+    "component_coverage": {
+      "expected_classes": 1,
+      "valued_classes": 1,
+      "invalid_component": false
+    },
+    "accounting_observations": [
+      {
+        "code": "6.02.03",
+        "description": "Venda de propriedade para investimento",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Receita de alienação não é desembolso de aquisição"
+      },
+      {
+        "code": "6.02.06",
+        "description": "Pagamento em obrigações com compra de ativos",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      },
+      {
+        "code": "6.02.10",
+        "description": "Efeito da combinação de negócios",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.11",
+        "description": "Efeito do caixa dos eventos societários",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.12",
+        "description": "Redução de capital em controladas/coligadas/amortização de cotas",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional"
+      },
+      {
+        "code": "6.02.13",
+        "description": "Aumento de capital de não controladores",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.14",
+        "description": "Pagamentos para aquisição de participação societária",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      }
+    ],
+    "accounting_observation_count": 7,
+    "accounting_blocking_item_count": 0,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": true,
+      "identity": true,
+      "quantities": true,
+      "prices": true,
+      "events": false,
+      "capital_date": false
+    },
+    "scale_valid": true,
+    "capital_scale": 1.0,
+    "capital_position_date": "2025-12-31",
+    "capital_valid_to": "2025-12-31",
+    "capital_scale_sources": [
+      {
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "location": "DFP composição de capital ID155236 e FRE ID156680 / capital ID350039",
+        "record_id": "27249b658704922cc5ad06ea3ff9e1ee185964241d5f9e662c9c66f79a06646d"
+      }
+    ],
+    "capital_scale_basis": "documented_sources_agree_on_units",
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "05.878.397/0001-32",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "ALLOS S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "504190947",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "504190947",
+        "QT_ACAO_ORDIN_TESOURO": "5010167",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "5010167"
+      }
+    ],
+    "capital_reconciliation": null,
+    "assets": [
+      {
+        "cnpj": "05878397000132",
+        "cvm": "022357",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "ALOS3",
+        "ticker_original": "ALOS3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "152923",
+        "source_reference": "2025-01-01",
+        "source_version": "3",
+        "source_trading_from": "2011-02-02",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 152923, referência 2025-01-01, versão 3",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "05878397000132",
+        "cvm": "022357",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "ALOS3",
+        "ticker_original": "ALOS3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "155836",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2011-02-02",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 155836, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "05878397000132",
+        "cvm": "022357",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "ALOS3",
+        "ticker_original": "ALOS3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "155836",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2011-02-02",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 155836, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "ALOS3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "identity_conflict": false,
+        "issued": 504190947,
+        "issued_exact": "504190947",
+        "treasury": 5010167,
+        "treasury_exact": "5010167",
+        "outstanding": 499180780,
+        "outstanding_exact": "499180780",
+        "precision": "exact_cross_source",
+        "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "quantity_location": "DFP composição de capital ID155236 e FRE ID156680 / capital ID350039",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "position_basis": null,
+        "position_time": null,
+        "position_timezone": null,
+        "price": 27.049999237060547,
+        "price_date": "2026-11-13",
+        "price_provider": "yfinance",
+        "price_source": "https://finance.yahoo.com/quote/ALOS3.SA/history/",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": "13502839718.155288758686660",
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": "2026-11-15",
+        "quote_collected_at": "2026-11-15T03:01:44.933793+00:00",
+        "adjustment_basis": "reconstructed_trade_date",
+        "unit_evidence": {
+          "method": "exact_cross_source_counts",
+          "dfp_raw": {
+            "CNPJ_CIA": "05.878.397/0001-32",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "ALLOS S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "504190947",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "504190947",
+            "QT_ACAO_ORDIN_TESOURO": "5010167",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "5010167"
+          },
+          "fre_records": [
+            {
+              "CNPJ_Companhia": "05.878.397/0001-32",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "16",
+              "ID_Documento": "156680",
+              "Nome_Companhia": "ALLOS S.A.",
+              "ID_Capital_Social": "350039",
+              "Tipo_Capital": "Capital Emitido",
+              "Data_Autorizacao_Aprovacao": "2025-09-16",
+              "Valor_Capital": "15092136244.00",
+              "Prazo_Integralizacao": "Totalmente integralizado",
+              "Quantidade_Acoes_Ordinarias": "504190947",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "504190947"
+            },
+            {
+              "CNPJ_Companhia": "05.878.397/0001-32",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "16",
+              "ID_Documento": "156680",
+              "Nome_Companhia": "ALLOS S.A.",
+              "ID_Capital_Social": "350041",
+              "Tipo_Capital": "Capital Integralizado",
+              "Data_Autorizacao_Aprovacao": "2025-09-16",
+              "Valor_Capital": "15092136244.00",
+              "Prazo_Integralizacao": "",
+              "Quantidade_Acoes_Ordinarias": "504190947",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "504190947"
+            }
+          ],
+          "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+          "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+        },
+        "position_records": [
+          {
+            "cnpj": "05878397000132",
+            "document_id": "155236",
+            "reference": "2025-12-31",
+            "version": "1",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 504190947,
+            "treasury": 5010167,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155236 e FRE ID156680 / capital ID350039",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "05.878.397/0001-32",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "ALLOS S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "504190947",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "504190947",
+                "QT_ACAO_ORDIN_TESOURO": "5010167",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "5010167"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "05.878.397/0001-32",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "16",
+                  "ID_Documento": "156680",
+                  "Nome_Companhia": "ALLOS S.A.",
+                  "ID_Capital_Social": "350039",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-09-16",
+                  "Valor_Capital": "15092136244.00",
+                  "Prazo_Integralizacao": "Totalmente integralizado",
+                  "Quantidade_Acoes_Ordinarias": "504190947",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "504190947"
+                },
+                {
+                  "CNPJ_Companhia": "05.878.397/0001-32",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "16",
+                  "ID_Documento": "156680",
+                  "Nome_Companhia": "ALLOS S.A.",
+                  "ID_Capital_Social": "350041",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-09-16",
+                  "Valor_Capital": "15092136244.00",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "504190947",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "504190947"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation",
+            "capital_record_id": "27249b658704922cc5ad06ea3ff9e1ee185964241d5f9e662c9c66f79a06646d"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": null,
+        "capital_document_id": null,
+        "capital_document_type": null,
+        "capital_document_version": null,
+        "position_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155236 e FRE ID156680 / capital ID350039",
+            "record_id": "27249b658704922cc5ad06ea3ff9e1ee185964241d5f9e662c9c66f79a06646d",
+            "capital_document_id": null,
+            "source_reference": null
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155236 e FRE ID156680 / capital ID350039",
+            "record_id": "27249b658704922cc5ad06ea3ff9e1ee185964241d5f9e662c9c66f79a06646d",
+            "capital_document_id": null,
+            "source_reference": null
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": "ok"
+      }
+    ],
+    "quote_dates": [
+      "2026-11-13"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [],
+    "events": {
+      "verified": false,
+      "reason": null,
+      "source": null,
+      "interval": null,
+      "required_interval": [
+        "2025-12-31",
+        "2026-11-13"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "ALOS3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "ALOS3",
+          "from_date": "2025-12-31",
+          "to_date": "2026-11-13",
+          "quote_date_basis": "class_price",
+          "verified": false,
+          "mode": "missing",
+          "reviews": [],
+          "capital_invariance_verified": false,
+          "capital_invariance_reviews": []
+        }
+      ],
+      "location": null,
+      "reviews": []
+    },
+    "missing_evidence": [
+      {
+        "requirement": "events",
+        "code": "eventos_societarios_nao_verificados",
+        "class_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "ALOS3",
+            "position_date": "2025-12-31",
+            "quote_date": "2026-11-13",
+            "required_interval": [
+              "2025-12-31",
+              "2026-11-13"
+            ],
+            "direction": "forward",
+            "needs_reconciliation": true
+          }
+        ],
+        "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+      },
+      {
+        "requirement": "capital_date",
+        "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+        "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+      },
+      {
+        "requirement": "capital_date",
+        "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+        "origin": "source_research"
+      },
+      {
+        "requirement": "events",
+        "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 4051589 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+        "origin": "source_research"
+      }
+    ],
+    "source_research": [
+      {
+        "cnpj": "05878397000132",
+        "scenario": "latest",
+        "document_id": "155236",
+        "reference": "2025-12-31",
+        "version": "1",
+        "status": "partial",
+        "checked_at": "2026-11-15T11:28:09.042071+00:00",
+        "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+        "missing_information": [
+          {
+            "requirement": "capital_date",
+            "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+          },
+          {
+            "requirement": "events",
+            "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 4051589 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+          }
+        ],
+        "supporting_sources": [
+          {
+            "cnpj": "05878397000132",
+            "ipe": {
+              "CNPJ_Companhia": "05.878.397/0001-32",
+              "Nome_Companhia": "ALLOS S.A.",
+              "Codigo_CVM": "22357",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Consolidada",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-05",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "022357IPE011020260132687034-25",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584384&numSequencia=1109090&numVersao=1",
+              "cnpj": "05878397000132"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584384&numSequencia=1109090&numVersao=1",
+            "started_at": "2026-11-15T11:07:30.832755+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584384&numSequencia=1109090&numVersao=1",
+                "status": 200,
+                "bytes": 73520,
+                "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109090_v1_394f6033fc28.pdf",
+                "sha256": "394f6033fc2877d09f7ec2f8c60e42ebbe31dd973008ec5e67a8e9fb45cc0c00",
+                "collected_at": "2026-11-15T11:07:31.379551+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109090_v1_394f6033fc28.pdf",
+            "sha256": "394f6033fc2877d09f7ec2f8c60e42ebbe31dd973008ec5e67a8e9fb45cc0c00",
+            "status": "retrieved",
+            "pages": 3,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/05878397000132_1109090_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:31.413477+00:00"
+          },
+          {
+            "cnpj": "05878397000132",
+            "ipe": {
+              "CNPJ_Companhia": "05.878.397/0001-32",
+              "Nome_Companhia": "ALLOS S.A.",
+              "Codigo_CVM": "22357",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-05",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "022357IPE011020260106422698-59",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584385&numSequencia=1109091&numVersao=1",
+              "cnpj": "05878397000132"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584385&numSequencia=1109091&numVersao=1",
+            "started_at": "2026-11-15T11:07:31.099699+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584385&numSequencia=1109091&numVersao=1",
+                "status": 200,
+                "bytes": 48392,
+                "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109091_v1_cd781004a616.pdf",
+                "sha256": "cd781004a616e1c2f81a14df8c9fc3eab7c028f35086b8d2eceba26c2e046cde",
+                "collected_at": "2026-11-15T11:07:31.853671+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109091_v1_cd781004a616.pdf",
+            "sha256": "cd781004a616e1c2f81a14df8c9fc3eab7c028f35086b8d2eceba26c2e046cde",
+            "status": "retrieved",
+            "pages": 2,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/05878397000132_1109091_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:31.878106+00:00"
+          }
+        ],
+        "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+        "active_market_records_modified": false
+      }
+    ],
+    "quote_date_audit": [
+      {
+        "cnpj": "05878397000132",
+        "class_id": "ON",
+        "ticker": "ALOS3",
+        "requested_date": "2026-11-15",
+        "quote_requested_date": "2026-11-15",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-15T03:01:44.933793+00:00",
+        "collected_at_local": "2026-11-15T00:01:44.933793-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": true,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\6beff4e43bfb3f002b7581d3c8e50f3414a30642dc36b0f364db7fe5f821d5e3_1794711705333853800.json.gz",
+        "snapshot_sha256": "61bce74fba0ba3c7e7d277cb755024db19f53ba3cd85738c32111d7d288ffb37",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-15T03:01:44.933793+00:00",
+        "freshness_status": "prior_close_after_refresh",
+        "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+      }
+    ],
+    "market_cap": null,
+    "partial_value": 13502839718.155289,
+    "yield_percent": null,
+    "supplier_estimates": [],
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": []
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false,
+  "stage10_supplementary_research": [
+    {
+      "cnpj": "05878397000132",
+      "name": "ALLOS S.A.",
+      "run_id": "20261115T034006_58923370",
+      "annual_document": {
+        "CNPJ_CIA": "05878397000132",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "ALLOS S.A.",
+        "CD_CVM": "022357",
+        "CATEG_DOC": "DFP",
+        "ID_DOC": "155236",
+        "DT_RECEB": "2026-03-10",
+        "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155236",
+        "archive": "dfp_cia_aberta_2025.zip",
+        "selection_issues": [],
+        "cvm_codes_observed": [
+          "022357"
+        ],
+        "exercise": "2025",
+        "older_reference_restatement": false
+      },
+      "fcf": 1212010000.0,
+      "requested_date": "2026-11-15",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "ALOS3",
+          "issued": 504190947,
+          "treasury": 5010167,
+          "position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false
+        }
+      ],
+      "position_earliest": "2025-12-31",
+      "price_latest": "2026-11-13",
+      "monthly_reference_latest": "2026-10",
+      "monthly_documents": [
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Consolidada",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE011020260132687034-25",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584384&numSequencia=1109090&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE011020260106422698-59",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584385&numSequencia=1109091&numVersao=1",
+          "cnpj": "05878397000132"
+        }
+      ],
+      "event_documents": [
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-04-28",
+          "Categoria": "Assembleia",
+          "Tipo": "AGE",
+          "Especie": "Ata",
+          "Assunto": "Aprovar os Laudos de Avaliação brMall, Laudo de Avaliação Cezanne, Laudo de Avaliação Pátio Londrina e o Laudo de Avaliação Tissiano||Autorizar a prática, pelos administradores da Companhia, de todos os atos necessários à consumação das Operações||Examinar, discutir e aprovar os termos e condições dos Protocolos e Justificação das Operações Societárias (brMalls, Cezanne, Pátio Londrina e Tissiano) propostas pela Administração||Ratificar a nomeação e contratação da IAUD Auditores Independentes e da Global Auditores Independentes para elaboração dos Laudos de Avaliação",
+          "Data_Entrega": "2026-04-29",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE280420260142761031-62",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1510313&numSequencia=1035019&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-04-28",
+          "Categoria": "Assembleia",
+          "Tipo": "AGE",
+          "Especie": "Edital de Convocação",
+          "Assunto": "Ratificar a nomeação e contratação da IAUD Auditores Independentes e da Global Auditores Independentes para elaboração dos Laudos de Avaliação||Aprovar os Laudos de Avaliação brMall, Laudo de Avaliação Cezanne, Laudo de Avaliação Pátio Londrina e o Laudo de Avaliação Tissiano||Autorizar a prática, pelos administradores da Companhia, de todos os atos necessários à consumação das Operações||Examinar, discutir e aprovar os termos e condições dos Protocolos e Justificação das Operações Societárias (brMalls, Cezanne, Pátio Londrina e Tissiano) propostas pela Administração",
+          "Data_Entrega": "2026-04-06",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE280420260117137326-53",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1501736&numSequencia=1026442&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-04-28",
+          "Categoria": "Assembleia",
+          "Tipo": "AGE",
+          "Especie": "Proposta da Administração",
+          "Assunto": "Aprovar os Laudos de Avaliação brMall, Laudo de Avaliação Cezanne, Laudo de Avaliação Pátio Londrina e o Laudo de Avaliação Tissiano||Autorizar a prática, pelos administradores da Companhia, de todos os atos necessários à consumação das Operações||Examinar, discutir e aprovar os termos e condições dos Protocolos e Justificação das Operações Societárias (brMalls, Cezanne, Pátio Londrina e Tissiano) propostas pela Administração||Ratificar a nomeação e contratação da IAUD Auditores Independentes e da Global Auditores Independentes para elaboração dos Laudos de Avaliação",
+          "Data_Entrega": "2026-04-06",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE280420260169142182-98",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1501740&numSequencia=1026446&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-04-28",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Ata",
+          "Assunto": "Destinação dos Resultados||Plano de Opção de Compra de Ações e de Incentivo Atrelado a ações||Ratificação de Eleição de Membro do Conselhos de Administração||Remuneração dos Administradores e Conselheiros||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-04-29",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE280420260117620963-58",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1510310&numSequencia=1035016&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-04-28",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Edital de Convocação",
+          "Assunto": "Destinação dos Resultados||Plano de Opção de Compra de Ações e de Incentivo Atrelado a ações||Ratificação de Eleição de Membro do Conselhos de Administração||Reforma Estatutária||Remuneração dos Administradores e Conselheiros||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-03-27",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE280420260137939611-97",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1496232&numSequencia=1020938&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-04-28",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Proposta da Administração",
+          "Assunto": "Destinação dos Resultados||Plano de Opção de Compra de Ações e de Incentivo Atrelado a ações||Ratificação de Eleição de Membro do Conselhos de Administração||Reforma Estatutária||Remuneração dos Administradores e Conselheiros||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-03-26",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE280420260110013958-32",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1496230&numSequencia=1020936&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-03-24",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-03-24",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE240320260149758788-89",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1494739&numSequencia=1019445&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-06-17",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-06-17",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE170620260175614806-84",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1535775&numSequencia=1060481&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-07-23",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-07-23",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE230720260137315356-17",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1547376&numSequencia=1072082&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-08-21",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-08-21",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE210820260117102593-88",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1560330&numSequencia=1085036&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-09-15",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-09-15",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE150920260126128331-34",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1568455&numSequencia=1093161&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-01-27",
+          "Categoria": "Comunicado ao Mercado",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Especie": "",
+          "Assunto": "Encerramento do programa de recompra",
+          "Data_Entrega": "2026-01-27",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE270120260184547362-97",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1470388&numSequencia=995094&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-04-06",
+          "Categoria": "Comunicado ao Mercado",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Especie": "",
+          "Assunto": "Reestruturações societárias da Companhia de 2026",
+          "Data_Entrega": "2026-04-06",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE060420260192598429-09",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1501743&numSequencia=1026449&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-05-05",
+          "Categoria": "Comunicado ao Mercado",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Especie": "",
+          "Assunto": "Transações estratégicas de gestão do portfólio de shoppings",
+          "Data_Entrega": "2026-05-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE050520260107603344-17",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1516128&numSequencia=1040834&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2025-12-31",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Adicionais",
+          "Especie": "Demonstrações Financeiras em Padrões Internacionais",
+          "Assunto": "Demonstrações Financeiras em Padrões Internacionais",
+          "Data_Entrega": "2026-03-10",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE311220250144423578-19",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1488537&numSequencia=1013243&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-03-31",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Adicionais",
+          "Especie": "Demonstrações Financeiras em Padrões Internacionais",
+          "Assunto": "Demonstrações Financeiras em Padrões Internacionais",
+          "Data_Entrega": "2026-05-07",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE310320260138329631-78",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1518036&numSequencia=1042742&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-06-30",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Adicionais",
+          "Especie": "Demonstrações Financeiras em Padrões Internacionais",
+          "Assunto": "Demonstrações Financeiras em Padrões Internacionais",
+          "Data_Entrega": "2026-08-06",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE300620260153030548-93",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1553698&numSequencia=1078404&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-03-31",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Especie": "",
+          "Assunto": "Demonstrações Financeiras Intermediárias",
+          "Data_Entrega": "2026-05-07",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE310320260183122351-18",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1518022&numSequencia=1042728&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-06-30",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Especie": "",
+          "Assunto": "Demonstrações financeiras intermediarias",
+          "Data_Entrega": "2026-08-06",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE300620260167349680-04",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1553665&numSequencia=1078371&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-03-10",
+          "Categoria": "Escrituras e aditamentos de debêntures",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "INSTRUMENTO PARTICULAR DE ESCRITURA DA 9ª (NONA) EMISSÃO DE DEBÊNTURES SIMPLES, NÃO CONVERSÍVEIS EM AÇÕES, DA ESPÉCIE QUIROGRAFÁRIA, EM ATÉ 3 (TRÊS) SÉRIES, PARA COLOCAÇÃO PRIVADA, DA ALLOS S.A.",
+          "Data_Entrega": "2026-03-11",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE100320260104015561-51",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489125&numSequencia=1013831&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-04-01",
+          "Categoria": "Escrituras e aditamentos de debêntures",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "1º Aditamento ao Instrumento Particular de Escritura da 9ª Emissão de Debêntures Simples, não conversíveis em ações, da espécie quirografária, em até 3 séries, para colocação privada da ALLOS S.A.",
+          "Data_Entrega": "2026-04-01",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE010420260131777468-49",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500199&numSequencia=1024905&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-07-06",
+          "Categoria": "Escrituras e aditamentos de debêntures",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "5º  ADITAMENTO AO INSTRUMENTO PARTICULAR DE ESCRITURA DA  6ª EMISSÃO DE DEBÊNTURES SIMPLES, NÃO CONVERSÍVEIS EM  AÇÕES, EM SÉRIE ÚNICA, DA ESPÉCIE COM GARANTIA REAL, PARA  COLOCAÇÃO PRIVADA",
+          "Data_Entrega": "2026-07-20",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE060720260137925974-98",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1546383&numSequencia=1071089&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-07-24",
+          "Categoria": "Escrituras e aditamentos de debêntures",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "3º ADITAMENTO AO INSTRUMENTO PARTICULAR DE  ESCRITURA DA 7ª EMISSÃO DE DEBÊNTURES SIMPLES, NÃO  CONVERSÍVEIS EM AÇÕES, DA ESPÉCIE COM GARANTIA REAL, EM 2  SÉRIES, PARA COLOCAÇÃO PRIVADA",
+          "Data_Entrega": "2026-08-03",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE240720260111607466-32",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1551378&numSequencia=1076084&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-08-04",
+          "Categoria": "Escrituras e aditamentos de debêntures",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "2º ADITAMENTO AO INSTRUMENTO PARTICULAR DE  ESCRITURA DA 8ª EMISSÃO DE DEBÊNTURES SIMPLES, NÃO  CONVERSÍVEIS EM AÇÕES, DA ESPÉCIE QUIROGRAFÁRIA, EM 3 SÉRIES, PARA COLOCAÇÃO PRIVADA",
+          "Data_Entrega": "2026-08-04",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE040820260170784028-89",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1551982&numSequencia=1076688&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-10-23",
+          "Categoria": "Fato Relevante",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "Atualizações sobre o Kinea ALLOS Malls FII e a venda de participações em Shoppings da ALLOS",
+          "Data_Entrega": "2026-10-23",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE231020260166204057-85",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1579634&numSequencia=1104340&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-03-24",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Distribuição de Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-03-24",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE240320260157961036-64",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1494737&numSequencia=1019443&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-03-25",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Remuneração  Global dos administradores relativa ao exercício social de 2026||2ª Outorga do Programa de Ações Restritas - 2025 (Programa de Parceria)||3ª Outorga do 3º Programa de  Outorga de Ações Restritas||Outorgas de 2026 em relação aos Programas de Incentivo de Longo Prazo||Plano de Opção de Compra de Ações e de Incentivo Atrelado a Ações da Companhia - 2026",
+          "Data_Entrega": "2026-04-06",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE250320260182506884-04",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1501719&numSequencia=1026425&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-04-06",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Aprovar o plano de reestruturações societárias da Companhia de 2026",
+          "Data_Entrega": "2026-04-06",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE060420260164106656-69",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1501728&numSequencia=1026434&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-06-17",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Distribuição de Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-06-17",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE170620260176169637-93",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1535773&numSequencia=1060479&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-09-15",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Distribuição de Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-09-15",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE150920260144498586-27",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1568453&numSequencia=1093159&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-03-04",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho Fiscal",
+          "Especie": "Ata",
+          "Assunto": "Parecer acerca das Demonstrações Financeiras",
+          "Data_Entrega": "2026-03-10",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE040320260193738664-89",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1488395&numSequencia=1013101&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-10-10",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho Fiscal",
+          "Especie": "Ata",
+          "Assunto": "Parecer acerca das Demonstrações Financeiras",
+          "Data_Entrega": "2026-03-10",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE101020260194979055-70",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1488439&numSequencia=1013145&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-05-06",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho Fiscal",
+          "Especie": "Ata",
+          "Assunto": "Apresentação dos temas que serão  abordados nas reuniões do Conselho Fiscal ao longo do ano de 2026||Eleição Presidente||Parecer acerca das Demonstrações Financeiras||Revisão e aprovação  do Regimento Interno do Conselho Fiscal da Companhia",
+          "Data_Entrega": "2026-05-13",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE060520260141105492-55",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1521400&numSequencia=1046106&numVersao=1",
+          "cnpj": "05878397000132"
+        },
+        {
+          "CNPJ_Companhia": "05.878.397/0001-32",
+          "Nome_Companhia": "ALLOS S.A.",
+          "Codigo_CVM": "22357",
+          "Data_Referencia": "2026-08-05",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho Fiscal",
+          "Especie": "Ata",
+          "Assunto": "Parecer acerca das Demonstrações Financeiras",
+          "Data_Entrega": "2026-08-12",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022357IPE050820260136508697-20",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1556487&numSequencia=1081193&numVersao=1",
+          "cnpj": "05878397000132"
+        }
+      ],
+      "source_limitation": "Mês do formulário, entrega e aprovação não são data da quantidade. Não se afirma invariância por índice vazio; documentos ainda exigem associação, escopo e vigência.",
+      "active_records_modified": false,
+      "class_audit": [
+        {
+          "class_id": "ON",
+          "ticker": "ALOS3",
+          "annual_selected": {
+            "CNPJ_CIA": "05878397000132",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "ALLOS S.A.",
+            "CD_CVM": "022357",
+            "CATEG_DOC": "DFP",
+            "ID_DOC": "155236",
+            "DT_RECEB": "2026-03-10",
+            "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155236",
+            "archive": "dfp_cia_aberta_2025.zip",
+            "selection_issues": [],
+            "cvm_codes_observed": [
+              "022357"
+            ],
+            "exercise": "2025",
+            "older_reference_restatement": false
+          },
+          "baseline_issued": 504190947,
+          "baseline_treasury": 5010167,
+          "baseline_position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "price": 27.049999237060547,
+          "currency": "BRL",
+          "adjusted": false,
+          "monthly_treasury": 4051589,
+          "monthly_position_date": "2026-10-31",
+          "monthly_source": {
+            "cnpj": "05878397000132",
+            "ipe": {
+              "CNPJ_Companhia": "05.878.397/0001-32",
+              "Nome_Companhia": "ALLOS S.A.",
+              "Codigo_CVM": "22357",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-05",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "022357IPE011020260106422698-59",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584385&numSequencia=1109091&numVersao=1",
+              "cnpj": "05878397000132"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584385&numSequencia=1109091&numVersao=1",
+            "started_at": "2026-11-15T11:07:31.099699+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584385&numSequencia=1109091&numVersao=1",
+                "status": 200,
+                "bytes": 48392,
+                "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109091_v1_cd781004a616.pdf",
+                "sha256": "cd781004a616e1c2f81a14df8c9fc3eab7c028f35086b8d2eceba26c2e046cde",
+                "collected_at": "2026-11-15T11:07:31.853671+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109091_v1_cd781004a616.pdf",
+            "sha256": "cd781004a616e1c2f81a14df8c9fc3eab7c028f35086b8d2eceba26c2e046cde",
+            "status": "retrieved",
+            "pages": 2,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/05878397000132_1109091_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:31.878106+00:00"
+          },
+          "issued_supported_by_monthly": false,
+          "monthly_covers_original_interval": false,
+          "active_market_records_modified": false,
+          "needed": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 4051589 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ]
+        }
+      ],
+      "monthly_issuer_forms": 1,
+      "sources": [
+        {
+          "cnpj": "05878397000132",
+          "ipe": {
+            "CNPJ_Companhia": "05.878.397/0001-32",
+            "Nome_Companhia": "ALLOS S.A.",
+            "Codigo_CVM": "22357",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-05",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022357IPE011020260132687034-25",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584384&numSequencia=1109090&numVersao=1",
+            "cnpj": "05878397000132"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584384&numSequencia=1109090&numVersao=1",
+          "started_at": "2026-11-15T11:07:30.832755+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584384&numSequencia=1109090&numVersao=1",
+              "status": 200,
+              "bytes": 73520,
+              "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109090_v1_394f6033fc28.pdf",
+              "sha256": "394f6033fc2877d09f7ec2f8c60e42ebbe31dd973008ec5e67a8e9fb45cc0c00",
+              "collected_at": "2026-11-15T11:07:31.379551+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109090_v1_394f6033fc28.pdf",
+          "sha256": "394f6033fc2877d09f7ec2f8c60e42ebbe31dd973008ec5e67a8e9fb45cc0c00",
+          "status": "retrieved",
+          "pages": 3,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/05878397000132_1109090_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:31.413477+00:00"
+        },
+        {
+          "cnpj": "05878397000132",
+          "ipe": {
+            "CNPJ_Companhia": "05.878.397/0001-32",
+            "Nome_Companhia": "ALLOS S.A.",
+            "Codigo_CVM": "22357",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-05",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022357IPE011020260106422698-59",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584385&numSequencia=1109091&numVersao=1",
+            "cnpj": "05878397000132"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584385&numSequencia=1109091&numVersao=1",
+          "started_at": "2026-11-15T11:07:31.099699+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584385&numSequencia=1109091&numVersao=1",
+              "status": 200,
+              "bytes": 48392,
+              "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109091_v1_cd781004a616.pdf",
+              "sha256": "cd781004a616e1c2f81a14df8c9fc3eab7c028f35086b8d2eceba26c2e046cde",
+              "collected_at": "2026-11-15T11:07:31.853671+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109091_v1_cd781004a616.pdf",
+          "sha256": "cd781004a616e1c2f81a14df8c9fc3eab7c028f35086b8d2eceba26c2e046cde",
+          "status": "retrieved",
+          "pages": 2,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/05878397000132_1109091_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:31.878106+00:00"
+        }
+      ],
+      "recent_acts": [],
+      "specific_missing": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 4051589 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "status": "partial_monthly_treasury",
+      "findings_limit": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "source_attempts_recorded": 2,
+      "scenario": "latest",
+      "binding": {
+        "cnpj": "05878397000132",
+        "document_id": "155236",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 4051589 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "05878397000132",
+          "ipe": {
+            "CNPJ_Companhia": "05.878.397/0001-32",
+            "Nome_Companhia": "ALLOS S.A.",
+            "Codigo_CVM": "22357",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-05",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022357IPE011020260132687034-25",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584384&numSequencia=1109090&numVersao=1",
+            "cnpj": "05878397000132"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584384&numSequencia=1109090&numVersao=1",
+          "started_at": "2026-11-15T11:07:30.832755+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584384&numSequencia=1109090&numVersao=1",
+              "status": 200,
+              "bytes": 73520,
+              "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109090_v1_394f6033fc28.pdf",
+              "sha256": "394f6033fc2877d09f7ec2f8c60e42ebbe31dd973008ec5e67a8e9fb45cc0c00",
+              "collected_at": "2026-11-15T11:07:31.379551+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109090_v1_394f6033fc28.pdf",
+          "sha256": "394f6033fc2877d09f7ec2f8c60e42ebbe31dd973008ec5e67a8e9fb45cc0c00",
+          "status": "retrieved",
+          "pages": 3,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/05878397000132_1109090_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:31.413477+00:00"
+        },
+        {
+          "cnpj": "05878397000132",
+          "ipe": {
+            "CNPJ_Companhia": "05.878.397/0001-32",
+            "Nome_Companhia": "ALLOS S.A.",
+            "Codigo_CVM": "22357",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-05",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022357IPE011020260106422698-59",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584385&numSequencia=1109091&numVersao=1",
+            "cnpj": "05878397000132"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584385&numSequencia=1109091&numVersao=1",
+          "started_at": "2026-11-15T11:07:31.099699+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584385&numSequencia=1109091&numVersao=1",
+              "status": 200,
+              "bytes": 48392,
+              "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109091_v1_cd781004a616.pdf",
+              "sha256": "cd781004a616e1c2f81a14df8c9fc3eab7c028f35086b8d2eceba26c2e046cde",
+              "collected_at": "2026-11-15T11:07:31.853671+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109091_v1_cd781004a616.pdf",
+          "sha256": "cd781004a616e1c2f81a14df8c9fc3eab7c028f35086b8d2eceba26c2e046cde",
+          "status": "retrieved",
+          "pages": 2,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/05878397000132_1109091_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:31.878106+00:00"
+        }
+      ],
+      "finding": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "report_source_sha256": "ef905ae9c57b2695ab3f63c47c1b4cb8ed09b746983fea391cc7b7302e9f6646",
+      "report_supplementary_context_only": true
+    },
+    {
+      "cnpj": "05878397000132",
+      "scenario": "latest",
+      "document_id": "155236",
+      "reference": "2025-12-31",
+      "version": "1",
+      "status": "partial",
+      "checked_at": "2026-11-15T11:28:09.042071+00:00",
+      "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 4051589 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "05878397000132",
+          "ipe": {
+            "CNPJ_Companhia": "05.878.397/0001-32",
+            "Nome_Companhia": "ALLOS S.A.",
+            "Codigo_CVM": "22357",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-05",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022357IPE011020260132687034-25",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584384&numSequencia=1109090&numVersao=1",
+            "cnpj": "05878397000132"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584384&numSequencia=1109090&numVersao=1",
+          "started_at": "2026-11-15T11:07:30.832755+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584384&numSequencia=1109090&numVersao=1",
+              "status": 200,
+              "bytes": 73520,
+              "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109090_v1_394f6033fc28.pdf",
+              "sha256": "394f6033fc2877d09f7ec2f8c60e42ebbe31dd973008ec5e67a8e9fb45cc0c00",
+              "collected_at": "2026-11-15T11:07:31.379551+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109090_v1_394f6033fc28.pdf",
+          "sha256": "394f6033fc2877d09f7ec2f8c60e42ebbe31dd973008ec5e67a8e9fb45cc0c00",
+          "status": "retrieved",
+          "pages": 3,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/05878397000132_1109090_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:31.413477+00:00"
+        },
+        {
+          "cnpj": "05878397000132",
+          "ipe": {
+            "CNPJ_Companhia": "05.878.397/0001-32",
+            "Nome_Companhia": "ALLOS S.A.",
+            "Codigo_CVM": "22357",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-05",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022357IPE011020260106422698-59",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584385&numSequencia=1109091&numVersao=1",
+            "cnpj": "05878397000132"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584385&numSequencia=1109091&numVersao=1",
+          "started_at": "2026-11-15T11:07:31.099699+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584385&numSequencia=1109091&numVersao=1",
+              "status": 200,
+              "bytes": 48392,
+              "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109091_v1_cd781004a616.pdf",
+              "sha256": "cd781004a616e1c2f81a14df8c9fc3eab7c028f35086b8d2eceba26c2e046cde",
+              "collected_at": "2026-11-15T11:07:31.853671+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/05878397000132_1109091_v1_cd781004a616.pdf",
+          "sha256": "cd781004a616e1c2f81a14df8c9fc3eab7c028f35086b8d2eceba26c2e046cde",
+          "status": "retrieved",
+          "pages": 2,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/05878397000132_1109091_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:31.878106+00:00"
+        }
+      ],
+      "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "active_market_records_modified": false,
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json",
+      "report_source_sha256": "a02e177affbd3d402a79134dc9b955b54bb9b43d417d3d97cdad775aa981f35b",
+      "report_supplementary_context_only": true
+    }
+  ],
+  "active_information_missing": [
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 4051589 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 4051589 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "code": "eventos_societarios_nao_verificados",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "ALOS3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+    },
+    {
+      "requirement": "capital_date",
+      "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+      "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 4051589 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    }
+  ]
+}

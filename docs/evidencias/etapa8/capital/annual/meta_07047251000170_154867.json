@@ -1,0 +1,83 @@
+{
+  "cnpj": "07047251000170",
+  "name": "CIA ENERGETICA DO CEARA - COELCE",
+  "annual_document": {
+    "CNPJ_CIA": "07047251000170",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "CIA ENERGETICA DO CEARA - COELCE",
+    "CD_CVM": "014869",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "154867",
+    "DT_RECEB": "2026-02-24",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154867",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "014869"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:00:33.418576+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154867&numVersao=1&numProtocolo=014869DFP311220250100154867-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:00:34.499513+00:00",
+      "status": 200,
+      "bytes": 7468343,
+      "sha256": "500079104e8d0032d2b41ea6f61e400b60c72023e8982e4227f98153c85b89a7",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_07047251000170_154867_attempt1_500079104e8d.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "07047251000170",
+    "cvm": "014869",
+    "document_id": "154867",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMTQ4NjkiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_07047251000170_2026.json",
+    "sha256": "b2fdb32b724870a54875cc752d53d33b583e92aebc051fa5599cb221cfdc6d6f"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "014869",
+      "companyName": "CIA ENERGETICA DO CEARA - COELCE",
+      "tradingName": "COELCE"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "24/02/2026 20:23:22",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=154867",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154867&numVersao=1&numProtocolo=014869DFP311220250100154867-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-02-24T20:23:22",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "CIA ENERGETICA DO CEARA - COELCE"
+  },
+  "members": [
+    "014869DFP31-12-2025v1.xml",
+    "154867_014869_14112026230047.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_07047251000170_154867_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154867&numVersao=1&numProtocolo=014869DFP311220250100154867-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "500079104e8d0032d2b41ea6f61e400b60c72023e8982e4227f98153c85b89a7",
+  "bytes": 7468343
+}

@@ -1,0 +1,94 @@
+{
+  "cnpj": "03220438000173",
+  "name": "EQUATORIAL S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "03220438000173",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "2",
+    "DENOM_CIA": "EQUATORIAL S.A.",
+    "CD_CVM": "020010",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "156081",
+    "DT_RECEB": "2026-04-08",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=156081",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "020010"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T01:39:40.811262+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156081&numVersao=2&numProtocolo=020010DFP311220250200156081-73&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T01:39:41.223334+00:00",
+      "status": 200,
+      "bytes": 16461320,
+      "sha256": "53208d1a6a6e51c80aaa909cc7c0332e25aea246b00480c9917d32a59b963e4c",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_03220438000173_156081_attempt1_53208d1a6a6e.bin",
+      "error": "pacote_sem_xml_pdf_univocos"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=156081",
+      "collected_at": "2026-11-15T01:40:18.813389+00:00",
+      "status": 200,
+      "bytes": 16461328,
+      "sha256": "67b6f3f273efa6e2d5527a13f8a0791aefa8ddace90d1dc9e9f6a64ea24fddba",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_03220438000173_156081_attempt2_67b6f3f273ef.bin",
+      "error": "pacote_sem_xml_pdf_univocos"
+    }
+  ],
+  "expected": {
+    "cnpj": "03220438000173",
+    "cvm": "020010",
+    "document_id": "156081",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "2"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjAwMTAiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_03220438000173_2026.json",
+    "sha256": "f87ac33752fb3f38b572e832f00b443db375b76a4a56c88e910e80fa2af9947b"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "020010",
+      "companyName": "EQUATORIAL S.A.",
+      "tradingName": "EQUATORIAL"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Reapresentação",
+    "deliveryDate": "08/04/2026 16:25:29",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "2",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=156081",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156081&numVersao=2&numProtocolo=020010DFP311220250200156081-73&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-04-08T16:25:29",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "EQUATORIAL S.A."
+  },
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_03220438000173_156081_v2.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156081&numVersao=2&numProtocolo=020010DFP311220250200156081-73&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "53208d1a6a6e51c80aaa909cc7c0332e25aea246b00480c9917d32a59b963e4c",
+  "bytes": 16461320,
+  "members": [
+    "020010DFP31-12-2025v2.xml",
+    "156081_020010_14112026224003.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "recovery": "reprocessed_existing_response_auxiliary_xmls_allowed"
+}

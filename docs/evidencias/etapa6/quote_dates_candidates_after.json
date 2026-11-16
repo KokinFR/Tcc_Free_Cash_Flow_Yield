@@ -1,0 +1,2096 @@
+{
+  "audit": {
+    "requested_date": "2026-11-13",
+    "execution_timezone": "America/Sao_Paulo",
+    "run_started_at_utc": "2026-11-14T01:58:58.702459+00:00",
+    "run_started_at_local": "2026-11-13T22:58:58.702459-03:00",
+    "run_local_date": "2026-11-13",
+    "execution_mode": "cached_snapshot",
+    "collection_mode": "cached_snapshot",
+    "collection_status": "refreshed",
+    "collection_requested_as_of": "2026-11-13",
+    "collection_started_at": "2026-11-14T01:57:43.398003+00:00",
+    "collection_finished_at": "2026-11-14T01:58:17.460522+00:00",
+    "collection_requested_companies": 37,
+    "collection_requested_symbols": [
+      "AERI3",
+      "AGRO3",
+      "ALPA3",
+      "ALPA4",
+      "AMOB3",
+      "ARND3",
+      "AZEV3",
+      "AZEV4",
+      "AZZA3",
+      "BDLL3",
+      "BDLL4",
+      "BIED3",
+      "BMKS3",
+      "BPAR3",
+      "CASN3",
+      "CASN4",
+      "CSED3",
+      "DEXP3",
+      "DEXP4",
+      "ENGI3",
+      "ENGI4",
+      "ENMT3",
+      "ENMT4",
+      "ESPA3",
+      "EZTC3",
+      "JALL3",
+      "LEVE3",
+      "LIGT3",
+      "LOGN3",
+      "MDIA3",
+      "OFSA3",
+      "PETR3",
+      "PETR4",
+      "PNVL3",
+      "RADL3",
+      "RECV3",
+      "REDE3",
+      "RNEW3",
+      "RNEW4",
+      "SAPR3",
+      "SAPR4",
+      "SOJA3",
+      "TECN3",
+      "TELB3",
+      "TELB4",
+      "UCAS3",
+      "VTRU3",
+      "WEGE3"
+    ],
+    "collection_symbol_count": 48,
+    "class_count": 48,
+    "zero_outstanding_classes_without_quote_requirement": 0,
+    "effective_quote_dates": [
+      "2026-11-12",
+      "2026-11-13"
+    ],
+    "status_counts": {
+      "requested_close_observed": 43,
+      "prior_close_after_refresh": 5
+    },
+    "requested_close_observed_classes": 43,
+    "prior_quote_classes": 5,
+    "calendar_certified": false,
+    "all_classes_requested_close_observed": false,
+    "note": "Modo de execução e data do snapshot são independentes. Atualização de um subconjunto não certifica o restante do universo; sem calendário oficial não se presume que um dia civil anterior seja inadequado ou o último pregão.",
+    "rows": [
+      {
+        "cnpj": "00336701000104",
+        "class_id": "ON",
+        "ticker": "TELB3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:14.018063+00:00",
+        "collected_at_local": "2026-11-13T22:58:14.018063-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\3d37e2404e85d891580bfd7c69c022c06224d85191d7ae48288a268955121bab_1794621494233209400.json.gz",
+        "snapshot_sha256": "d3ef00d497a0443e553e1dd89a96c5b03e5433e51b815251e02da36d545231f1",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:14.018063+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "00336701000104",
+        "class_id": "PNA",
+        "ticker": "TELB4",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:14.488583+00:00",
+        "collected_at_local": "2026-11-13T22:58:14.488583-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\c696c6adbd92ff313fc530319a71e5f1b44aefd6cd154bad81561b5cd63d2c29_1794621494707021900.json.gz",
+        "snapshot_sha256": "faf813f51d966334e5289f217cf5cabe32b9990a7a247fad16040a02fc3ff96b",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:14.488583+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "00864214000106",
+        "class_id": "ON",
+        "ticker": "ENGI3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:57:57.052728+00:00",
+        "collected_at_local": "2026-11-13T22:57:57.052728-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\f106a5e7a28563ed6526b4f483cc5d057287343d3923655613fcb3c40104b246_1794621477291153600.json.gz",
+        "snapshot_sha256": "153f27402d953808844a3ce60cea13cdeb3730feafa8b254a6256974462f1c1a",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:57.052728+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "00864214000106",
+        "class_id": "PN",
+        "ticker": "ENGI4",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:57:58.546418+00:00",
+        "collected_at_local": "2026-11-13T22:57:58.546418-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\03fef3b0e20025fb794dedf4ddffa3aeb30bdc5dce87cac7687eb34fc2cad0ee_1794621478778354100.json.gz",
+        "snapshot_sha256": "1c2cd65c53288e2ff7e18d0ebb4f10b34b163e03ea728d8b873ed2f53a654c28",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:58.546418+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "02193750000152",
+        "class_id": "ON",
+        "ticker": "DEXP3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:57:56.066592+00:00",
+        "collected_at_local": "2026-11-13T22:57:56.066592-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\ec9804f4cc820c4e341897fde6e68f538b704fad73918a131e329bc62a8371a2_1794621476298833400.json.gz",
+        "snapshot_sha256": "0d13243d403afd27aeaee5623fdfdfff7be4a9fee8ab9116dc055e79cc7a5996",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:56.066592+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "02193750000152",
+        "class_id": "PNA",
+        "ticker": "DEXP4",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:57:56.560524+00:00",
+        "collected_at_local": "2026-11-13T22:57:56.560524-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\e80c12919f4af87ff5003551b965b5812d79998a3d7598662486696245f43091_1794621476787319100.json.gz",
+        "snapshot_sha256": "68365e5812a2153eb560d6280c5c94773caa8bb5cdbda96bea3e5c7282d99998",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:56.560524+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "03342704000130",
+        "class_id": "ON",
+        "ticker": "RECV3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:09.079311+00:00",
+        "collected_at_local": "2026-11-13T22:58:09.079311-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\29243539a7b6b6710d31ae705685b6f2aee45e0e1a652630f94a5be96151a97b_1794621489326472300.json.gz",
+        "snapshot_sha256": "2ca631af26ede8582c000b70d29b4c5df7761d3ef7b934f80a5e549a5723f7fb",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:09.079311+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "03378521000175",
+        "class_id": "ON",
+        "ticker": "LIGT3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:03.085442+00:00",
+        "collected_at_local": "2026-11-13T22:58:03.085442-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\a11a0777c85185bbc2e0a3e1008f92341f8e89d986ed1b917467acbf3fb90e52_1794621483310511000.json.gz",
+        "snapshot_sha256": "c0eee9f76b08afaa524498eec2c06ddaa7f2f7af6c8930f685ee9e339fdb85b4",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:03.085442+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "03467321000199",
+        "class_id": "ON",
+        "ticker": "ENMT3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:57:59.035157+00:00",
+        "collected_at_local": "2026-11-13T22:57:59.035157-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\6839ead161b86c693a76d97724f45d361a7861dd81d236274025c7acf19c31a4_1794621479268822000.json.gz",
+        "snapshot_sha256": "5473aeca48d9e2583d5fbb59bb3546c4d273092eaf5b8396de03e8aa25905988",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:59.035157+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "03467321000199",
+        "class_id": "PN",
+        "ticker": "ENMT4",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:57:59.526808+00:00",
+        "collected_at_local": "2026-11-13T22:57:59.526808-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\b17c4f52dfb3a19138cefb0158dc4f8bf8d7e8191ebf874c699c8106733b4fb3_1794621479839900900.json.gz",
+        "snapshot_sha256": "2a4d12f728ef97ff8b663fbcf6a6aaf0d76cae60a5f265ecfedf5ac74ec1f3be",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:59.526808+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "04913711000108",
+        "class_id": "ON",
+        "ticker": "BPAR3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-12",
+        "collected_at": "2026-11-14T01:57:53.091818+00:00",
+        "collected_at_local": "2026-11-13T22:57:53.091818-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\cccc164b284343a893d3de664a3019020ce0043d94fb7de5792547810acbce9b_1794621473322228500.json.gz",
+        "snapshot_sha256": "3fb2d94b5c6496d773181ed62c2be122c55cc0f5a56b5854fb37ca799cb5785d",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:53.091818+00:00",
+        "freshness_status": "prior_close_after_refresh",
+        "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+      },
+      {
+        "cnpj": "07206816000115",
+        "class_id": "ON",
+        "ticker": "MDIA3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:04.054850+00:00",
+        "collected_at_local": "2026-11-13T22:58:04.054850-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\48bdf049ba728cdf269abc8ad0007a3812b5facd6cdfb5df8e2f5add991fd45b_1794621484286315300.json.gz",
+        "snapshot_sha256": "5b53028bf226df7c3be1a156a9c01cb60351552f94402e47069317913e3431f3",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:04.054850+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "08312229000173",
+        "class_id": "ON",
+        "ticker": "EZTC3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:00.587031+00:00",
+        "collected_at_local": "2026-11-13T22:58:00.587031-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\44f2b8a5adde001a431b5664e053e65533799c187e1b0ee898afa185d541efc8_1794621480837712700.json.gz",
+        "snapshot_sha256": "d17d79592ba4cb39d2fc7d072302d0d6cc3359d5280d3a1277b6a9fb974331fd",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:00.587031+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "08534605000174",
+        "class_id": "ON",
+        "ticker": "RNEW3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:10.066194+00:00",
+        "collected_at_local": "2026-11-13T22:58:10.066194-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\941b77eac5358c87a7e290782b697900be2dff8c569a19865c4828301b9f8318_1794621490289666000.json.gz",
+        "snapshot_sha256": "1120a99184639d18e7b8969264daaaf7e5a937cdfe3a557d834fba911083def8",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:10.066194+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "08534605000174",
+        "class_id": "PNA",
+        "ticker": "RNEW4",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:10.545361+00:00",
+        "collected_at_local": "2026-11-13T22:58:10.545361-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\9b6e09919d724aa709d567123d3081d5ed3fd718cc1c965f9a51c357805fcaa6_1794621490776869400.json.gz",
+        "snapshot_sha256": "223298063442f00fdbd9c9c0090f134642e407c35c23e2f10b7438d0afe728a7",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:10.545361+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "09295063000197",
+        "class_id": "ON",
+        "ticker": "TECN3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:13.524266+00:00",
+        "collected_at_local": "2026-11-13T22:58:13.524266-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\d5345e75c2a22ed32a018192d021ae59c1bed12ba0679c359350b529ce91704c_1794621493761164600.json.gz",
+        "snapshot_sha256": "6c95ef5e205cf5f4828ac3f18dde0a0f3a078bdee0dab2330490edef8ab2eef2",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:13.524266+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "10807374000177",
+        "class_id": "ON",
+        "ticker": "SOJA3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:13.031534+00:00",
+        "collected_at_local": "2026-11-13T22:58:13.031534-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\7cbb85dad6d42fb503d7de91ae00e86a7b35445efcad9b82e2832945b4e0d68f_1794621493265699700.json.gz",
+        "snapshot_sha256": "048e408af862171896bf6ff4e36227c0c900ebf0f70c66d72220cee56ff07a86",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:13.031534+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "12528708000107",
+        "class_id": "ON",
+        "ticker": "AERI3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:57:43.398429+00:00",
+        "collected_at_local": "2026-11-13T22:57:43.398429-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\ec82b34e6c8fbd1cbbadb98706c0949651a4db16be7a18c6690e4c197d1c433a_1794621464935205600.json.gz",
+        "snapshot_sha256": "1e67633bdd8c18cbb27de5372777e73a35458b866ade54c54bd0284b7b6adf58",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:43.398429+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "14127813000151",
+        "class_id": "ON",
+        "ticker": "ARND3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:57:48.131253+00:00",
+        "collected_at_local": "2026-11-13T22:57:48.131253-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\8b5c4eeb5dc88c0fcbc103799a59c000594acde3145ccaab3811e7b6b697038d_1794621468367105600.json.gz",
+        "snapshot_sha256": "b56e5b276adc460ede0eb6a09dcb503f0d35a26c057a5353d7f6e36ced78a987",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:48.131253+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "16590234000176",
+        "class_id": "ON",
+        "ticker": "AZZA3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:57:49.628233+00:00",
+        "collected_at_local": "2026-11-13T22:57:49.628233-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\e0e455e2ccc0dc399b629400414c6cab4ffa1e127a9455e9d22c15e97200ccb8_1794621469861589200.json.gz",
+        "snapshot_sha256": "12e29625e56c835a39e08c6da30970c114185183adbee390540cfd460a874c72",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:49.628233+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "20258278000170",
+        "class_id": "ON",
+        "ticker": "OFSA3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:05.544340+00:00",
+        "collected_at_local": "2026-11-13T22:58:05.544340-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\8a8bb8fabd6ffd22921f7384bf4c3b46fb46375f750762dc09f159da9901c334_1794621485777801500.json.gz",
+        "snapshot_sha256": "ddde5cfa2660bb0351716b33e966a0df95220378b9ec233db1dd29eb3a5d0884",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:05.544340+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "20512706000140",
+        "class_id": "ON",
+        "ticker": "VTRU3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:16.471722+00:00",
+        "collected_at_local": "2026-11-13T22:58:16.471722-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\4e1ea789ad99cca24724a42c70f27fc0babd8cc0dfe2530d826a1260b25c69c2_1794621496700227500.json.gz",
+        "snapshot_sha256": "3f1a800a647a28723e7fe6386d6eb344ad7b098a68a9e6baa1aa74dbd9127b71",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:16.471722+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "26659061000159",
+        "class_id": "ON",
+        "ticker": "ESPA3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:00.099905+00:00",
+        "collected_at_local": "2026-11-13T22:58:00.099905-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\7beed3bd1fe1ea102312637a2b2a1792be00b1855e441b7d8e8fe74a4c282bcf_1794621480330344100.json.gz",
+        "snapshot_sha256": "93d411eabef6a5854a19b7b1d78fb6c2b6afc37380e04f06d3466898217a6956",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:00.099905+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "33000167000101",
+        "class_id": "ON",
+        "ticker": "PETR3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:06.034826+00:00",
+        "collected_at_local": "2026-11-13T22:58:06.034826-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\cb875c3eb0453b888473ffddc7acacf86a436813ae005b2113bcd907cd863af9_1794621486267753100.json.gz",
+        "snapshot_sha256": "1eebd68ad79f84c812db25f157635a8aee4acbfda6f3b688bb3aac719eba9e6d",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:06.034826+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "33000167000101",
+        "class_id": "PN",
+        "ticker": "PETR4",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:06.522915+00:00",
+        "collected_at_local": "2026-11-13T22:58:06.522915-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\1cdf1caced0295b57d1e17b5912f463beee8883d9db0eb449298411e9618b463_1794621486753317000.json.gz",
+        "snapshot_sha256": "0edc7a39efd8988746a516335a9df53dfa284ba397f2b69912f503770192b13a",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:06.522915+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "35654688000108",
+        "class_id": "ON",
+        "ticker": "AMOB3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:57:46.651526+00:00",
+        "collected_at_local": "2026-11-13T22:57:46.651526-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\702be8d0d37ecbd04b80962110133a662a54bf4ac306d23fe60cb11d78c7b550_1794621466873270300.json.gz",
+        "snapshot_sha256": "b88eed54d50cf6bdaa7ec5cf9ca73ab227d5d4389a1708d2eca9820c4017ae3a",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:46.651526+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "42278291000124",
+        "class_id": "ON",
+        "ticker": "LOGN3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:03.568741+00:00",
+        "collected_at_local": "2026-11-13T22:58:03.568741-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\bd160071f0fbb32df843f628073e899f73720a5eec14c56d51fc578df6aa660c_1794621483799876100.json.gz",
+        "snapshot_sha256": "dbae617a836974011f35d50c5377f72ee51bec5f653f93a39056ee38f0809835",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:03.568741+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "45987245000192",
+        "class_id": "ON",
+        "ticker": "BIED3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:57:52.102558+00:00",
+        "collected_at_local": "2026-11-13T22:57:52.102558-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\6e04c157f5652c0ec87757a69e8e6b5d8b62b013bc99d42a6908c99ecdc75f5f_1794621472323137900.json.gz",
+        "snapshot_sha256": "ae01e199685b3905b904f8127e96b5ee4ff4ea0db43281262dffa870cf116b40",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:52.102558+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "56992423000190",
+        "class_id": "ON",
+        "ticker": "BMKS3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:57:52.578149+00:00",
+        "collected_at_local": "2026-11-13T22:57:52.578149-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\38285518da867ade6093ac73d5318ff37d9b474d7597f531b493684714e2838f_1794621472821144100.json.gz",
+        "snapshot_sha256": "f375a3001509a5709e022eec8b34f23f7879c15c27ea4ed0d4e2fcf8114756fc",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:52.578149+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "60476884000187",
+        "class_id": "ON",
+        "ticker": "LEVE3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:02.604529+00:00",
+        "collected_at_local": "2026-11-13T22:58:02.604529-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\0a1ffa2bfd5b307077c114cfe20e83ce5bcb41f4d46304251deaa936de86930c_1794621482829559700.json.gz",
+        "snapshot_sha256": "13269000a2c744a183cfdce741d9c0d1e9c0cdf3ac5e46e660bd34296cea76a6",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:02.604529+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "60851615000153",
+        "class_id": "ON",
+        "ticker": "BDLL3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-12",
+        "collected_at": "2026-11-14T01:57:50.116889+00:00",
+        "collected_at_local": "2026-11-13T22:57:50.116889-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\f62df6412676d394e72045c3fc87a64799ceace2d530b980d3ea3c6ada21794c_1794621470351598500.json.gz",
+        "snapshot_sha256": "e772f653eeb3467798d64f8707d0ace3d816e1da9e34cf7864645cd16b79f48b",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:50.116889+00:00",
+        "freshness_status": "prior_close_after_refresh",
+        "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+      },
+      {
+        "cnpj": "60851615000153",
+        "class_id": "PNA",
+        "ticker": "BDLL4",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-12",
+        "collected_at": "2026-11-14T01:57:51.616891+00:00",
+        "collected_at_local": "2026-11-13T22:57:51.616891-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\243f61219d54e65994af3c4c5a4a3ab53e7dfda59158fa99f4616ea9d8cc67a8_1794621471845069400.json.gz",
+        "snapshot_sha256": "98eae28448b7a6d3ea5dbaca9dadac59bfbab849cf7f8cfb9b1f954f223e4b79",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:51.616891+00:00",
+        "freshness_status": "prior_close_after_refresh",
+        "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+      },
+      {
+        "cnpj": "61079117000105",
+        "class_id": "ON",
+        "ticker": "ALPA3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:57:45.681538+00:00",
+        "collected_at_local": "2026-11-13T22:57:45.681538-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\a804ad900f54f473dddcfaf0373f9003ce34e2eb8a08e49d4dfd6b13aef7060a_1794621465913847300.json.gz",
+        "snapshot_sha256": "e46eb84e9ca8082d057bfe2d08dade27ab247faed5a9b931b020c755b338d47f",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:45.681538+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "61079117000105",
+        "class_id": "PN",
+        "ticker": "ALPA4",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:57:46.171021+00:00",
+        "collected_at_local": "2026-11-13T22:57:46.171021-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\89c7c026d8953b472b5dd89127741af3610705c14ab6d43ce5a4172a14021685_1794621466395944800.json.gz",
+        "snapshot_sha256": "17aa74271d8942c14f80b0b640bf0c65cbfeb2441edd6a56183d80200e003347",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:46.171021+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "61351532000168",
+        "class_id": "ON",
+        "ticker": "AZEV3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:57:48.628244+00:00",
+        "collected_at_local": "2026-11-13T22:57:48.628244-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\e67b036604e91324c3174d256ed431d868fc3f14a9144cecd5a4020bf02d2486_1794621468852992600.json.gz",
+        "snapshot_sha256": "1c995499423c62e1e578628854c9dae7f8b9ab45416e2031999ea15e9dedd9f6",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:48.628244+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "61351532000168",
+        "class_id": "PN",
+        "ticker": "AZEV4",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:57:49.107970+00:00",
+        "collected_at_local": "2026-11-13T22:57:49.107970-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\18dcd53269aa431ebb5ba6ef305654f91156181e3281de702b2abe1e917917ea_1794621469366004500.json.gz",
+        "snapshot_sha256": "4d6bba0d79b4eb1a688d0533fe0206dc6816111b8bb1e851a84da5ae568c15da",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:49.107970+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "61584140000149",
+        "class_id": "ON",
+        "ticker": "REDE3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:09.588933+00:00",
+        "collected_at_local": "2026-11-13T22:58:09.588933-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\9cb3b3d3c04dbda81964b34f5c7597117da8e290eae08bcd8e5269a359f35f5b_1794621489810962700.json.gz",
+        "snapshot_sha256": "7b26b533c314e8609bd8d5a17616338d3625603b07e172d586ee46cb3103b2be",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:09.588933+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "61585865000151",
+        "class_id": "ON",
+        "ticker": "RADL3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:07.588998+00:00",
+        "collected_at_local": "2026-11-13T22:58:07.588998-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\47b4c5b731ebe2ea641294a14d659aa748480a462922188e7ae913a511ed84db_1794621487821263500.json.gz",
+        "snapshot_sha256": "8b9902e0272dd7a72bd6f6b7eb71e1dc72caa4f296f5ce8752063fbfccc7722d",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:07.588998+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "62984091000102",
+        "class_id": "ON",
+        "ticker": "CSED3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:57:55.577150+00:00",
+        "collected_at_local": "2026-11-13T22:57:55.577150-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\8f14ac69d48a3c3715ed41b08c43c07a67760efe7576e97fb68f234c4de70b6c_1794621475808022500.json.gz",
+        "snapshot_sha256": "95826aecdaf25646fbe08a9b814d9a550a131312f2dbb64fe534993fc1432e18",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:55.577150+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "76484013000145",
+        "class_id": "ON",
+        "ticker": "SAPR3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:11.036938+00:00",
+        "collected_at_local": "2026-11-13T22:58:11.036938-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\5aa2631317bced19db26d21e1f726f569620547b9987e0ad8eef00d17c76a3e6_1794621491273866000.json.gz",
+        "snapshot_sha256": "cc53f670ccc35ee78d69863af2906e06a61440ff05afce3ace081e854b0369f1",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:11.036938+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "76484013000145",
+        "class_id": "PN",
+        "ticker": "SAPR4",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:12.531778+00:00",
+        "collected_at_local": "2026-11-13T22:58:12.531778-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\918552bf05f2b8f8b05de07475ca70989c4bd942aaacccc9d6f7b9ae87811bba_1794621492774648700.json.gz",
+        "snapshot_sha256": "8a74fb309f7ea5f3df7495598e56fe57c60a87aac75905af0b309a7827f17baf",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:12.531778+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "82508433000117",
+        "class_id": "ON",
+        "ticker": "CASN3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-12",
+        "collected_at": "2026-11-14T01:57:53.578195+00:00",
+        "collected_at_local": "2026-11-13T22:57:53.578195-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\097c317391c74eea83e5cf4ec7f217f8671e1f3400ce59ec99bab51e9400f029_1794621473816035800.json.gz",
+        "snapshot_sha256": "897708def1e04fff8f1bff226c2171850341b9a5b64141f1c011dd6fdc534b0c",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:53.578195+00:00",
+        "freshness_status": "prior_close_after_refresh",
+        "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+      },
+      {
+        "cnpj": "82508433000117",
+        "class_id": "PN",
+        "ticker": "CASN4",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-12",
+        "collected_at": "2026-11-14T01:57:55.083552+00:00",
+        "collected_at_local": "2026-11-13T22:57:55.083552-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\4cc83a06cc25bd665687daa29154669f305964ba184c74b77e2345e3688d6c71_1794621475321842400.json.gz",
+        "snapshot_sha256": "7f75c342623d796220e219e0cfd784c3c3cf0900a9de9149dacb34e1c6ae3808",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:55.083552+00:00",
+        "freshness_status": "prior_close_after_refresh",
+        "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+      },
+      {
+        "cnpj": "84429695000111",
+        "class_id": "ON",
+        "ticker": "WEGE3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:16.961868+00:00",
+        "collected_at_local": "2026-11-13T22:58:16.961868-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\ff7554cf9f91e298a6453e2df5aca7bc50edc2d688842cb1a33c35e0c036e1ea_1794621497195104100.json.gz",
+        "snapshot_sha256": "fd597b0859747b1233457e8196554ec87722dc0a45d4bcb9903b7e4398b5b05f",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:16.961868+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "90441460000148",
+        "class_id": "ON",
+        "ticker": "UCAS3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:15.962844+00:00",
+        "collected_at_local": "2026-11-13T22:58:15.962844-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\2f6c33cbeee0b0ec6ffc8af6bac922a53d3f782c784fe0819f769874d2c15529_1794621496209077700.json.gz",
+        "snapshot_sha256": "f196c979ec869f60ae104067b89b1c95fd31afbfab20ff648563af38077b2518",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:15.962844+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "92665611000177",
+        "class_id": "ON",
+        "ticker": "PNVL3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:07.008880+00:00",
+        "collected_at_local": "2026-11-13T22:58:07.008880-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\2ffe7a55e228549c63b145289bceff5d33d9d7fca15e335ced401c908bb40a32_1794621487327694600.json.gz",
+        "snapshot_sha256": "e1f62e32866131aa73f346b481e4a79b06fea96ef7adb5886d191879c8f67880",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:07.008880+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "02635522000195",
+        "class_id": "ON",
+        "ticker": "JALL3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:58:02.095034+00:00",
+        "collected_at_local": "2026-11-13T22:58:02.095034-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\47401bcfa1f393fe687d832f6cd0473c973b695b877a1b0c19f2d1cb370138a9_1794621482345182400.json.gz",
+        "snapshot_sha256": "d4a76e5753541439e6274e45a1999f3f4e792f4838379142e15ec28e38182ca5",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:58:02.095034+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      },
+      {
+        "cnpj": "07628528000159",
+        "class_id": "ON",
+        "ticker": "AGRO3",
+        "requested_date": "2026-11-13",
+        "quote_requested_date": "2026-11-13",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-14T01:57:45.192125+00:00",
+        "collected_at_local": "2026-11-13T22:57:45.192125-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": false,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\e124fa633804bb552d443a7be3bc427043afa22ee6f9761ade698078923c6137_1794621465426640600.json.gz",
+        "snapshot_sha256": "eba8f9401ca81e81db8d95053ca1aebda4b2a3e2dbad373ab6055e9a8efd466c",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-14T01:57:45.192125+00:00",
+        "freshness_status": "requested_close_observed",
+        "reason": "Preço da data solicitada, com sessão diária concluída na coleta."
+      }
+    ]
+  },
+  "companies": [
+    {
+      "cnpj": "00336701000104",
+      "name": "TELEC BRASILEIRAS S.A. TELEBRAS",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "TELB3",
+          "date": "2026-11-13",
+          "price": 11.140000343322754,
+          "collected_at": "2026-11-14T01:58:14.018063+00:00"
+        },
+        {
+          "class_id": "PNA",
+          "ticker": "TELB4",
+          "date": "2026-11-13",
+          "price": 7.079999923706055,
+          "collected_at": "2026-11-14T01:58:14.488583+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "00864214000106",
+      "name": "ENERGISA S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "ENGI3",
+          "date": "2026-11-13",
+          "price": 12.289999961853027,
+          "collected_at": "2026-11-14T01:57:57.052728+00:00"
+        },
+        {
+          "class_id": "PN",
+          "ticker": "ENGI4",
+          "date": "2026-11-13",
+          "price": 9.0600004196167,
+          "collected_at": "2026-11-14T01:57:58.546418+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "02193750000152",
+      "name": "DEXXOS PARTICIPAÇÕES S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "DEXP3",
+          "date": "2026-11-13",
+          "price": 7.78000020980835,
+          "collected_at": "2026-11-14T01:57:56.066592+00:00"
+        },
+        {
+          "class_id": "PNA",
+          "ticker": "DEXP4",
+          "date": "2026-11-13",
+          "price": 7.889999866485596,
+          "collected_at": "2026-11-14T01:57:56.560524+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "03342704000130",
+      "name": "PETRORECÔNCAVO S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "RECV3",
+          "date": "2026-11-13",
+          "price": 10.739999771118164,
+          "collected_at": "2026-11-14T01:58:09.079311+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "03378521000175",
+      "name": "LIGHT S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "LIGT3",
+          "date": "2026-11-13",
+          "price": 2.7300000190734863,
+          "collected_at": "2026-11-14T01:58:03.085442+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "03467321000199",
+      "name": "ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "ENMT3",
+          "date": "2026-11-13",
+          "price": 27.5,
+          "collected_at": "2026-11-14T01:57:59.035157+00:00"
+        },
+        {
+          "class_id": "PN",
+          "ticker": "ENMT4",
+          "date": "2026-11-13",
+          "price": 27.0,
+          "collected_at": "2026-11-14T01:57:59.526808+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "04913711000108",
+      "name": "BCO ESTADO DO PARA S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "BPAR3",
+          "date": "2026-11-12",
+          "price": 180.0,
+          "collected_at": "2026-11-14T01:57:53.091818+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "07206816000115",
+      "name": "M.DIAS BRANCO S.A. IND COM DE ALIMENTOS",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "MDIA3",
+          "date": "2026-11-13",
+          "price": 17.020000457763672,
+          "collected_at": "2026-11-14T01:58:04.054850+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "08312229000173",
+      "name": "EZ TEC EMPREEND. E PARTICIPACOES S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "EZTC3",
+          "date": "2026-11-13",
+          "price": 9.869999885559082,
+          "collected_at": "2026-11-14T01:58:00.587031+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "08534605000174",
+      "name": "RENOVA ENERGIA S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "RNEW3",
+          "date": "2026-11-13",
+          "price": 0.8600000143051147,
+          "collected_at": "2026-11-14T01:58:10.066194+00:00"
+        },
+        {
+          "class_id": "PNA",
+          "ticker": "RNEW4",
+          "date": "2026-11-13",
+          "price": 0.8100000023841858,
+          "collected_at": "2026-11-14T01:58:10.545361+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "09295063000197",
+      "name": "TECHNOS S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "TECN3",
+          "date": "2026-11-13",
+          "price": 8.350000381469727,
+          "collected_at": "2026-11-14T01:58:13.524266+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "10807374000177",
+      "name": "BOA SAFRA SEMENTES S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "SOJA3",
+          "date": "2026-11-13",
+          "price": 5.610000133514404,
+          "collected_at": "2026-11-14T01:58:13.031534+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "12528708000107",
+      "name": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "AERI3",
+          "date": "2026-11-13",
+          "price": 1.809999942779541,
+          "collected_at": "2026-11-14T01:57:43.398429+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "14127813000151",
+      "name": "ARANDU INVESTIMENTOS S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "ARND3",
+          "date": "2026-11-13",
+          "price": 0.7300000190734863,
+          "collected_at": "2026-11-14T01:57:48.131253+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "16590234000176",
+      "name": "AZZAS 2154 S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "AZZA3",
+          "date": "2026-11-13",
+          "price": 15.90999984741211,
+          "collected_at": "2026-11-14T01:57:49.628233+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "20258278000170",
+      "name": "OUROFINO S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "OFSA3",
+          "date": "2026-11-13",
+          "price": 27.100000381469727,
+          "collected_at": "2026-11-14T01:58:05.544340+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "20512706000140",
+      "name": "VITRU EDUCAÇÃO S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "VTRU3",
+          "date": "2026-11-13",
+          "price": 14.649999618530273,
+          "collected_at": "2026-11-14T01:58:16.471722+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "26659061000159",
+      "name": "MPM CORPÓREOS S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "ESPA3",
+          "date": "2026-11-13",
+          "price": 4.929999828338623,
+          "collected_at": "2026-11-14T01:58:00.099905+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "33000167000101",
+      "name": "PETROLEO BRASILEIRO S.A. PETROBRAS",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "PETR3",
+          "date": "2026-11-13",
+          "price": 51.869998931884766,
+          "collected_at": "2026-11-14T01:58:06.034826+00:00"
+        },
+        {
+          "class_id": "PN",
+          "ticker": "PETR4",
+          "date": "2026-11-13",
+          "price": 45.29999923706055,
+          "collected_at": "2026-11-14T01:58:06.522915+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "35654688000108",
+      "name": "AUTOMOB PARTICIPAÇÕES S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "AMOB3",
+          "date": "2026-11-13",
+          "price": 10.550000190734863,
+          "collected_at": "2026-11-14T01:57:46.651526+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "42278291000124",
+      "name": "LOG-IN LOGISTICA INTERMODAL S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "LOGN3",
+          "date": "2026-11-13",
+          "price": 22.790000915527344,
+          "collected_at": "2026-11-14T01:58:03.568741+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "45987245000192",
+      "name": "BIOMA EDUCAÇÃO S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "BIED3",
+          "date": "2026-11-13",
+          "price": 4.480000019073486,
+          "collected_at": "2026-11-14T01:57:52.102558+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "56992423000190",
+      "name": "BICICLETAS MONARK S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "BMKS3",
+          "date": "2026-11-13",
+          "price": 363.0,
+          "collected_at": "2026-11-14T01:57:52.578149+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "60476884000187",
+      "name": "MAHLE METAL LEVE S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "LEVE3",
+          "date": "2026-11-13",
+          "price": 31.610000610351562,
+          "collected_at": "2026-11-14T01:58:02.604529+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "60851615000153",
+      "name": "BARDELLA S.A. INDUSTRIAS MECANICAS EM RECUPERAÇÃO JUDICIAL",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "BDLL3",
+          "date": "2026-11-12",
+          "price": 4.5,
+          "collected_at": "2026-11-14T01:57:50.116889+00:00"
+        },
+        {
+          "class_id": "PNA",
+          "ticker": "BDLL4",
+          "date": "2026-11-12",
+          "price": 3.0,
+          "collected_at": "2026-11-14T01:57:51.616891+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "61079117000105",
+      "name": "ALPARGATAS S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "ALPA3",
+          "date": "2026-11-13",
+          "price": 10.399999618530273,
+          "collected_at": "2026-11-14T01:57:45.681538+00:00"
+        },
+        {
+          "class_id": "PN",
+          "ticker": "ALPA4",
+          "date": "2026-11-13",
+          "price": 13.420000076293945,
+          "collected_at": "2026-11-14T01:57:46.171021+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "61351532000168",
+      "name": "AZEVEDO E TRAVASSOS S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "AZEV3",
+          "date": "2026-11-13",
+          "price": 9.25,
+          "collected_at": "2026-11-14T01:57:48.628244+00:00"
+        },
+        {
+          "class_id": "PN",
+          "ticker": "AZEV4",
+          "date": "2026-11-13",
+          "price": 0.75,
+          "collected_at": "2026-11-14T01:57:49.107970+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "61584140000149",
+      "name": "REDE ENERGIA PARTICIPAÇÕES S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "REDE3",
+          "date": "2026-11-13",
+          "price": 5.369999885559082,
+          "collected_at": "2026-11-14T01:58:09.588933+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "61585865000151",
+      "name": "RAIA DROGASIL S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "RADL3",
+          "date": "2026-11-13",
+          "price": 14.289999961853027,
+          "collected_at": "2026-11-14T01:58:07.588998+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "62984091000102",
+      "name": "CRUZEIRO DO SUL EDUCACIONAL S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "CSED3",
+          "date": "2026-11-13",
+          "price": 3.6600000858306885,
+          "collected_at": "2026-11-14T01:57:55.577150+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "76484013000145",
+      "name": "CIA SANEAMENTO DO PARANA - SANEPAR",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "SAPR3",
+          "date": "2026-11-13",
+          "price": 6.71999979019165,
+          "collected_at": "2026-11-14T01:58:11.036938+00:00"
+        },
+        {
+          "class_id": "PN",
+          "ticker": "SAPR4",
+          "date": "2026-11-13",
+          "price": 6.28000020980835,
+          "collected_at": "2026-11-14T01:58:12.531778+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "82508433000117",
+      "name": "CIA CATARINENSE DE AGUAS E SANEAM.-CASAN",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "CASN3",
+          "date": "2026-11-12",
+          "price": 4.559999942779541,
+          "collected_at": "2026-11-14T01:57:53.578195+00:00"
+        },
+        {
+          "class_id": "PN",
+          "ticker": "CASN4",
+          "date": "2026-11-12",
+          "price": 5.010000228881836,
+          "collected_at": "2026-11-14T01:57:55.083552+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "84429695000111",
+      "name": "WEG S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "WEGE3",
+          "date": "2026-11-13",
+          "price": 51.310001373291016,
+          "collected_at": "2026-11-14T01:58:16.961868+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "90441460000148",
+      "name": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "UCAS3",
+          "date": "2026-11-13",
+          "price": 0.7900000214576721,
+          "collected_at": "2026-11-14T01:58:15.962844+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "92665611000177",
+      "name": "DIMED S.A. DISTRIBUIDORA DE MEDICAMENTOS",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "PNVL3",
+          "date": "2026-11-13",
+          "price": 11.010000228881836,
+          "collected_at": "2026-11-14T01:58:07.008880+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "02635522000195",
+      "name": "JALLES MACHADO S.A.",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "JALL3",
+          "date": "2026-11-13",
+          "price": 2.490000009536743,
+          "collected_at": "2026-11-14T01:58:02.095034+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    },
+    {
+      "cnpj": "07628528000159",
+      "name": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+      "quotes": [
+        {
+          "class_id": "ON",
+          "ticker": "AGRO3",
+          "date": "2026-11-13",
+          "price": 17.90999984741211,
+          "collected_at": "2026-11-14T01:57:45.192125+00:00"
+        }
+      ],
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ]
+    }
+  ]
+}

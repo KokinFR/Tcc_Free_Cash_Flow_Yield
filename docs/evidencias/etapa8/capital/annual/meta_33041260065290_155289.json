@@ -1,0 +1,92 @@
+{
+  "cnpj": "33041260065290",
+  "name": "GRUPO CASAS BAHIA S.A. - EM RECUPERAÇÃO JUDICIAL",
+  "annual_document": {
+    "CNPJ_CIA": "33041260065290",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "GRUPO CASAS BAHIA S.A. - EM RECUPERAÇÃO JUDICIAL",
+    "CD_CVM": "006505",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155289",
+    "DT_RECEB": "2026-03-12",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155289",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "006505"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:04:39.468727+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155289&numVersao=1&numProtocolo=006505DFP311220250100155289-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:04:39.893005+00:00",
+      "status": 200,
+      "bytes": 4263,
+      "sha256": "829bcb1ed7ca905603cc55b3d0b4c5becb35705327fc8c0e93b0c9ef4c254f36",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_33041260065290_155289_attempt1_829bcb1ed7ca.bin",
+      "issue": "resposta_nao_e_pacote_nativo_zip"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155289",
+      "collected_at": "2026-11-15T02:04:40.213730+00:00",
+      "status": 200,
+      "bytes": 6219317,
+      "sha256": "57428635a665c714a6c541b467d2cc6d26930f42a51b988403429109eaabfbb2",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_33041260065290_155289_attempt2_57428635a665.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "33041260065290",
+    "cvm": "006505",
+    "document_id": "155289",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiNjUwNSIsImxhbmd1YWdlIjoicHQtYnIiLCJzdGF0dXMiOnRydWUsInllYXIiOiIyMDI2IiwidHlwZVJlcG9ydCI6IjQifQ==",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_33041260065290_2026.json",
+    "sha256": "4ebebf01fbd5df800231610d17b9b196185c32397630c6b4da46deb9729e90ae"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "006505",
+      "companyName": "Grupo Casas Bahia S.A. - Em Recuperação Judicial",
+      "tradingName": "CASAS BAHIA"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "12/03/2026 04:42:12",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155289",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155289&numVersao=1&numProtocolo=006505DFP311220250100155289-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-12T04:42:12",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "Grupo Casas Bahia S.A. - Em Recuperação Judicial"
+  },
+  "members": [
+    "006505DFP31-12-2025v1.xml",
+    "155289_006505_14112026230455.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_33041260065290_155289_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155289",
+  "sha256": "57428635a665c714a6c541b467d2cc6d26930f42a51b988403429109eaabfbb2",
+  "bytes": 6219317
+}

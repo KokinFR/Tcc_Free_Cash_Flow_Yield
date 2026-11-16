@@ -1,0 +1,83 @@
+{
+  "cnpj": "45453214000151",
+  "name": "PROFARMA DISTRIB PROD FARMACEUTICOS S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "45453214000151",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "2",
+    "DENOM_CIA": "PROFARMA DISTRIB PROD FARMACEUTICOS S.A.",
+    "CD_CVM": "020346",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155768",
+    "DT_RECEB": "2026-03-27",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155768",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "020346"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:05:39.748613+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155768&numVersao=2&numProtocolo=020346DFP311220250200155768-64&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:05:40.139958+00:00",
+      "status": 200,
+      "bytes": 8767478,
+      "sha256": "7851964df4fd0e0d8cc67701999c7e652a00c2d098527199e93d640dcfbce7b7",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_45453214000151_155768_attempt1_7851964df4fd.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "45453214000151",
+    "cvm": "020346",
+    "document_id": "155768",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "2"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjAzNDYiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_45453214000151_2026.json",
+    "sha256": "0d2f0d4a04111df439f145c833e472acb4d17e1e23dca691352c7411d6e2b6f8"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "020346",
+      "companyName": "PROFARMA DISTRIB PROD FARMACEUTICOS S.A.",
+      "tradingName": "PROFARMA"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Reapresentação",
+    "deliveryDate": "27/03/2026 10:07:36",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "2",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155768",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155768&numVersao=2&numProtocolo=020346DFP311220250200155768-64&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-27T10:07:36",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "PROFARMA DISTRIB PROD FARMACEUTICOS S.A."
+  },
+  "members": [
+    "020346DFP31-12-2025v2.xml",
+    "155768_020346_14112026230559.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_45453214000151_155768_v2.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155768&numVersao=2&numProtocolo=020346DFP311220250200155768-64&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "7851964df4fd0e0d8cc67701999c7e652a00c2d098527199e93d640dcfbce7b7",
+  "bytes": 8767478
+}

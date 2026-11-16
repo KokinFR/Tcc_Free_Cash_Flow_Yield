@@ -1,0 +1,2540 @@
+{
+  "run_id": "20261115T083709_7327e5f0",
+  "scenario": "current",
+  "company": {
+    "cnpj": "10760260000119",
+    "cvm": "023310",
+    "name": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+    "sector": "Hospedagem e Turismo",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "10760260000119",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+      "CD_CVM": "023310",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155466",
+      "DT_RECEB": "2026-03-18",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155466",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "023310"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 351411000.0,
+      "capex": 121775000.0,
+      "fcf": 229636000.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "351411.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 351411000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-121775.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -121775000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Ativo imobilizado",
+          "raw_value": "-3647.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -3647000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "A DFC consolidada anual, em MIL, apresenta desembolso identificado de ativo imobilizado de 3.647 MIL dentro de investimento, separado do intangível e das linhas societárias. A descrição abreviada não é um saldo patrimonial. Considerar uma vez este fluxo de caixa, preservando a unidade e sem incorporar transferências ou adições sem caixa da nota.",
+          "review_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155466&numVersao=1&numProtocolo=023310DFP311220250100155466-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "review": {
+            "decision": "include",
+            "reason": "A DFC consolidada anual, em MIL, apresenta desembolso identificado de ativo imobilizado de 3.647 MIL dentro de investimento, separado do intangível e das linhas societárias. A descrição abreviada não é um saldo patrimonial. Considerar uma vez este fluxo de caixa, preservando a unidade e sem incorporar transferências ou adições sem caixa da nota.",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155466&numVersao=1&numProtocolo=023310DFP311220250100155466-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "source_sha256": "6b293b9f4bb706eb9ea92e68998726566c0dc9439e8aae3c71242139c93ba6a4",
+            "source_pdf_sha256": "9ecf95314a4169b2f9e2a818ac2332c876447bec495009068b53e629f20c2538",
+            "location": "DFP 155466 v1; PDF físico 22, 60, 61",
+            "description": "Ativo imobilizado",
+            "raw_value": "-3647.0000000000",
+            "scale": "MIL",
+            "currency": "REAL",
+            "sign": "negative",
+            "reviewed_at": "2026-11-15",
+            "valid_until": "2027-11-15",
+            "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+          },
+          "economic_decision": "include",
+          "capex_contribution": 3647000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "Ativo intangível",
+          "raw_value": "-118128.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -118128000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "A DFC consolidada anual apresenta desembolso de 118.128 MIL em ativo intangível. A nota de intangível identifica os investimentos em sistemas de informática/software e distingue baixas, amortização e conversão cambial. Usar o desembolso da DFC e não a variação do saldo ou os ajustes sem caixa.",
+          "review_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155466&numVersao=1&numProtocolo=023310DFP311220250100155466-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "review": {
+            "decision": "include",
+            "reason": "A DFC consolidada anual apresenta desembolso de 118.128 MIL em ativo intangível. A nota de intangível identifica os investimentos em sistemas de informática/software e distingue baixas, amortização e conversão cambial. Usar o desembolso da DFC e não a variação do saldo ou os ajustes sem caixa.",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155466&numVersao=1&numProtocolo=023310DFP311220250100155466-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "source_sha256": "6b293b9f4bb706eb9ea92e68998726566c0dc9439e8aae3c71242139c93ba6a4",
+            "source_pdf_sha256": "9ecf95314a4169b2f9e2a818ac2332c876447bec495009068b53e629f20c2538",
+            "location": "DFP 155466 v1; PDF físico 22, 60, 61",
+            "description": "Ativo intangível",
+            "raw_value": "-118128.0000000000",
+            "scale": "MIL",
+            "currency": "REAL",
+            "sign": "negative",
+            "reviewed_at": "2026-11-15",
+            "valid_until": "2027-11-15",
+            "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+          },
+          "economic_decision": "include",
+          "capex_contribution": 118128000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.03",
+          "description": "Aquisições de participação/aumento de capital em investidas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.04",
+          "description": "Aquisições de controladas e investidas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.05",
+          "description": "Adiantamento para futuro aumento de capital",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "observations": [
+        {
+          "code": "6.02.03",
+          "description": "Aquisições de participação/aumento de capital em investidas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional"
+        },
+        {
+          "code": "6.02.04",
+          "description": "Aquisições de controladas e investidas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.05",
+          "description": "Adiantamento para futuro aumento de capital",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional"
+        }
+      ],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "10.760.260/0001-19",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "525591097",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "525591097",
+        "QT_ACAO_ORDIN_TESOURO": "4792509",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "4792509"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "partial_value": null,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "CVCB3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 149519, referência 2025-01-01, versão 2",
+          "identity_conflict": false,
+          "quantity_conflict": true,
+          "position_records": [
+            {
+              "cnpj": "10760260000119",
+              "document_id": "155466",
+              "reference": "2025-12-31",
+              "version": "1",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": 525591097,
+              "treasury": 4792509,
+              "scale": "1",
+              "precision": "exact_cross_source",
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155466 e FRE ID157933 / capital ID351815",
+              "unit_evidence": {
+                "method": "exact_cross_source_counts",
+                "dfp_raw": {
+                  "CNPJ_CIA": "10.760.260/0001-19",
+                  "DT_REFER": "2025-12-31",
+                  "VERSAO": "1",
+                  "DENOM_CIA": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "525591097",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "525591097",
+                  "QT_ACAO_ORDIN_TESOURO": "4792509",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "4792509"
+                },
+                "fre_records": [
+                  {
+                    "CNPJ_Companhia": "10.760.260/0001-19",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "17",
+                    "ID_Documento": "157933",
+                    "Nome_Companhia": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+                    "ID_Capital_Social": "351815",
+                    "Tipo_Capital": "Capital Emitido",
+                    "Data_Autorizacao_Aprovacao": "2023-11-24",
+                    "Valor_Capital": "1755263701.98",
+                    "Prazo_Integralizacao": "N/A",
+                    "Quantidade_Acoes_Ordinarias": "525591097",
+                    "Quantidade_Acoes_Preferenciais": "0",
+                    "Quantidade_Total_Acoes": "525591097"
+                  },
+                  {
+                    "CNPJ_Companhia": "10.760.260/0001-19",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "17",
+                    "ID_Documento": "157933",
+                    "Nome_Companhia": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+                    "ID_Capital_Social": "351816",
+                    "Tipo_Capital": "Capital Integralizado",
+                    "Data_Autorizacao_Aprovacao": "2023-11-24",
+                    "Valor_Capital": "1755263701.98",
+                    "Prazo_Integralizacao": "N/A",
+                    "Quantidade_Acoes_Ordinarias": "525591097",
+                    "Quantidade_Acoes_Preferenciais": "0",
+                    "Quantidade_Total_Acoes": "525591097"
+                  }
+                ],
+                "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+              },
+              "ingestion_mode": "automatic_cvm_reconciliation",
+              "capital_record_id": "1781b65f6459c8c1f0ddb52e253b72eb6786b60b067a6b30efeb89e88ea13122"
+            },
+            {
+              "cnpj": "10760260000119",
+              "cvm": "023310",
+              "document_id": "155466",
+              "reference": "2025-12-31",
+              "version": "1",
+              "class_id": "ON",
+              "kind": "ON",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "issued": "525591097",
+              "treasury": "4801226",
+              "scale": "1",
+              "precision": "exact",
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+              "location": "Informe próprio CVM989969v1, todas as páginas; CNPJ e saldo final de açõesON.",
+              "unit_evidence": {
+                "method": "field_bound_primary_sources_conflict_preserved",
+                "issued_source": {
+                  "file": "docs/evidencias/etapa9/coverage/pdf/10760260000119_155466_v1.pdf",
+                  "sha256": "9ecf95314a4169b2f9e2a818ac2332c876447bec495009068b53e629f20c2538",
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155466&numVersao=1&numProtocolo=023310DFP311220250100155466-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                  "pages": [
+                    2,
+                    77
+                  ]
+                },
+                "treasury_source": {
+                  "file": "docs/evidencias/etapa9/capital/sources/10760260000119_989969_v1_c39dea41eba3.pdf",
+                  "sha256": "c39dea41eba3242e11b02d18ab6718e254b49a888e96e07df22843ee747047a5",
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+                  "pages": [
+                    1
+                  ]
+                },
+                "automatic_conflict_resolution": false
+              },
+              "ingestion_mode": "documented_conflicting_primary_position",
+              "position_basis": "period_end",
+              "capital_document_id": "989969",
+              "capital_document_type": "IPE",
+              "capital_document_version": "1",
+              "source_reference": "2025-12-01",
+              "reconciliation_reason": "Contraprova do próprio da emissora em dezembro: fechamento4801226ON versus4792509na posiçãoCVM/FRE usada. Datas declaradas referem31/12/2025. Não há retificação ou conciliação suficiente de titularidade/escopo/vigência; ambos são preservados e não se escolhe a fonte pela ordem.",
+              "capital_record_id": "4fccdcee62d7011f2495f5246704b00ead190e4e65452150c928d68c568ba371"
+            }
+          ],
+          "quantity_conflict_reason": "Fontes ou revisões divergem para a mesma classe e data; nenhuma quantidade foi escolhida pela ordem de coleta.",
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155466 e FRE ID157933 / capital ID351815",
+              "record_id": "1781b65f6459c8c1f0ddb52e253b72eb6786b60b067a6b30efeb89e88ea13122",
+              "capital_document_id": null,
+              "source_reference": null
+            },
+            {
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+              "location": "Informe próprio CVM989969v1, todas as páginas; CNPJ e saldo final de açõesON.",
+              "record_id": "4fccdcee62d7011f2495f5246704b00ead190e4e65452150c928d68c568ba371",
+              "capital_document_id": "989969",
+              "source_reference": "2025-12-01"
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155466 e FRE ID157933 / capital ID351815",
+              "record_id": "1781b65f6459c8c1f0ddb52e253b72eb6786b60b067a6b30efeb89e88ea13122",
+              "capital_document_id": null,
+              "source_reference": null
+            },
+            {
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+              "location": "Informe próprio CVM989969v1, todas as páginas; CNPJ e saldo final de açõesON.",
+              "record_id": "4fccdcee62d7011f2495f5246704b00ead190e4e65452150c928d68c568ba371",
+              "capital_document_id": "989969",
+              "source_reference": "2025-12-01"
+            }
+          ],
+          "price": 2.1600000858306885,
+          "price_date": "2025-12-30",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/CVCB3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "CVCB3",
+            "symbol": "CVCB3.SA",
+            "date": "2025-12-30",
+            "price": 2.1600000858306885,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-13T17:04:23.105499+00:00",
+            "source": "https://finance.yahoo.com/quote/CVCB3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "2.1600000858306885",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-13",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-14",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "library_version": "1.8.0",
+            "query_id": "08fb5d38c7b8e757e7c82fb0d56f4f9e2268976efa61007393cbca01615bf72c",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\08fb5d38c7b8e757e7c82fb0d56f4f9e2268976efa61007393cbca01615bf72c_1794589463569732600.json.gz",
+            "snapshot_sha256": "24eeb0cbf3a6127c945d4438115bf71f7bec0dfc982398b8db653244ed5c0ac2",
+            "requested_date": "2025-12-31",
+            "valuation_mode": "retrospective"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": []
+        }
+      ],
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "quantidade:ON:fontes_conflitantes",
+        "valor_mercado_incompleto_quantidades"
+      ],
+      "warnings": [],
+      "evidence": {
+        "cnpj": "10760260000119",
+        "document_id": "155466",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "CVCB3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 149519, referência 2025-01-01, versão 2",
+            "identity_conflict": false,
+            "quantity_conflict": true,
+            "position_records": [
+              {
+                "cnpj": "10760260000119",
+                "document_id": "155466",
+                "reference": "2025-12-31",
+                "version": "1",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": 525591097,
+                "treasury": 4792509,
+                "scale": "1",
+                "precision": "exact_cross_source",
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155466 e FRE ID157933 / capital ID351815",
+                "unit_evidence": {
+                  "method": "exact_cross_source_counts",
+                  "dfp_raw": {
+                    "CNPJ_CIA": "10.760.260/0001-19",
+                    "DT_REFER": "2025-12-31",
+                    "VERSAO": "1",
+                    "DENOM_CIA": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "525591097",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "525591097",
+                    "QT_ACAO_ORDIN_TESOURO": "4792509",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "4792509"
+                  },
+                  "fre_records": [
+                    {
+                      "CNPJ_Companhia": "10.760.260/0001-19",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "17",
+                      "ID_Documento": "157933",
+                      "Nome_Companhia": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+                      "ID_Capital_Social": "351815",
+                      "Tipo_Capital": "Capital Emitido",
+                      "Data_Autorizacao_Aprovacao": "2023-11-24",
+                      "Valor_Capital": "1755263701.98",
+                      "Prazo_Integralizacao": "N/A",
+                      "Quantidade_Acoes_Ordinarias": "525591097",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "525591097"
+                    },
+                    {
+                      "CNPJ_Companhia": "10.760.260/0001-19",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "17",
+                      "ID_Documento": "157933",
+                      "Nome_Companhia": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+                      "ID_Capital_Social": "351816",
+                      "Tipo_Capital": "Capital Integralizado",
+                      "Data_Autorizacao_Aprovacao": "2023-11-24",
+                      "Valor_Capital": "1755263701.98",
+                      "Prazo_Integralizacao": "N/A",
+                      "Quantidade_Acoes_Ordinarias": "525591097",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "525591097"
+                    }
+                  ],
+                  "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                  "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+                },
+                "ingestion_mode": "automatic_cvm_reconciliation",
+                "capital_record_id": "1781b65f6459c8c1f0ddb52e253b72eb6786b60b067a6b30efeb89e88ea13122"
+              },
+              {
+                "cnpj": "10760260000119",
+                "cvm": "023310",
+                "document_id": "155466",
+                "reference": "2025-12-31",
+                "version": "1",
+                "class_id": "ON",
+                "kind": "ON",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "issued": "525591097",
+                "treasury": "4801226",
+                "scale": "1",
+                "precision": "exact",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+                "location": "Informe próprio CVM989969v1, todas as páginas; CNPJ e saldo final de açõesON.",
+                "unit_evidence": {
+                  "method": "field_bound_primary_sources_conflict_preserved",
+                  "issued_source": {
+                    "file": "docs/evidencias/etapa9/coverage/pdf/10760260000119_155466_v1.pdf",
+                    "sha256": "9ecf95314a4169b2f9e2a818ac2332c876447bec495009068b53e629f20c2538",
+                    "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155466&numVersao=1&numProtocolo=023310DFP311220250100155466-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                    "pages": [
+                      2,
+                      77
+                    ]
+                  },
+                  "treasury_source": {
+                    "file": "docs/evidencias/etapa9/capital/sources/10760260000119_989969_v1_c39dea41eba3.pdf",
+                    "sha256": "c39dea41eba3242e11b02d18ab6718e254b49a888e96e07df22843ee747047a5",
+                    "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+                    "pages": [
+                      1
+                    ]
+                  },
+                  "automatic_conflict_resolution": false
+                },
+                "ingestion_mode": "documented_conflicting_primary_position",
+                "position_basis": "period_end",
+                "capital_document_id": "989969",
+                "capital_document_type": "IPE",
+                "capital_document_version": "1",
+                "source_reference": "2025-12-01",
+                "reconciliation_reason": "Contraprova do próprio da emissora em dezembro: fechamento4801226ON versus4792509na posiçãoCVM/FRE usada. Datas declaradas referem31/12/2025. Não há retificação ou conciliação suficiente de titularidade/escopo/vigência; ambos são preservados e não se escolhe a fonte pela ordem.",
+                "capital_record_id": "4fccdcee62d7011f2495f5246704b00ead190e4e65452150c928d68c568ba371"
+              }
+            ],
+            "quantity_conflict_reason": "Fontes ou revisões divergem para a mesma classe e data; nenhuma quantidade foi escolhida pela ordem de coleta.",
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "position_sources": [
+              {
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155466 e FRE ID157933 / capital ID351815",
+                "record_id": "1781b65f6459c8c1f0ddb52e253b72eb6786b60b067a6b30efeb89e88ea13122",
+                "capital_document_id": null,
+                "source_reference": null
+              },
+              {
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+                "location": "Informe próprio CVM989969v1, todas as páginas; CNPJ e saldo final de açõesON.",
+                "record_id": "4fccdcee62d7011f2495f5246704b00ead190e4e65452150c928d68c568ba371",
+                "capital_document_id": "989969",
+                "source_reference": "2025-12-01"
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155466 e FRE ID157933 / capital ID351815",
+                "record_id": "1781b65f6459c8c1f0ddb52e253b72eb6786b60b067a6b30efeb89e88ea13122",
+                "capital_document_id": null,
+                "source_reference": null
+              },
+              {
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+                "location": "Informe próprio CVM989969v1, todas as páginas; CNPJ e saldo final de açõesON.",
+                "record_id": "4fccdcee62d7011f2495f5246704b00ead190e4e65452150c928d68c568ba371",
+                "capital_document_id": "989969",
+                "source_reference": "2025-12-01"
+              }
+            ],
+            "price": 2.1600000858306885,
+            "price_date": "2025-12-30",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/CVCB3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "CVCB3",
+              "symbol": "CVCB3.SA",
+              "date": "2025-12-30",
+              "price": 2.1600000858306885,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:04:23.105499+00:00",
+              "source": "https://finance.yahoo.com/quote/CVCB3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "2.1600000858306885",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "08fb5d38c7b8e757e7c82fb0d56f4f9e2268976efa61007393cbca01615bf72c",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\08fb5d38c7b8e757e7c82fb0d56f4f9e2268976efa61007393cbca01615bf72c_1794589463569732600.json.gz",
+              "snapshot_sha256": "24eeb0cbf3a6127c945d4438115bf71f7bec0dfc982398b8db653244ed5c0ac2",
+              "requested_date": "2025-12-31",
+              "valuation_mode": "retrospective"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": []
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "10760260000119",
+            "document_id": "155466",
+            "reference": "2025-12-31",
+            "version": "1",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 525591097,
+            "treasury": 4792509,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155466 e FRE ID157933 / capital ID351815",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "10.760.260/0001-19",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "525591097",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "525591097",
+                "QT_ACAO_ORDIN_TESOURO": "4792509",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "4792509"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "10.760.260/0001-19",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "17",
+                  "ID_Documento": "157933",
+                  "Nome_Companhia": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+                  "ID_Capital_Social": "351815",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2023-11-24",
+                  "Valor_Capital": "1755263701.98",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "525591097",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "525591097"
+                },
+                {
+                  "CNPJ_Companhia": "10.760.260/0001-19",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "17",
+                  "ID_Documento": "157933",
+                  "Nome_Companhia": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+                  "ID_Capital_Social": "351816",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2023-11-24",
+                  "Valor_Capital": "1755263701.98",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "525591097",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "525591097"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation",
+            "capital_record_id": "1781b65f6459c8c1f0ddb52e253b72eb6786b60b067a6b30efeb89e88ea13122"
+          },
+          {
+            "cnpj": "10760260000119",
+            "cvm": "023310",
+            "document_id": "155466",
+            "reference": "2025-12-31",
+            "version": "1",
+            "class_id": "ON",
+            "kind": "ON",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "issued": "525591097",
+            "treasury": "4801226",
+            "scale": "1",
+            "precision": "exact",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+            "location": "Informe próprio CVM989969v1, todas as páginas; CNPJ e saldo final de açõesON.",
+            "unit_evidence": {
+              "method": "field_bound_primary_sources_conflict_preserved",
+              "issued_source": {
+                "file": "docs/evidencias/etapa9/coverage/pdf/10760260000119_155466_v1.pdf",
+                "sha256": "9ecf95314a4169b2f9e2a818ac2332c876447bec495009068b53e629f20c2538",
+                "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155466&numVersao=1&numProtocolo=023310DFP311220250100155466-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "pages": [
+                  2,
+                  77
+                ]
+              },
+              "treasury_source": {
+                "file": "docs/evidencias/etapa9/capital/sources/10760260000119_989969_v1_c39dea41eba3.pdf",
+                "sha256": "c39dea41eba3242e11b02d18ab6718e254b49a888e96e07df22843ee747047a5",
+                "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+                "pages": [
+                  1
+                ]
+              },
+              "automatic_conflict_resolution": false
+            },
+            "ingestion_mode": "documented_conflicting_primary_position",
+            "position_basis": "period_end",
+            "capital_document_id": "989969",
+            "capital_document_type": "IPE",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-01",
+            "reconciliation_reason": "Contraprova do próprio da emissora em dezembro: fechamento4801226ON versus4792509na posiçãoCVM/FRE usada. Datas declaradas referem31/12/2025. Não há retificação ou conciliação suficiente de titularidade/escopo/vigência; ambos são preservados e não se escolhe a fonte pela ordem.",
+            "capital_record_id": "4fccdcee62d7011f2495f5246704b00ead190e4e65452150c928d68c568ba371"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ],
+            "records": [
+              {
+                "cnpj": "10760260000119",
+                "document_id": "155466",
+                "reference": "2025-12-31",
+                "version": "1",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": 525591097,
+                "treasury": 4792509,
+                "scale": "1",
+                "precision": "exact_cross_source",
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155466 e FRE ID157933 / capital ID351815",
+                "unit_evidence": {
+                  "method": "exact_cross_source_counts",
+                  "dfp_raw": {
+                    "CNPJ_CIA": "10.760.260/0001-19",
+                    "DT_REFER": "2025-12-31",
+                    "VERSAO": "1",
+                    "DENOM_CIA": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "525591097",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "525591097",
+                    "QT_ACAO_ORDIN_TESOURO": "4792509",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "4792509"
+                  },
+                  "fre_records": [
+                    {
+                      "CNPJ_Companhia": "10.760.260/0001-19",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "17",
+                      "ID_Documento": "157933",
+                      "Nome_Companhia": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+                      "ID_Capital_Social": "351815",
+                      "Tipo_Capital": "Capital Emitido",
+                      "Data_Autorizacao_Aprovacao": "2023-11-24",
+                      "Valor_Capital": "1755263701.98",
+                      "Prazo_Integralizacao": "N/A",
+                      "Quantidade_Acoes_Ordinarias": "525591097",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "525591097"
+                    },
+                    {
+                      "CNPJ_Companhia": "10.760.260/0001-19",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "17",
+                      "ID_Documento": "157933",
+                      "Nome_Companhia": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+                      "ID_Capital_Social": "351816",
+                      "Tipo_Capital": "Capital Integralizado",
+                      "Data_Autorizacao_Aprovacao": "2023-11-24",
+                      "Valor_Capital": "1755263701.98",
+                      "Prazo_Integralizacao": "N/A",
+                      "Quantidade_Acoes_Ordinarias": "525591097",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "525591097"
+                    }
+                  ],
+                  "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                  "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+                },
+                "ingestion_mode": "automatic_cvm_reconciliation",
+                "capital_record_id": "1781b65f6459c8c1f0ddb52e253b72eb6786b60b067a6b30efeb89e88ea13122"
+              },
+              {
+                "cnpj": "10760260000119",
+                "cvm": "023310",
+                "document_id": "155466",
+                "reference": "2025-12-31",
+                "version": "1",
+                "class_id": "ON",
+                "kind": "ON",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "issued": "525591097",
+                "treasury": "4801226",
+                "scale": "1",
+                "precision": "exact",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+                "location": "Informe próprio CVM989969v1, todas as páginas; CNPJ e saldo final de açõesON.",
+                "unit_evidence": {
+                  "method": "field_bound_primary_sources_conflict_preserved",
+                  "issued_source": {
+                    "file": "docs/evidencias/etapa9/coverage/pdf/10760260000119_155466_v1.pdf",
+                    "sha256": "9ecf95314a4169b2f9e2a818ac2332c876447bec495009068b53e629f20c2538",
+                    "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155466&numVersao=1&numProtocolo=023310DFP311220250100155466-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                    "pages": [
+                      2,
+                      77
+                    ]
+                  },
+                  "treasury_source": {
+                    "file": "docs/evidencias/etapa9/capital/sources/10760260000119_989969_v1_c39dea41eba3.pdf",
+                    "sha256": "c39dea41eba3242e11b02d18ab6718e254b49a888e96e07df22843ee747047a5",
+                    "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+                    "pages": [
+                      1
+                    ]
+                  },
+                  "automatic_conflict_resolution": false
+                },
+                "ingestion_mode": "documented_conflicting_primary_position",
+                "position_basis": "period_end",
+                "capital_document_id": "989969",
+                "capital_document_type": "IPE",
+                "capital_document_version": "1",
+                "source_reference": "2025-12-01",
+                "reconciliation_reason": "Contraprova do próprio da emissora em dezembro: fechamento4801226ON versus4792509na posiçãoCVM/FRE usada. Datas declaradas referem31/12/2025. Não há retificação ou conciliação suficiente de titularidade/escopo/vigência; ambos são preservados e não se escolhe a fonte pela ordem.",
+                "capital_record_id": "4fccdcee62d7011f2495f5246704b00ead190e4e65452150c928d68c568ba371"
+              }
+            ],
+            "conflict": true,
+            "active_record_ids": [
+              "1781b65f6459c8c1f0ddb52e253b72eb6786b60b067a6b30efeb89e88ea13122",
+              "4fccdcee62d7011f2495f5246704b00ead190e4e65452150c928d68c568ba371"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [
+          {
+            "class_id": "ON",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ],
+            "records": [
+              {
+                "cnpj": "10760260000119",
+                "document_id": "155466",
+                "reference": "2025-12-31",
+                "version": "1",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": 525591097,
+                "treasury": 4792509,
+                "scale": "1",
+                "precision": "exact_cross_source",
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155466 e FRE ID157933 / capital ID351815",
+                "unit_evidence": {
+                  "method": "exact_cross_source_counts",
+                  "dfp_raw": {
+                    "CNPJ_CIA": "10.760.260/0001-19",
+                    "DT_REFER": "2025-12-31",
+                    "VERSAO": "1",
+                    "DENOM_CIA": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "525591097",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "525591097",
+                    "QT_ACAO_ORDIN_TESOURO": "4792509",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "4792509"
+                  },
+                  "fre_records": [
+                    {
+                      "CNPJ_Companhia": "10.760.260/0001-19",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "17",
+                      "ID_Documento": "157933",
+                      "Nome_Companhia": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+                      "ID_Capital_Social": "351815",
+                      "Tipo_Capital": "Capital Emitido",
+                      "Data_Autorizacao_Aprovacao": "2023-11-24",
+                      "Valor_Capital": "1755263701.98",
+                      "Prazo_Integralizacao": "N/A",
+                      "Quantidade_Acoes_Ordinarias": "525591097",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "525591097"
+                    },
+                    {
+                      "CNPJ_Companhia": "10.760.260/0001-19",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "17",
+                      "ID_Documento": "157933",
+                      "Nome_Companhia": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+                      "ID_Capital_Social": "351816",
+                      "Tipo_Capital": "Capital Integralizado",
+                      "Data_Autorizacao_Aprovacao": "2023-11-24",
+                      "Valor_Capital": "1755263701.98",
+                      "Prazo_Integralizacao": "N/A",
+                      "Quantidade_Acoes_Ordinarias": "525591097",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "525591097"
+                    }
+                  ],
+                  "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                  "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+                },
+                "ingestion_mode": "automatic_cvm_reconciliation",
+                "capital_record_id": "1781b65f6459c8c1f0ddb52e253b72eb6786b60b067a6b30efeb89e88ea13122"
+              },
+              {
+                "cnpj": "10760260000119",
+                "cvm": "023310",
+                "document_id": "155466",
+                "reference": "2025-12-31",
+                "version": "1",
+                "class_id": "ON",
+                "kind": "ON",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "issued": "525591097",
+                "treasury": "4801226",
+                "scale": "1",
+                "precision": "exact",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+                "location": "Informe próprio CVM989969v1, todas as páginas; CNPJ e saldo final de açõesON.",
+                "unit_evidence": {
+                  "method": "field_bound_primary_sources_conflict_preserved",
+                  "issued_source": {
+                    "file": "docs/evidencias/etapa9/coverage/pdf/10760260000119_155466_v1.pdf",
+                    "sha256": "9ecf95314a4169b2f9e2a818ac2332c876447bec495009068b53e629f20c2538",
+                    "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155466&numVersao=1&numProtocolo=023310DFP311220250100155466-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                    "pages": [
+                      2,
+                      77
+                    ]
+                  },
+                  "treasury_source": {
+                    "file": "docs/evidencias/etapa9/capital/sources/10760260000119_989969_v1_c39dea41eba3.pdf",
+                    "sha256": "c39dea41eba3242e11b02d18ab6718e254b49a888e96e07df22843ee747047a5",
+                    "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+                    "pages": [
+                      1
+                    ]
+                  },
+                  "automatic_conflict_resolution": false
+                },
+                "ingestion_mode": "documented_conflicting_primary_position",
+                "position_basis": "period_end",
+                "capital_document_id": "989969",
+                "capital_document_type": "IPE",
+                "capital_document_version": "1",
+                "source_reference": "2025-12-01",
+                "reconciliation_reason": "Contraprova do próprio da emissora em dezembro: fechamento4801226ON versus4792509na posiçãoCVM/FRE usada. Datas declaradas referem31/12/2025. Não há retificação ou conciliação suficiente de titularidade/escopo/vigência; ambos são preservados e não se escolhe a fonte pela ordem.",
+                "capital_record_id": "4fccdcee62d7011f2495f5246704b00ead190e4e65452150c928d68c568ba371"
+              }
+            ],
+            "conflict": true,
+            "active_record_ids": [
+              "1781b65f6459c8c1f0ddb52e253b72eb6786b60b067a6b30efeb89e88ea13122",
+              "4fccdcee62d7011f2495f5246704b00ead190e4e65452150c928d68c568ba371"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "retrospective",
+        "valuation_date": "2025-12-31",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "capital_scale_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155466 e FRE ID157933 / capital ID351815",
+            "record_id": "1781b65f6459c8c1f0ddb52e253b72eb6786b60b067a6b30efeb89e88ea13122"
+          },
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+            "location": "Informe próprio CVM989969v1, todas as páginas; CNPJ e saldo final de açõesON.",
+            "record_id": "4fccdcee62d7011f2495f5246704b00ead190e4e65452150c928d68c568ba371"
+          }
+        ],
+        "capital_scale_basis": "documented_sources_agree_on_units",
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "CVCB3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "CVCB3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "class_price",
+            "verified": false,
+            "mode": "missing",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-30",
+          "2025-12-31"
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": false,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "valuation_state": "invalid",
+      "reconstruction_state": "invalid",
+      "component_coverage": {
+        "expected_classes": 1,
+        "valued_classes": 0,
+        "invalid_component": true
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "partial_value_exact": null,
+      "valuation_date": "2025-12-31",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2025-12-30"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "source_research": [
+        {
+          "cnpj": "10760260000119",
+          "name": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+          "scenario": "current",
+          "cvm": "023310",
+          "document_id": "155466",
+          "reference": "2025-12-31",
+          "version": "1",
+          "baseline_run": "20261115T012614_c081c348",
+          "status": "conflict",
+          "classification": "conflicting_quantities",
+          "required_interval": [
+            "2025-12-30",
+            "2025-12-31"
+          ],
+          "class_intervals": [
+            {
+              "class_id": "ON",
+              "ticker": "CVCB3",
+              "issued": "525591097",
+              "treasury": "4792509",
+              "outstanding": "520798588",
+              "position_date": "2025-12-31",
+              "price_date": "2025-12-30",
+              "reconciliation_interval": [
+                "2025-12-30",
+                "2025-12-31"
+              ]
+            }
+          ],
+          "expected_quantities": [
+            {
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": "525591097",
+              "treasury": "4792509"
+            }
+          ],
+          "finding": "Anual155466v1/quadro e nota17.4p77 informam525.591.097ON e4.792.509 próprias. Individual989969v1 encerra4.801.226, sem operações dezembro, diferença8.717. A busca textual integral não identifica uma linha que explique exatamente8.717.",
+          "missing_information": [
+            {
+              "requirement": "quantities",
+              "needed": "Retificação ou reconciliação das8.717 por titularidade/competência e eventual entrega do plano, com data. Contraprova exata não remove o ponto anual."
+            }
+          ],
+          "conflicts": [
+            "Anual155466v1/quadro e nota17.4p77 informam525.591.097ON e4.792.509 próprias. Individual989969v1 encerra4.801.226, sem operações dezembro, diferença8.717. A busca textual integral não identifica uma linha que explique exatamente8.717."
+          ],
+          "supporting_sources": [
+            {
+              "reference": "2025-12-31",
+              "version": "1",
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155466&numVersao=1&numProtocolo=023310DFP311220250100155466-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+              "file": "docs/evidencias/etapa9/coverage/pdf/10760260000119_155466_v1.pdf",
+              "sha256": "9ecf95314a4169b2f9e2a818ac2332c876447bec495009068b53e629f20c2538"
+            },
+            {
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+              "file": "docs/evidencias/etapa9/capital/sources/10760260000119_989969_v1_c39dea41eba3.pdf",
+              "sha256": "c39dea41eba3242e11b02d18ab6718e254b49a888e96e07df22843ee747047a5",
+              "pages": 1
+            },
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+              "sha256": "c39dea41eba3242e11b02d18ab6718e254b49a888e96e07df22843ee747047a5",
+              "file": "docs/evidencias/etapa9/capital/sources/10760260000119_989969_v1_c39dea41eba3.pdf"
+            },
+            {
+              "file": "docs/evidencias/etapa9/coverage/pdf/10760260000119_155466_v1.pdf",
+              "sha256": "9ecf95314a4169b2f9e2a818ac2332c876447bec495009068b53e629f20c2538",
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155466&numVersao=1&numProtocolo=023310DFP311220250100155466-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+              "pages": [
+                2,
+                77
+              ]
+            },
+            {
+              "file": "docs/evidencias/etapa9/capital/sources/10760260000119_989969_v1_c39dea41eba3.pdf",
+              "sha256": "c39dea41eba3242e11b02d18ab6718e254b49a888e96e07df22843ee747047a5",
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+              "pages": [
+                1
+              ]
+            }
+          ],
+          "source_attempts": [
+            {
+              "metadata_file": "docs/evidencias/etapa9/capital/sources/10760260000119_989969_v1.json",
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+              "status": "retrieved",
+              "reference": "2025-12-01",
+              "disclosed_at": "2026-01-08",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+                  "status": 200,
+                  "bytes": 80907,
+                  "sha256": "c39dea41eba3242e11b02d18ab6718e254b49a888e96e07df22843ee747047a5",
+                  "collected_at": "2026-11-15T05:31:35.025980+00:00",
+                  "file": "docs/evidencias/etapa9/capital/sources/10760260000119_989969_v1_c39dea41eba3.pdf"
+                }
+              ]
+            }
+          ],
+          "proposal_files": [],
+          "reviewed_at": "2026-11-15T06:08:17.792891+00:00",
+          "stage": "9",
+          "financial_values_changed_by_annotation": false,
+          "preserve_prior_research": true
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "current",
+      "requested_date": "2025-12-31",
+      "assessment_date": "2025-12-31",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2025-12-31",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "source_reference": "2025-01-01",
+            "valid_from": "2025-01-01",
+            "valid_to": "2025-12-31",
+            "ticker": "CVCB3",
+            "ticker_original": "CVCB3",
+            "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+            "location": "valor_mobiliario + geral; FCA ID 149519, referência 2025-01-01, versão 2"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2025-12-31",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2013-12-05",
+            "DT_CANCEL": "",
+            "DT_REG": "2013-12-05",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2013-12-05"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": null,
+    "valuation_mode": "retrospective",
+    "scenario": "current",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "quantidade:ON:fontes_conflitantes",
+      "valor_mercado_incompleto_quantidades"
+    ],
+    "warnings": [],
+    "tickers": [
+      "CVCB3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "quantities",
+        "label": "Quantidades, classes e escala",
+        "codes": [
+          "quantidade:ON:fontes_conflitantes"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "quantities",
+          "label": "Quantidades, classes e escala",
+          "codes": [
+            "quantidade:ON:fontes_conflitantes"
+          ]
+        },
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        }
+      ],
+      "consequences": [
+        "valor_mercado_incompleto_quantidades"
+      ],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "quantidade:ON:fontes_conflitantes",
+        "valor_mercado_incompleto_quantidades"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": null
+  },
+  "requirements": {
+    "cnpj": "10760260000119",
+    "cvm": "023310",
+    "name": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+    "scenario": "current",
+    "valuation_date": "2025-12-31",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "10760260000119",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+      "CD_CVM": "023310",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155466",
+      "DT_RECEB": "2026-03-18",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155466",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "023310"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": 351411000.0,
+    "capex": 121775000.0,
+    "fcf": 229636000.0,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": true,
+    "accounting_status": "validated",
+    "accounting_issues": [],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "351411.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 351411000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "-121775.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -121775000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Ativo imobilizado",
+        "raw_value": "-3647.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -3647000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 3647000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "A DFC consolidada anual, em MIL, apresenta desembolso identificado de ativo imobilizado de 3.647 MIL dentro de investimento, separado do intangível e das linhas societárias. A descrição abreviada não é um saldo patrimonial. Considerar uma vez este fluxo de caixa, preservando a unidade e sem incorporar transferências ou adições sem caixa da nota.",
+        "normalization_issue": null,
+        "review_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155466&numVersao=1&numProtocolo=023310DFP311220250100155466-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1"
+      },
+      {
+        "code": "6.02.02",
+        "description": "Ativo intangível",
+        "raw_value": "-118128.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -118128000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 118128000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "A DFC consolidada anual apresenta desembolso de 118.128 MIL em ativo intangível. A nota de intangível identifica os investimentos em sistemas de informática/software e distingue baixas, amortização e conversão cambial. Usar o desembolso da DFC e não a variação do saldo ou os ajustes sem caixa.",
+        "normalization_issue": null,
+        "review_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155466&numVersao=1&numProtocolo=023310DFP311220250100155466-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1"
+      },
+      {
+        "code": "6.02.03",
+        "description": "Aquisições de participação/aumento de capital em investidas",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.04",
+        "description": "Aquisições de controladas e investidas",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.05",
+        "description": "Adiantamento para futuro aumento de capital",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "current",
+      "requested_date": "2025-12-31",
+      "assessment_date": "2025-12-31",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2025-12-31",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "source_reference": "2025-01-01",
+            "valid_from": "2025-01-01",
+            "valid_to": "2025-12-31",
+            "ticker": "CVCB3",
+            "ticker_original": "CVCB3",
+            "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+            "location": "valor_mobiliario + geral; FCA ID 149519, referência 2025-01-01, versão 2"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2025-12-31",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2013-12-05",
+            "DT_CANCEL": "",
+            "DT_REG": "2013-12-05",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2013-12-05"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "quantities",
+        "label": "Quantidades, classes e escala",
+        "codes": [
+          "quantidade:ON:fontes_conflitantes"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "quantities",
+          "label": "Quantidades, classes e escala",
+          "codes": [
+            "quantidade:ON:fontes_conflitantes"
+          ]
+        },
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        }
+      ],
+      "consequences": [
+        "valor_mercado_incompleto_quantidades"
+      ],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "quantidade:ON:fontes_conflitantes",
+        "valor_mercado_incompleto_quantidades"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "quantities",
+    "valuation_state": "invalid",
+    "reconstruction_state": "invalid",
+    "component_coverage": {
+      "expected_classes": 1,
+      "valued_classes": 0,
+      "invalid_component": true
+    },
+    "accounting_observations": [
+      {
+        "code": "6.02.03",
+        "description": "Aquisições de participação/aumento de capital em investidas",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional"
+      },
+      {
+        "code": "6.02.04",
+        "description": "Aquisições de controladas e investidas",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.05",
+        "description": "Adiantamento para futuro aumento de capital",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional"
+      }
+    ],
+    "accounting_observation_count": 3,
+    "accounting_blocking_item_count": 0,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": true,
+      "identity": true,
+      "quantities": false,
+      "prices": true,
+      "events": false,
+      "capital_date": false
+    },
+    "scale_valid": true,
+    "capital_scale": 1.0,
+    "capital_position_date": "2025-12-31",
+    "capital_valid_to": "2025-12-31",
+    "capital_scale_sources": [
+      {
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "location": "DFP composição de capital ID155466 e FRE ID157933 / capital ID351815",
+        "record_id": "1781b65f6459c8c1f0ddb52e253b72eb6786b60b067a6b30efeb89e88ea13122"
+      },
+      {
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+        "location": "Informe próprio CVM989969v1, todas as páginas; CNPJ e saldo final de açõesON.",
+        "record_id": "4fccdcee62d7011f2495f5246704b00ead190e4e65452150c928d68c568ba371"
+      }
+    ],
+    "capital_scale_basis": "documented_sources_agree_on_units",
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "10.760.260/0001-19",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "525591097",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "525591097",
+        "QT_ACAO_ORDIN_TESOURO": "4792509",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "4792509"
+      }
+    ],
+    "capital_reconciliation": null,
+    "assets": [
+      {
+        "cnpj": "10760260000119",
+        "cvm": "023310",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "CVCB3",
+        "ticker_original": "CVCB3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "149519",
+        "source_reference": "2025-01-01",
+        "source_version": "2",
+        "source_trading_from": "2013-12-09",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 149519, referência 2025-01-01, versão 2",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "10760260000119",
+        "cvm": "023310",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "CVCB3",
+        "ticker_original": "CVCB3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "157984",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2013-12-09",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 157984, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "10760260000119",
+        "cvm": "023310",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "CVCB3",
+        "ticker_original": "CVCB3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "149519",
+        "source_reference": "2025-01-01",
+        "source_version": "2",
+        "source_trading_from": "2013-12-09",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 149519, referência 2025-01-01, versão 2",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "CVCB3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "identity_conflict": false,
+        "issued": null,
+        "issued_exact": null,
+        "treasury": null,
+        "treasury_exact": null,
+        "outstanding": null,
+        "outstanding_exact": null,
+        "precision": null,
+        "quantity_source": null,
+        "quantity_location": null,
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "position_basis": null,
+        "position_time": null,
+        "position_timezone": null,
+        "price": 2.1600000858306885,
+        "price_date": "2025-12-30",
+        "price_provider": "yfinance",
+        "price_source": "https://finance.yahoo.com/quote/CVCB3.SA/history/",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": null,
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": "2025-12-31",
+        "quote_collected_at": "2026-11-13T17:04:23.105499+00:00",
+        "adjustment_basis": "reconstructed_trade_date",
+        "unit_evidence": null,
+        "position_records": [
+          {
+            "cnpj": "10760260000119",
+            "document_id": "155466",
+            "reference": "2025-12-31",
+            "version": "1",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 525591097,
+            "treasury": 4792509,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155466 e FRE ID157933 / capital ID351815",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "10.760.260/0001-19",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "525591097",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "525591097",
+                "QT_ACAO_ORDIN_TESOURO": "4792509",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "4792509"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "10.760.260/0001-19",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "17",
+                  "ID_Documento": "157933",
+                  "Nome_Companhia": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+                  "ID_Capital_Social": "351815",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2023-11-24",
+                  "Valor_Capital": "1755263701.98",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "525591097",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "525591097"
+                },
+                {
+                  "CNPJ_Companhia": "10.760.260/0001-19",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "17",
+                  "ID_Documento": "157933",
+                  "Nome_Companhia": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+                  "ID_Capital_Social": "351816",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2023-11-24",
+                  "Valor_Capital": "1755263701.98",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "525591097",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "525591097"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation",
+            "capital_record_id": "1781b65f6459c8c1f0ddb52e253b72eb6786b60b067a6b30efeb89e88ea13122"
+          },
+          {
+            "cnpj": "10760260000119",
+            "cvm": "023310",
+            "document_id": "155466",
+            "reference": "2025-12-31",
+            "version": "1",
+            "class_id": "ON",
+            "kind": "ON",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "issued": "525591097",
+            "treasury": "4801226",
+            "scale": "1",
+            "precision": "exact",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+            "location": "Informe próprio CVM989969v1, todas as páginas; CNPJ e saldo final de açõesON.",
+            "unit_evidence": {
+              "method": "field_bound_primary_sources_conflict_preserved",
+              "issued_source": {
+                "file": "docs/evidencias/etapa9/coverage/pdf/10760260000119_155466_v1.pdf",
+                "sha256": "9ecf95314a4169b2f9e2a818ac2332c876447bec495009068b53e629f20c2538",
+                "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155466&numVersao=1&numProtocolo=023310DFP311220250100155466-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "pages": [
+                  2,
+                  77
+                ]
+              },
+              "treasury_source": {
+                "file": "docs/evidencias/etapa9/capital/sources/10760260000119_989969_v1_c39dea41eba3.pdf",
+                "sha256": "c39dea41eba3242e11b02d18ab6718e254b49a888e96e07df22843ee747047a5",
+                "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+                "pages": [
+                  1
+                ]
+              },
+              "automatic_conflict_resolution": false
+            },
+            "ingestion_mode": "documented_conflicting_primary_position",
+            "position_basis": "period_end",
+            "capital_document_id": "989969",
+            "capital_document_type": "IPE",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-01",
+            "reconciliation_reason": "Contraprova do próprio da emissora em dezembro: fechamento4801226ON versus4792509na posiçãoCVM/FRE usada. Datas declaradas referem31/12/2025. Não há retificação ou conciliação suficiente de titularidade/escopo/vigência; ambos são preservados e não se escolhe a fonte pela ordem.",
+            "capital_record_id": "4fccdcee62d7011f2495f5246704b00ead190e4e65452150c928d68c568ba371"
+          }
+        ],
+        "quantity_conflict": true,
+        "quantity_conflict_reason": "Fontes ou revisões divergem para a mesma classe e data; nenhuma quantidade foi escolhida pela ordem de coleta.",
+        "source_reference": null,
+        "capital_document_id": null,
+        "capital_document_type": null,
+        "capital_document_version": null,
+        "position_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155466 e FRE ID157933 / capital ID351815",
+            "record_id": "1781b65f6459c8c1f0ddb52e253b72eb6786b60b067a6b30efeb89e88ea13122",
+            "capital_document_id": null,
+            "source_reference": null
+          },
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+            "location": "Informe próprio CVM989969v1, todas as páginas; CNPJ e saldo final de açõesON.",
+            "record_id": "4fccdcee62d7011f2495f5246704b00ead190e4e65452150c928d68c568ba371",
+            "capital_document_id": "989969",
+            "source_reference": "2025-12-01"
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155466 e FRE ID157933 / capital ID351815",
+            "record_id": "1781b65f6459c8c1f0ddb52e253b72eb6786b60b067a6b30efeb89e88ea13122",
+            "capital_document_id": null,
+            "source_reference": null
+          },
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+            "location": "Informe próprio CVM989969v1, todas as páginas; CNPJ e saldo final de açõesON.",
+            "record_id": "4fccdcee62d7011f2495f5246704b00ead190e4e65452150c928d68c568ba371",
+            "capital_document_id": "989969",
+            "source_reference": "2025-12-01"
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": null
+      }
+    ],
+    "quote_dates": [
+      "2025-12-30"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [],
+    "events": {
+      "verified": false,
+      "reason": null,
+      "source": null,
+      "interval": null,
+      "required_interval": [
+        "2025-12-30",
+        "2025-12-31"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "CVCB3",
+          "position_date": "2025-12-31",
+          "quote_date": "2025-12-30",
+          "required_interval": [
+            "2025-12-30",
+            "2025-12-31"
+          ],
+          "direction": "backward",
+          "needs_reconciliation": true
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "CVCB3",
+          "from_date": "2025-12-30",
+          "to_date": "2025-12-31",
+          "quote_date_basis": "class_price",
+          "verified": false,
+          "mode": "missing",
+          "reviews": [],
+          "capital_invariance_verified": false,
+          "capital_invariance_reviews": []
+        }
+      ],
+      "location": null,
+      "reviews": []
+    },
+    "missing_evidence": [
+      {
+        "requirement": "events",
+        "code": "eventos_societarios_nao_verificados",
+        "class_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "CVCB3",
+            "position_date": "2025-12-31",
+            "quote_date": "2025-12-30",
+            "required_interval": [
+              "2025-12-30",
+              "2025-12-31"
+            ],
+            "direction": "backward",
+            "needs_reconciliation": true
+          }
+        ],
+        "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+      },
+      {
+        "requirement": "quantities",
+        "needed": "Retificação ou reconciliação das8.717 por titularidade/competência e eventual entrega do plano, com data. Contraprova exata não remove o ponto anual.",
+        "origin": "source_research"
+      }
+    ],
+    "source_research": [
+      {
+        "cnpj": "10760260000119",
+        "name": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS S.A.",
+        "scenario": "current",
+        "cvm": "023310",
+        "document_id": "155466",
+        "reference": "2025-12-31",
+        "version": "1",
+        "baseline_run": "20261115T012614_c081c348",
+        "status": "conflict",
+        "classification": "conflicting_quantities",
+        "required_interval": [
+          "2025-12-30",
+          "2025-12-31"
+        ],
+        "class_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "CVCB3",
+            "issued": "525591097",
+            "treasury": "4792509",
+            "outstanding": "520798588",
+            "position_date": "2025-12-31",
+            "price_date": "2025-12-30",
+            "reconciliation_interval": [
+              "2025-12-30",
+              "2025-12-31"
+            ]
+          }
+        ],
+        "expected_quantities": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "525591097",
+            "treasury": "4792509"
+          }
+        ],
+        "finding": "Anual155466v1/quadro e nota17.4p77 informam525.591.097ON e4.792.509 próprias. Individual989969v1 encerra4.801.226, sem operações dezembro, diferença8.717. A busca textual integral não identifica uma linha que explique exatamente8.717.",
+        "missing_information": [
+          {
+            "requirement": "quantities",
+            "needed": "Retificação ou reconciliação das8.717 por titularidade/competência e eventual entrega do plano, com data. Contraprova exata não remove o ponto anual."
+          }
+        ],
+        "conflicts": [
+          "Anual155466v1/quadro e nota17.4p77 informam525.591.097ON e4.792.509 próprias. Individual989969v1 encerra4.801.226, sem operações dezembro, diferença8.717. A busca textual integral não identifica uma linha que explique exatamente8.717."
+        ],
+        "supporting_sources": [
+          {
+            "reference": "2025-12-31",
+            "version": "1",
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155466&numVersao=1&numProtocolo=023310DFP311220250100155466-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "file": "docs/evidencias/etapa9/coverage/pdf/10760260000119_155466_v1.pdf",
+            "sha256": "9ecf95314a4169b2f9e2a818ac2332c876447bec495009068b53e629f20c2538"
+          },
+          {
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+            "file": "docs/evidencias/etapa9/capital/sources/10760260000119_989969_v1_c39dea41eba3.pdf",
+            "sha256": "c39dea41eba3242e11b02d18ab6718e254b49a888e96e07df22843ee747047a5",
+            "pages": 1
+          },
+          {
+            "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+            "sha256": "c39dea41eba3242e11b02d18ab6718e254b49a888e96e07df22843ee747047a5",
+            "file": "docs/evidencias/etapa9/capital/sources/10760260000119_989969_v1_c39dea41eba3.pdf"
+          },
+          {
+            "file": "docs/evidencias/etapa9/coverage/pdf/10760260000119_155466_v1.pdf",
+            "sha256": "9ecf95314a4169b2f9e2a818ac2332c876447bec495009068b53e629f20c2538",
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155466&numVersao=1&numProtocolo=023310DFP311220250100155466-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "pages": [
+              2,
+              77
+            ]
+          },
+          {
+            "file": "docs/evidencias/etapa9/capital/sources/10760260000119_989969_v1_c39dea41eba3.pdf",
+            "sha256": "c39dea41eba3242e11b02d18ab6718e254b49a888e96e07df22843ee747047a5",
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+            "pages": [
+              1
+            ]
+          }
+        ],
+        "source_attempts": [
+          {
+            "metadata_file": "docs/evidencias/etapa9/capital/sources/10760260000119_989969_v1.json",
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+            "status": "retrieved",
+            "reference": "2025-12-01",
+            "disclosed_at": "2026-01-08",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465263&numSequencia=989969&numVersao=1",
+                "status": 200,
+                "bytes": 80907,
+                "sha256": "c39dea41eba3242e11b02d18ab6718e254b49a888e96e07df22843ee747047a5",
+                "collected_at": "2026-11-15T05:31:35.025980+00:00",
+                "file": "docs/evidencias/etapa9/capital/sources/10760260000119_989969_v1_c39dea41eba3.pdf"
+              }
+            ]
+          }
+        ],
+        "proposal_files": [],
+        "reviewed_at": "2026-11-15T06:08:17.792891+00:00",
+        "stage": "9",
+        "financial_values_changed_by_annotation": false,
+        "preserve_prior_research": true
+      }
+    ],
+    "quote_date_audit": [],
+    "market_cap": null,
+    "partial_value": null,
+    "yield_percent": null,
+    "supplier_estimates": [],
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "quantidade:ON:fontes_conflitantes",
+      "valor_mercado_incompleto_quantidades"
+    ],
+    "warnings": []
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false,
+  "stage10_supplementary_research": [],
+  "active_information_missing": [
+    {
+      "requirement": "events",
+      "code": "eventos_societarios_nao_verificados",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "CVCB3",
+          "position_date": "2025-12-31",
+          "quote_date": "2025-12-30",
+          "required_interval": [
+            "2025-12-30",
+            "2025-12-31"
+          ],
+          "direction": "backward",
+          "needs_reconciliation": true
+        }
+      ],
+      "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+    },
+    {
+      "requirement": "quantities",
+      "needed": "Retificação ou reconciliação das8.717 por titularidade/competência e eventual entrega do plano, com data. Contraprova exata não remove o ponto anual.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": "2026-11-15T06:08:17.792891+00:00"
+    },
+    {
+      "requirement": "quantities",
+      "class_id": "ON",
+      "ticker": "CVCB3",
+      "known_issued": null,
+      "known_treasury": null,
+      "conflict": true,
+      "conflict_reason": "Fontes ou revisões divergem para a mesma classe e data; nenhuma quantidade foi escolhida pela ordem de coleta.",
+      "needed": "Quantidades exatas emitidas/próprias por classe e data; retificação ou conciliação específica de fontes conflitantes, sem tolerância."
+    }
+  ]
+}

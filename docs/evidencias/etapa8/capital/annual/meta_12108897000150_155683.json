@@ -1,0 +1,92 @@
+{
+  "cnpj": "12108897000150",
+  "name": "D1000 VAREJO FARMA PARTICIPAÇÕES S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "12108897000150",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "2",
+    "DENOM_CIA": "D1000 VAREJO FARMA PARTICIPAÇÕES S.A.",
+    "CD_CVM": "025046",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155683",
+    "DT_RECEB": "2026-03-25",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155683",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "025046"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:02:28.452010+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155683&numVersao=2&numProtocolo=025046DFP311220250200155683-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:02:28.822553+00:00",
+      "status": 200,
+      "bytes": 4262,
+      "sha256": "1939c965cd9be2cf26808347eb3e4ee4e153629eb8849a13e32cc26d2fc0c950",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_12108897000150_155683_attempt1_1939c965cd9b.bin",
+      "issue": "resposta_nao_e_pacote_nativo_zip"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155683",
+      "collected_at": "2026-11-15T02:02:29.140718+00:00",
+      "status": 200,
+      "bytes": 7165826,
+      "sha256": "0b1df639602f7e0f6103a981414585cc30e84f4c0c76b2ebb255bb3a28a4e562",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_12108897000150_155683_attempt2_0b1df639602f.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "12108897000150",
+    "cvm": "025046",
+    "document_id": "155683",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "2"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjUwNDYiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_12108897000150_2026.json",
+    "sha256": "e23bc6c5000a148c0a8736b8a19fc874272f4572d2cd6b59d548de479c623462"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "025046",
+      "companyName": "D1000 VAREJO FARMA PARTICIPAÇÕES S.A.",
+      "tradingName": "D1000VFARMA"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Reapresentação",
+    "deliveryDate": "25/03/2026 18:15:36",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "2",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155683",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155683&numVersao=2&numProtocolo=025046DFP311220250200155683-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-25T18:15:36",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "D1000 VAREJO FARMA PARTICIPAÇÕES S.A."
+  },
+  "members": [
+    "025046DFP31-12-2025v2.xml",
+    "155683_025046_14112026230256.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_12108897000150_155683_v2.zip",
+  "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155683",
+  "sha256": "0b1df639602f7e0f6103a981414585cc30e84f4c0c76b2ebb255bb3a28a4e562",
+  "bytes": 7165826
+}

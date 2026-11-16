@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-11-14T02:50:21.044245+00:00",
+  "finished_at": "2026-11-14T02:50:38.111931+00:00",
+  "seconds": 17.068,
+  "return_code": 0,
+  "archive_extracted_to_independent_temporary_directory": true,
+  "original_workspace_not_used_as_cwd": true,
+  "http_proxy_external_access_disabled": true,
+  "preserved_archived_files_after_tests": true,
+  "changed_files": [],
+  "output": "docs/evidencias/etapa6/package_portable_tests.txt",
+  "tests": 184,
+  "main_tests": 182,
+  "ipe_selection_tests": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "ipe_return_code": 0,
+  "ipe_tests_seconds": 0.305,
+  "ipe_tests_finished_at": "2026-11-14T02:52:46.636959+00:00",
+  "ipe_command": "python -m unittest discover -s docs/evidencias/etapa5/historical -p test_ipe_selection.py -v",
+  "archive_sha_unchanged": true
+}

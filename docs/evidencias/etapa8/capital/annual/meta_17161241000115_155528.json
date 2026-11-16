@@ -1,0 +1,83 @@
+{
+  "cnpj": "17161241000115",
+  "name": "MINASMAQUINAS S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "17161241000115",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "MINASMAQUINAS S.A.",
+    "CD_CVM": "008818",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155528",
+    "DT_RECEB": "2026-03-20",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155528",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "008818"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:04:26.843925+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155528&numVersao=1&numProtocolo=008818DFP311220250100155528-78&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:04:27.316444+00:00",
+      "status": 200,
+      "bytes": 5125912,
+      "sha256": "43bc9bdff0d3e165cece7878a199c24629b2ed81c16e3b6150aae3088659a390",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_17161241000115_155528_attempt1_43bc9bdff0d3.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "17161241000115",
+    "cvm": "008818",
+    "document_id": "155528",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiODgxOCIsImxhbmd1YWdlIjoicHQtYnIiLCJzdGF0dXMiOnRydWUsInllYXIiOiIyMDI2IiwidHlwZVJlcG9ydCI6IjQifQ==",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_17161241000115_2026.json",
+    "sha256": "7ecba1b221dd61a5055bc5705d6e54ce0a27f22977ad7fcef9cee68fd64e099e"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "008818",
+      "companyName": "MINASMAQUINAS S.A.",
+      "tradingName": "MINASMAQUINA"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "20/03/2026 15:23:53",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155528",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155528&numVersao=1&numProtocolo=008818DFP311220250100155528-78&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-20T15:23:53",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "MINASMAQUINAS S.A."
+  },
+  "members": [
+    "008818DFP31-12-2025v1.xml",
+    "155528_008818_14112026230437.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_17161241000115_155528_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155528&numVersao=1&numProtocolo=008818DFP311220250100155528-78&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "43bc9bdff0d3e165cece7878a199c24629b2ed81c16e3b6150aae3088659a390",
+  "bytes": 5125912
+}

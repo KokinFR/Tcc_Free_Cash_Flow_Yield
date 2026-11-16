@@ -1,0 +1,83 @@
+{
+  "cnpj": "43776517000180",
+  "name": "CIA SANEAMENTO BASICO EST SAO PAULO",
+  "annual_document": {
+    "CNPJ_CIA": "43776517000180",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "2",
+    "DENOM_CIA": "CIA SANEAMENTO BASICO EST SAO PAULO",
+    "CD_CVM": "014443",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155830",
+    "DT_RECEB": "2026-03-30",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155830",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "014443"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:05:33.337496+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155830&numVersao=2&numProtocolo=014443DFP311220250200155830-67&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:05:33.753174+00:00",
+      "status": 200,
+      "bytes": 7642858,
+      "sha256": "2330de06e09627996dd92a31cf90be340c24fccba0b4ba5ecf3d40ea3aec2a6f",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_43776517000180_155830_attempt1_2330de06e096.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "43776517000180",
+    "cvm": "014443",
+    "document_id": "155830",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "2"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMTQ0NDMiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_43776517000180_2026.json",
+    "sha256": "28437bd69b18a1feb9f2d6f1f04d6f69ec1205a7afa4411615dc736e69352aab"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "014443",
+      "companyName": "CIA SANEAMENTO BASICO EST SAO PAULO",
+      "tradingName": "SABESP"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Reapresentação",
+    "deliveryDate": "30/03/2026 17:34:40",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "2",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155830",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155830&numVersao=2&numProtocolo=014443DFP311220250200155830-67&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-30T17:34:40",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "CIA SANEAMENTO BASICO EST SAO PAULO"
+  },
+  "members": [
+    "014443DFP31-12-2025v2.xml",
+    "155830_014443_14112026230608.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_43776517000180_155830_v2.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155830&numVersao=2&numProtocolo=014443DFP311220250200155830-67&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "2330de06e09627996dd92a31cf90be340c24fccba0b4ba5ecf3d40ea3aec2a6f",
+  "bytes": 7642858
+}

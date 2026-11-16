@@ -1,0 +1,37 @@
+{
+  "cnpj": "02149205000169",
+  "ipe": {
+    "CNPJ_Companhia": "02.149.205/0001-69",
+    "Nome_Companhia": "PORTO SEGURO SA",
+    "Codigo_CVM": "16659",
+    "Data_Referencia": "2026-10-01",
+    "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+    "Tipo": "Posição Consolidada",
+    "Especie": "",
+    "Assunto": "",
+    "Data_Entrega": "2026-11-10",
+    "Tipo_Apresentacao": "AP - Apresentação",
+    "Protocolo_Entrega": "016659IPE011020260134573388-95",
+    "Versao": "1",
+    "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587427&numSequencia=1112133&numVersao=1",
+    "cnpj": "02149205000169"
+  },
+  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587427&numSequencia=1112133&numVersao=1",
+  "started_at": "2026-11-15T11:07:26.315677+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587427&numSequencia=1112133&numVersao=1",
+      "status": 200,
+      "bytes": 101147,
+      "file": "docs/evidencias/etapa10/latest/sources/02149205000169_1112133_v1_f1b0890caf8c.pdf",
+      "sha256": "f1b0890caf8c2b90c99040ea10c4f4e38241a32cc16b0972b090a9e14e936230",
+      "collected_at": "2026-11-15T11:07:26.897353+00:00"
+    }
+  ],
+  "file": "docs/evidencias/etapa10/latest/sources/02149205000169_1112133_v1_f1b0890caf8c.pdf",
+  "sha256": "f1b0890caf8c2b90c99040ea10c4f4e38241a32cc16b0972b090a9e14e936230",
+  "status": "retrieved",
+  "pages": 4,
+  "extracted_pages": "docs/evidencias/etapa10/latest/sources/02149205000169_1112133_v1_pages.json",
+  "finished_at": "2026-11-15T11:07:26.968587+00:00"
+}

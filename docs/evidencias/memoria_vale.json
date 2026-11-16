@@ -1,0 +1,273 @@
+{
+  "run_id": "20261113T115618_5d8058e2",
+  "company": {
+    "cnpj": "33592510000154",
+    "cvm": "004170",
+    "name": "VALE S.A.",
+    "sector": "Extração Mineral",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "33592510000154",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "2",
+      "DENOM_CIA": "VALE S.A.",
+      "CD_CVM": "004170",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155313",
+      "DT_RECEB": "2026-03-12",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155313",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "004170"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "flow": {
+      "fco": 48765000000.0,
+      "capex": 33390000000.0,
+      "fcf": null,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "48765000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 48765000000.0,
+          "declared_zero": false,
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01"
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-38463000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -38463000000.0,
+          "declared_zero": false,
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma"
+        },
+        {
+          "code": "6.02.01",
+          "description": "Investimentos a Curto Prazo",
+          "raw_value": "1865000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 1865000000.0,
+          "declared_zero": false,
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.02",
+          "description": "Empréstimos e Adiantamentos concedidos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.03",
+          "description": "Bloqueios e depósitos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.04",
+          "description": "Adições em Investimentos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.05",
+          "description": "Adições ao Imobilizado",
+          "raw_value": "-33390000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -33390000000.0,
+          "declared_zero": false,
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC"
+        },
+        {
+          "code": "6.02.06",
+          "description": "Desembolso relacionado à venda da VNC",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição"
+        },
+        {
+          "code": "6.02.07",
+          "description": "Recursos provenientes (desembolsos) da alienação de investimentos, líquidos",
+          "raw_value": "4674000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 4674000000.0,
+          "declared_zero": false,
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição"
+        },
+        {
+          "code": "6.02.08",
+          "description": "Dividendos/JCP Recebidos",
+          "raw_value": "1719000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 1719000000.0,
+          "declared_zero": false,
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.09",
+          "description": "Aquisição de subsidiária",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.10",
+          "description": "Outras atividades de investimentos",
+          "raw_value": "-605000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -605000000.0,
+          "declared_zero": false,
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.11",
+          "description": "Aplicações em fundos de investimento",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.12",
+          "description": "Operações descontinuadas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.13",
+          "description": "Pagamentos relacionados ao rompimento da barragem de Samarco",
+          "raw_value": "-12726000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -12726000000.0,
+          "declared_zero": false,
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.14",
+          "description": "Pagamento antecipado relacionado à repactuação dos contratos de concessão ferroviária",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.03.05",
+          "description": "Arrendamentos - pagamentos",
+          "raw_value": "-971000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -971000000.0,
+          "declared_zero": false,
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente"
+        }
+      ],
+      "issues": [
+        "capex_ambiguo:6.02.01",
+        "capex_ambiguo:6.02.10",
+        "capex_ambiguo:6.02.13"
+      ],
+      "warnings": []
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "33.592.510/0001-54",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "2",
+        "DENOM_CIA": "VALE S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "4539007",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "4539007",
+        "QT_ACAO_ORDIN_TESOURO": "270228",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "270228"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "classes": [],
+      "issues": [
+        "identidade_ativo_classe_nao_verificada",
+        "escala_quantidade_nao_verificada",
+        "cotacoes_compativeis_ausentes"
+      ],
+      "warnings": [],
+      "evidence": null
+    },
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "capex_ambiguo:6.02.01",
+      "capex_ambiguo:6.02.10",
+      "capex_ambiguo:6.02.13",
+      "cotacoes_compativeis_ausentes",
+      "escala_quantidade_nao_verificada",
+      "identidade_ativo_classe_nao_verificada"
+    ],
+    "warnings": [],
+    "tickers": [],
+    "rank": null
+  }
+}

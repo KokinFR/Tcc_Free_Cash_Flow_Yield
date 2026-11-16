@@ -1,0 +1,65 @@
+{
+  "duplicate_monthly_forms": [
+    {
+      "closing": {
+        "ON": 0
+      },
+      "issues": [
+        "saldos_proprios_conflitantes_no_documento"
+      ],
+      "supported": false,
+      "covers_october": false
+    },
+    {
+      "closing": {
+        "ON": 10
+      },
+      "issues": [
+        "saldos_proprios_conflitantes_no_documento"
+      ],
+      "supported": false,
+      "covers_october": false
+    }
+  ],
+  "classifier": [
+    {
+      "description": "Caixa utilizado pela Investimentos Imobilizados S.A.",
+      "classification": "ambiguous",
+      "reason": "Caixa agregado de entidade exige abertura de natureza; nome societário não comprova exclusão do CAPEX"
+    },
+    {
+      "description": "Caixa proveniente do recebimento da RJ PARTICIPACOES e Dimensa",
+      "classification": "ambiguous",
+      "reason": "Caixa agregado de entidade exige abertura de natureza; nome societário não comprova exclusão do CAPEX"
+    },
+    {
+      "description": "Caixa utilizado na aquisicao de imobilizado",
+      "classification": "include",
+      "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC"
+    },
+    {
+      "description": "Caixa proveniente da venda de participacoes societarias",
+      "classification": "exclude",
+      "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+    },
+    {
+      "description": "Caixa recebido na aquisicao de investimentos",
+      "classification": "ambiguous",
+      "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+    },
+    {
+      "description": "Caixa recebido na aquisicao de empresas",
+      "classification": "exclude",
+      "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+    },
+    {
+      "description": "Caixa utilizado pela Companhia de Softwares e Investimentos",
+      "classification": "ambiguous",
+      "reason": "Aquisição operacional agregada a investimentos não identificados exige abertura"
+    }
+  ],
+  "core_sha256": {
+    "src/fcf/accounting.py": "0c05c72e5b2ab83ca1af69f6f04936b790efcabc555d7e97c9838102d2f058af",
+    "src/fcf/cvm_monthly.py": "d004173ebe8b511ff1fe109089c53524c5fefb0c420a90da00cb313a1befb350"
+  }
+}

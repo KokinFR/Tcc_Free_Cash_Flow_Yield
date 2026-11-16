@@ -1,0 +1,3439 @@
+{
+  "run_id": "20261115T083740_ebceb69b",
+  "scenario": "latest",
+  "company": {
+    "cnpj": "52548435000179",
+    "cvm": "022020",
+    "name": "JSL S.A.",
+    "sector": "Serviços Transporte e Logística",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "52548435000179",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "JSL S.A.",
+      "CD_CVM": "022020",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155651",
+      "DT_RECEB": "2026-03-24",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155651",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "022020"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 1210204000.0,
+      "capex": 143189000.0,
+      "fcf": 1067015000.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "1210204.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 1210204000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-144080.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -144080000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Incorporação do caixa de controlada",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "Adições ao ativo imobilizado e intangível",
+          "raw_value": "-143189.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -143189000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 143189000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.03",
+          "description": "Alienção de controlada, líquido de caixa",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.04",
+          "description": "Combinação de negócios, líquido de caixa",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.05",
+          "description": "Pagamento pela aquisição de empresas de exercicios anteriores",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.06",
+          "description": "Aporte de Capital em Controladas",
+          "raw_value": "-891.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -891000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.07",
+          "description": "Aquisição de empresas, líquido de caixa no consolidado",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.08",
+          "description": "Caixa líquido decorrente de cisão",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.03.08",
+          "description": "Amortização de empréstimos e financiamentos, arrendamentos e debêntures",
+          "raw_value": "-1828510.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -1828510000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente",
+          "economic_decision": "exclude",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "observations": [
+        {
+          "code": "6.02.01",
+          "description": "Incorporação do caixa de controlada",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.03",
+          "description": "Alienção de controlada, líquido de caixa",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.04",
+          "description": "Combinação de negócios, líquido de caixa",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.05",
+          "description": "Pagamento pela aquisição de empresas de exercicios anteriores",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.07",
+          "description": "Aquisição de empresas, líquido de caixa no consolidado",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.08",
+          "description": "Caixa líquido decorrente de cisão",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        }
+      ],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "52.548.435/0001-79",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "JSL S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "286431078",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "286431078",
+        "QT_ACAO_ORDIN_TESOURO": "1986132",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "1986132"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "partial_value": 1718047462.9892864,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "JSLG3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 161638, referência 2026-01-01, versão 2",
+          "identity_conflict": false,
+          "issued": "286431078",
+          "treasury": "1986132",
+          "quantity_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "quantity_location": "dfp_52548435000179_155651_v1.zip; composição do capital, página física 2",
+          "precision": "exact_override",
+          "unit_evidence": {
+            "method": "native_cvm_xml_pdf_units",
+            "source_document": {
+              "cnpj": "52548435000179",
+              "cvm": "022020",
+              "document_id": "155651",
+              "type": "DFP",
+              "reference": "2025-12-31",
+              "version": "1"
+            },
+            "raw_values": {
+              "QT_ACAO_ORDIN_CAP_INTEGR": "286431078",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "286431078",
+              "QT_ACAO_ORDIN_TESOURO": "1986132",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "1986132"
+            },
+            "provenance": {
+              "package_sha256": "76fa7cbe5fdfc107be465db37e665f89fef3196d27762e30a18366fbdc586c43",
+              "xml_member": "022020DFP31-12-2025v1.xml",
+              "xml_sha256": "ae2e9d8803e389fb2d8349bb698e3703f1d3dcb1352cba76700abfd3a496dcc5",
+              "pdf_member": "155651_022020_14112026230628.pdf",
+              "pdf_sha256": "e271463ebb2b8d5039f96d64e849a2a732b8606c03bc6556a6031528d5fb509e",
+              "pdf_text_sha256": "42bb7f962dc5fd05b276fc83df628d6bc3b830d7155d5e7604a2d7ff65fcd32d",
+              "quantity_unit": "unidades",
+              "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>286431078</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>286431078</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>1986132</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>1986132</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+            },
+            "role": "market_capital_position_only",
+            "numerator_changed": false
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "52548435000179",
+              "document_id": "155651",
+              "reference": "2025-12-31",
+              "version": "1",
+              "cvm": "022020",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": "286431078",
+              "treasury": "1986132",
+              "scale": "1",
+              "precision": "exact_override",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "position_basis": "period_end",
+              "capital_document_id": "155651",
+              "capital_document_type": "DFP",
+              "capital_document_version": "1",
+              "source_reference": "2025-12-31",
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+              "location": "dfp_52548435000179_155651_v1.zip; composição do capital, página física 2",
+              "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+              "unit_evidence": {
+                "method": "native_cvm_xml_pdf_units",
+                "source_document": {
+                  "cnpj": "52548435000179",
+                  "cvm": "022020",
+                  "document_id": "155651",
+                  "type": "DFP",
+                  "reference": "2025-12-31",
+                  "version": "1"
+                },
+                "raw_values": {
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "286431078",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "286431078",
+                  "QT_ACAO_ORDIN_TESOURO": "1986132",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "1986132"
+                },
+                "provenance": {
+                  "package_sha256": "76fa7cbe5fdfc107be465db37e665f89fef3196d27762e30a18366fbdc586c43",
+                  "xml_member": "022020DFP31-12-2025v1.xml",
+                  "xml_sha256": "ae2e9d8803e389fb2d8349bb698e3703f1d3dcb1352cba76700abfd3a496dcc5",
+                  "pdf_member": "155651_022020_14112026230628.pdf",
+                  "pdf_sha256": "e271463ebb2b8d5039f96d64e849a2a732b8606c03bc6556a6031528d5fb509e",
+                  "pdf_text_sha256": "42bb7f962dc5fd05b276fc83df628d6bc3b830d7155d5e7604a2d7ff65fcd32d",
+                  "quantity_unit": "unidades",
+                  "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>286431078</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>286431078</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>1986132</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>1986132</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+                },
+                "role": "market_capital_position_only",
+                "numerator_changed": false
+              },
+              "ingestion_mode": "automatic_native_cvm_capital",
+              "capital_record_id": "abf7f181afbb483d2057f336a338d9672af598c635237a281005e8c805908d66"
+            }
+          ],
+          "position_basis": "period_end",
+          "capital_document_id": "155651",
+          "capital_document_type": "DFP",
+          "capital_document_version": "1",
+          "source_reference": "2025-12-31",
+          "position_sources": [
+            {
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+              "location": "dfp_52548435000179_155651_v1.zip; composição do capital, página física 2",
+              "record_id": "abf7f181afbb483d2057f336a338d9672af598c635237a281005e8c805908d66",
+              "capital_document_id": "155651",
+              "source_reference": "2025-12-31"
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+              "location": "dfp_52548435000179_155651_v1.zip; composição do capital, página física 2",
+              "record_id": "abf7f181afbb483d2057f336a338d9672af598c635237a281005e8c805908d66",
+              "capital_document_id": "155651",
+              "source_reference": "2025-12-31"
+            }
+          ],
+          "price": 6.039999961853027,
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/JSLG3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "JSLG3",
+            "symbol": "JSLG3.SA",
+            "date": "2026-11-13",
+            "price": 6.039999961853027,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-15T03:02:58.958017+00:00",
+            "source": "https://finance.yahoo.com/quote/JSLG3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "6.039999961853027",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-15",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-16",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "exchange_timezone": "America/Sao_Paulo",
+            "collection_local_date": "2026-11-15",
+            "session_end_at": "2026-11-13T17:00:00-03:00",
+            "session_completed": true,
+            "library_version": "1.8.0",
+            "query_id": "9a7ddc376f55c2297f58c2fa06f9e0b784d703d893598b125f90ede009cc575c",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\9a7ddc376f55c2297f58c2fa06f9e0b784d703d893598b125f90ede009cc575c_1794711779243558200.json.gz",
+            "snapshot_sha256": "601f503b59d01e373bcbd9437ee97ce36efa3aa5c317f6496dc28324588aa840",
+            "from_cache": true,
+            "requested_date": "2026-11-15",
+            "valuation_mode": "latest"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [
+            {
+              "ticker": "JSLG3",
+              "symbol": "JSLG3.SA",
+              "date": "2026-11-12",
+              "price": 5.909999847412109,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:05:58.949952+00:00",
+              "source": "https://finance.yahoo.com/quote/JSLG3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "5.909999847412109",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "6a981f42816b5c702ef68ec4d30395107d88dad4f4aa9ea75136eb151903e5a8",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\6a981f42816b5c702ef68ec4d30395107d88dad4f4aa9ea75136eb151903e5a8_1794589559397743500.json.gz",
+              "snapshot_sha256": "7223fd2c3a39123888b141038de8cefe3bb3f8f97e3b5425a78c2ce581c41f27",
+              "requested_date": "2026-11-13",
+              "valuation_mode": "latest"
+            }
+          ],
+          "yfinance_status": "ok",
+          "outstanding": 284444946,
+          "issued_exact": "286431078",
+          "treasury_exact": "1986132",
+          "outstanding_exact": "284444946",
+          "value": 1718047462.9892864,
+          "value_exact": "1718047462.989286324951542"
+        }
+      ],
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "warnings": [
+        "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+      ],
+      "evidence": {
+        "cnpj": "52548435000179",
+        "document_id": "155651",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "JSLG3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 161638, referência 2026-01-01, versão 2",
+            "identity_conflict": false,
+            "issued": "286431078",
+            "treasury": "1986132",
+            "quantity_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "quantity_location": "dfp_52548435000179_155651_v1.zip; composição do capital, página física 2",
+            "precision": "exact_override",
+            "unit_evidence": {
+              "method": "native_cvm_xml_pdf_units",
+              "source_document": {
+                "cnpj": "52548435000179",
+                "cvm": "022020",
+                "document_id": "155651",
+                "type": "DFP",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "286431078",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "286431078",
+                "QT_ACAO_ORDIN_TESOURO": "1986132",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "1986132"
+              },
+              "provenance": {
+                "package_sha256": "76fa7cbe5fdfc107be465db37e665f89fef3196d27762e30a18366fbdc586c43",
+                "xml_member": "022020DFP31-12-2025v1.xml",
+                "xml_sha256": "ae2e9d8803e389fb2d8349bb698e3703f1d3dcb1352cba76700abfd3a496dcc5",
+                "pdf_member": "155651_022020_14112026230628.pdf",
+                "pdf_sha256": "e271463ebb2b8d5039f96d64e849a2a732b8606c03bc6556a6031528d5fb509e",
+                "pdf_text_sha256": "42bb7f962dc5fd05b276fc83df628d6bc3b830d7155d5e7604a2d7ff65fcd32d",
+                "quantity_unit": "unidades",
+                "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>286431078</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>286431078</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>1986132</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>1986132</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+              },
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "position_records": [
+              {
+                "cnpj": "52548435000179",
+                "document_id": "155651",
+                "reference": "2025-12-31",
+                "version": "1",
+                "cvm": "022020",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "286431078",
+                "treasury": "1986132",
+                "scale": "1",
+                "precision": "exact_override",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "position_basis": "period_end",
+                "capital_document_id": "155651",
+                "capital_document_type": "DFP",
+                "capital_document_version": "1",
+                "source_reference": "2025-12-31",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "location": "dfp_52548435000179_155651_v1.zip; composição do capital, página física 2",
+                "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+                "unit_evidence": {
+                  "method": "native_cvm_xml_pdf_units",
+                  "source_document": {
+                    "cnpj": "52548435000179",
+                    "cvm": "022020",
+                    "document_id": "155651",
+                    "type": "DFP",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "286431078",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "286431078",
+                    "QT_ACAO_ORDIN_TESOURO": "1986132",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "1986132"
+                  },
+                  "provenance": {
+                    "package_sha256": "76fa7cbe5fdfc107be465db37e665f89fef3196d27762e30a18366fbdc586c43",
+                    "xml_member": "022020DFP31-12-2025v1.xml",
+                    "xml_sha256": "ae2e9d8803e389fb2d8349bb698e3703f1d3dcb1352cba76700abfd3a496dcc5",
+                    "pdf_member": "155651_022020_14112026230628.pdf",
+                    "pdf_sha256": "e271463ebb2b8d5039f96d64e849a2a732b8606c03bc6556a6031528d5fb509e",
+                    "pdf_text_sha256": "42bb7f962dc5fd05b276fc83df628d6bc3b830d7155d5e7604a2d7ff65fcd32d",
+                    "quantity_unit": "unidades",
+                    "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>286431078</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>286431078</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>1986132</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>1986132</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+                  },
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "ingestion_mode": "automatic_native_cvm_capital",
+                "capital_record_id": "abf7f181afbb483d2057f336a338d9672af598c635237a281005e8c805908d66"
+              }
+            ],
+            "position_basis": "period_end",
+            "capital_document_id": "155651",
+            "capital_document_type": "DFP",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "position_sources": [
+              {
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "location": "dfp_52548435000179_155651_v1.zip; composição do capital, página física 2",
+                "record_id": "abf7f181afbb483d2057f336a338d9672af598c635237a281005e8c805908d66",
+                "capital_document_id": "155651",
+                "source_reference": "2025-12-31"
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "location": "dfp_52548435000179_155651_v1.zip; composição do capital, página física 2",
+                "record_id": "abf7f181afbb483d2057f336a338d9672af598c635237a281005e8c805908d66",
+                "capital_document_id": "155651",
+                "source_reference": "2025-12-31"
+              }
+            ],
+            "price": 6.039999961853027,
+            "price_date": "2026-11-13",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/JSLG3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "JSLG3",
+              "symbol": "JSLG3.SA",
+              "date": "2026-11-13",
+              "price": 6.039999961853027,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-15T03:02:58.958017+00:00",
+              "source": "https://finance.yahoo.com/quote/JSLG3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "6.039999961853027",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-15",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-16",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-15",
+              "session_end_at": "2026-11-13T17:00:00-03:00",
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "9a7ddc376f55c2297f58c2fa06f9e0b784d703d893598b125f90ede009cc575c",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\9a7ddc376f55c2297f58c2fa06f9e0b784d703d893598b125f90ede009cc575c_1794711779243558200.json.gz",
+              "snapshot_sha256": "601f503b59d01e373bcbd9437ee97ce36efa3aa5c317f6496dc28324588aa840",
+              "from_cache": true,
+              "requested_date": "2026-11-15",
+              "valuation_mode": "latest"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [
+              {
+                "ticker": "JSLG3",
+                "symbol": "JSLG3.SA",
+                "date": "2026-11-12",
+                "price": 5.909999847412109,
+                "currency": "BRL",
+                "adjusted": "false",
+                "provider": "yfinance",
+                "collected_at": "2026-11-13T17:05:58.949952+00:00",
+                "source": "https://finance.yahoo.com/quote/JSLG3.SA/history/",
+                "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+                "yahoo_close": "5.909999847412109",
+                "split_factor_after_quote": "1",
+                "split_reconciliation_complete": true,
+                "adjustment_basis": "reconstructed_trade_date",
+                "events_observed_through": "2026-11-13",
+                "params": {
+                  "start": "2025-12-17",
+                  "end": "2026-11-14",
+                  "interval": "1d",
+                  "auto_adjust": false,
+                  "back_adjust": false,
+                  "actions": true,
+                  "repair": false,
+                  "keepna": true,
+                  "rounding": false,
+                  "prepost": false,
+                  "timeout": 15
+                },
+                "ingestion_mode": "provider",
+                "library_version": "1.8.0",
+                "query_id": "6a981f42816b5c702ef68ec4d30395107d88dad4f4aa9ea75136eb151903e5a8",
+                "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\6a981f42816b5c702ef68ec4d30395107d88dad4f4aa9ea75136eb151903e5a8_1794589559397743500.json.gz",
+                "snapshot_sha256": "7223fd2c3a39123888b141038de8cefe3bb3f8f97e3b5425a78c2ce581c41f27",
+                "requested_date": "2026-11-13",
+                "valuation_mode": "latest"
+              }
+            ],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "52548435000179",
+            "document_id": "155651",
+            "reference": "2025-12-31",
+            "version": "1",
+            "cvm": "022020",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "286431078",
+            "treasury": "1986132",
+            "scale": "1",
+            "precision": "exact_override",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "position_basis": "period_end",
+            "capital_document_id": "155651",
+            "capital_document_type": "DFP",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "dfp_52548435000179_155651_v1.zip; composição do capital, página física 2",
+            "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+            "unit_evidence": {
+              "method": "native_cvm_xml_pdf_units",
+              "source_document": {
+                "cnpj": "52548435000179",
+                "cvm": "022020",
+                "document_id": "155651",
+                "type": "DFP",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "286431078",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "286431078",
+                "QT_ACAO_ORDIN_TESOURO": "1986132",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "1986132"
+              },
+              "provenance": {
+                "package_sha256": "76fa7cbe5fdfc107be465db37e665f89fef3196d27762e30a18366fbdc586c43",
+                "xml_member": "022020DFP31-12-2025v1.xml",
+                "xml_sha256": "ae2e9d8803e389fb2d8349bb698e3703f1d3dcb1352cba76700abfd3a496dcc5",
+                "pdf_member": "155651_022020_14112026230628.pdf",
+                "pdf_sha256": "e271463ebb2b8d5039f96d64e849a2a732b8606c03bc6556a6031528d5fb509e",
+                "pdf_text_sha256": "42bb7f962dc5fd05b276fc83df628d6bc3b830d7155d5e7604a2d7ff65fcd32d",
+                "quantity_unit": "unidades",
+                "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>286431078</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>286431078</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>1986132</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>1986132</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+              },
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "ingestion_mode": "automatic_native_cvm_capital",
+            "capital_record_id": "abf7f181afbb483d2057f336a338d9672af598c635237a281005e8c805908d66"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ],
+            "records": [
+              {
+                "cnpj": "52548435000179",
+                "document_id": "155651",
+                "reference": "2025-12-31",
+                "version": "1",
+                "cvm": "022020",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "286431078",
+                "treasury": "1986132",
+                "scale": "1",
+                "precision": "exact_override",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "position_basis": "period_end",
+                "capital_document_id": "155651",
+                "capital_document_type": "DFP",
+                "capital_document_version": "1",
+                "source_reference": "2025-12-31",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "location": "dfp_52548435000179_155651_v1.zip; composição do capital, página física 2",
+                "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+                "unit_evidence": {
+                  "method": "native_cvm_xml_pdf_units",
+                  "source_document": {
+                    "cnpj": "52548435000179",
+                    "cvm": "022020",
+                    "document_id": "155651",
+                    "type": "DFP",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "286431078",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "286431078",
+                    "QT_ACAO_ORDIN_TESOURO": "1986132",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "1986132"
+                  },
+                  "provenance": {
+                    "package_sha256": "76fa7cbe5fdfc107be465db37e665f89fef3196d27762e30a18366fbdc586c43",
+                    "xml_member": "022020DFP31-12-2025v1.xml",
+                    "xml_sha256": "ae2e9d8803e389fb2d8349bb698e3703f1d3dcb1352cba76700abfd3a496dcc5",
+                    "pdf_member": "155651_022020_14112026230628.pdf",
+                    "pdf_sha256": "e271463ebb2b8d5039f96d64e849a2a732b8606c03bc6556a6031528d5fb509e",
+                    "pdf_text_sha256": "42bb7f962dc5fd05b276fc83df628d6bc3b830d7155d5e7604a2d7ff65fcd32d",
+                    "quantity_unit": "unidades",
+                    "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>286431078</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>286431078</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>1986132</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>1986132</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+                  },
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "ingestion_mode": "automatic_native_cvm_capital",
+                "capital_record_id": "abf7f181afbb483d2057f336a338d9672af598c635237a281005e8c805908d66"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "abf7f181afbb483d2057f336a338d9672af598c635237a281005e8c805908d66"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "latest",
+        "valuation_date": "2026-11-15",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "capital_scale_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "dfp_52548435000179_155651_v1.zip; composição do capital, página física 2",
+            "record_id": "abf7f181afbb483d2057f336a338d9672af598c635237a281005e8c805908d66"
+          }
+        ],
+        "capital_scale_basis": "documented_sources_agree_on_units",
+        "exact_capital_override": {
+          "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "location": "dfp_52548435000179_155651_v1.zip; composição do capital, página física 2",
+          "reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "286431078",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "286431078",
+            "QT_ACAO_ORDIN_TESOURO": "1986132",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "1986132"
+          }
+        },
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "JSLG3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "JSLG3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price",
+            "verified": false,
+            "mode": "missing",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-31",
+          "2026-11-13"
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "valuation_state": "partial",
+      "reconstruction_state": "complete",
+      "component_coverage": {
+        "expected_classes": 1,
+        "valued_classes": 1,
+        "invalid_component": false
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "capital_reconciliation": {
+        "raw": [
+          {
+            "CNPJ_CIA": "52.548.435/0001-79",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "JSL S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "286431078",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "286431078",
+            "QT_ACAO_ORDIN_TESOURO": "1986132",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "1986132"
+          }
+        ],
+        "exact_totals": {
+          "ON": [
+            286431078,
+            1986132
+          ],
+          "PN": [
+            0,
+            0
+          ]
+        },
+        "review": {
+          "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "location": "dfp_52548435000179_155651_v1.zip; composição do capital, página física 2",
+          "reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "286431078",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "286431078",
+            "QT_ACAO_ORDIN_TESOURO": "1986132",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "1986132"
+          }
+        }
+      },
+      "partial_value_exact": "1718047462.989286324951542",
+      "valuation_date": "2026-11-15",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2026-11-13"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "date_audit": [
+        {
+          "cnpj": "52548435000179",
+          "class_id": "ON",
+          "ticker": "JSLG3",
+          "requested_date": "2026-11-15",
+          "quote_requested_date": "2026-11-15",
+          "effective_quote_date": "2026-11-13",
+          "collected_at": "2026-11-15T03:02:58.958017+00:00",
+          "collected_at_local": "2026-11-15T00:02:58.958017-03:00",
+          "collected_after_run_started": false,
+          "provider": "yfinance",
+          "quote_from_cache": true,
+          "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\9a7ddc376f55c2297f58c2fa06f9e0b784d703d893598b125f90ede009cc575c_1794711779243558200.json.gz",
+          "snapshot_sha256": "601f503b59d01e373bcbd9437ee97ce36efa3aa5c317f6496dc28324588aa840",
+          "requested_in_collection": true,
+          "same_collection": true,
+          "latest_attempt_status": "ok",
+          "latest_attempt_collected_at": "2026-11-15T03:02:58.958017+00:00",
+          "freshness_status": "prior_close_after_refresh",
+          "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+        }
+      ],
+      "source_research": [
+        {
+          "cnpj": "52548435000179",
+          "scenario": "latest",
+          "document_id": "155651",
+          "reference": "2025-12-31",
+          "version": "1",
+          "status": "partial",
+          "checked_at": "2026-11-15T11:28:09.046685+00:00",
+          "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+          "missing_information": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ],
+          "supporting_sources": [
+            {
+              "cnpj": "52548435000179",
+              "ipe": {
+                "CNPJ_Companhia": "52.548.435/0001-79",
+                "Nome_Companhia": "JSL S.A.",
+                "Codigo_CVM": "22020",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Consolidada",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-10",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "022020IPE011020260149399339-02",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587276&numSequencia=1111982&numVersao=1",
+                "cnpj": "52548435000179"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587276&numSequencia=1111982&numVersao=1",
+              "started_at": "2026-11-15T11:07:42.077302+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587276&numSequencia=1111982&numVersao=1",
+                  "status": 200,
+                  "bytes": 153572,
+                  "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1111982_v1_a875e8d4ef85.pdf",
+                  "sha256": "a875e8d4ef85852a2e4f797376c182a2780374d0f5eb3e82203934c1581b36f1",
+                  "collected_at": "2026-11-15T11:07:42.757840+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1111982_v1_a875e8d4ef85.pdf",
+              "sha256": "a875e8d4ef85852a2e4f797376c182a2780374d0f5eb3e82203934c1581b36f1",
+              "status": "retrieved",
+              "pages": 6,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/52548435000179_1111982_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:42.825994+00:00"
+            },
+            {
+              "cnpj": "52548435000179",
+              "ipe": {
+                "CNPJ_Companhia": "52.548.435/0001-79",
+                "Nome_Companhia": "JSL S.A.",
+                "Codigo_CVM": "22020",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-10",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "022020IPE011020260102550260-21",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587353&numSequencia=1112059&numVersao=1",
+                "cnpj": "52548435000179"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587353&numSequencia=1112059&numVersao=1",
+              "started_at": "2026-11-15T11:07:42.366145+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587353&numSequencia=1112059&numVersao=1",
+                  "status": 200,
+                  "bytes": 27392,
+                  "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1112059_v1_85a97a79d5b5.pdf",
+                  "sha256": "85a97a79d5b5be2de91ed66ce55c995ab3d8da51a10645eb65089e33cc44d81b",
+                  "collected_at": "2026-11-15T11:07:42.818505+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1112059_v1_85a97a79d5b5.pdf",
+              "sha256": "85a97a79d5b5be2de91ed66ce55c995ab3d8da51a10645eb65089e33cc44d81b",
+              "status": "retrieved",
+              "pages": 1,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/52548435000179_1112059_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:42.841600+00:00"
+            }
+          ],
+          "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+          "active_market_records_modified": false
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "JSLG3",
+            "ticker_original": "JSLG3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 161638, referência 2026-01-01, versão 2"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2010-04-15",
+            "DT_CANCEL": "",
+            "DT_REG": "2010-04-15",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-04-15"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": null,
+    "valuation_mode": "latest",
+    "scenario": "latest",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [
+      "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+    ],
+    "tickers": [
+      "JSLG3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": null
+  },
+  "requirements": {
+    "cnpj": "52548435000179",
+    "cvm": "022020",
+    "name": "JSL S.A.",
+    "scenario": "latest",
+    "valuation_date": "2026-11-15",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "52548435000179",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "JSL S.A.",
+      "CD_CVM": "022020",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155651",
+      "DT_RECEB": "2026-03-24",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155651",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "022020"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": 1210204000.0,
+    "capex": 143189000.0,
+    "fcf": 1067015000.0,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": true,
+    "accounting_status": "validated",
+    "accounting_issues": [],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "1210204.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 1210204000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "-144080.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -144080000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Incorporação do caixa de controlada",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.02",
+        "description": "Adições ao ativo imobilizado e intangível",
+        "raw_value": "-143189.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -143189000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 143189000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.03",
+        "description": "Alienção de controlada, líquido de caixa",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.04",
+        "description": "Combinação de negócios, líquido de caixa",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.05",
+        "description": "Pagamento pela aquisição de empresas de exercicios anteriores",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.06",
+        "description": "Aporte de Capital em Controladas",
+        "raw_value": "-891.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -891000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.07",
+        "description": "Aquisição de empresas, líquido de caixa no consolidado",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.08",
+        "description": "Caixa líquido decorrente de cisão",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.03.08",
+        "description": "Amortização de empréstimos e financiamentos, arrendamentos e debêntures",
+        "raw_value": "-1828510.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -1828510000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Arrendamento não incorporado automaticamente",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "JSLG3",
+            "ticker_original": "JSLG3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 161638, referência 2026-01-01, versão 2"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2010-04-15",
+            "DT_CANCEL": "",
+            "DT_REG": "2010-04-15",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-04-15"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "events",
+    "valuation_state": "partial",
+    "reconstruction_state": "complete",
+    "component_coverage": {
+      "expected_classes": 1,
+      "valued_classes": 1,
+      "invalid_component": false
+    },
+    "accounting_observations": [
+      {
+        "code": "6.02.01",
+        "description": "Incorporação do caixa de controlada",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.03",
+        "description": "Alienção de controlada, líquido de caixa",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.04",
+        "description": "Combinação de negócios, líquido de caixa",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.05",
+        "description": "Pagamento pela aquisição de empresas de exercicios anteriores",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.07",
+        "description": "Aquisição de empresas, líquido de caixa no consolidado",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.08",
+        "description": "Caixa líquido decorrente de cisão",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      }
+    ],
+    "accounting_observation_count": 6,
+    "accounting_blocking_item_count": 0,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": true,
+      "identity": true,
+      "quantities": true,
+      "prices": true,
+      "events": false,
+      "capital_date": false
+    },
+    "scale_valid": true,
+    "capital_scale": 1.0,
+    "capital_position_date": "2025-12-31",
+    "capital_valid_to": "2025-12-31",
+    "capital_scale_sources": [
+      {
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "location": "dfp_52548435000179_155651_v1.zip; composição do capital, página física 2",
+        "record_id": "abf7f181afbb483d2057f336a338d9672af598c635237a281005e8c805908d66"
+      }
+    ],
+    "capital_scale_basis": "documented_sources_agree_on_units",
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "52.548.435/0001-79",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "JSL S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "286431078",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "286431078",
+        "QT_ACAO_ORDIN_TESOURO": "1986132",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "1986132"
+      }
+    ],
+    "capital_reconciliation": {
+      "raw": [
+        {
+          "CNPJ_CIA": "52.548.435/0001-79",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "JSL S.A.",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "286431078",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "286431078",
+          "QT_ACAO_ORDIN_TESOURO": "1986132",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "1986132"
+        }
+      ],
+      "exact_totals": {
+        "ON": [
+          286431078,
+          1986132
+        ],
+        "PN": [
+          0,
+          0
+        ]
+      },
+      "review": {
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "location": "dfp_52548435000179_155651_v1.zip; composição do capital, página física 2",
+        "reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "286431078",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "286431078",
+          "QT_ACAO_ORDIN_TESOURO": "1986132",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "1986132"
+        }
+      }
+    },
+    "assets": [
+      {
+        "cnpj": "52548435000179",
+        "cvm": "022020",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "JSLG3",
+        "ticker_original": "JSLG3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "148900",
+        "source_reference": "2025-01-01",
+        "source_version": "1",
+        "source_trading_from": "2010-04-20",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 148900, referência 2025-01-01, versão 1",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "52548435000179",
+        "cvm": "022020",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "JSLG3",
+        "ticker_original": "JSLG3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "161638",
+        "source_reference": "2026-01-01",
+        "source_version": "2",
+        "source_trading_from": "2010-04-20",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 161638, referência 2026-01-01, versão 2",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "52548435000179",
+        "cvm": "022020",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "JSLG3",
+        "ticker_original": "JSLG3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "161638",
+        "source_reference": "2026-01-01",
+        "source_version": "2",
+        "source_trading_from": "2010-04-20",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 161638, referência 2026-01-01, versão 2",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "JSLG3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "identity_conflict": false,
+        "issued": "286431078",
+        "issued_exact": "286431078",
+        "treasury": "1986132",
+        "treasury_exact": "1986132",
+        "outstanding": 284444946,
+        "outstanding_exact": "284444946",
+        "precision": "exact_override",
+        "quantity_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "quantity_location": "dfp_52548435000179_155651_v1.zip; composição do capital, página física 2",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "position_basis": "period_end",
+        "position_time": null,
+        "position_timezone": null,
+        "price": 6.039999961853027,
+        "price_date": "2026-11-13",
+        "price_provider": "yfinance",
+        "price_source": "https://finance.yahoo.com/quote/JSLG3.SA/history/",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": "1718047462.989286324951542",
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": "2026-11-15",
+        "quote_collected_at": "2026-11-15T03:02:58.958017+00:00",
+        "adjustment_basis": "reconstructed_trade_date",
+        "unit_evidence": {
+          "method": "native_cvm_xml_pdf_units",
+          "source_document": {
+            "cnpj": "52548435000179",
+            "cvm": "022020",
+            "document_id": "155651",
+            "type": "DFP",
+            "reference": "2025-12-31",
+            "version": "1"
+          },
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "286431078",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "286431078",
+            "QT_ACAO_ORDIN_TESOURO": "1986132",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "1986132"
+          },
+          "provenance": {
+            "package_sha256": "76fa7cbe5fdfc107be465db37e665f89fef3196d27762e30a18366fbdc586c43",
+            "xml_member": "022020DFP31-12-2025v1.xml",
+            "xml_sha256": "ae2e9d8803e389fb2d8349bb698e3703f1d3dcb1352cba76700abfd3a496dcc5",
+            "pdf_member": "155651_022020_14112026230628.pdf",
+            "pdf_sha256": "e271463ebb2b8d5039f96d64e849a2a732b8606c03bc6556a6031528d5fb509e",
+            "pdf_text_sha256": "42bb7f962dc5fd05b276fc83df628d6bc3b830d7155d5e7604a2d7ff65fcd32d",
+            "quantity_unit": "unidades",
+            "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>286431078</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>286431078</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>1986132</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>1986132</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+          },
+          "role": "market_capital_position_only",
+          "numerator_changed": false
+        },
+        "position_records": [
+          {
+            "cnpj": "52548435000179",
+            "document_id": "155651",
+            "reference": "2025-12-31",
+            "version": "1",
+            "cvm": "022020",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "286431078",
+            "treasury": "1986132",
+            "scale": "1",
+            "precision": "exact_override",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "position_basis": "period_end",
+            "capital_document_id": "155651",
+            "capital_document_type": "DFP",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "dfp_52548435000179_155651_v1.zip; composição do capital, página física 2",
+            "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+            "unit_evidence": {
+              "method": "native_cvm_xml_pdf_units",
+              "source_document": {
+                "cnpj": "52548435000179",
+                "cvm": "022020",
+                "document_id": "155651",
+                "type": "DFP",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "286431078",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "286431078",
+                "QT_ACAO_ORDIN_TESOURO": "1986132",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "1986132"
+              },
+              "provenance": {
+                "package_sha256": "76fa7cbe5fdfc107be465db37e665f89fef3196d27762e30a18366fbdc586c43",
+                "xml_member": "022020DFP31-12-2025v1.xml",
+                "xml_sha256": "ae2e9d8803e389fb2d8349bb698e3703f1d3dcb1352cba76700abfd3a496dcc5",
+                "pdf_member": "155651_022020_14112026230628.pdf",
+                "pdf_sha256": "e271463ebb2b8d5039f96d64e849a2a732b8606c03bc6556a6031528d5fb509e",
+                "pdf_text_sha256": "42bb7f962dc5fd05b276fc83df628d6bc3b830d7155d5e7604a2d7ff65fcd32d",
+                "quantity_unit": "unidades",
+                "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>286431078</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>286431078</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>1986132</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>1986132</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+              },
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "ingestion_mode": "automatic_native_cvm_capital",
+            "capital_record_id": "abf7f181afbb483d2057f336a338d9672af598c635237a281005e8c805908d66"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": "2025-12-31",
+        "capital_document_id": "155651",
+        "capital_document_type": "DFP",
+        "capital_document_version": "1",
+        "position_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "dfp_52548435000179_155651_v1.zip; composição do capital, página física 2",
+            "record_id": "abf7f181afbb483d2057f336a338d9672af598c635237a281005e8c805908d66",
+            "capital_document_id": "155651",
+            "source_reference": "2025-12-31"
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155651&numVersao=1&numProtocolo=022020DFP311220250100155651-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "dfp_52548435000179_155651_v1.zip; composição do capital, página física 2",
+            "record_id": "abf7f181afbb483d2057f336a338d9672af598c635237a281005e8c805908d66",
+            "capital_document_id": "155651",
+            "source_reference": "2025-12-31"
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": "ok"
+      }
+    ],
+    "quote_dates": [
+      "2026-11-13"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [],
+    "events": {
+      "verified": false,
+      "reason": null,
+      "source": null,
+      "interval": null,
+      "required_interval": [
+        "2025-12-31",
+        "2026-11-13"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "JSLG3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "JSLG3",
+          "from_date": "2025-12-31",
+          "to_date": "2026-11-13",
+          "quote_date_basis": "class_price",
+          "verified": false,
+          "mode": "missing",
+          "reviews": [],
+          "capital_invariance_verified": false,
+          "capital_invariance_reviews": []
+        }
+      ],
+      "location": null,
+      "reviews": []
+    },
+    "missing_evidence": [
+      {
+        "requirement": "events",
+        "code": "eventos_societarios_nao_verificados",
+        "class_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "JSLG3",
+            "position_date": "2025-12-31",
+            "quote_date": "2026-11-13",
+            "required_interval": [
+              "2025-12-31",
+              "2026-11-13"
+            ],
+            "direction": "forward",
+            "needs_reconciliation": true
+          }
+        ],
+        "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+      },
+      {
+        "requirement": "capital_date",
+        "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+        "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+      },
+      {
+        "requirement": "capital_date",
+        "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+        "origin": "source_research"
+      },
+      {
+        "requirement": "events",
+        "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+        "origin": "source_research"
+      }
+    ],
+    "source_research": [
+      {
+        "cnpj": "52548435000179",
+        "scenario": "latest",
+        "document_id": "155651",
+        "reference": "2025-12-31",
+        "version": "1",
+        "status": "partial",
+        "checked_at": "2026-11-15T11:28:09.046685+00:00",
+        "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+        "missing_information": [
+          {
+            "requirement": "capital_date",
+            "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+          },
+          {
+            "requirement": "events",
+            "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+          }
+        ],
+        "supporting_sources": [
+          {
+            "cnpj": "52548435000179",
+            "ipe": {
+              "CNPJ_Companhia": "52.548.435/0001-79",
+              "Nome_Companhia": "JSL S.A.",
+              "Codigo_CVM": "22020",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Consolidada",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-10",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "022020IPE011020260149399339-02",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587276&numSequencia=1111982&numVersao=1",
+              "cnpj": "52548435000179"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587276&numSequencia=1111982&numVersao=1",
+            "started_at": "2026-11-15T11:07:42.077302+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587276&numSequencia=1111982&numVersao=1",
+                "status": 200,
+                "bytes": 153572,
+                "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1111982_v1_a875e8d4ef85.pdf",
+                "sha256": "a875e8d4ef85852a2e4f797376c182a2780374d0f5eb3e82203934c1581b36f1",
+                "collected_at": "2026-11-15T11:07:42.757840+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1111982_v1_a875e8d4ef85.pdf",
+            "sha256": "a875e8d4ef85852a2e4f797376c182a2780374d0f5eb3e82203934c1581b36f1",
+            "status": "retrieved",
+            "pages": 6,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/52548435000179_1111982_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:42.825994+00:00"
+          },
+          {
+            "cnpj": "52548435000179",
+            "ipe": {
+              "CNPJ_Companhia": "52.548.435/0001-79",
+              "Nome_Companhia": "JSL S.A.",
+              "Codigo_CVM": "22020",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-10",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "022020IPE011020260102550260-21",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587353&numSequencia=1112059&numVersao=1",
+              "cnpj": "52548435000179"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587353&numSequencia=1112059&numVersao=1",
+            "started_at": "2026-11-15T11:07:42.366145+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587353&numSequencia=1112059&numVersao=1",
+                "status": 200,
+                "bytes": 27392,
+                "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1112059_v1_85a97a79d5b5.pdf",
+                "sha256": "85a97a79d5b5be2de91ed66ce55c995ab3d8da51a10645eb65089e33cc44d81b",
+                "collected_at": "2026-11-15T11:07:42.818505+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1112059_v1_85a97a79d5b5.pdf",
+            "sha256": "85a97a79d5b5be2de91ed66ce55c995ab3d8da51a10645eb65089e33cc44d81b",
+            "status": "retrieved",
+            "pages": 1,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/52548435000179_1112059_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:42.841600+00:00"
+          }
+        ],
+        "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+        "active_market_records_modified": false
+      }
+    ],
+    "quote_date_audit": [
+      {
+        "cnpj": "52548435000179",
+        "class_id": "ON",
+        "ticker": "JSLG3",
+        "requested_date": "2026-11-15",
+        "quote_requested_date": "2026-11-15",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-15T03:02:58.958017+00:00",
+        "collected_at_local": "2026-11-15T00:02:58.958017-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": true,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\9a7ddc376f55c2297f58c2fa06f9e0b784d703d893598b125f90ede009cc575c_1794711779243558200.json.gz",
+        "snapshot_sha256": "601f503b59d01e373bcbd9437ee97ce36efa3aa5c317f6496dc28324588aa840",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-15T03:02:58.958017+00:00",
+        "freshness_status": "prior_close_after_refresh",
+        "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+      }
+    ],
+    "market_cap": null,
+    "partial_value": 1718047462.9892864,
+    "yield_percent": null,
+    "supplier_estimates": [],
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [
+      "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+    ]
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false,
+  "stage10_supplementary_research": [
+    {
+      "cnpj": "52548435000179",
+      "name": "JSL S.A.",
+      "run_id": "20261115T034006_58923370",
+      "annual_document": {
+        "CNPJ_CIA": "52548435000179",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "JSL S.A.",
+        "CD_CVM": "022020",
+        "CATEG_DOC": "DFP",
+        "ID_DOC": "155651",
+        "DT_RECEB": "2026-03-24",
+        "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155651",
+        "archive": "dfp_cia_aberta_2025.zip",
+        "selection_issues": [],
+        "cvm_codes_observed": [
+          "022020"
+        ],
+        "exercise": "2025",
+        "older_reference_restatement": false
+      },
+      "fcf": 1067015000.0,
+      "requested_date": "2026-11-15",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "JSLG3",
+          "issued": "286431078",
+          "treasury": "1986132",
+          "position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false
+        }
+      ],
+      "position_earliest": "2025-12-31",
+      "price_latest": "2026-11-13",
+      "monthly_reference_latest": "2026-10",
+      "monthly_documents": [
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Consolidada",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-10",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE011020260149399339-02",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587276&numSequencia=1111982&numVersao=1",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-10",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE011020260102550260-21",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587353&numSequencia=1112059&numVersao=1",
+          "cnpj": "52548435000179"
+        }
+      ],
+      "event_documents": [
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-07-24",
+          "Categoria": "Assembleia",
+          "Tipo": "AGE",
+          "Especie": "Ata",
+          "Assunto": "alterar o número de membros do Conselho de Administração da Companhia de 5 (cinco) para 7||autorizar os administradores da Companhia, e/ou a seus procuradores, a praticar e assinar todos os atos e documentos necessários e/ou convenientes à realização das deliberações descritas acima.||deliberar sobre a independência do candidato a membro independente do Conselho de Administração||Eleição de Membros dos Conselhos de Administração e Fiscal",
+          "Data_Entrega": "2026-07-24",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE240720260118727508-39",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1548030&numSequencia=1072736&numVersao=1",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-07-24",
+          "Categoria": "Assembleia",
+          "Tipo": "AGE",
+          "Especie": "Edital de Convocação",
+          "Assunto": "Alterar o número de membros do Conselho de Administração da Companhia de 5 (cinco) para 7 (sete)||Autorizar os administradores da Companhia, e/ou a seus procuradores, a praticar e assinar todos os atos e documentos necessários e/ou convenientes à realização das deliberações descritas acima||Deliberar sobre a independência do candidato a membro independente do Conselho de Administração||Eleição de Membros dos Conselhos de Administração e Fiscal",
+          "Data_Entrega": "2026-07-02",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE240720260101159814-63",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1541401&numSequencia=1066107&numVersao=1",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-07-24",
+          "Categoria": "Assembleia",
+          "Tipo": "AGE",
+          "Especie": "Proposta da Administração",
+          "Assunto": "Alterar o número de membros do Conselho de Administração da Companhia de 5 (cinco) para 7 (sete)||Autorizar os administradores da Companhia, e/ou seus procuradores, a praticar e assinar todos os atos e documentos necessários e/ou convenientes à realização das deliberações descritas acima.||Deliberar sobre a independência do candidato a membro independente do Conselho de Administração||Eleição de Membros dos Conselhos de Administração e Fiscal",
+          "Data_Entrega": "2026-07-02",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE240720260115092430-42",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1541406&numSequencia=1066112&numVersao=1",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-04-28",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Ata",
+          "Assunto": "Aprovar a proposta da Cisão Parcial, nos termos do Protocolo||Aprovar o Laudo de Avaliação||Autorizar os administradores da Companhia a praticar todos os atos necessários à implementação da Cisão Parcial||Consolidar o estatuto social da Companhia||Deliberar sobre o \"Protocolo e Justificação de Cisão Parcial da Fazenda São Judas Logística Ltda.||Destinação dos Resultados||Eleição de membros do Conselho de Administração||Fixar o limite global da remuneração anual para os órgãos da administração||Modificar o Estatuto Social da Companhia||Ratificar a nomeação da Setape Assessoria Econômica Ltda||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-04-28",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE280420260133758318-66",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1510204&numSequencia=1034910&numVersao=1",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-04-28",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Edital de Convocação",
+          "Assunto": "Em Assembleia Geral Extraordinária: (v) Ratificar a nomeação da Setape Assessoria Econômica Ltda. (CNPJ/MF nº 03.960.076/0001-57 - \"Empresa Avaliadora\"), como empresa avaliadora||Em Assembleia Geral Extraordinária: Aprovar a proposta da Cisão Parcial, nos termos do Protocolo e||Em Assembleia Geral Extraordinária: Aprovar o Laudo de Avaliação||Em Assembleia Geral extraordinária: Autorizar os administradores da Companhia a praticar todos os atos necessários à implementação da Cisão Parcial, caso aprovada.||Em Assembleia Geral Extraordinária: Consolidar o estatuto social da Companhia||Em Assembleia Geral Extraordinária: Deliberar sobre o \"Protocolo e Justificação de Cisão Parcial da Fazenda São Judas Logística Ltda., com Versão da Parcela Cindida para a JSL S.A.\" (\"Protocolo\")||Em Assembleia Geral extraordinária: Fixar o limite global da remuneração anual para os órgãos da administração||Em Assembleia Geral Extraordinária: Modificar o Estatuto Social da Companhia||Em Assembleia Geral: Deliberar sobre a destinação do lucro líquido do exercício||Em Assembleia geral: Eleger os membros do Conselho de Administração||Em assembleia geral: Tomar as contas dos administradores, examinar, discutir e votar as demonstrações financeiras relativas ao exercício social encerrado em 31 de dezembro de 2025",
+          "Data_Entrega": "2026-03-28",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE280420260150886669-72",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1497596&numSequencia=1022302&numVersao=1",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-04-28",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Proposta da Administração",
+          "Assunto": "Fixar o limite global da remuneração anual para os órgãos da administração|| Modificar o Estatuto Social da Companhia||Aprovar a proposta da Cisão Parcial, nos termos do Protocolo||Aprovar o Laudo de Avaliação||Autorizar os administradores da Companhia a praticar todos os atos necessários à implementação da Cisão Parcial, caso aprovada||Consolidar o estatuto social da Companhia||Deliberar sobre a destinação do lucro líquido do exercício||Deliberar sobre o \"Protocolo e Justificação de Cisão Parcial da Fazenda São Judas Logística Ltda., com Versão da Parcela Cindida para a JSL S.A.\" (\"Protocolo\")||Eleger os membros do Conselho de Administração||Ratificar a nomeação da Setape Assessoria Econômica Ltda. (CNPJ/MF nº 03.960.076/0001-57 - \"Empresa Avaliadora\"||Tomar as contas dos administradores, examinar, discutir e votar as demonstrações financeiras relativas ao exercício social encerrado em 31 de dezembro de 2025, acompanhadas do relatório dos auditores",
+          "Data_Entrega": "2026-03-28",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE280420260136651650-50",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1497597&numSequencia=1022303&numVersao=1",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-01-09",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Data de pagamento - Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-01-09",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE090120260173191361-24",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465989&numSequencia=990695&numVersao=1",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-09-28",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Alteração na data de pagamento - Dividendos||Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-09-28",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE280920260187253705-11",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1572222&numSequencia=1096928&numVersao=1",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-03-06",
+          "Categoria": "Comunicado ao Mercado",
+          "Tipo": "Apresentações a analistas/agentes do mercado",
+          "Especie": "",
+          "Assunto": "Call sobre Aumentos de Capital da SIMPAR, da VAMOS e da MOVIDA",
+          "Data_Entrega": "2026-03-06",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE060320260188833588-97",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486447&numSequencia=1011153&numVersao=1",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2025-12-31",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Adicionais",
+          "Especie": "Demonstrações Financeiras em Padrões Internacionais",
+          "Assunto": "Demonstrações Financeiras anual em padrão internacional",
+          "Data_Entrega": "2026-03-24",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE311220250140907777-13",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1494759&numSequencia=1019465&numVersao=1",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2025-12-31",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Adicionais",
+          "Especie": "Demonstrações Financeiras em Padrões Internacionais",
+          "Assunto": "Demonstrações Financeiras em padrões internacionais referentes ao 4trimestre de 2025",
+          "Data_Entrega": "2026-03-26",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE311220250142096057-80",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1495430&numSequencia=1020136&numVersao=1",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-03-05",
+          "Categoria": "Fato Relevante",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "Aumento de capital privado",
+          "Data_Entrega": "2026-03-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE050320260151534206-34",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486336&numSequencia=1011042&numVersao=1",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-04-13",
+          "Categoria": "Fato Relevante",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "Verificação das Condições Precedentes do Aumento de Capital da Simpar, Movida e Vamos",
+          "Data_Entrega": "2026-04-13",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE130420260113429561-08",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1504192&numSequencia=1028898&numVersao=1",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-05-18",
+          "Categoria": "Fato Relevante",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "Programa de Recompra 2026",
+          "Data_Entrega": "2026-05-18",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE180520260127721033-56",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1524048&numSequencia=1048754&numVersao=1",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-03-05",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Aprovação dos termos e condições dos compromissos de investimentos da BNDES Participações S.A.||Autorização para os administradores da Companhia praticarem todos os atos necessários e/ou convenientes à realização da Operação.||Cancelamento de Ações em Tesouraria",
+          "Data_Entrega": "2026-03-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE050320260134364621-37",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486361&numSequencia=1011067&numVersao=1",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-03-05",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Aprovação dos termos e condições dos compromissos de investimentos da BNDES Participações S.A.||Autorização para os administradores da Companhia praticarem todos os atos necessários e/ou convenientes à realização da Operação.||Cancelamento de Ações em Tesouraria",
+          "Data_Entrega": "2026-03-10",
+          "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+          "Protocolo_Entrega": "022020IPE050320260205812382-51",
+          "Versao": "2",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1488309&numSequencia=1013015&numVersao=2",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-05-05",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Apreciar as informações contábeis intermediárias individuais e consolidadas da Companhia relativas ao período findo em 31 de março de 2026||respectivo relatório da Administração, bem como o relatório de revisão do auditor independente",
+          "Data_Entrega": "2026-05-14",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE050520260152001248-38",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1522246&numSequencia=1046952&numVersao=1",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-05-18",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "A reeleição dos atuais membros do Comitê de Ética e Conformidade, do Comitê Financeiro e do Comitê de Sustentabilidade||Anexo G (Programa de Recompra)||Eleição de Diretor(es)||Indicação do conselheiro Sr. Fernando Antonio Simões para atuar como Presidente do Conselho de Administração||Programa de recompra",
+          "Data_Entrega": "2026-06-08",
+          "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+          "Protocolo_Entrega": "022020IPE180520260249021793-27",
+          "Versao": "2",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1532034&numSequencia=1056740&numVersao=2",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-08-10",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Apreciar as informações contábeis intermediárias individuais e consolidadas da Companhia relativas ao período findo em 30 de junho de 2026 e o respectivo relatório da Administração||Apreciar o relatório de revisão do auditor independente (\"Informações Financeiras do 2º Tri\").",
+          "Data_Entrega": "2026-08-19",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE100820260102764181-18",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1559458&numSequencia=1084164&numVersao=1",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-08-19",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Aprovação da adoção da Companhia da Política de Indenidade e também do modelo padrão||Aprovação da Materialidade de Impacto e Financeira||Aprovação da não publicação voluntária do Relatório Financeiro de Sustentabilidade||Aprovação da nova versão da Política de Transações com Partes Relacionadas da Companhia",
+          "Data_Entrega": "2026-08-27",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE190820260176835298-65",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1562176&numSequencia=1086882&numVersao=1",
+          "cnpj": "52548435000179"
+        },
+        {
+          "CNPJ_Companhia": "52.548.435/0001-79",
+          "Nome_Companhia": "JSL S.A.",
+          "Codigo_CVM": "22020",
+          "Data_Referencia": "2026-09-30",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Eleição de Diretor Administrativo Financeiro||Eleição do Diretor de Relações com Investidores||Tomar conhecimento sobre o pedido de renúncia do Sr. Guilherme de Andrade Fonseca Sampaio exclusivamente ao cargo de Diretor Administrativo Financeiro e de Relações com Investidores da Companhia||Tomar conhecimento sobre o pedido de renúncia do Sr. Guilherme de Andrade Fonseca Sampaio exclusivamente de membro do Comitê Financeiro da Companhia",
+          "Data_Entrega": "2026-10-02",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022020IPE300920260182812571-70",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1573988&numSequencia=1098694&numVersao=1",
+          "cnpj": "52548435000179"
+        }
+      ],
+      "source_limitation": "Mês do formulário, entrega e aprovação não são data da quantidade. Não se afirma invariância por índice vazio; documentos ainda exigem associação, escopo e vigência.",
+      "active_records_modified": false,
+      "class_audit": [
+        {
+          "class_id": "ON",
+          "ticker": "JSLG3",
+          "annual_selected": {
+            "CNPJ_CIA": "52548435000179",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "JSL S.A.",
+            "CD_CVM": "022020",
+            "CATEG_DOC": "DFP",
+            "ID_DOC": "155651",
+            "DT_RECEB": "2026-03-24",
+            "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155651",
+            "archive": "dfp_cia_aberta_2025.zip",
+            "selection_issues": [],
+            "cvm_codes_observed": [
+              "022020"
+            ],
+            "exercise": "2025",
+            "older_reference_restatement": false
+          },
+          "baseline_issued": "286431078",
+          "baseline_treasury": "1986132",
+          "baseline_position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "price": 6.039999961853027,
+          "currency": "BRL",
+          "adjusted": false,
+          "monthly_treasury": 0,
+          "monthly_position_date": "2026-10-31",
+          "monthly_source": {
+            "cnpj": "52548435000179",
+            "ipe": {
+              "CNPJ_Companhia": "52.548.435/0001-79",
+              "Nome_Companhia": "JSL S.A.",
+              "Codigo_CVM": "22020",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-10",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "022020IPE011020260102550260-21",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587353&numSequencia=1112059&numVersao=1",
+              "cnpj": "52548435000179"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587353&numSequencia=1112059&numVersao=1",
+            "started_at": "2026-11-15T11:07:42.366145+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587353&numSequencia=1112059&numVersao=1",
+                "status": 200,
+                "bytes": 27392,
+                "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1112059_v1_85a97a79d5b5.pdf",
+                "sha256": "85a97a79d5b5be2de91ed66ce55c995ab3d8da51a10645eb65089e33cc44d81b",
+                "collected_at": "2026-11-15T11:07:42.818505+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1112059_v1_85a97a79d5b5.pdf",
+            "sha256": "85a97a79d5b5be2de91ed66ce55c995ab3d8da51a10645eb65089e33cc44d81b",
+            "status": "retrieved",
+            "pages": 1,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/52548435000179_1112059_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:42.841600+00:00"
+          },
+          "issued_supported_by_monthly": false,
+          "monthly_covers_original_interval": false,
+          "active_market_records_modified": false,
+          "needed": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ]
+        }
+      ],
+      "monthly_issuer_forms": 1,
+      "sources": [
+        {
+          "cnpj": "52548435000179",
+          "ipe": {
+            "CNPJ_Companhia": "52.548.435/0001-79",
+            "Nome_Companhia": "JSL S.A.",
+            "Codigo_CVM": "22020",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022020IPE011020260149399339-02",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587276&numSequencia=1111982&numVersao=1",
+            "cnpj": "52548435000179"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587276&numSequencia=1111982&numVersao=1",
+          "started_at": "2026-11-15T11:07:42.077302+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587276&numSequencia=1111982&numVersao=1",
+              "status": 200,
+              "bytes": 153572,
+              "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1111982_v1_a875e8d4ef85.pdf",
+              "sha256": "a875e8d4ef85852a2e4f797376c182a2780374d0f5eb3e82203934c1581b36f1",
+              "collected_at": "2026-11-15T11:07:42.757840+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1111982_v1_a875e8d4ef85.pdf",
+          "sha256": "a875e8d4ef85852a2e4f797376c182a2780374d0f5eb3e82203934c1581b36f1",
+          "status": "retrieved",
+          "pages": 6,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/52548435000179_1111982_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:42.825994+00:00"
+        },
+        {
+          "cnpj": "52548435000179",
+          "ipe": {
+            "CNPJ_Companhia": "52.548.435/0001-79",
+            "Nome_Companhia": "JSL S.A.",
+            "Codigo_CVM": "22020",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022020IPE011020260102550260-21",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587353&numSequencia=1112059&numVersao=1",
+            "cnpj": "52548435000179"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587353&numSequencia=1112059&numVersao=1",
+          "started_at": "2026-11-15T11:07:42.366145+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587353&numSequencia=1112059&numVersao=1",
+              "status": 200,
+              "bytes": 27392,
+              "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1112059_v1_85a97a79d5b5.pdf",
+              "sha256": "85a97a79d5b5be2de91ed66ce55c995ab3d8da51a10645eb65089e33cc44d81b",
+              "collected_at": "2026-11-15T11:07:42.818505+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1112059_v1_85a97a79d5b5.pdf",
+          "sha256": "85a97a79d5b5be2de91ed66ce55c995ab3d8da51a10645eb65089e33cc44d81b",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/52548435000179_1112059_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:42.841600+00:00"
+        }
+      ],
+      "recent_acts": [],
+      "specific_missing": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "status": "partial_monthly_treasury",
+      "findings_limit": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "source_attempts_recorded": 2,
+      "scenario": "latest",
+      "binding": {
+        "cnpj": "52548435000179",
+        "document_id": "155651",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "52548435000179",
+          "ipe": {
+            "CNPJ_Companhia": "52.548.435/0001-79",
+            "Nome_Companhia": "JSL S.A.",
+            "Codigo_CVM": "22020",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022020IPE011020260149399339-02",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587276&numSequencia=1111982&numVersao=1",
+            "cnpj": "52548435000179"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587276&numSequencia=1111982&numVersao=1",
+          "started_at": "2026-11-15T11:07:42.077302+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587276&numSequencia=1111982&numVersao=1",
+              "status": 200,
+              "bytes": 153572,
+              "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1111982_v1_a875e8d4ef85.pdf",
+              "sha256": "a875e8d4ef85852a2e4f797376c182a2780374d0f5eb3e82203934c1581b36f1",
+              "collected_at": "2026-11-15T11:07:42.757840+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1111982_v1_a875e8d4ef85.pdf",
+          "sha256": "a875e8d4ef85852a2e4f797376c182a2780374d0f5eb3e82203934c1581b36f1",
+          "status": "retrieved",
+          "pages": 6,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/52548435000179_1111982_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:42.825994+00:00"
+        },
+        {
+          "cnpj": "52548435000179",
+          "ipe": {
+            "CNPJ_Companhia": "52.548.435/0001-79",
+            "Nome_Companhia": "JSL S.A.",
+            "Codigo_CVM": "22020",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022020IPE011020260102550260-21",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587353&numSequencia=1112059&numVersao=1",
+            "cnpj": "52548435000179"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587353&numSequencia=1112059&numVersao=1",
+          "started_at": "2026-11-15T11:07:42.366145+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587353&numSequencia=1112059&numVersao=1",
+              "status": 200,
+              "bytes": 27392,
+              "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1112059_v1_85a97a79d5b5.pdf",
+              "sha256": "85a97a79d5b5be2de91ed66ce55c995ab3d8da51a10645eb65089e33cc44d81b",
+              "collected_at": "2026-11-15T11:07:42.818505+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1112059_v1_85a97a79d5b5.pdf",
+          "sha256": "85a97a79d5b5be2de91ed66ce55c995ab3d8da51a10645eb65089e33cc44d81b",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/52548435000179_1112059_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:42.841600+00:00"
+        }
+      ],
+      "finding": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "report_source_sha256": "ef905ae9c57b2695ab3f63c47c1b4cb8ed09b746983fea391cc7b7302e9f6646",
+      "report_supplementary_context_only": true
+    },
+    {
+      "cnpj": "52548435000179",
+      "scenario": "latest",
+      "document_id": "155651",
+      "reference": "2025-12-31",
+      "version": "1",
+      "status": "partial",
+      "checked_at": "2026-11-15T11:28:09.046685+00:00",
+      "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "52548435000179",
+          "ipe": {
+            "CNPJ_Companhia": "52.548.435/0001-79",
+            "Nome_Companhia": "JSL S.A.",
+            "Codigo_CVM": "22020",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022020IPE011020260149399339-02",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587276&numSequencia=1111982&numVersao=1",
+            "cnpj": "52548435000179"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587276&numSequencia=1111982&numVersao=1",
+          "started_at": "2026-11-15T11:07:42.077302+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587276&numSequencia=1111982&numVersao=1",
+              "status": 200,
+              "bytes": 153572,
+              "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1111982_v1_a875e8d4ef85.pdf",
+              "sha256": "a875e8d4ef85852a2e4f797376c182a2780374d0f5eb3e82203934c1581b36f1",
+              "collected_at": "2026-11-15T11:07:42.757840+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1111982_v1_a875e8d4ef85.pdf",
+          "sha256": "a875e8d4ef85852a2e4f797376c182a2780374d0f5eb3e82203934c1581b36f1",
+          "status": "retrieved",
+          "pages": 6,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/52548435000179_1111982_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:42.825994+00:00"
+        },
+        {
+          "cnpj": "52548435000179",
+          "ipe": {
+            "CNPJ_Companhia": "52.548.435/0001-79",
+            "Nome_Companhia": "JSL S.A.",
+            "Codigo_CVM": "22020",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022020IPE011020260102550260-21",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587353&numSequencia=1112059&numVersao=1",
+            "cnpj": "52548435000179"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587353&numSequencia=1112059&numVersao=1",
+          "started_at": "2026-11-15T11:07:42.366145+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587353&numSequencia=1112059&numVersao=1",
+              "status": 200,
+              "bytes": 27392,
+              "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1112059_v1_85a97a79d5b5.pdf",
+              "sha256": "85a97a79d5b5be2de91ed66ce55c995ab3d8da51a10645eb65089e33cc44d81b",
+              "collected_at": "2026-11-15T11:07:42.818505+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/52548435000179_1112059_v1_85a97a79d5b5.pdf",
+          "sha256": "85a97a79d5b5be2de91ed66ce55c995ab3d8da51a10645eb65089e33cc44d81b",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/52548435000179_1112059_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:42.841600+00:00"
+        }
+      ],
+      "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "active_market_records_modified": false,
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json",
+      "report_source_sha256": "a02e177affbd3d402a79134dc9b955b54bb9b43d417d3d97cdad775aa981f35b",
+      "report_supplementary_context_only": true
+    }
+  ],
+  "active_information_missing": [
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "code": "eventos_societarios_nao_verificados",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "JSLG3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+    },
+    {
+      "requirement": "capital_date",
+      "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+      "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    }
+  ]
+}

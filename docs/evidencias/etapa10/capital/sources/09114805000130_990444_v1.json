@@ -1,0 +1,40 @@
+{
+  "cnpj": "09114805000130",
+  "ipe": {
+    "CNPJ_Companhia": "09.114.805/0001-30",
+    "Nome_Companhia": "OCEANPACT SERVIÇOS MARÍTIMOS S.A.",
+    "Codigo_CVM": "25534",
+    "Data_Referencia": "2025-12-01",
+    "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+    "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+    "Especie": "",
+    "Assunto": "",
+    "Data_Entrega": "2026-01-09",
+    "Tipo_Apresentacao": "AP - Apresentação",
+    "Protocolo_Entrega": "025534IPE011220250137649683-87",
+    "Versao": "1",
+    "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465738&numSequencia=990444&numVersao=1",
+    "cnpj": "09114805000130",
+    "index_archive": "docs/evidencias/etapa7/research/ipe_2026_recheck.zip",
+    "index_archive_sha256": "498337a805a0efb1f5856a79fa74c9507141b0b932ddf81f19a627dc46e5279e"
+  },
+  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465738&numSequencia=990444&numVersao=1",
+  "started_at": "2026-11-15T11:19:18.821504+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465738&numSequencia=990444&numVersao=1",
+      "status": 200,
+      "bytes": 79408,
+      "sha256": "48f7d6c5410840c78ec7901857339d919314bb3f586e1d40d4db23304e8a4fd5",
+      "file": "docs/evidencias/etapa10/capital/sources/09114805000130_990444_v1_48f7d6c54108.pdf",
+      "collected_at": "2026-11-15T11:19:19.817051+00:00"
+    }
+  ],
+  "status": "retrieved",
+  "file": "docs/evidencias/etapa10/capital/sources/09114805000130_990444_v1_48f7d6c54108.pdf",
+  "sha256": "48f7d6c5410840c78ec7901857339d919314bb3f586e1d40d4db23304e8a4fd5",
+  "bytes": 79408,
+  "pages": 1,
+  "extracted_pages": "docs/evidencias/etapa10/capital/sources/09114805000130_990444_v1_pages.json",
+  "finished_at": "2026-11-15T11:19:19.821664+00:00"
+}

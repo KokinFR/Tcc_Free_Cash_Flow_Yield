@@ -1,0 +1,70 @@
+{
+  "cnpj": "90441460000148",
+  "name": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "90441460000148",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+    "CD_CVM": "022780",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155736",
+    "DT_RECEB": "2026-03-26",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155736",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "022780"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "requested_date": "2026-11-14",
+  "collected_at": "2026-11-15T02:22:58.343579+00:00",
+  "role": "market_capital_position_only",
+  "numerator_changed": false,
+  "temporal_transport_proven": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjI3ODAiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiIzIn0=",
+    "file": "docs/evidencias/etapa8/capital/latest_itr/index_90441460000148_2026-11-14.json",
+    "sha256": "c4e40850fdf1753bd5c00a892484cb968aa0c16db6d9835bf909b097c239a37a"
+  },
+  "expected": {
+    "cnpj": "90441460000148",
+    "cvm": "022780",
+    "document_id": "162429",
+    "type": "ITR",
+    "reference": "2026-09-30",
+    "version": "1"
+  },
+  "filing": {
+    "company": {
+      "codeCVM": "022780",
+      "companyName": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+      "tradingName": "UNICASA"
+    },
+    "dateReference": "30/09/2026",
+    "delivery": "Apresentação",
+    "deliveryDate": "12/11/2026 18:33:14",
+    "status": "Ativo",
+    "category": "ITR-Informações Trimestrais",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=162429",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162429&numVersao=1&numProtocolo=022780ITR300920260100162429-71&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-11-12T18:33:14",
+    "dateTimeReference": "2026-09-30T00:00:00",
+    "tradingName": "UNICASA INDÚSTRIA DE MÓVEIS S.A."
+  },
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162429&numVersao=1&numProtocolo=022780ITR300920260100162429-71&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+  "path": "docs/evidencias/etapa8/capital/latest_itr/itr_90441460000148_162429_v1_7946361c3eaa.zip",
+  "sha256": "7946361c3eaa72818a246b9f493b8a23f706ac11fcd09841df203123c254bf60",
+  "bytes": 4248,
+  "http_status": 200,
+  "status": "source_unavailable",
+  "issue": "resposta_nao_e_pacote_nativo_zip"
+}

@@ -1,0 +1,293 @@
+[
+  {
+    "cnpj": "16590234000176",
+    "method": "official_pdf_position",
+    "facts": {
+      "source_document": {
+        "cnpj": "16590234000176",
+        "cvm": "022349",
+        "document_id": "162339",
+        "type": "ITR",
+        "reference": "2026-09-30",
+        "version": "1"
+      },
+      "position_date": "2026-09-30",
+      "valid_to": "2026-09-30",
+      "scale": "1",
+      "issued": {
+        "ON": "206489813",
+        "PN": "0",
+        "total": "206489813"
+      },
+      "treasury": {
+        "ON": "4312870",
+        "PN": "0",
+        "total": "4312870"
+      },
+      "raw_values": {
+        "QT_ACAO_ORDIN_CAP_INTEGR": "206489813",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "206489813",
+        "QT_ACAO_ORDIN_TESOURO": "4312870",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "4312870"
+      },
+      "provenance": {
+        "pdf_sha256": "eef2de8821ca83939196487f6153b95fbe688724a845b782a06e239c5920d2c4",
+        "pdf_text_sha256": "3869bb54268c4e60f515a7a1c597dcfdf2874eefd492081966029e5003521168",
+        "identity_text_sha256": "6b4a7bf824272632e923a761337ae1fecbcd97a4a9d1cff1be5f8dffb935cfa7",
+        "quantity_unit": "unidades",
+        "identity_basis": "official_issuer_pdf_and_structured_document_index"
+      },
+      "latest_validity_proven": false
+    },
+    "source": {
+      "cnpj": "16590234000176",
+      "url": "https://filemanager-cdn.mziq.com/published/2edfd667-eaa1-4187-9777-1528284720de/fd3ee755-07fb-4152-afc8-99581fe18678",
+      "collected_at": "2026-11-14T02:24:28.427133+00:00",
+      "file": "issuer/azzas_itr_3t26.pdf",
+      "http_status": 200,
+      "bytes": 19610651,
+      "sha256": "eef2de8821ca83939196487f6153b95fbe688724a845b782a06e239c5920d2c4",
+      "content_type": "application/pdf"
+    },
+    "location": "issuer/azzas_itr_3t26.pdf, página física 9 (quadro Composição do Capital), capa física 1 (identidade)",
+    "proof": {
+      "pdf_composition_page": 9,
+      "pdf_composition_text_file": "proofs/capital_pdf_16590234000176.txt",
+      "identity_page": 1,
+      "identity_text_file": "proofs/identity_pdf_16590234000176.txt"
+    },
+    "reason": "ITR do RI oficial substitui apenas a indisponibilidade do download nativo; a capa, versão, data-base e quadro em unidades identificam a posição. Protocolo associado pelo índice estruturado CVM/B3."
+  },
+  {
+    "cnpj": "90441460000148",
+    "method": "official_pdf_position",
+    "facts": {
+      "source_document": {
+        "cnpj": "90441460000148",
+        "cvm": "022780",
+        "document_id": "162429",
+        "type": "ITR",
+        "reference": "2026-09-30",
+        "version": "1"
+      },
+      "position_date": "2026-09-30",
+      "valid_to": "2026-09-30",
+      "scale": "1",
+      "issued": {
+        "ON": "66086364",
+        "PN": "0",
+        "total": "66086364"
+      },
+      "treasury": {
+        "ON": "0",
+        "PN": "0",
+        "total": "0"
+      },
+      "raw_values": {
+        "QT_ACAO_ORDIN_CAP_INTEGR": "66086364",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "66086364",
+        "QT_ACAO_ORDIN_TESOURO": "0",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "0"
+      },
+      "provenance": {
+        "pdf_sha256": "a1dad84e229d9b213050f8e43bb81c1dc75a3bbdaafbb46689dee2df14c0adea",
+        "pdf_text_sha256": "eecee1954d11e9c7a39596f0bd1b6613037e585d51876f6bbdf702e111f76a88",
+        "identity_text_sha256": "197d6868d302b7ec481f90867657557a47b645b05ad78728d40ce4de08d4c95f",
+        "quantity_unit": "unidades",
+        "identity_basis": "official_issuer_pdf_and_structured_document_index"
+      },
+      "latest_validity_proven": false
+    },
+    "source": {
+      "cnpj": "90441460000148",
+      "url": "https://ri.unicasamoveis.com.br/downloader.php?arquivo=ITR_3T26.pdf",
+      "collected_at": "2026-11-14T02:25:08.309897+00:00",
+      "file": "issuer/unicasa_itr_3t26.pdf",
+      "http_status": 200,
+      "bytes": 4979920,
+      "sha256": "a1dad84e229d9b213050f8e43bb81c1dc75a3bbdaafbb46689dee2df14c0adea",
+      "content_type": "application/octet-stream"
+    },
+    "location": "issuer/unicasa_itr_3t26.pdf, página física 9 (quadro Composição do Capital), capa física 1 (identidade)",
+    "proof": {
+      "pdf_composition_page": 9,
+      "pdf_composition_text_file": "proofs/capital_pdf_90441460000148.txt",
+      "identity_page": 1,
+      "identity_text_file": "proofs/identity_pdf_90441460000148.txt"
+    },
+    "reason": "ITR do RI oficial substitui apenas a indisponibilidade do download nativo; a capa, versão, data-base e quadro em unidades identificam a posição. Protocolo associado pelo índice estruturado CVM/B3."
+  },
+  {
+    "cnpj": "35654688000108",
+    "method": "official_html_position",
+    "facts": {
+      "source_document": {
+        "cnpj": "35654688000108",
+        "cvm": "027707",
+        "document_id": "RI-AUTOMOB-CAPITAL-20261030",
+        "type": "RI_HTML",
+        "reference": "2026-10-30",
+        "version": "snapshot_20261114T022428Z"
+      },
+      "position_date": "2026-10-30",
+      "valid_to": "2026-10-30",
+      "scale": "1",
+      "issued": {
+        "ON": "37886057"
+      },
+      "treasury": {
+        "ON": "0"
+      },
+      "raw_values": {
+        "QT_ACAO_ORDIN_CAP_INTEGR": "37886057",
+        "QT_ACAO_ORDIN_TESOURO": "0"
+      },
+      "provenance": {
+        "html_sha256": "fc670bd1c39017cb7bf83744af002604e54497eada607ed729f84af6a1a43a5c",
+        "quantity_unit": "número de ações",
+        "table_rows": [
+          [
+            "COMPOSIÇÃO ACIONÁRIA",
+            "ON",
+            "%"
+          ],
+          [
+            "SIMPAR S.A*",
+            "27.182.925",
+            "71,7%"
+          ],
+          [
+            "JSP HOLDING S.A",
+            "272.619",
+            "0,7%"
+          ],
+          [
+            "DIRETORES E C.A",
+            "96.833",
+            "0,3%"
+          ],
+          [
+            "AÇÕES EM CIRCULAÇÃO",
+            "10.333.680",
+            "27,3%"
+          ],
+          [
+            "EQUINOX PARTNERS INVESTMENT MANAGEMENT, LLC",
+            "3.478.784",
+            "9,2%"
+          ],
+          [
+            "FOURTH SAIL CAPITAL US LP",
+            "1.983.848",
+            "5,2%"
+          ],
+          [
+            "AÇÕES EM TESOURARIA",
+            "0",
+            "0,0%"
+          ],
+          [
+            "TOTAL DE AÇÕES",
+            "37.886.057",
+            "100,0%"
+          ]
+        ],
+        "date_label": "30/10/2026",
+        "source_identity": "RI oficial AUTOMOB, composição acionária",
+        "related_itr_document_id": "161955",
+        "html_text_sha256": "cb3f8cd28f048135a16e17702e53fd2636a7a25c591a3b39718aae18b2a3bcc7"
+      },
+      "latest_validity_proven": false
+    },
+    "source": {
+      "cnpj": "35654688000108",
+      "url": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+      "collected_at": "2026-11-14T02:24:28.428660+00:00",
+      "file": "issuer/automob_capital.html",
+      "http_status": 200,
+      "bytes": 75584,
+      "sha256": "fc670bd1c39017cb7bf83744af002604e54497eada607ed729f84af6a1a43a5c",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    "location": "issuer/automob_capital.html, quadro COMPOSIÇÃO ACIONÁRIA / ON; linhas TOTAL DE AÇÕES e AÇÕES EM TESOURARIA; Data-base:30/10/2026",
+    "proof": {
+      "html_text_file": "proofs/capital_html_35654688000108.txt"
+    },
+    "reason": "Quadro oficial do RI apresenta explicitamente total ON e tesouraria ON em30/10/2026; possui identidade própria de snapshot. O ITR161955 refere-se a30/09 e não é usado como identificador desta posição de outubro. A data de coleta não prolonga a data-base."
+  },
+  {
+    "cnpj": "08312229000173",
+    "method": "official_pdf_notes_position",
+    "facts": {
+      "source_document": {
+        "cnpj": "08312229000173",
+        "cvm": "020770",
+        "document_id": "162069",
+        "type": "ITR",
+        "reference": "2026-09-30",
+        "version": "1"
+      },
+      "position_date": "2026-09-30",
+      "valid_to": "2026-09-30",
+      "scale": "1",
+      "issued": {
+        "ON": "277359027",
+        "PN": "0",
+        "total": "277359027"
+      },
+      "treasury": {
+        "ON": "0",
+        "PN": "0",
+        "total": "0"
+      },
+      "raw_values": {
+        "QT_ACAO_ORDIN_CAP_INTEGR": "277359027",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "277359027",
+        "QT_ACAO_ORDIN_TESOURO": "0",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "0"
+      },
+      "provenance": {
+        "package_sha256": "5d35fe7489ccdde01c0a023d08510bf87d62937cfbf8e1f8d8c0cf304cd58dec",
+        "pdf_member": "162069_020770_13112026225921.pdf",
+        "pdf_sha256": "27c4f109cfde6dea98e073aa23012b791f5daab8bd775909fc0b61459e17e07f",
+        "quantity_unit": "unidades de ações, explicitamente no quadro p43",
+        "note_text_sha256": "23e7cbd3208af32ae254819f818338878ce8c648b395a4e5a3e1e4569fd5fb2c",
+        "table_text_sha256": "83ec4fdada7202059edb2d34144a686a624b3b36617841e53c5967473bb4d808",
+        "unit_conflict_preserved": {
+          "native_composition_page": 2,
+          "xml_scale": "2",
+          "pdf_unit_label": "Mil",
+          "parser_rejected": true
+        },
+        "zero_pn_basis": "Nota16(a) representa todo o capital em ordinárias; quadro p43 ON=total. O zero explícito PN do quadro2 é invariante à escala e não substitui a prova do total ON.",
+        "treasury_basis": "Dois quadros em unidades p43 declaram tesouraria0; nota16(f)p35 reconcilia cancelamento de3.640.973 em11/06 e ausência de recompra até fechamento das informações."
+      },
+      "latest_validity_proven": false
+    },
+    "source": {
+      "cnpj": "08312229000173",
+      "file": "native\\canonical_itr_08312229000173_162069_v1.zip",
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+      "sha256": "5d35fe7489ccdde01c0a023d08510bf87d62937cfbf8e1f8d8c0cf304cd58dec",
+      "collected_at": "2026-11-14T02:02:59.828551+00:00",
+      "pdf_member": "162069_020770_13112026225921.pdf",
+      "pdf_sha256": "27c4f109cfde6dea98e073aa23012b791f5daab8bd775909fc0b61459e17e07f"
+    },
+    "location": "native\\canonical_itr_08312229000173_162069_v1.zip / 162069_020770_13112026225921.pdf, páginas físicas35 nota16(a)/(f) e43 quadros em unidades de ações; quadro2/Mil rejeitado e preservado",
+    "proof": {
+      "pdf_notes_pages": [
+        35,
+        43
+      ],
+      "pdf_note_text_file": "proofs/capital_notes_08312229000173_p35.txt",
+      "pdf_shareholder_text_file": "proofs/capital_notes_08312229000173_p43.txt"
+    },
+    "reason": "Posição30/09/2026 comprovada por nota16(a) que declara277.359.027ordinárias representando todo capital e pelos dois quadros p43 explicitamente em unidades com ON=total277.359.027 e tesouraria0. Nota16(f) informa cancelamento de3.640.973ações11/06 e nenhuma recompra até fechamento das informações. A escalaMil incorreta do quadro2 permanece rejeitada pelo parser; não se escolhe unidade por magnitude nem se reescreve o raw."
+  }
+]

@@ -1,0 +1,3331 @@
+{
+  "run_id": "20261115T083740_ebceb69b",
+  "scenario": "latest",
+  "company": {
+    "cnpj": "33839910000111",
+    "cvm": "024805",
+    "name": "VIVARA PARTICIPAÇÕES S.A.",
+    "sector": "Comércio (Atacado e Varejo)",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "33839910000111",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "VIVARA PARTICIPAÇÕES S.A.",
+      "CD_CVM": "024805",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155474",
+      "DT_RECEB": "2026-03-18",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155474",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "024805"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 468874311.0,
+      "capex": 80443288.0,
+      "fcf": 388431023.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "468874311.0000000000",
+          "scale": "UNIDADE",
+          "currency": "REAL",
+          "value_brl": 468874311.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-78441946.0000000000",
+          "scale": "UNIDADE",
+          "currency": "REAL",
+          "value_brl": -78441946.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Aplicações financeiras",
+          "raw_value": "4529633.0000000000",
+          "scale": "UNIDADE",
+          "currency": "REAL",
+          "value_brl": 4529633.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "Aquisição de imobilizado",
+          "raw_value": "-69908489.0000000000",
+          "scale": "UNIDADE",
+          "currency": "REAL",
+          "value_brl": -69908489.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 69908489.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.03",
+          "description": "Aquisição de intangível",
+          "raw_value": "-10534799.0000000000",
+          "scale": "UNIDADE",
+          "currency": "REAL",
+          "value_brl": -10534799.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 10534799.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.04",
+          "description": "Concessão de empréstimo a partes relacionadas",
+          "raw_value": "0.0000000000",
+          "scale": "UNIDADE",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.05",
+          "description": "Venda de imobilizado",
+          "raw_value": "0.0000000000",
+          "scale": "UNIDADE",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.06",
+          "description": "Aporte de capital em controladas",
+          "raw_value": "0.0000000000",
+          "scale": "UNIDADE",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.08",
+          "description": "Juros sobre capital próprios recebidos",
+          "raw_value": "0.0000000000",
+          "scale": "UNIDADE",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.09",
+          "description": "Ações em tesouraria",
+          "raw_value": "-2528291.0000000000",
+          "scale": "UNIDADE",
+          "currency": "REAL",
+          "value_brl": -2528291.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.10",
+          "description": "Dividendos recebidos",
+          "raw_value": "0.0000000000",
+          "scale": "UNIDADE",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.03.07",
+          "description": "Amortização de arrendamentos direito de uso",
+          "raw_value": "-101166335.0000000000",
+          "scale": "UNIDADE",
+          "currency": "REAL",
+          "value_brl": -101166335.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente",
+          "economic_decision": "exclude",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "observations": [
+        {
+          "code": "6.02.04",
+          "description": "Concessão de empréstimo a partes relacionadas",
+          "raw_value": "0.0000000000",
+          "scale": "UNIDADE",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.05",
+          "description": "Venda de imobilizado",
+          "raw_value": "0.0000000000",
+          "scale": "UNIDADE",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Receita de alienação não é desembolso de aquisição"
+        },
+        {
+          "code": "6.02.06",
+          "description": "Aporte de capital em controladas",
+          "raw_value": "0.0000000000",
+          "scale": "UNIDADE",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.08",
+          "description": "Juros sobre capital próprios recebidos",
+          "raw_value": "0.0000000000",
+          "scale": "UNIDADE",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.10",
+          "description": "Dividendos recebidos",
+          "raw_value": "0.0000000000",
+          "scale": "UNIDADE",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        }
+      ],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "33.839.910/0001-11",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "VIVARA PARTICIPAÇÕES S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "236197769",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "236197769",
+        "QT_ACAO_ORDIN_TESOURO": "1125955",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "1125955"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "partial_value": 3963310927.516449,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "VIVA3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 158847, referência 2026-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": 236197769,
+          "treasury": 1125955,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "quantity_location": "DFP composição de capital ID155474 e FRE ID157501 / capital ID351106",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "33.839.910/0001-11",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "VIVARA PARTICIPAÇÕES S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "236197769",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "236197769",
+              "QT_ACAO_ORDIN_TESOURO": "1125955",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "1125955"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "33.839.910/0001-11",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "11",
+                "ID_Documento": "157501",
+                "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+                "ID_Capital_Social": "351106",
+                "Tipo_Capital": "Capital Emitido",
+                "Data_Autorizacao_Aprovacao": "2025-12-15",
+                "Valor_Capital": "2572025340.25",
+                "Prazo_Integralizacao": "Não aplicável",
+                "Quantidade_Acoes_Ordinarias": "236197769",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "236197769"
+              },
+              {
+                "CNPJ_Companhia": "33.839.910/0001-11",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "11",
+                "ID_Documento": "157501",
+                "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+                "ID_Capital_Social": "351108",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2025-12-15",
+                "Valor_Capital": "2572025340.25",
+                "Prazo_Integralizacao": "Não aplicável",
+                "Quantidade_Acoes_Ordinarias": "236197769",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "236197769"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "33839910000111",
+              "document_id": "155474",
+              "reference": "2025-12-31",
+              "version": "1",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": 236197769,
+              "treasury": 1125955,
+              "scale": "1",
+              "precision": "exact_cross_source",
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155474 e FRE ID157501 / capital ID351106",
+              "unit_evidence": {
+                "method": "exact_cross_source_counts",
+                "dfp_raw": {
+                  "CNPJ_CIA": "33.839.910/0001-11",
+                  "DT_REFER": "2025-12-31",
+                  "VERSAO": "1",
+                  "DENOM_CIA": "VIVARA PARTICIPAÇÕES S.A.",
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "236197769",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "236197769",
+                  "QT_ACAO_ORDIN_TESOURO": "1125955",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "1125955"
+                },
+                "fre_records": [
+                  {
+                    "CNPJ_Companhia": "33.839.910/0001-11",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "11",
+                    "ID_Documento": "157501",
+                    "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+                    "ID_Capital_Social": "351106",
+                    "Tipo_Capital": "Capital Emitido",
+                    "Data_Autorizacao_Aprovacao": "2025-12-15",
+                    "Valor_Capital": "2572025340.25",
+                    "Prazo_Integralizacao": "Não aplicável",
+                    "Quantidade_Acoes_Ordinarias": "236197769",
+                    "Quantidade_Acoes_Preferenciais": "0",
+                    "Quantidade_Total_Acoes": "236197769"
+                  },
+                  {
+                    "CNPJ_Companhia": "33.839.910/0001-11",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "11",
+                    "ID_Documento": "157501",
+                    "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+                    "ID_Capital_Social": "351108",
+                    "Tipo_Capital": "Capital Integralizado",
+                    "Data_Autorizacao_Aprovacao": "2025-12-15",
+                    "Valor_Capital": "2572025340.25",
+                    "Prazo_Integralizacao": "Não aplicável",
+                    "Quantidade_Acoes_Ordinarias": "236197769",
+                    "Quantidade_Acoes_Preferenciais": "0",
+                    "Quantidade_Total_Acoes": "236197769"
+                  }
+                ],
+                "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+              },
+              "ingestion_mode": "automatic_cvm_reconciliation",
+              "capital_record_id": "d0e9ac5380a07e6705dea1d1642857fd8ab55567d0fad9f6919a93fb84dec48f"
+            }
+          ],
+          "position_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155474 e FRE ID157501 / capital ID351106",
+              "record_id": "d0e9ac5380a07e6705dea1d1642857fd8ab55567d0fad9f6919a93fb84dec48f",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155474 e FRE ID157501 / capital ID351106",
+              "record_id": "d0e9ac5380a07e6705dea1d1642857fd8ab55567d0fad9f6919a93fb84dec48f",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "price": 16.860000610351562,
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/VIVA3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "VIVA3",
+            "symbol": "VIVA3.SA",
+            "date": "2026-11-13",
+            "price": 16.860000610351562,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-15T03:04:08.604913+00:00",
+            "source": "https://finance.yahoo.com/quote/VIVA3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "16.860000610351562",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-15",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-16",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "exchange_timezone": "America/Sao_Paulo",
+            "collection_local_date": "2026-11-15",
+            "session_end_at": "2026-11-13T17:00:00-03:00",
+            "session_completed": true,
+            "library_version": "1.8.0",
+            "query_id": "f2f5a88e7281727f04bd1359a24150e15fd41066709b6459eb09d7d8e949d1ce",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\f2f5a88e7281727f04bd1359a24150e15fd41066709b6459eb09d7d8e949d1ce_1794711848877151000.json.gz",
+            "snapshot_sha256": "c0cd0844adf1749fec5d55baf72f5506c80d2043ed0c04d2bc28d7258fbc6a08",
+            "from_cache": true,
+            "requested_date": "2026-11-15",
+            "valuation_mode": "latest"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [
+            {
+              "ticker": "VIVA3",
+              "symbol": "VIVA3.SA",
+              "date": "2026-11-12",
+              "price": 17.170000076293945,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:09:02.975564+00:00",
+              "source": "https://finance.yahoo.com/quote/VIVA3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "17.170000076293945",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "b1c23f444c0f6df00357d7c9c418b14baba2913a750769311b4193deee2cd68b",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\b1c23f444c0f6df00357d7c9c418b14baba2913a750769311b4193deee2cd68b_1794589743767721100.json.gz",
+              "snapshot_sha256": "a7622228db284fc6f7c5d8355929ac693a7d023ac2e5f5a84b9468ab550067e8",
+              "requested_date": "2026-11-13",
+              "valuation_mode": "latest"
+            }
+          ],
+          "yfinance_status": "ok",
+          "outstanding": 235071814,
+          "issued_exact": "236197769",
+          "treasury_exact": "1125955",
+          "outstanding_exact": "235071814",
+          "value": 3963310927.516449,
+          "value_exact": "3963310927.516448857073468"
+        }
+      ],
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "warnings": [],
+      "evidence": {
+        "cnpj": "33839910000111",
+        "document_id": "155474",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "VIVA3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 158847, referência 2026-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": 236197769,
+            "treasury": 1125955,
+            "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "quantity_location": "DFP composição de capital ID155474 e FRE ID157501 / capital ID351106",
+            "precision": "exact_cross_source",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "33.839.910/0001-11",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "VIVARA PARTICIPAÇÕES S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "236197769",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "236197769",
+                "QT_ACAO_ORDIN_TESOURO": "1125955",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "1125955"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "33.839.910/0001-11",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "11",
+                  "ID_Documento": "157501",
+                  "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+                  "ID_Capital_Social": "351106",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-12-15",
+                  "Valor_Capital": "2572025340.25",
+                  "Prazo_Integralizacao": "Não aplicável",
+                  "Quantidade_Acoes_Ordinarias": "236197769",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "236197769"
+                },
+                {
+                  "CNPJ_Companhia": "33.839.910/0001-11",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "11",
+                  "ID_Documento": "157501",
+                  "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+                  "ID_Capital_Social": "351108",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-12-15",
+                  "Valor_Capital": "2572025340.25",
+                  "Prazo_Integralizacao": "Não aplicável",
+                  "Quantidade_Acoes_Ordinarias": "236197769",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "236197769"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "position_records": [
+              {
+                "cnpj": "33839910000111",
+                "document_id": "155474",
+                "reference": "2025-12-31",
+                "version": "1",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": 236197769,
+                "treasury": 1125955,
+                "scale": "1",
+                "precision": "exact_cross_source",
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155474 e FRE ID157501 / capital ID351106",
+                "unit_evidence": {
+                  "method": "exact_cross_source_counts",
+                  "dfp_raw": {
+                    "CNPJ_CIA": "33.839.910/0001-11",
+                    "DT_REFER": "2025-12-31",
+                    "VERSAO": "1",
+                    "DENOM_CIA": "VIVARA PARTICIPAÇÕES S.A.",
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "236197769",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "236197769",
+                    "QT_ACAO_ORDIN_TESOURO": "1125955",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "1125955"
+                  },
+                  "fre_records": [
+                    {
+                      "CNPJ_Companhia": "33.839.910/0001-11",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "11",
+                      "ID_Documento": "157501",
+                      "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+                      "ID_Capital_Social": "351106",
+                      "Tipo_Capital": "Capital Emitido",
+                      "Data_Autorizacao_Aprovacao": "2025-12-15",
+                      "Valor_Capital": "2572025340.25",
+                      "Prazo_Integralizacao": "Não aplicável",
+                      "Quantidade_Acoes_Ordinarias": "236197769",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "236197769"
+                    },
+                    {
+                      "CNPJ_Companhia": "33.839.910/0001-11",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "11",
+                      "ID_Documento": "157501",
+                      "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+                      "ID_Capital_Social": "351108",
+                      "Tipo_Capital": "Capital Integralizado",
+                      "Data_Autorizacao_Aprovacao": "2025-12-15",
+                      "Valor_Capital": "2572025340.25",
+                      "Prazo_Integralizacao": "Não aplicável",
+                      "Quantidade_Acoes_Ordinarias": "236197769",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "236197769"
+                    }
+                  ],
+                  "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                  "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+                },
+                "ingestion_mode": "automatic_cvm_reconciliation",
+                "capital_record_id": "d0e9ac5380a07e6705dea1d1642857fd8ab55567d0fad9f6919a93fb84dec48f"
+              }
+            ],
+            "position_sources": [
+              {
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155474 e FRE ID157501 / capital ID351106",
+                "record_id": "d0e9ac5380a07e6705dea1d1642857fd8ab55567d0fad9f6919a93fb84dec48f",
+                "capital_document_id": null,
+                "source_reference": null
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155474 e FRE ID157501 / capital ID351106",
+                "record_id": "d0e9ac5380a07e6705dea1d1642857fd8ab55567d0fad9f6919a93fb84dec48f",
+                "capital_document_id": null,
+                "source_reference": null
+              }
+            ],
+            "price": 16.860000610351562,
+            "price_date": "2026-11-13",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/VIVA3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "VIVA3",
+              "symbol": "VIVA3.SA",
+              "date": "2026-11-13",
+              "price": 16.860000610351562,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-15T03:04:08.604913+00:00",
+              "source": "https://finance.yahoo.com/quote/VIVA3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "16.860000610351562",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-15",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-16",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-15",
+              "session_end_at": "2026-11-13T17:00:00-03:00",
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "f2f5a88e7281727f04bd1359a24150e15fd41066709b6459eb09d7d8e949d1ce",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\f2f5a88e7281727f04bd1359a24150e15fd41066709b6459eb09d7d8e949d1ce_1794711848877151000.json.gz",
+              "snapshot_sha256": "c0cd0844adf1749fec5d55baf72f5506c80d2043ed0c04d2bc28d7258fbc6a08",
+              "from_cache": true,
+              "requested_date": "2026-11-15",
+              "valuation_mode": "latest"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [
+              {
+                "ticker": "VIVA3",
+                "symbol": "VIVA3.SA",
+                "date": "2026-11-12",
+                "price": 17.170000076293945,
+                "currency": "BRL",
+                "adjusted": "false",
+                "provider": "yfinance",
+                "collected_at": "2026-11-13T17:09:02.975564+00:00",
+                "source": "https://finance.yahoo.com/quote/VIVA3.SA/history/",
+                "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+                "yahoo_close": "17.170000076293945",
+                "split_factor_after_quote": "1",
+                "split_reconciliation_complete": true,
+                "adjustment_basis": "reconstructed_trade_date",
+                "events_observed_through": "2026-11-13",
+                "params": {
+                  "start": "2025-12-17",
+                  "end": "2026-11-14",
+                  "interval": "1d",
+                  "auto_adjust": false,
+                  "back_adjust": false,
+                  "actions": true,
+                  "repair": false,
+                  "keepna": true,
+                  "rounding": false,
+                  "prepost": false,
+                  "timeout": 15
+                },
+                "ingestion_mode": "provider",
+                "library_version": "1.8.0",
+                "query_id": "b1c23f444c0f6df00357d7c9c418b14baba2913a750769311b4193deee2cd68b",
+                "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\b1c23f444c0f6df00357d7c9c418b14baba2913a750769311b4193deee2cd68b_1794589743767721100.json.gz",
+                "snapshot_sha256": "a7622228db284fc6f7c5d8355929ac693a7d023ac2e5f5a84b9468ab550067e8",
+                "requested_date": "2026-11-13",
+                "valuation_mode": "latest"
+              }
+            ],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "33839910000111",
+            "document_id": "155474",
+            "reference": "2025-12-31",
+            "version": "1",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 236197769,
+            "treasury": 1125955,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155474 e FRE ID157501 / capital ID351106",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "33.839.910/0001-11",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "VIVARA PARTICIPAÇÕES S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "236197769",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "236197769",
+                "QT_ACAO_ORDIN_TESOURO": "1125955",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "1125955"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "33.839.910/0001-11",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "11",
+                  "ID_Documento": "157501",
+                  "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+                  "ID_Capital_Social": "351106",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-12-15",
+                  "Valor_Capital": "2572025340.25",
+                  "Prazo_Integralizacao": "Não aplicável",
+                  "Quantidade_Acoes_Ordinarias": "236197769",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "236197769"
+                },
+                {
+                  "CNPJ_Companhia": "33.839.910/0001-11",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "11",
+                  "ID_Documento": "157501",
+                  "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+                  "ID_Capital_Social": "351108",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-12-15",
+                  "Valor_Capital": "2572025340.25",
+                  "Prazo_Integralizacao": "Não aplicável",
+                  "Quantidade_Acoes_Ordinarias": "236197769",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "236197769"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation",
+            "capital_record_id": "d0e9ac5380a07e6705dea1d1642857fd8ab55567d0fad9f6919a93fb84dec48f"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ],
+            "records": [
+              {
+                "cnpj": "33839910000111",
+                "document_id": "155474",
+                "reference": "2025-12-31",
+                "version": "1",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": 236197769,
+                "treasury": 1125955,
+                "scale": "1",
+                "precision": "exact_cross_source",
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155474 e FRE ID157501 / capital ID351106",
+                "unit_evidence": {
+                  "method": "exact_cross_source_counts",
+                  "dfp_raw": {
+                    "CNPJ_CIA": "33.839.910/0001-11",
+                    "DT_REFER": "2025-12-31",
+                    "VERSAO": "1",
+                    "DENOM_CIA": "VIVARA PARTICIPAÇÕES S.A.",
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "236197769",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "236197769",
+                    "QT_ACAO_ORDIN_TESOURO": "1125955",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "1125955"
+                  },
+                  "fre_records": [
+                    {
+                      "CNPJ_Companhia": "33.839.910/0001-11",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "11",
+                      "ID_Documento": "157501",
+                      "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+                      "ID_Capital_Social": "351106",
+                      "Tipo_Capital": "Capital Emitido",
+                      "Data_Autorizacao_Aprovacao": "2025-12-15",
+                      "Valor_Capital": "2572025340.25",
+                      "Prazo_Integralizacao": "Não aplicável",
+                      "Quantidade_Acoes_Ordinarias": "236197769",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "236197769"
+                    },
+                    {
+                      "CNPJ_Companhia": "33.839.910/0001-11",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "11",
+                      "ID_Documento": "157501",
+                      "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+                      "ID_Capital_Social": "351108",
+                      "Tipo_Capital": "Capital Integralizado",
+                      "Data_Autorizacao_Aprovacao": "2025-12-15",
+                      "Valor_Capital": "2572025340.25",
+                      "Prazo_Integralizacao": "Não aplicável",
+                      "Quantidade_Acoes_Ordinarias": "236197769",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "236197769"
+                    }
+                  ],
+                  "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                  "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+                },
+                "ingestion_mode": "automatic_cvm_reconciliation",
+                "capital_record_id": "d0e9ac5380a07e6705dea1d1642857fd8ab55567d0fad9f6919a93fb84dec48f"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "d0e9ac5380a07e6705dea1d1642857fd8ab55567d0fad9f6919a93fb84dec48f"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "latest",
+        "valuation_date": "2026-11-15",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "capital_scale_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155474 e FRE ID157501 / capital ID351106",
+            "record_id": "d0e9ac5380a07e6705dea1d1642857fd8ab55567d0fad9f6919a93fb84dec48f"
+          }
+        ],
+        "capital_scale_basis": "documented_sources_agree_on_units",
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "VIVA3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "VIVA3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price",
+            "verified": false,
+            "mode": "missing",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-31",
+          "2026-11-13"
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "valuation_state": "partial",
+      "reconstruction_state": "complete",
+      "component_coverage": {
+        "expected_classes": 1,
+        "valued_classes": 1,
+        "invalid_component": false
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "partial_value_exact": "3963310927.516448857073468",
+      "valuation_date": "2026-11-15",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2026-11-13"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "date_audit": [
+        {
+          "cnpj": "33839910000111",
+          "class_id": "ON",
+          "ticker": "VIVA3",
+          "requested_date": "2026-11-15",
+          "quote_requested_date": "2026-11-15",
+          "effective_quote_date": "2026-11-13",
+          "collected_at": "2026-11-15T03:04:08.604913+00:00",
+          "collected_at_local": "2026-11-15T00:04:08.604913-03:00",
+          "collected_after_run_started": false,
+          "provider": "yfinance",
+          "quote_from_cache": true,
+          "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\f2f5a88e7281727f04bd1359a24150e15fd41066709b6459eb09d7d8e949d1ce_1794711848877151000.json.gz",
+          "snapshot_sha256": "c0cd0844adf1749fec5d55baf72f5506c80d2043ed0c04d2bc28d7258fbc6a08",
+          "requested_in_collection": true,
+          "same_collection": true,
+          "latest_attempt_status": "ok",
+          "latest_attempt_collected_at": "2026-11-15T03:04:08.604913+00:00",
+          "freshness_status": "prior_close_after_refresh",
+          "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+        }
+      ],
+      "source_research": [
+        {
+          "cnpj": "33839910000111",
+          "scenario": "latest",
+          "document_id": "155474",
+          "reference": "2025-12-31",
+          "version": "1",
+          "status": "partial",
+          "checked_at": "2026-11-15T11:28:09.046510+00:00",
+          "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+          "missing_information": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 1412717 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ],
+          "supporting_sources": [
+            {
+              "cnpj": "33839910000111",
+              "ipe": {
+                "CNPJ_Companhia": "33.839.910/0001-11",
+                "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+                "Codigo_CVM": "24805",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Consolidada",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-09",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "024805IPE011020260136771478-78",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586390&numSequencia=1111096&numVersao=1",
+                "cnpj": "33839910000111"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586390&numSequencia=1111096&numVersao=1",
+              "started_at": "2026-11-15T11:07:39.872633+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586390&numSequencia=1111096&numVersao=1",
+                  "status": 200,
+                  "bytes": 73867,
+                  "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111096_v1_380f529c5d55.pdf",
+                  "sha256": "380f529c5d55d01d8b74a6a67d049b1b796cdf947f48ab522bd70033a02e7c22",
+                  "collected_at": "2026-11-15T11:07:40.387883+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111096_v1_380f529c5d55.pdf",
+              "sha256": "380f529c5d55d01d8b74a6a67d049b1b796cdf947f48ab522bd70033a02e7c22",
+              "status": "retrieved",
+              "pages": 3,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/33839910000111_1111096_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:40.426589+00:00"
+            },
+            {
+              "cnpj": "33839910000111",
+              "ipe": {
+                "CNPJ_Companhia": "33.839.910/0001-11",
+                "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+                "Codigo_CVM": "24805",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-09",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "024805IPE011020260120183833-44",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586386&numSequencia=1111092&numVersao=1",
+                "cnpj": "33839910000111"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586386&numSequencia=1111092&numVersao=1",
+              "started_at": "2026-11-15T11:07:40.002068+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586386&numSequencia=1111092&numVersao=1",
+                  "status": 200,
+                  "bytes": 26951,
+                  "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111092_v1_e0def0b54738.pdf",
+                  "sha256": "e0def0b547381523ba903ec8cc53985c0b2da777efb3a6c6ad033f49202fdd27",
+                  "collected_at": "2026-11-15T11:07:40.405419+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111092_v1_e0def0b54738.pdf",
+              "sha256": "e0def0b547381523ba903ec8cc53985c0b2da777efb3a6c6ad033f49202fdd27",
+              "status": "retrieved",
+              "pages": 1,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/33839910000111_1111092_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:40.439256+00:00"
+            }
+          ],
+          "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+          "active_market_records_modified": false
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "VIVA3",
+            "ticker_original": "VIVA3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 158847, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2019-10-08",
+            "DT_CANCEL": "",
+            "DT_REG": "2019-10-08",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2019-10-08"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": null,
+    "valuation_mode": "latest",
+    "scenario": "latest",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [],
+    "tickers": [
+      "VIVA3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": null
+  },
+  "requirements": {
+    "cnpj": "33839910000111",
+    "cvm": "024805",
+    "name": "VIVARA PARTICIPAÇÕES S.A.",
+    "scenario": "latest",
+    "valuation_date": "2026-11-15",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "33839910000111",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "VIVARA PARTICIPAÇÕES S.A.",
+      "CD_CVM": "024805",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155474",
+      "DT_RECEB": "2026-03-18",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155474",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "024805"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": 468874311.0,
+    "capex": 80443288.0,
+    "fcf": 388431023.0,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": true,
+    "accounting_status": "validated",
+    "accounting_issues": [],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "468874311.0000000000",
+        "raw_representation": null,
+        "scale": "UNIDADE",
+        "currency": "REAL",
+        "value_brl": 468874311.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "-78441946.0000000000",
+        "raw_representation": null,
+        "scale": "UNIDADE",
+        "currency": "REAL",
+        "value_brl": -78441946.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Aplicações financeiras",
+        "raw_value": "4529633.0000000000",
+        "raw_representation": null,
+        "scale": "UNIDADE",
+        "currency": "REAL",
+        "value_brl": 4529633.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.02",
+        "description": "Aquisição de imobilizado",
+        "raw_value": "-69908489.0000000000",
+        "raw_representation": null,
+        "scale": "UNIDADE",
+        "currency": "REAL",
+        "value_brl": -69908489.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 69908489.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.03",
+        "description": "Aquisição de intangível",
+        "raw_value": "-10534799.0000000000",
+        "raw_representation": null,
+        "scale": "UNIDADE",
+        "currency": "REAL",
+        "value_brl": -10534799.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 10534799.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.04",
+        "description": "Concessão de empréstimo a partes relacionadas",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "UNIDADE",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.05",
+        "description": "Venda de imobilizado",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "UNIDADE",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Receita de alienação não é desembolso de aquisição",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.06",
+        "description": "Aporte de capital em controladas",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "UNIDADE",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.08",
+        "description": "Juros sobre capital próprios recebidos",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "UNIDADE",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.09",
+        "description": "Ações em tesouraria",
+        "raw_value": "-2528291.0000000000",
+        "raw_representation": null,
+        "scale": "UNIDADE",
+        "currency": "REAL",
+        "value_brl": -2528291.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.10",
+        "description": "Dividendos recebidos",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "UNIDADE",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.03.07",
+        "description": "Amortização de arrendamentos direito de uso",
+        "raw_value": "-101166335.0000000000",
+        "raw_representation": null,
+        "scale": "UNIDADE",
+        "currency": "REAL",
+        "value_brl": -101166335.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Arrendamento não incorporado automaticamente",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "VIVA3",
+            "ticker_original": "VIVA3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 158847, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2019-10-08",
+            "DT_CANCEL": "",
+            "DT_REG": "2019-10-08",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2019-10-08"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "events",
+    "valuation_state": "partial",
+    "reconstruction_state": "complete",
+    "component_coverage": {
+      "expected_classes": 1,
+      "valued_classes": 1,
+      "invalid_component": false
+    },
+    "accounting_observations": [
+      {
+        "code": "6.02.04",
+        "description": "Concessão de empréstimo a partes relacionadas",
+        "raw_value": "0.0000000000",
+        "scale": "UNIDADE",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.05",
+        "description": "Venda de imobilizado",
+        "raw_value": "0.0000000000",
+        "scale": "UNIDADE",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Receita de alienação não é desembolso de aquisição"
+      },
+      {
+        "code": "6.02.06",
+        "description": "Aporte de capital em controladas",
+        "raw_value": "0.0000000000",
+        "scale": "UNIDADE",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.08",
+        "description": "Juros sobre capital próprios recebidos",
+        "raw_value": "0.0000000000",
+        "scale": "UNIDADE",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.10",
+        "description": "Dividendos recebidos",
+        "raw_value": "0.0000000000",
+        "scale": "UNIDADE",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      }
+    ],
+    "accounting_observation_count": 5,
+    "accounting_blocking_item_count": 0,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": true,
+      "identity": true,
+      "quantities": true,
+      "prices": true,
+      "events": false,
+      "capital_date": false
+    },
+    "scale_valid": true,
+    "capital_scale": 1.0,
+    "capital_position_date": "2025-12-31",
+    "capital_valid_to": "2025-12-31",
+    "capital_scale_sources": [
+      {
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "location": "DFP composição de capital ID155474 e FRE ID157501 / capital ID351106",
+        "record_id": "d0e9ac5380a07e6705dea1d1642857fd8ab55567d0fad9f6919a93fb84dec48f"
+      }
+    ],
+    "capital_scale_basis": "documented_sources_agree_on_units",
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "33.839.910/0001-11",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "VIVARA PARTICIPAÇÕES S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "236197769",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "236197769",
+        "QT_ACAO_ORDIN_TESOURO": "1125955",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "1125955"
+      }
+    ],
+    "capital_reconciliation": null,
+    "assets": [
+      {
+        "cnpj": "33839910000111",
+        "cvm": "024805",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "VIVA3",
+        "ticker_original": "VIVA3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "145002",
+        "source_reference": "2025-01-01",
+        "source_version": "1",
+        "source_trading_from": "2019-10-10",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 145002, referência 2025-01-01, versão 1",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "33839910000111",
+        "cvm": "024805",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "VIVA3",
+        "ticker_original": "VIVA3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "158847",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2019-10-10",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 158847, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "33839910000111",
+        "cvm": "024805",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "VIVA3",
+        "ticker_original": "VIVA3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "158847",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2019-10-10",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 158847, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "VIVA3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "identity_conflict": false,
+        "issued": 236197769,
+        "issued_exact": "236197769",
+        "treasury": 1125955,
+        "treasury_exact": "1125955",
+        "outstanding": 235071814,
+        "outstanding_exact": "235071814",
+        "precision": "exact_cross_source",
+        "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "quantity_location": "DFP composição de capital ID155474 e FRE ID157501 / capital ID351106",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "position_basis": null,
+        "position_time": null,
+        "position_timezone": null,
+        "price": 16.860000610351562,
+        "price_date": "2026-11-13",
+        "price_provider": "yfinance",
+        "price_source": "https://finance.yahoo.com/quote/VIVA3.SA/history/",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": "3963310927.516448857073468",
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": "2026-11-15",
+        "quote_collected_at": "2026-11-15T03:04:08.604913+00:00",
+        "adjustment_basis": "reconstructed_trade_date",
+        "unit_evidence": {
+          "method": "exact_cross_source_counts",
+          "dfp_raw": {
+            "CNPJ_CIA": "33.839.910/0001-11",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "VIVARA PARTICIPAÇÕES S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "236197769",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "236197769",
+            "QT_ACAO_ORDIN_TESOURO": "1125955",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "1125955"
+          },
+          "fre_records": [
+            {
+              "CNPJ_Companhia": "33.839.910/0001-11",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "11",
+              "ID_Documento": "157501",
+              "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+              "ID_Capital_Social": "351106",
+              "Tipo_Capital": "Capital Emitido",
+              "Data_Autorizacao_Aprovacao": "2025-12-15",
+              "Valor_Capital": "2572025340.25",
+              "Prazo_Integralizacao": "Não aplicável",
+              "Quantidade_Acoes_Ordinarias": "236197769",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "236197769"
+            },
+            {
+              "CNPJ_Companhia": "33.839.910/0001-11",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "11",
+              "ID_Documento": "157501",
+              "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+              "ID_Capital_Social": "351108",
+              "Tipo_Capital": "Capital Integralizado",
+              "Data_Autorizacao_Aprovacao": "2025-12-15",
+              "Valor_Capital": "2572025340.25",
+              "Prazo_Integralizacao": "Não aplicável",
+              "Quantidade_Acoes_Ordinarias": "236197769",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "236197769"
+            }
+          ],
+          "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+          "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+        },
+        "position_records": [
+          {
+            "cnpj": "33839910000111",
+            "document_id": "155474",
+            "reference": "2025-12-31",
+            "version": "1",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 236197769,
+            "treasury": 1125955,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155474 e FRE ID157501 / capital ID351106",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "33.839.910/0001-11",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "VIVARA PARTICIPAÇÕES S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "236197769",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "236197769",
+                "QT_ACAO_ORDIN_TESOURO": "1125955",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "1125955"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "33.839.910/0001-11",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "11",
+                  "ID_Documento": "157501",
+                  "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+                  "ID_Capital_Social": "351106",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-12-15",
+                  "Valor_Capital": "2572025340.25",
+                  "Prazo_Integralizacao": "Não aplicável",
+                  "Quantidade_Acoes_Ordinarias": "236197769",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "236197769"
+                },
+                {
+                  "CNPJ_Companhia": "33.839.910/0001-11",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "11",
+                  "ID_Documento": "157501",
+                  "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+                  "ID_Capital_Social": "351108",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-12-15",
+                  "Valor_Capital": "2572025340.25",
+                  "Prazo_Integralizacao": "Não aplicável",
+                  "Quantidade_Acoes_Ordinarias": "236197769",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "236197769"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation",
+            "capital_record_id": "d0e9ac5380a07e6705dea1d1642857fd8ab55567d0fad9f6919a93fb84dec48f"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": null,
+        "capital_document_id": null,
+        "capital_document_type": null,
+        "capital_document_version": null,
+        "position_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155474 e FRE ID157501 / capital ID351106",
+            "record_id": "d0e9ac5380a07e6705dea1d1642857fd8ab55567d0fad9f6919a93fb84dec48f",
+            "capital_document_id": null,
+            "source_reference": null
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155474 e FRE ID157501 / capital ID351106",
+            "record_id": "d0e9ac5380a07e6705dea1d1642857fd8ab55567d0fad9f6919a93fb84dec48f",
+            "capital_document_id": null,
+            "source_reference": null
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": "ok"
+      }
+    ],
+    "quote_dates": [
+      "2026-11-13"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [],
+    "events": {
+      "verified": false,
+      "reason": null,
+      "source": null,
+      "interval": null,
+      "required_interval": [
+        "2025-12-31",
+        "2026-11-13"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "VIVA3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "VIVA3",
+          "from_date": "2025-12-31",
+          "to_date": "2026-11-13",
+          "quote_date_basis": "class_price",
+          "verified": false,
+          "mode": "missing",
+          "reviews": [],
+          "capital_invariance_verified": false,
+          "capital_invariance_reviews": []
+        }
+      ],
+      "location": null,
+      "reviews": []
+    },
+    "missing_evidence": [
+      {
+        "requirement": "events",
+        "code": "eventos_societarios_nao_verificados",
+        "class_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "VIVA3",
+            "position_date": "2025-12-31",
+            "quote_date": "2026-11-13",
+            "required_interval": [
+              "2025-12-31",
+              "2026-11-13"
+            ],
+            "direction": "forward",
+            "needs_reconciliation": true
+          }
+        ],
+        "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+      },
+      {
+        "requirement": "capital_date",
+        "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+        "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+      },
+      {
+        "requirement": "capital_date",
+        "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+        "origin": "source_research"
+      },
+      {
+        "requirement": "events",
+        "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 1412717 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+        "origin": "source_research"
+      }
+    ],
+    "source_research": [
+      {
+        "cnpj": "33839910000111",
+        "scenario": "latest",
+        "document_id": "155474",
+        "reference": "2025-12-31",
+        "version": "1",
+        "status": "partial",
+        "checked_at": "2026-11-15T11:28:09.046510+00:00",
+        "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+        "missing_information": [
+          {
+            "requirement": "capital_date",
+            "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+          },
+          {
+            "requirement": "events",
+            "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 1412717 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+          }
+        ],
+        "supporting_sources": [
+          {
+            "cnpj": "33839910000111",
+            "ipe": {
+              "CNPJ_Companhia": "33.839.910/0001-11",
+              "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+              "Codigo_CVM": "24805",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Consolidada",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-09",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "024805IPE011020260136771478-78",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586390&numSequencia=1111096&numVersao=1",
+              "cnpj": "33839910000111"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586390&numSequencia=1111096&numVersao=1",
+            "started_at": "2026-11-15T11:07:39.872633+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586390&numSequencia=1111096&numVersao=1",
+                "status": 200,
+                "bytes": 73867,
+                "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111096_v1_380f529c5d55.pdf",
+                "sha256": "380f529c5d55d01d8b74a6a67d049b1b796cdf947f48ab522bd70033a02e7c22",
+                "collected_at": "2026-11-15T11:07:40.387883+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111096_v1_380f529c5d55.pdf",
+            "sha256": "380f529c5d55d01d8b74a6a67d049b1b796cdf947f48ab522bd70033a02e7c22",
+            "status": "retrieved",
+            "pages": 3,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/33839910000111_1111096_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:40.426589+00:00"
+          },
+          {
+            "cnpj": "33839910000111",
+            "ipe": {
+              "CNPJ_Companhia": "33.839.910/0001-11",
+              "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+              "Codigo_CVM": "24805",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-09",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "024805IPE011020260120183833-44",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586386&numSequencia=1111092&numVersao=1",
+              "cnpj": "33839910000111"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586386&numSequencia=1111092&numVersao=1",
+            "started_at": "2026-11-15T11:07:40.002068+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586386&numSequencia=1111092&numVersao=1",
+                "status": 200,
+                "bytes": 26951,
+                "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111092_v1_e0def0b54738.pdf",
+                "sha256": "e0def0b547381523ba903ec8cc53985c0b2da777efb3a6c6ad033f49202fdd27",
+                "collected_at": "2026-11-15T11:07:40.405419+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111092_v1_e0def0b54738.pdf",
+            "sha256": "e0def0b547381523ba903ec8cc53985c0b2da777efb3a6c6ad033f49202fdd27",
+            "status": "retrieved",
+            "pages": 1,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/33839910000111_1111092_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:40.439256+00:00"
+          }
+        ],
+        "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+        "active_market_records_modified": false
+      }
+    ],
+    "quote_date_audit": [
+      {
+        "cnpj": "33839910000111",
+        "class_id": "ON",
+        "ticker": "VIVA3",
+        "requested_date": "2026-11-15",
+        "quote_requested_date": "2026-11-15",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-15T03:04:08.604913+00:00",
+        "collected_at_local": "2026-11-15T00:04:08.604913-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": true,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\f2f5a88e7281727f04bd1359a24150e15fd41066709b6459eb09d7d8e949d1ce_1794711848877151000.json.gz",
+        "snapshot_sha256": "c0cd0844adf1749fec5d55baf72f5506c80d2043ed0c04d2bc28d7258fbc6a08",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-15T03:04:08.604913+00:00",
+        "freshness_status": "prior_close_after_refresh",
+        "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+      }
+    ],
+    "market_cap": null,
+    "partial_value": 3963310927.516449,
+    "yield_percent": null,
+    "supplier_estimates": [],
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": []
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false,
+  "stage10_supplementary_research": [
+    {
+      "cnpj": "33839910000111",
+      "name": "VIVARA PARTICIPAÇÕES S.A.",
+      "run_id": "20261115T034006_58923370",
+      "annual_document": {
+        "CNPJ_CIA": "33839910000111",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "VIVARA PARTICIPAÇÕES S.A.",
+        "CD_CVM": "024805",
+        "CATEG_DOC": "DFP",
+        "ID_DOC": "155474",
+        "DT_RECEB": "2026-03-18",
+        "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155474",
+        "archive": "dfp_cia_aberta_2025.zip",
+        "selection_issues": [],
+        "cvm_codes_observed": [
+          "024805"
+        ],
+        "exercise": "2025",
+        "older_reference_restatement": false
+      },
+      "fcf": 388431023.0,
+      "requested_date": "2026-11-15",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "VIVA3",
+          "issued": 236197769,
+          "treasury": 1125955,
+          "position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false
+        }
+      ],
+      "position_earliest": "2025-12-31",
+      "price_latest": "2026-11-13",
+      "monthly_reference_latest": "2026-10",
+      "monthly_documents": [
+        {
+          "CNPJ_Companhia": "33.839.910/0001-11",
+          "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+          "Codigo_CVM": "24805",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Consolidada",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-09",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024805IPE011020260136771478-78",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586390&numSequencia=1111096&numVersao=1",
+          "cnpj": "33839910000111"
+        },
+        {
+          "CNPJ_Companhia": "33.839.910/0001-11",
+          "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+          "Codigo_CVM": "24805",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-09",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024805IPE011020260120183833-44",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586386&numSequencia=1111092&numVersao=1",
+          "cnpj": "33839910000111"
+        }
+      ],
+      "event_documents": [
+        {
+          "CNPJ_Companhia": "33.839.910/0001-11",
+          "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+          "Codigo_CVM": "24805",
+          "Data_Referencia": "2026-04-27",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Ata",
+          "Assunto": "AGE: reforma do estatuto social, extinção dos planos de ações e investimento, e criação de plano de incentivos baseados em ações.||AGO: contas da administração, demonstrações financeiras 2025, destinação do lucro e Conselho Fiscal.",
+          "Data_Entrega": "2026-04-27",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024805IPE270420260181344649-23",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1509409&numSequencia=1034115&numVersao=1",
+          "cnpj": "33839910000111"
+        },
+        {
+          "CNPJ_Companhia": "33.839.910/0001-11",
+          "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+          "Codigo_CVM": "24805",
+          "Data_Referencia": "2026-04-27",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Edital de Convocação",
+          "Assunto": "(i) Tomada de Contas dos Administradores (ii) Votação das Demonstrações Financeiras (iii) Destinação do Resultado do Exercício (iv) Eleição dos Membros do Conselho Fiscal||(ix) Extinção do Plano de Investimento em Ações (2021) (x) Aprovação do Plano de Incentivos Baseados em Ações||(v) Fixação da Remuneração do Conselho Fiscal (vi) Fixação da Remuneração Global dos Administradores (vii) Reforma e Consolidação do Estatuto Social (viii) Extinção do Plano de Outorga de Ações (2021)",
+          "Data_Entrega": "2026-03-27",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024805IPE270420260135466459-26",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1497138&numSequencia=1021844&numVersao=1",
+          "cnpj": "33839910000111"
+        },
+        {
+          "CNPJ_Companhia": "33.839.910/0001-11",
+          "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+          "Codigo_CVM": "24805",
+          "Data_Referencia": "2026-03-31",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Especie": "",
+          "Assunto": "Demonstrações Financeiras Intermediárias 1ITR",
+          "Data_Entrega": "2026-05-07",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024805IPE310320260141518736-63",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1518188&numSequencia=1042894&numVersao=1",
+          "cnpj": "33839910000111"
+        },
+        {
+          "CNPJ_Companhia": "33.839.910/0001-11",
+          "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+          "Codigo_CVM": "24805",
+          "Data_Referencia": "2026-06-30",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Especie": "",
+          "Assunto": "Demonstrações Financeiras Intermediárias 2ITR",
+          "Data_Entrega": "2026-08-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024805IPE300620260126841272-69",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1552878&numSequencia=1077584&numVersao=1",
+          "cnpj": "33839910000111"
+        },
+        {
+          "CNPJ_Companhia": "33.839.910/0001-11",
+          "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+          "Codigo_CVM": "24805",
+          "Data_Referencia": "2026-09-30",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Especie": "",
+          "Assunto": "Demonstrações Financeiras Intermediárias 3ITR",
+          "Data_Entrega": "2026-11-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024805IPE300920260126438288-53",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585109&numSequencia=1109815&numVersao=1",
+          "cnpj": "33839910000111"
+        },
+        {
+          "CNPJ_Companhia": "33.839.910/0001-11",
+          "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+          "Codigo_CVM": "24805",
+          "Data_Referencia": "2026-05-06",
+          "Categoria": "Fato Relevante",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "Aprovação de Programa de Recompra",
+          "Data_Entrega": "2026-05-06",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024805IPE060520260108546882-54",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1517332&numSequencia=1042038&numVersao=1",
+          "cnpj": "33839910000111"
+        },
+        {
+          "CNPJ_Companhia": "33.839.910/0001-11",
+          "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+          "Codigo_CVM": "24805",
+          "Data_Referencia": "2026-03-18",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "(iv) a autorização para os Diretores praticarem todos os atos necessários à efetivação das deliberações anteriores.||(i) a apresentação com o reporte trimestral e o relatório resumido das reuniões realizadas e assuntos discutidos no Comitê de Auditoria, Riscos e Finanças referente ao exercício social de 2025||(ii) a apreciação das informações financeiras da Companhia do 4T25||(iii) o relatório da adm, acompanhadas das NEs, do relatório dos auditores independentes, do parecer do CF e do parecer do Com. Auditoria, Riscos e Finanças, do exercício social encerrado em 31/12/26",
+          "Data_Entrega": "2026-03-18",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024805IPE180320260101410154-48",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492250&numSequencia=1016956&numVersao=1",
+          "cnpj": "33839910000111"
+        },
+        {
+          "CNPJ_Companhia": "33.839.910/0001-11",
+          "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+          "Codigo_CVM": "24805",
+          "Data_Referencia": "2026-03-25",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "(i) convocação da AGOE de abril/26 (ii) aprovação do relatório da administração, contas da administração e DF 2025 (iii) destinação do lucro líquido de 2025||(iv) instalação e eleição do Conselho Fiscal (v) remuneração do Conselho Fiscal (vi) remuneração global dos administradores 2026 (vii) reforma do estatuto social||(viii) extinção dos planos de ações vigentes (ix) criação de novo plano de incentivos em ações (x) autorização da diretoria para atos necessários às deliberações",
+          "Data_Entrega": "2026-03-27",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024805IPE250320260186910816-87",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1497024&numSequencia=1021730&numVersao=1",
+          "cnpj": "33839910000111"
+        },
+        {
+          "CNPJ_Companhia": "33.839.910/0001-11",
+          "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+          "Codigo_CVM": "24805",
+          "Data_Referencia": "2026-05-06",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Apreciação das informações referentes ao 1T26||Apresentação de documentos trimestrais de resultados e comitês||Aprovação do 1º Programa de Outorga de Opção de Compra de Ações||Aprovação do Programa de Investimento em Ações||Aprovação do programa de recompra de ações||Autorização para os Diretores praticarem todos os atos necessários à efetivação das deliberações anteriores.",
+          "Data_Entrega": "2026-05-06",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024805IPE060520260159987502-86",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1517331&numSequencia=1042037&numVersao=1",
+          "cnpj": "33839910000111"
+        },
+        {
+          "CNPJ_Companhia": "33.839.910/0001-11",
+          "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+          "Codigo_CVM": "24805",
+          "Data_Referencia": "2026-08-04",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "(i) apresentação de relatórios e informações do CARF||(ii) apreciação do 2T26 e da proposta de endividamento da Companhia e||(iii) ratificação dos atos necessários à implementação das deliberações acima.",
+          "Data_Entrega": "2026-08-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024805IPE040820260186120023-09",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1552872&numSequencia=1077578&numVersao=1",
+          "cnpj": "33839910000111"
+        },
+        {
+          "CNPJ_Companhia": "33.839.910/0001-11",
+          "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+          "Codigo_CVM": "24805",
+          "Data_Referencia": "2026-11-05",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Apreciação do 3T26||Apresentação de relatórios e informações do CARF||Aprovação da alienação do imóvel de propriedade da Conipa||Ratificação dos atos necessários à implementação das deliberações acima.",
+          "Data_Entrega": "2026-11-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024805IPE051120260118337880-77",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584910&numSequencia=1109616&numVersao=1",
+          "cnpj": "33839910000111"
+        },
+        {
+          "CNPJ_Companhia": "33.839.910/0001-11",
+          "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+          "Codigo_CVM": "24805",
+          "Data_Referencia": "2026-08-03",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho Fiscal",
+          "Especie": "Ata",
+          "Assunto": "Análise e discussão das informações financeiras intermediárias da Companhia referentes ao 2T26",
+          "Data_Entrega": "2026-08-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024805IPE030820260116181830-03",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1552869&numSequencia=1077575&numVersao=1",
+          "cnpj": "33839910000111"
+        },
+        {
+          "CNPJ_Companhia": "33.839.910/0001-11",
+          "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+          "Codigo_CVM": "24805",
+          "Data_Referencia": "2026-11-04",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho Fiscal",
+          "Especie": "Ata",
+          "Assunto": "Análise e discussão das informações financeiras intermediárias da Companhia referentes ao 3T26",
+          "Data_Entrega": "2026-11-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024805IPE041120260178714306-05",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584899&numSequencia=1109605&numVersao=1",
+          "cnpj": "33839910000111"
+        }
+      ],
+      "source_limitation": "Mês do formulário, entrega e aprovação não são data da quantidade. Não se afirma invariância por índice vazio; documentos ainda exigem associação, escopo e vigência.",
+      "active_records_modified": false,
+      "class_audit": [
+        {
+          "class_id": "ON",
+          "ticker": "VIVA3",
+          "annual_selected": {
+            "CNPJ_CIA": "33839910000111",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "VIVARA PARTICIPAÇÕES S.A.",
+            "CD_CVM": "024805",
+            "CATEG_DOC": "DFP",
+            "ID_DOC": "155474",
+            "DT_RECEB": "2026-03-18",
+            "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155474",
+            "archive": "dfp_cia_aberta_2025.zip",
+            "selection_issues": [],
+            "cvm_codes_observed": [
+              "024805"
+            ],
+            "exercise": "2025",
+            "older_reference_restatement": false
+          },
+          "baseline_issued": 236197769,
+          "baseline_treasury": 1125955,
+          "baseline_position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "price": 16.860000610351562,
+          "currency": "BRL",
+          "adjusted": false,
+          "monthly_treasury": 1412717,
+          "monthly_position_date": "2026-10-31",
+          "monthly_source": {
+            "cnpj": "33839910000111",
+            "ipe": {
+              "CNPJ_Companhia": "33.839.910/0001-11",
+              "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+              "Codigo_CVM": "24805",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-09",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "024805IPE011020260120183833-44",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586386&numSequencia=1111092&numVersao=1",
+              "cnpj": "33839910000111"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586386&numSequencia=1111092&numVersao=1",
+            "started_at": "2026-11-15T11:07:40.002068+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586386&numSequencia=1111092&numVersao=1",
+                "status": 200,
+                "bytes": 26951,
+                "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111092_v1_e0def0b54738.pdf",
+                "sha256": "e0def0b547381523ba903ec8cc53985c0b2da777efb3a6c6ad033f49202fdd27",
+                "collected_at": "2026-11-15T11:07:40.405419+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111092_v1_e0def0b54738.pdf",
+            "sha256": "e0def0b547381523ba903ec8cc53985c0b2da777efb3a6c6ad033f49202fdd27",
+            "status": "retrieved",
+            "pages": 1,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/33839910000111_1111092_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:40.439256+00:00"
+          },
+          "issued_supported_by_monthly": false,
+          "monthly_covers_original_interval": false,
+          "active_market_records_modified": false,
+          "needed": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 1412717 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ]
+        }
+      ],
+      "monthly_issuer_forms": 1,
+      "sources": [
+        {
+          "cnpj": "33839910000111",
+          "ipe": {
+            "CNPJ_Companhia": "33.839.910/0001-11",
+            "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+            "Codigo_CVM": "24805",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "024805IPE011020260136771478-78",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586390&numSequencia=1111096&numVersao=1",
+            "cnpj": "33839910000111"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586390&numSequencia=1111096&numVersao=1",
+          "started_at": "2026-11-15T11:07:39.872633+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586390&numSequencia=1111096&numVersao=1",
+              "status": 200,
+              "bytes": 73867,
+              "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111096_v1_380f529c5d55.pdf",
+              "sha256": "380f529c5d55d01d8b74a6a67d049b1b796cdf947f48ab522bd70033a02e7c22",
+              "collected_at": "2026-11-15T11:07:40.387883+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111096_v1_380f529c5d55.pdf",
+          "sha256": "380f529c5d55d01d8b74a6a67d049b1b796cdf947f48ab522bd70033a02e7c22",
+          "status": "retrieved",
+          "pages": 3,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/33839910000111_1111096_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:40.426589+00:00"
+        },
+        {
+          "cnpj": "33839910000111",
+          "ipe": {
+            "CNPJ_Companhia": "33.839.910/0001-11",
+            "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+            "Codigo_CVM": "24805",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "024805IPE011020260120183833-44",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586386&numSequencia=1111092&numVersao=1",
+            "cnpj": "33839910000111"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586386&numSequencia=1111092&numVersao=1",
+          "started_at": "2026-11-15T11:07:40.002068+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586386&numSequencia=1111092&numVersao=1",
+              "status": 200,
+              "bytes": 26951,
+              "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111092_v1_e0def0b54738.pdf",
+              "sha256": "e0def0b547381523ba903ec8cc53985c0b2da777efb3a6c6ad033f49202fdd27",
+              "collected_at": "2026-11-15T11:07:40.405419+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111092_v1_e0def0b54738.pdf",
+          "sha256": "e0def0b547381523ba903ec8cc53985c0b2da777efb3a6c6ad033f49202fdd27",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/33839910000111_1111092_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:40.439256+00:00"
+        }
+      ],
+      "recent_acts": [],
+      "specific_missing": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 1412717 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "status": "partial_monthly_treasury",
+      "findings_limit": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "source_attempts_recorded": 2,
+      "scenario": "latest",
+      "binding": {
+        "cnpj": "33839910000111",
+        "document_id": "155474",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 1412717 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "33839910000111",
+          "ipe": {
+            "CNPJ_Companhia": "33.839.910/0001-11",
+            "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+            "Codigo_CVM": "24805",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "024805IPE011020260136771478-78",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586390&numSequencia=1111096&numVersao=1",
+            "cnpj": "33839910000111"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586390&numSequencia=1111096&numVersao=1",
+          "started_at": "2026-11-15T11:07:39.872633+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586390&numSequencia=1111096&numVersao=1",
+              "status": 200,
+              "bytes": 73867,
+              "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111096_v1_380f529c5d55.pdf",
+              "sha256": "380f529c5d55d01d8b74a6a67d049b1b796cdf947f48ab522bd70033a02e7c22",
+              "collected_at": "2026-11-15T11:07:40.387883+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111096_v1_380f529c5d55.pdf",
+          "sha256": "380f529c5d55d01d8b74a6a67d049b1b796cdf947f48ab522bd70033a02e7c22",
+          "status": "retrieved",
+          "pages": 3,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/33839910000111_1111096_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:40.426589+00:00"
+        },
+        {
+          "cnpj": "33839910000111",
+          "ipe": {
+            "CNPJ_Companhia": "33.839.910/0001-11",
+            "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+            "Codigo_CVM": "24805",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "024805IPE011020260120183833-44",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586386&numSequencia=1111092&numVersao=1",
+            "cnpj": "33839910000111"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586386&numSequencia=1111092&numVersao=1",
+          "started_at": "2026-11-15T11:07:40.002068+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586386&numSequencia=1111092&numVersao=1",
+              "status": 200,
+              "bytes": 26951,
+              "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111092_v1_e0def0b54738.pdf",
+              "sha256": "e0def0b547381523ba903ec8cc53985c0b2da777efb3a6c6ad033f49202fdd27",
+              "collected_at": "2026-11-15T11:07:40.405419+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111092_v1_e0def0b54738.pdf",
+          "sha256": "e0def0b547381523ba903ec8cc53985c0b2da777efb3a6c6ad033f49202fdd27",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/33839910000111_1111092_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:40.439256+00:00"
+        }
+      ],
+      "finding": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "report_source_sha256": "ef905ae9c57b2695ab3f63c47c1b4cb8ed09b746983fea391cc7b7302e9f6646",
+      "report_supplementary_context_only": true
+    },
+    {
+      "cnpj": "33839910000111",
+      "scenario": "latest",
+      "document_id": "155474",
+      "reference": "2025-12-31",
+      "version": "1",
+      "status": "partial",
+      "checked_at": "2026-11-15T11:28:09.046510+00:00",
+      "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 1412717 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "33839910000111",
+          "ipe": {
+            "CNPJ_Companhia": "33.839.910/0001-11",
+            "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+            "Codigo_CVM": "24805",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "024805IPE011020260136771478-78",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586390&numSequencia=1111096&numVersao=1",
+            "cnpj": "33839910000111"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586390&numSequencia=1111096&numVersao=1",
+          "started_at": "2026-11-15T11:07:39.872633+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586390&numSequencia=1111096&numVersao=1",
+              "status": 200,
+              "bytes": 73867,
+              "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111096_v1_380f529c5d55.pdf",
+              "sha256": "380f529c5d55d01d8b74a6a67d049b1b796cdf947f48ab522bd70033a02e7c22",
+              "collected_at": "2026-11-15T11:07:40.387883+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111096_v1_380f529c5d55.pdf",
+          "sha256": "380f529c5d55d01d8b74a6a67d049b1b796cdf947f48ab522bd70033a02e7c22",
+          "status": "retrieved",
+          "pages": 3,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/33839910000111_1111096_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:40.426589+00:00"
+        },
+        {
+          "cnpj": "33839910000111",
+          "ipe": {
+            "CNPJ_Companhia": "33.839.910/0001-11",
+            "Nome_Companhia": "VIVARA PARTICIPAÇÕES S.A.",
+            "Codigo_CVM": "24805",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "024805IPE011020260120183833-44",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586386&numSequencia=1111092&numVersao=1",
+            "cnpj": "33839910000111"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586386&numSequencia=1111092&numVersao=1",
+          "started_at": "2026-11-15T11:07:40.002068+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586386&numSequencia=1111092&numVersao=1",
+              "status": 200,
+              "bytes": 26951,
+              "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111092_v1_e0def0b54738.pdf",
+              "sha256": "e0def0b547381523ba903ec8cc53985c0b2da777efb3a6c6ad033f49202fdd27",
+              "collected_at": "2026-11-15T11:07:40.405419+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/33839910000111_1111092_v1_e0def0b54738.pdf",
+          "sha256": "e0def0b547381523ba903ec8cc53985c0b2da777efb3a6c6ad033f49202fdd27",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/33839910000111_1111092_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:40.439256+00:00"
+        }
+      ],
+      "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "active_market_records_modified": false,
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json",
+      "report_source_sha256": "a02e177affbd3d402a79134dc9b955b54bb9b43d417d3d97cdad775aa981f35b",
+      "report_supplementary_context_only": true
+    }
+  ],
+  "active_information_missing": [
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 1412717 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 1412717 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "code": "eventos_societarios_nao_verificados",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "VIVA3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+    },
+    {
+      "requirement": "capital_date",
+      "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+      "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 1412717 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    }
+  ]
+}

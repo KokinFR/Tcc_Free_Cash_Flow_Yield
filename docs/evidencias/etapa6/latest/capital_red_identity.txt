@@ -1,0 +1,77 @@
+test_position_preserves_exact_integers_beyond_float_precision (test_stage6_capital.NativeCapitalTests.test_position_preserves_exact_integers_beyond_float_precision) ... ok
+test_rejects_wrong_company_document_reference_version_and_member_identity (test_stage6_capital.NativeCapitalTests.test_rejects_wrong_company_document_reference_version_and_member_identity) ... 
+  test_rejects_wrong_company_document_reference_version_and_member_identity (test_stage6_capital.NativeCapitalTests.test_rejects_wrong_company_document_reference_version_and_member_identity) (changed={'cnpj': '22345678000190', 'cvm': '123456', 'document_id': '162000', 'type': 'ITR', 'reference': '2026-09-30', 'version': '1'}) ... FAIL
+  test_rejects_wrong_company_document_reference_version_and_member_identity (test_stage6_capital.NativeCapitalTests.test_rejects_wrong_company_document_reference_version_and_member_identity) (changed={'cnpj': '12345678000190', 'cvm': '123455', 'document_id': '162000', 'type': 'ITR', 'reference': '2026-09-30', 'version': '1'}) ... FAIL
+  test_rejects_wrong_company_document_reference_version_and_member_identity (test_stage6_capital.NativeCapitalTests.test_rejects_wrong_company_document_reference_version_and_member_identity) (changed={'cnpj': '12345678000190', 'cvm': '123456', 'document_id': '162001', 'type': 'ITR', 'reference': '2026-09-30', 'version': '1'}) ... FAIL
+  test_rejects_wrong_company_document_reference_version_and_member_identity (test_stage6_capital.NativeCapitalTests.test_rejects_wrong_company_document_reference_version_and_member_identity) (changed={'cnpj': '12345678000190', 'cvm': '123456', 'document_id': '162000', 'type': 'ITR', 'reference': '2026-06-30', 'version': '1'}) ... FAIL
+  test_rejects_wrong_company_document_reference_version_and_member_identity (test_stage6_capital.NativeCapitalTests.test_rejects_wrong_company_document_reference_version_and_member_identity) (changed={'cnpj': '12345678000190', 'cvm': '123456', 'document_id': '162000', 'type': 'ITR', 'reference': '2026-09-30', 'version': '2'}) ... FAIL
+  test_rejects_wrong_company_document_reference_version_and_member_identity (test_stage6_capital.NativeCapitalTests.test_rejects_wrong_company_document_reference_version_and_member_identity) (changed={'cnpj': '12345678000190', 'cvm': '123456', 'document_id': '162000', 'type': 'DFP', 'reference': '2026-09-30', 'version': '1'}) ... FAIL
+test_rejects_wrong_company_document_reference_version_and_member_identity (test_stage6_capital.NativeCapitalTests.test_rejects_wrong_company_document_reference_version_and_member_identity) ... FAIL
+
+======================================================================
+FAIL: test_rejects_wrong_company_document_reference_version_and_member_identity (test_stage6_capital.NativeCapitalTests.test_rejects_wrong_company_document_reference_version_and_member_identity) (changed={'cnpj': '22345678000190', 'cvm': '123456', 'document_id': '162000', 'type': 'ITR', 'reference': '2026-09-30', 'version': '1'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage6_capital.py", line 54, in test_rejects_wrong_company_document_reference_version_and_member_identity
+    with self.subTest(changed=changed),self.assertRaises(ValueError):
+                                       ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_rejects_wrong_company_document_reference_version_and_member_identity (test_stage6_capital.NativeCapitalTests.test_rejects_wrong_company_document_reference_version_and_member_identity) (changed={'cnpj': '12345678000190', 'cvm': '123455', 'document_id': '162000', 'type': 'ITR', 'reference': '2026-09-30', 'version': '1'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage6_capital.py", line 54, in test_rejects_wrong_company_document_reference_version_and_member_identity
+    with self.subTest(changed=changed),self.assertRaises(ValueError):
+                                       ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_rejects_wrong_company_document_reference_version_and_member_identity (test_stage6_capital.NativeCapitalTests.test_rejects_wrong_company_document_reference_version_and_member_identity) (changed={'cnpj': '12345678000190', 'cvm': '123456', 'document_id': '162001', 'type': 'ITR', 'reference': '2026-09-30', 'version': '1'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage6_capital.py", line 54, in test_rejects_wrong_company_document_reference_version_and_member_identity
+    with self.subTest(changed=changed),self.assertRaises(ValueError):
+                                       ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_rejects_wrong_company_document_reference_version_and_member_identity (test_stage6_capital.NativeCapitalTests.test_rejects_wrong_company_document_reference_version_and_member_identity) (changed={'cnpj': '12345678000190', 'cvm': '123456', 'document_id': '162000', 'type': 'ITR', 'reference': '2026-06-30', 'version': '1'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage6_capital.py", line 54, in test_rejects_wrong_company_document_reference_version_and_member_identity
+    with self.subTest(changed=changed),self.assertRaises(ValueError):
+                                       ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_rejects_wrong_company_document_reference_version_and_member_identity (test_stage6_capital.NativeCapitalTests.test_rejects_wrong_company_document_reference_version_and_member_identity) (changed={'cnpj': '12345678000190', 'cvm': '123456', 'document_id': '162000', 'type': 'ITR', 'reference': '2026-09-30', 'version': '2'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage6_capital.py", line 54, in test_rejects_wrong_company_document_reference_version_and_member_identity
+    with self.subTest(changed=changed),self.assertRaises(ValueError):
+                                       ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_rejects_wrong_company_document_reference_version_and_member_identity (test_stage6_capital.NativeCapitalTests.test_rejects_wrong_company_document_reference_version_and_member_identity) (changed={'cnpj': '12345678000190', 'cvm': '123456', 'document_id': '162000', 'type': 'DFP', 'reference': '2026-09-30', 'version': '1'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage6_capital.py", line 54, in test_rejects_wrong_company_document_reference_version_and_member_identity
+    with self.subTest(changed=changed),self.assertRaises(ValueError):
+                                       ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_rejects_wrong_company_document_reference_version_and_member_identity (test_stage6_capital.NativeCapitalTests.test_rejects_wrong_company_document_reference_version_and_member_identity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage6_capital.py", line 56, in test_rejects_wrong_company_document_reference_version_and_member_identity
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.011s
+
+FAILED (failures=7)

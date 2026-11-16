@@ -1,0 +1,87 @@
+{
+  "source": {
+    "cnpj": "04902979000144",
+    "capital": {
+      "cnpj": "04902979000144",
+      "document_id": "156293",
+      "reference": "2025-12-31",
+      "version": "1",
+      "cvm": "000922",
+      "class_id": "ON",
+      "kind": "ON",
+      "issued": "56058315",
+      "treasury": "0",
+      "scale": "1",
+      "precision": "exact_override",
+      "position_date": "2025-12-31",
+      "valid_from": "2025-12-31",
+      "valid_to": "2025-12-31",
+      "position_basis": "period_end",
+      "capital_document_id": "156293",
+      "capital_document_type": "DFP",
+      "capital_document_version": "1",
+      "source_reference": "2025-12-31",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+      "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+      "unit_evidence": {
+        "method": "native_cvm_xml_pdf_units",
+        "source_document": {
+          "cnpj": "04902979000144",
+          "cvm": "000922",
+          "document_id": "156293",
+          "type": "DFP",
+          "reference": "2025-12-31",
+          "version": "1"
+        },
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "56058315",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "56058315",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        },
+        "provenance": {
+          "package_sha256": "cf397f5de62ef95044b4f5e34341131bab239b0b037279101cf8108aca5a670e",
+          "xml_member": "000922DFP31-12-2025v1.xml",
+          "xml_sha256": "1235a4f8fd28b5e3660b77fe3c6a340e4d10161651997f65a6111fcb02408117",
+          "pdf_member": "156293_000922_14112026224109.pdf",
+          "pdf_sha256": "0cc41822590ffa814ec6fbadc2860e91894dc07152ddf5f57b2ff5a1a43d4adc",
+          "pdf_text_sha256": "8c14b563517d8ba78b22492ff55808fa857e7e073490f0216b120af29281db8c",
+          "quantity_unit": "unidades",
+          "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>56058315</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>56058315</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+        },
+        "role": "market_capital_position_only",
+        "numerator_changed": false
+      },
+      "ingestion_mode": "automatic_native_cvm_capital",
+      "capital_record_id": "7e9b466b81fcb4bd356ef18548d44be79539b763385b775338ba92daf8de9461"
+    },
+    "file": "docs/evidencias/etapa8/accounting/extra_events/04902979000144_native_156293_v1.pdf",
+    "sha256": "0cc41822590ffa814ec6fbadc2860e91894dc07152ddf5f57b2ff5a1a43d4adc",
+    "package": "docs/evidencias/etapa8/capital/annual/dfp_04902979000144_156293_v1.zip",
+    "package_sha256": "cf397f5de62ef95044b4f5e34341131bab239b0b037279101cf8108aca5a670e",
+    "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "member": "156293_000922_14112026224109.pdf",
+    "pages": 106
+  },
+  "pages": [
+    {
+      "page": 2,
+      "text": "Dados da Empresa / Composição do Capital\r\nNúmero de Ações\r\n(Unidades)\r\nÚltimo Exercício Social\r\n31/12/2025\r\nDo Capital Integralizado\r\nOrdinárias 56.058.315\r\nPreferenciais 0\r\nTotal 56.058.315\r\nEm Tesouraria\r\nOrdinárias 0\r\nPreferenciais 0\r\nTotal 0\r\n#Error\r\n#Error\r\nPÁGINA: 1 de 105\r\nDFP - Demonstrações Financeiras Padronizadas - 31/12/2025 - BCO AMAZONIA S.A. Versão : 1"
+    },
+    {
+      "page": 9,
+      "text": "DFs Individuais / Demonstração do Fluxo de Caixa (Método Indireto)\r\n(Reais Mil)\r\nCódigo da \r\nConta\r\nDescrição da Conta Último Exercício\r\n01/01/2025 à 31/12/2025\r\nPenúltimo Exercício\r\n01/01/2024 à 31/12/2024\r\nAntepenúltimo Exercício\r\n01/01/2023 à 31/12/2023\r\n6.01 Caixa Líquido das Atividades Operacionais 991.730 0 0\r\n6.01.01 Caixa Gerado pelas Operações 3.095.886 0 0\r\n6.01.01.01 Lucro ou Prejuízo Líquido antes dos Tributos sobre o Lucro 852.199 0 0\r\n6.01.01.02 Ajustes ao Lucro ou Prejuízo 2.243.687 0 0\r\n6.01.02 Variações nos Ativos e Passivos -2.104.156 0 0\r\n6.01.02.02 (Aumento) em Outros Valores e Bens -1 0 0\r\n6.01.02.03 (Aumento) em Aplicações Interfinanceiras de Liquidez 221.629 0 0\r\n6.01.02.04 (Aumento) em Relações Interfinanceiras e Interdependências 104.010 0 0\r\n6.01.02.05 (Aumento) em Operações de Crédito -8.804.410 0 0\r\n6.01.02.06 (Aumento) em Outros Créditos -1.432.298 0 0\r\n6.01.02.07 Aumento em Depósitos 329.847 0 0\r\n6.01.02.08 (Redução) em Obrigações por Empréstimos e Repasses 260.683 0 0\r\n6.01.02.09 Aumento em Captações no Mercado Aberto 116.439 0 0\r\n6.01.02.10 Aumento em Outras Obrigações 7.311.808 0 0\r\n6.01.02.11 Imposto de Renda e Contribuição Social Pagos -211.863 0 0\r\n6.02 Caixa Líquido Atividades de Investimento 508.032 0 0\r\n6.02.01 (Aumento) em Títulos e Valores Mobiliários a VJORA 690.628 0 0\r\n6.02.02 (Aumento) em Títulos e Valores Mobiliários ao CA -60.342 0 0\r\n6.02.06 Adição em Imobilizado de Uso -87.505 0 0\r\n6.02.07 Alienação do Imobilizado de Uso 15.918 0 0\r\n6.02.08 Aquisição do Intangível -61.203 0 0\r\n6.02.09 Baixa do Intangível 10.536 0 0\r\n6.03 Caixa Líquido Atividades de Financiamento -448.643 0 0\r\n6.03.02 Juros sobre Capital Próprio Pagos -448.643 0 0\r\n6.05 Aumento (Redução) de Caixa e Equivalentes 1.051.119 0 0\r\n6.05.01 Saldo Inicial de Caixa e Equivalentes 454.414 0 0\r\n6.05.02 Saldo Final de Caixa e Equivalentes 1.505.533 0 0\r\nPÁGINA: 8 de 105\r\nDFP - Demonstrações Financeiras Padronizadas - 31/12/2025 - BCO AMAZONIA S.A. Versão : 1"
+    },
+    {
+      "page": 10,
+      "text": "DFs Individuais / Demonstração das Mutações do Patrimônio Líquido / DMPL - 01/01/2025 à 31/12/2025\r\n(Reais Mil)\r\nCódigo da \r\nConta\r\nDescrição da Conta Capital Social Reservas de Capital, \r\nOpções Outorgadas e \r\nAções em Tesouraria\r\nReservas de Lucro Ajustes de Avaliação \r\nPatrimonial\r\nLucros/Prejuízos \r\nAcumulados\r\nOutros Resultados \r\nAbrangentes\r\nTotal do Patrimônio \r\nLíquido\r\n5.01 Saldos Iniciais 3.654.918 2.253 3.389.542 -531.910 0 16.288 6.531.091\r\n5.02 Ajustes de Exercícios Anteriores 0 0 0 0 -206.013 0 -206.013\r\n5.03 Saldos Iniciais Ajustados 3.654.918 2.253 3.389.542 -531.910 -206.013 16.288 6.325.078\r\n5.04 Transações de Capital com os Sócios 0 0 0 0 -420.318 0 -420.318\r\n5.04.07 Juros sobre Capital Próprio 0 0 0 0 -420.318 0 -420.318\r\n5.05 Resultado Abrangente Total 0 0 -3.050 154.277 1.105.418 0 1.256.645\r\n5.05.01 Lucro Líquido do Período 0 0 0 0 1.105.418 0 1.105.418\r\n5.05.02 Outros Resultados Abrangentes 0 0 -3.050 154.277 0 0 151.227\r\n5.06 Mutações Internas do Patrimônio Líquido 0 0 479.733 0 -479.087 -646 0\r\n5.06.01 Constituição de Reservas 0 0 479.733 0 -479.733 0 0\r\n5.06.02 Realização da Reserva Reavaliação 0 0 0 0 1.174 -1.174 0\r\n5.06.03 Tributos sobre a Realização da Reserva de Reavaliação 0 0 0 0 -528 528 0\r\n5.07 Saldos Finais 3.654.918 2.253 3.866.225 -377.633 0 15.642 7.161.405\r\nPÁGINA: 9 de 105\r\nDFP - Demonstrações Financeiras Padronizadas - 31/12/2025 - BCO AMAZONIA S.A. Versão : 1"
+    },
+    {
+      "page": 70,
+      "text": " \r\n \r\n27 \r\nDemonstrações financeiras \r\nfindas em 31 de dezembro de 2025 \r\n(Em milhares de reais, exceto quando indicado de outra forma)\r\n15. Patrimônio Líquido \r\na) Valor Patrimonial e Valor de Mercado por Ação Ordinária \r\n31.12.2025\r\nPatrimônio Líquido do Banco da Amazônia 7.161.405\r\nValor Patrimonial por ação (R$) (1) 127,75\r\nValor de Mercado por ação (R$) (2) 77,79\r\n(1) Calculado com base no patrimônio líquido do Banco da Amazônia S.A. \r\n(2) Cotação de fechamento do mês, conforme B3 - Brasil, Bolsa e Balcão. \r\nb) Capital Social \r\nEm 31 de dezembro de 2025, conforme estatuto social, o capital social subscrito e integralizado é de R$ 3.654.918 e está \r\nrepresentado por 56.058.315 ações ordinárias nominativas escriturais e sem valor nominal. \r\nQuantidade de Ações 31.12.2025\r\nAcionistas Domiciliados no País 56.041.163 \r\nAcionistas Domiciliados no Exterior 17.152 \r\nTotal 56.058.315 \r\nA participação acionária no capital do Banco está assim distribuída: \r\n31.12.2025 \r\nAções % Total\r\nUnião 54.379.976 97,0\r\n Administração Direta – Ministério da Fazenda 41.098.862 73,3\r\n Administração Indireta 13.281.114 23,7\r\n FI CAIXA FGEDUC - Fundo de Investimento Multimercado 10.427.301 18,6\r\n BB FGO - Fundo Investimento em Ações 2.853.813 5,1\r\nEm Circulação 1.678.339 3,0\r\nTotal 56.058.315 100,0\r\nc) Reservas de Reavaliação \r\nAs Reservas de Reavaliação, no valor de R$ 15.642 referem-se às reavaliações de ativos. As realizações dessas reservas, no \r\nperíodo, importaram em R$ 646, decorrentes de depreciação. Conforme Resolução CMN nº 4.872/2020, o saldo remanescente \r\nserá mantido até a data de sua efetiva realização. \r\nd) Reservas de Capital e de Lucros \r\nA Reserva Legal tem por finalidade assegurar a integridade do capital social e somente poderá ser utilizada para compensar \r\nprejuízos ou aumentar o capital social. Do lucro líquido apurado no período, 5% são aplicados, antes de qualquer outra \r\ndestinação, na constituição da reserva legal, que não excederá 20% do capital social. \r\nA reserva estatutária destina-se ao reforço patrimonial para gerir o FNO. Do lucro líquido apurado no período é destinado, no \r\nmínimo, 80% do saldo que remanescer, até que alcance 10% do total de recursos aplicados ao referido fundo, limitado ao que \r\ndetermina o art. 199 da Lei nº 6.404/1976. \r\nO quadro abaixo demonstra os saldos das reservas de capital e de lucros: \r\n31.12.2025\r\nReservas de Capital 2.253 \r\nReservas de Lucros 3.866.225 \r\n Legal 428.868 \r\n Estatutária 3.437.357 \r\nNotas Explicativas \r\nPÁGINA: 69 de 105\r\nDFP - Demonstrações Financeiras Padronizadas - 31/12/2025 - BCO AMAZONIA S.A. Versão : 1"
+    }
+  ]
+}

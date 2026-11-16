@@ -1,0 +1,44 @@
+{
+  "review_id": "cvm_949490_v1_explicit_ticker_effective",
+  "review_type": "ticker_change",
+  "cnpj": "05917486000140",
+  "cvm": "025895",
+  "class_id": "ON",
+  "kind": "ON",
+  "new_ticker": "WDCN3",
+  "scope_from": "2025-10-01",
+  "scope_to": "2026-11-14",
+  "effective_date": "2025-10-01",
+  "disclosure_date": "2025-09-18",
+  "approval_date": null,
+  "effect_basis": "explicit_official_effective_date",
+  "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1424778&numSequencia=949490&numVersao=1",
+  "sha256": "97f39e4351ff94e52f0e519e99a94058a212064d5c7e0c41dab87f5fc396624f",
+  "source_document_id": "949490",
+  "source_version": "1",
+  "location": "Fato relevante CVM IPE949490v1, página física1 (português),2 (inglês); CNPJ/CVM no cabeçalho e eficácia expressa no primeiro parágrafo.",
+  "reason": "O comunicado18/09/2025 informa WDCN3 em substituição aLVTC3 desde o pregão01/10/2025 inclusive. Divulgação não é usada como eficácia. A espécie ON provém do ISINBRWDCNACNOR2 no cadastro oficial B3, não do sufixo. O cadastro atual corrobora a permanência do código até a coleta; não fornece quantidades nem permite retroagir antes da data expressa.",
+  "supporting_sources": [
+    {
+      "file": "docs/evidencias/etapa8/accounting/independent_review/wdc_ticker_949490_v1.pdf",
+      "sha256": "97f39e4351ff94e52f0e519e99a94058a212064d5c7e0c41dab87f5fc396624f",
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "file": "docs\\evidencias\\etapa8\\identity\\b3_detail_25895.json",
+      "sha256": "ae98c974f2b0de4b13fd19e022e32fce4ab890a12361a324722cbc6252e3e5b7"
+    }
+  ],
+  "periods": [
+    {
+      "ticker": "WDCN3",
+      "valid_from": "2025-10-01",
+      "valid_to": "2026-11-14"
+    }
+  ],
+  "old_ticker_period_not_inferred": true,
+  "quantity_evidence": false
+}

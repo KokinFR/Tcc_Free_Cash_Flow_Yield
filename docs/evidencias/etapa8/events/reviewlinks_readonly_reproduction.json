@@ -1,0 +1,237 @@
+{
+  "production_read_only": true,
+  "browser_not_started": true,
+  "app_sha256": "16c97e37214d611ee13b9768f4e70f401e6b36168ffbde57cdd6be102a39d20d",
+  "checks": [
+    {
+      "cnpj": "60851615000153",
+      "ticker": "BDLL3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "60851615000153",
+      "ticker": "BDLL4",
+      "class_id": "PNA",
+      "passed": true
+    },
+    {
+      "cnpj": "02351144000118",
+      "ticker": "TGMA3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "08170849000115",
+      "ticker": "DESK3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "04986320000113",
+      "ticker": "SEER3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "52548435000179",
+      "ticker": "JSLG3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "16676520000159",
+      "ticker": "MATD3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "01896779000138",
+      "ticker": "CSUD3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "05878397000132",
+      "ticker": "ALOS3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "09288252000132",
+      "ticker": "ANIM3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "33839910000111",
+      "ticker": "VIVA3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "60840055000131",
+      "ticker": "FLRY3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "06047087000139",
+      "ticker": "RDOR3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "92690783000109",
+      "ticker": "GOAU3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "92690783000109",
+      "ticker": "GOAU4",
+      "class_id": "PN",
+      "passed": true
+    },
+    {
+      "cnpj": "02800026000140",
+      "ticker": "COGN3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "16590234000176",
+      "ticker": "AZZA3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "62984091000102",
+      "ticker": "CSED3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "56992423000190",
+      "ticker": "BMKS3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "60476884000187",
+      "ticker": "LEVE3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "90441460000148",
+      "ticker": "UCAS3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "02387241000160",
+      "ticker": "RAIL3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "02932074000191",
+      "ticker": "HYPE3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "02351877000152",
+      "ticker": "LWSA3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "07415333000120",
+      "ticker": "SIMH3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "64904295000103",
+      "ticker": "CAML3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "14110585000107",
+      "ticker": "CASH3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "60746948000112",
+      "ticker": "BBDC3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "60746948000112",
+      "ticker": "BBDC4",
+      "class_id": "PN",
+      "passed": true
+    },
+    {
+      "cnpj": "07594978000178",
+      "ticker": "SMFT3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "04902979000144",
+      "ticker": "BAZA3",
+      "class_id": "ON",
+      "passed": true
+    },
+    {
+      "cnpj": "09229201000130",
+      "ticker": "GGPS3",
+      "class_id": "ON",
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "fixture_checks": [
+    {
+      "name": "page_list",
+      "passed": true
+    },
+    {
+      "name": "page_scalar",
+      "passed": true
+    },
+    {
+      "name": "page_absent",
+      "passed": true
+    },
+    {
+      "name": "auxiliary_without_url",
+      "passed": true
+    },
+    {
+      "name": "encoded_sources",
+      "passed": true
+    },
+    {
+      "name": "malformed_sources",
+      "passed": true
+    }
+  ],
+  "fixture_failures": [],
+  "date_checks": [
+    {
+      "name": "individual_noncalendar_annual_reference",
+      "passed": true
+    },
+    {
+      "name": "requested_snapshot_trading_and_collection_remain_distinct",
+      "passed": true
+    }
+  ]
+}

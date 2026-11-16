@@ -1,0 +1,50 @@
+[
+  {
+    "cnpj": "00336701000104",
+    "document_id": "155551",
+    "reference": "2025-12-31",
+    "version": "1",
+    "expected_quantities": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "issued": "83575912",
+        "treasury": "193"
+      },
+      {
+        "class_id": "PNA",
+        "kind": "PN",
+        "issued": "18407491",
+        "treasury": "0"
+      }
+    ],
+    "kind": "documented_position",
+    "scenario": "current",
+    "position_date": "2025-12-30",
+    "valid_to": "2025-12-30",
+    "scale": "1",
+    "precision": "exact",
+    "supporting_sources": [
+      {
+        "kind": "annual_capital_note",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1493321&numSequencia=1018027&numVersao=1",
+        "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1493321&numSequencia=1018027&numVersao=1",
+        "file": "../../etapa5/historical/annual_00336701000104_202512.pdf",
+        "sha256": "c2a3cfdac9c5e391af535d34c87693b7f066dd76f7fb4d3494314bb14fbccdb2",
+        "pages": [
+          25,
+          26,
+          116,
+          118
+        ],
+        "reference": "2025-12-31",
+        "disclosed_at": "2026-03-20",
+        "ipe_protocol": "011258IPE311220250164273286-71",
+        "version": "1"
+      }
+    ],
+    "source_qualification": "Relatório parametrizado da base de investidores Bradesco, depositário identificado pela emissora, com posição expressa em30/12/2025; fonte publicada no relatório anual, tabela5-2, página25.",
+    "reason": "A tabela5-2 do relatório anual identifica expressamente o relatório parametrizado da base de investidores Bradesco com posição de30/12/2025: emitidas83.575.912ON/18.407.491PN e tesouraria193ON/zeroPN. As quantidades exatas coincidem com a composição DFP31/12 e nota28.1. A nota28.4 identifica a origem da tesouraria e o relatório anual delimita as duas emissões de2025 a maio/setembro. A base numérica é diretamente comprovada no pregão efetivamente usado; não se exige histórico de outros períodos nem se infere ausência de eventos por API vazia. Revisão limitada às posições de fechamento30/12 e31/12.",
+    "restriction": "Selecionar a posição documentada na data do pregão. Não criar revisão de ausência de eventos30–31 nem apagar a composição DFP31/12 original. A nova posição não tem vigência projetada para31/12 ou2026."
+  }
+]

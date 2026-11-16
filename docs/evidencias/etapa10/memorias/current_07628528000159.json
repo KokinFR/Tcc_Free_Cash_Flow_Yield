@@ -1,0 +1,2182 @@
+{
+  "run_id": "20261115T083709_7327e5f0",
+  "scenario": "current",
+  "company": {
+    "cnpj": "07628528000159",
+    "cvm": "020036",
+    "name": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+    "sector": "Agricultura (Açúcar, Álcool e Cana)",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "07628528000159",
+      "DT_REFER": "2026-06-30",
+      "VERSAO": "1",
+      "DENOM_CIA": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+      "CD_CVM": "020036",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "161221",
+      "DT_RECEB": "2026-09-03",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=161221",
+      "archive": "dfp_cia_aberta_2026.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "020036"
+      ],
+      "exercise": "2026",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 176219000.0,
+      "capex": 119310000.0,
+      "fcf": 56909000.0,
+      "period": {
+        "start": "2025-07-01",
+        "end": "2026-06-30",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "176219.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 176219000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-113446.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -113446000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Adições ao imobilizado e intangível",
+          "raw_value": "-63912.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -63912000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 63912000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "Adições às propriedades para investimento",
+          "raw_value": "-55398.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -55398000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "20-F identifica desembolsos em obras, benfeitorias e preparo de terras, separados de títulos financeiros e de reincorporação sem caixa. Manter FCO CVM de 176219 MIL e deduzir 55398 MIL uma vez, além de 63912 MIL de imobilizado/intangível. A SEC apresenta os 55398 MIL nas operações: 176219 - 55398 = 120821 MIL; ambas as apresentações resultam em FCF de 56909 MIL.",
+          "review_source": "https://www.sec.gov/Archives/edgar/data/1499849/000121390026114187/ea0309497-20f_brasilagro.htm",
+          "review": {
+            "decision": "include",
+            "reason": "20-F identifica desembolsos em obras, benfeitorias e preparo de terras, separados de títulos financeiros e de reincorporação sem caixa. Manter FCO CVM de 176219 MIL e deduzir 55398 MIL uma vez, além de 63912 MIL de imobilizado/intangível. A SEC apresenta os 55398 MIL nas operações: 176219 - 55398 = 120821 MIL; ambas as apresentações resultam em FCF de 56909 MIL.",
+            "source": "https://www.sec.gov/Archives/edgar/data/1499849/000121390026114187/ea0309497-20f_brasilagro.htm",
+            "location": "20-F exercício 30/06/2026, item 5.B Sources and Uses of Funds e Capital Expenditures (p. 72 e 75); DFC F-8/R7; CVM DFP161221 6.02.02",
+            "description": "Adições às propriedades para investimento",
+            "raw_value": "-55398.0000000000",
+            "scale": "MIL",
+            "currency": "REAL",
+            "sign": "negative",
+            "reviewed_at": "2026-11-13",
+            "valid_until": "2027-11-13",
+            "revalidate_on": "qualquer mudança de documento, versão, conta, valor ou descrição; no máximo na validade"
+          },
+          "economic_decision": "include",
+          "capex_contribution": 55398000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.03",
+          "description": "Resgate (aplicação) em títulos e valores mobiliários, líquido",
+          "raw_value": "5864.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 5864000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.04",
+          "description": "Dividendos recebidos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.05",
+          "description": "Aumento de investimento e participações",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.06",
+          "description": "Adiantamento para futuro aumento de capital",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.07",
+          "description": "Caixa recebido por venda de fazendas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.08",
+          "description": "Caixa adquirido em combinação de negócios",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.09",
+          "description": "Aquisição de investimento e participações",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.10",
+          "description": "Aquisições - combinações de negócios",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "observations": [
+        {
+          "code": "6.02.04",
+          "description": "Dividendos recebidos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.05",
+          "description": "Aumento de investimento e participações",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.06",
+          "description": "Adiantamento para futuro aumento de capital",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional"
+        },
+        {
+          "code": "6.02.07",
+          "description": "Caixa recebido por venda de fazendas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Receita de alienação não é desembolso de aquisição"
+        },
+        {
+          "code": "6.02.08",
+          "description": "Caixa adquirido em combinação de negócios",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.09",
+          "description": "Aquisição de investimento e participações",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.10",
+          "description": "Aquisições - combinações de negócios",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        }
+      ],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "07.628.528/0001-59",
+        "DT_REFER": "2026-06-30",
+        "VERSAO": "1",
+        "DENOM_CIA": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "102683444",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "102683444",
+        "QT_ACAO_ORDIN_TESOURO": "3067987",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "3067987"
+      }
+    ],
+    "market": {
+      "market_cap": 1814993558.139494,
+      "partial_value": 1814993558.139494,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "AGRO3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 158785, referência 2026-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": 102683444,
+          "treasury": 3067987,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+          "quantity_location": "DFP composição de capital ID161221 e FRE ID162033 / capital ID359998",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "07.628.528/0001-59",
+              "DT_REFER": "2026-06-30",
+              "VERSAO": "1",
+              "DENOM_CIA": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "102683444",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "102683444",
+              "QT_ACAO_ORDIN_TESOURO": "3067987",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "3067987"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "07.628.528/0001-59",
+                "Data_Referencia": "2026-06-30",
+                "Versao": "9",
+                "ID_Documento": "162033",
+                "Nome_Companhia": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+                "ID_Capital_Social": "359998",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2021-05-14",
+                "Valor_Capital": "1587987665.07",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "102683444",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "102683444"
+              }
+            ],
+            "fre_sha256": "265910f4bda88a4fa39d54132c5848555ccabcb5d9a3cd5d4af1e7032ec81f9b",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2026-06-30",
+          "position_valid_to": "2026-06-30",
+          "position_records": [
+            {
+              "cnpj": "07628528000159",
+              "document_id": "161221",
+              "reference": "2026-06-30",
+              "version": "1",
+              "position_date": "2026-06-30",
+              "valid_from": "2026-06-30",
+              "valid_to": "2026-06-30",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": 102683444,
+              "treasury": 3067987,
+              "scale": "1",
+              "precision": "exact_cross_source",
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+              "location": "DFP composição de capital ID161221 e FRE ID162033 / capital ID359998",
+              "unit_evidence": {
+                "method": "exact_cross_source_counts",
+                "dfp_raw": {
+                  "CNPJ_CIA": "07.628.528/0001-59",
+                  "DT_REFER": "2026-06-30",
+                  "VERSAO": "1",
+                  "DENOM_CIA": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "102683444",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "102683444",
+                  "QT_ACAO_ORDIN_TESOURO": "3067987",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "3067987"
+                },
+                "fre_records": [
+                  {
+                    "CNPJ_Companhia": "07.628.528/0001-59",
+                    "Data_Referencia": "2026-06-30",
+                    "Versao": "9",
+                    "ID_Documento": "162033",
+                    "Nome_Companhia": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+                    "ID_Capital_Social": "359998",
+                    "Tipo_Capital": "Capital Integralizado",
+                    "Data_Autorizacao_Aprovacao": "2021-05-14",
+                    "Valor_Capital": "1587987665.07",
+                    "Prazo_Integralizacao": "",
+                    "Quantidade_Acoes_Ordinarias": "102683444",
+                    "Quantidade_Acoes_Preferenciais": "0",
+                    "Quantidade_Total_Acoes": "102683444"
+                  }
+                ],
+                "fre_sha256": "265910f4bda88a4fa39d54132c5848555ccabcb5d9a3cd5d4af1e7032ec81f9b",
+                "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+              },
+              "ingestion_mode": "automatic_cvm_reconciliation",
+              "capital_record_id": "41fb76c8ae5d1216031899e3241eb3b54c7d058ecc871957b643175d43075f1a"
+            }
+          ],
+          "position_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+              "location": "DFP composição de capital ID161221 e FRE ID162033 / capital ID359998",
+              "record_id": "41fb76c8ae5d1216031899e3241eb3b54c7d058ecc871957b643175d43075f1a",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+              "location": "DFP composição de capital ID161221 e FRE ID162033 / capital ID359998",
+              "record_id": "41fb76c8ae5d1216031899e3241eb3b54c7d058ecc871957b643175d43075f1a",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "price": 18.219999313354492,
+          "price_date": "2026-06-30",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/AGRO3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "AGRO3",
+            "symbol": "AGRO3.SA",
+            "date": "2026-06-30",
+            "price": 18.219999313354492,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-15T03:01:42.370378+00:00",
+            "source": "https://finance.yahoo.com/quote/AGRO3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "18.219999313354492",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-15",
+            "params": {
+              "start": "2026-06-16",
+              "end": "2026-11-16",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "exchange_timezone": "America/Sao_Paulo",
+            "collection_local_date": "2026-11-15",
+            "session_end_at": null,
+            "session_completed": true,
+            "library_version": "1.8.0",
+            "query_id": "33515d2a988a868cb49cee63341f509962da4540be05090a52e7fbfcf7602878",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\33515d2a988a868cb49cee63341f509962da4540be05090a52e7fbfcf7602878_1794711702604520300.json.gz",
+            "snapshot_sha256": "f8d54ad740f051c9dde6e8efab5729eb95afbc3210cc63dcb7ac14f3f013d15a",
+            "from_cache": true,
+            "requested_date": "2026-06-30",
+            "valuation_mode": "retrospective"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [],
+          "yfinance_status": "ok",
+          "outstanding": 99615457,
+          "issued_exact": "102683444",
+          "treasury_exact": "3067987",
+          "outstanding_exact": "99615457",
+          "value": 1814993558.139494,
+          "value_exact": "1814993558.139493923582844"
+        }
+      ],
+      "issues": [],
+      "warnings": [
+        "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+      ],
+      "evidence": {
+        "cnpj": "07628528000159",
+        "document_id": "161221",
+        "reference": "2026-06-30",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "AGRO3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 158785, referência 2026-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": 102683444,
+            "treasury": 3067987,
+            "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+            "quantity_location": "DFP composição de capital ID161221 e FRE ID162033 / capital ID359998",
+            "precision": "exact_cross_source",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "07.628.528/0001-59",
+                "DT_REFER": "2026-06-30",
+                "VERSAO": "1",
+                "DENOM_CIA": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "102683444",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "102683444",
+                "QT_ACAO_ORDIN_TESOURO": "3067987",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "3067987"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "07.628.528/0001-59",
+                  "Data_Referencia": "2026-06-30",
+                  "Versao": "9",
+                  "ID_Documento": "162033",
+                  "Nome_Companhia": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+                  "ID_Capital_Social": "359998",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2021-05-14",
+                  "Valor_Capital": "1587987665.07",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "102683444",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "102683444"
+                }
+              ],
+              "fre_sha256": "265910f4bda88a4fa39d54132c5848555ccabcb5d9a3cd5d4af1e7032ec81f9b",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "position_date": "2026-06-30",
+            "position_valid_to": "2026-06-30",
+            "position_records": [
+              {
+                "cnpj": "07628528000159",
+                "document_id": "161221",
+                "reference": "2026-06-30",
+                "version": "1",
+                "position_date": "2026-06-30",
+                "valid_from": "2026-06-30",
+                "valid_to": "2026-06-30",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": 102683444,
+                "treasury": 3067987,
+                "scale": "1",
+                "precision": "exact_cross_source",
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+                "location": "DFP composição de capital ID161221 e FRE ID162033 / capital ID359998",
+                "unit_evidence": {
+                  "method": "exact_cross_source_counts",
+                  "dfp_raw": {
+                    "CNPJ_CIA": "07.628.528/0001-59",
+                    "DT_REFER": "2026-06-30",
+                    "VERSAO": "1",
+                    "DENOM_CIA": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "102683444",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "102683444",
+                    "QT_ACAO_ORDIN_TESOURO": "3067987",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "3067987"
+                  },
+                  "fre_records": [
+                    {
+                      "CNPJ_Companhia": "07.628.528/0001-59",
+                      "Data_Referencia": "2026-06-30",
+                      "Versao": "9",
+                      "ID_Documento": "162033",
+                      "Nome_Companhia": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+                      "ID_Capital_Social": "359998",
+                      "Tipo_Capital": "Capital Integralizado",
+                      "Data_Autorizacao_Aprovacao": "2021-05-14",
+                      "Valor_Capital": "1587987665.07",
+                      "Prazo_Integralizacao": "",
+                      "Quantidade_Acoes_Ordinarias": "102683444",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "102683444"
+                    }
+                  ],
+                  "fre_sha256": "265910f4bda88a4fa39d54132c5848555ccabcb5d9a3cd5d4af1e7032ec81f9b",
+                  "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+                },
+                "ingestion_mode": "automatic_cvm_reconciliation",
+                "capital_record_id": "41fb76c8ae5d1216031899e3241eb3b54c7d058ecc871957b643175d43075f1a"
+              }
+            ],
+            "position_sources": [
+              {
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+                "location": "DFP composição de capital ID161221 e FRE ID162033 / capital ID359998",
+                "record_id": "41fb76c8ae5d1216031899e3241eb3b54c7d058ecc871957b643175d43075f1a",
+                "capital_document_id": null,
+                "source_reference": null
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+                "location": "DFP composição de capital ID161221 e FRE ID162033 / capital ID359998",
+                "record_id": "41fb76c8ae5d1216031899e3241eb3b54c7d058ecc871957b643175d43075f1a",
+                "capital_document_id": null,
+                "source_reference": null
+              }
+            ],
+            "price": 18.219999313354492,
+            "price_date": "2026-06-30",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/AGRO3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "AGRO3",
+              "symbol": "AGRO3.SA",
+              "date": "2026-06-30",
+              "price": 18.219999313354492,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-15T03:01:42.370378+00:00",
+              "source": "https://finance.yahoo.com/quote/AGRO3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "18.219999313354492",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-15",
+              "params": {
+                "start": "2026-06-16",
+                "end": "2026-11-16",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-15",
+              "session_end_at": null,
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "33515d2a988a868cb49cee63341f509962da4540be05090a52e7fbfcf7602878",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\33515d2a988a868cb49cee63341f509962da4540be05090a52e7fbfcf7602878_1794711702604520300.json.gz",
+              "snapshot_sha256": "f8d54ad740f051c9dde6e8efab5729eb95afbc3210cc63dcb7ac14f3f013d15a",
+              "from_cache": true,
+              "requested_date": "2026-06-30",
+              "valuation_mode": "retrospective"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "07628528000159",
+            "document_id": "161221",
+            "reference": "2026-06-30",
+            "version": "1",
+            "position_date": "2026-06-30",
+            "valid_from": "2026-06-30",
+            "valid_to": "2026-06-30",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 102683444,
+            "treasury": 3067987,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+            "location": "DFP composição de capital ID161221 e FRE ID162033 / capital ID359998",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "07.628.528/0001-59",
+                "DT_REFER": "2026-06-30",
+                "VERSAO": "1",
+                "DENOM_CIA": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "102683444",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "102683444",
+                "QT_ACAO_ORDIN_TESOURO": "3067987",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "3067987"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "07.628.528/0001-59",
+                  "Data_Referencia": "2026-06-30",
+                  "Versao": "9",
+                  "ID_Documento": "162033",
+                  "Nome_Companhia": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+                  "ID_Capital_Social": "359998",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2021-05-14",
+                  "Valor_Capital": "1587987665.07",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "102683444",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "102683444"
+                }
+              ],
+              "fre_sha256": "265910f4bda88a4fa39d54132c5848555ccabcb5d9a3cd5d4af1e7032ec81f9b",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation",
+            "capital_record_id": "41fb76c8ae5d1216031899e3241eb3b54c7d058ecc871957b643175d43075f1a"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2026-06-30",
+            "basis": "same_quote_date",
+            "available_dates": [
+              "2026-06-30"
+            ],
+            "records": [
+              {
+                "cnpj": "07628528000159",
+                "document_id": "161221",
+                "reference": "2026-06-30",
+                "version": "1",
+                "position_date": "2026-06-30",
+                "valid_from": "2026-06-30",
+                "valid_to": "2026-06-30",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": 102683444,
+                "treasury": 3067987,
+                "scale": "1",
+                "precision": "exact_cross_source",
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+                "location": "DFP composição de capital ID161221 e FRE ID162033 / capital ID359998",
+                "unit_evidence": {
+                  "method": "exact_cross_source_counts",
+                  "dfp_raw": {
+                    "CNPJ_CIA": "07.628.528/0001-59",
+                    "DT_REFER": "2026-06-30",
+                    "VERSAO": "1",
+                    "DENOM_CIA": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "102683444",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "102683444",
+                    "QT_ACAO_ORDIN_TESOURO": "3067987",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "3067987"
+                  },
+                  "fre_records": [
+                    {
+                      "CNPJ_Companhia": "07.628.528/0001-59",
+                      "Data_Referencia": "2026-06-30",
+                      "Versao": "9",
+                      "ID_Documento": "162033",
+                      "Nome_Companhia": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+                      "ID_Capital_Social": "359998",
+                      "Tipo_Capital": "Capital Integralizado",
+                      "Data_Autorizacao_Aprovacao": "2021-05-14",
+                      "Valor_Capital": "1587987665.07",
+                      "Prazo_Integralizacao": "",
+                      "Quantidade_Acoes_Ordinarias": "102683444",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "102683444"
+                    }
+                  ],
+                  "fre_sha256": "265910f4bda88a4fa39d54132c5848555ccabcb5d9a3cd5d4af1e7032ec81f9b",
+                  "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+                },
+                "ingestion_mode": "automatic_cvm_reconciliation",
+                "capital_record_id": "41fb76c8ae5d1216031899e3241eb3b54c7d058ecc871957b643175d43075f1a"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "41fb76c8ae5d1216031899e3241eb3b54c7d058ecc871957b643175d43075f1a"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2026-06-30",
+            "position_valid_to": "2026-06-30"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "retrospective",
+        "valuation_date": "2026-06-30",
+        "position_date": "2026-06-30",
+        "position_valid_to": "2026-06-30",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+        "capital_scale_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+            "location": "DFP composição de capital ID161221 e FRE ID162033 / capital ID359998",
+            "record_id": "41fb76c8ae5d1216031899e3241eb3b54c7d058ecc871957b643175d43075f1a"
+          }
+        ],
+        "capital_scale_basis": "documented_sources_agree_on_units",
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "AGRO3",
+            "from_date": "2026-06-30",
+            "to_date": "2026-06-30",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "AGRO3",
+            "from_date": "2026-06-30",
+            "to_date": "2026-06-30",
+            "quote_date_basis": "class_price",
+            "verified": true,
+            "mode": "same_position",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2026-06-30",
+          "2026-06-30"
+        ],
+        "events_review": "Posições documentais e fechamentos na mesma data; sem transporte temporal de quantidades.",
+        "events_review_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+        "events_location": "DFP composição de capital ID161221 e FRE ID162033 / capital ID359998",
+        "events_interval": [
+          "2026-06-30",
+          "2026-06-30"
+        ],
+        "events_reviews_applicable": []
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": true,
+        "capital_date": true
+      },
+      "valuation_state": "complete",
+      "reconstruction_state": "complete",
+      "component_coverage": {
+        "expected_classes": 1,
+        "valued_classes": 1,
+        "invalid_component": false
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "partial_value_exact": "1814993558.139493923582844",
+      "market_cap_exact": "1814993558.139493923582844",
+      "valuation_date": "2026-06-30",
+      "position_date": "2026-06-30",
+      "quote_dates": [
+        "2026-06-30"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "source_research": []
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "current",
+      "requested_date": "2026-06-30",
+      "assessment_date": "2026-06-30",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-06-30",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "AGRO3",
+            "ticker_original": "AGRO3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 158785, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-06-30",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2006-04-25",
+            "DT_CANCEL": "",
+            "DT_REG": "2006-04-25",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": 3.1354932222644383,
+    "valuation_mode": "retrospective",
+    "scenario": "current",
+    "yield_percent": 3.1354932222644383,
+    "status": "calculado",
+    "issues": [],
+    "warnings": [
+      "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+    ],
+    "tickers": [
+      "AGRO3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "complete",
+        "label": "Indicador completo",
+        "codes": []
+      },
+      "causes": [],
+      "consequences": [],
+      "all_issues": [],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": 60
+  },
+  "requirements": {
+    "cnpj": "07628528000159",
+    "cvm": "020036",
+    "name": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+    "scenario": "current",
+    "valuation_date": "2026-06-30",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "07628528000159",
+      "DT_REFER": "2026-06-30",
+      "VERSAO": "1",
+      "DENOM_CIA": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+      "CD_CVM": "020036",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "161221",
+      "DT_RECEB": "2026-09-03",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=161221",
+      "archive": "dfp_cia_aberta_2026.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "020036"
+      ],
+      "exercise": "2026",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-07-01",
+      "end": "2026-06-30",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2026",
+    "fco": 176219000.0,
+    "capex": 119310000.0,
+    "fcf": 56909000.0,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": true,
+    "accounting_status": "validated",
+    "accounting_issues": [],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "176219.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 176219000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "-113446.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -113446000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Adições ao imobilizado e intangível",
+        "raw_value": "-63912.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -63912000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 63912000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.02",
+        "description": "Adições às propriedades para investimento",
+        "raw_value": "-55398.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -55398000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 55398000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "20-F identifica desembolsos em obras, benfeitorias e preparo de terras, separados de títulos financeiros e de reincorporação sem caixa. Manter FCO CVM de 176219 MIL e deduzir 55398 MIL uma vez, além de 63912 MIL de imobilizado/intangível. A SEC apresenta os 55398 MIL nas operações: 176219 - 55398 = 120821 MIL; ambas as apresentações resultam em FCF de 56909 MIL.",
+        "normalization_issue": null,
+        "review_source": "https://www.sec.gov/Archives/edgar/data/1499849/000121390026114187/ea0309497-20f_brasilagro.htm"
+      },
+      {
+        "code": "6.02.03",
+        "description": "Resgate (aplicação) em títulos e valores mobiliários, líquido",
+        "raw_value": "5864.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 5864000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.04",
+        "description": "Dividendos recebidos",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.05",
+        "description": "Aumento de investimento e participações",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.06",
+        "description": "Adiantamento para futuro aumento de capital",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.07",
+        "description": "Caixa recebido por venda de fazendas",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Receita de alienação não é desembolso de aquisição",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.08",
+        "description": "Caixa adquirido em combinação de negócios",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.09",
+        "description": "Aquisição de investimento e participações",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.10",
+        "description": "Aquisições - combinações de negócios",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "current",
+      "requested_date": "2026-06-30",
+      "assessment_date": "2026-06-30",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-06-30",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "AGRO3",
+            "ticker_original": "AGRO3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 158785, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-06-30",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2006-04-25",
+            "DT_CANCEL": "",
+            "DT_REG": "2006-04-25",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "complete",
+        "label": "Indicador completo",
+        "codes": []
+      },
+      "causes": [],
+      "consequences": [],
+      "all_issues": [],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "complete",
+    "valuation_state": "complete",
+    "reconstruction_state": "complete",
+    "component_coverage": {
+      "expected_classes": 1,
+      "valued_classes": 1,
+      "invalid_component": false
+    },
+    "accounting_observations": [
+      {
+        "code": "6.02.04",
+        "description": "Dividendos recebidos",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.05",
+        "description": "Aumento de investimento e participações",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.06",
+        "description": "Adiantamento para futuro aumento de capital",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional"
+      },
+      {
+        "code": "6.02.07",
+        "description": "Caixa recebido por venda de fazendas",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Receita de alienação não é desembolso de aquisição"
+      },
+      {
+        "code": "6.02.08",
+        "description": "Caixa adquirido em combinação de negócios",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.09",
+        "description": "Aquisição de investimento e participações",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.10",
+        "description": "Aquisições - combinações de negócios",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      }
+    ],
+    "accounting_observation_count": 7,
+    "accounting_blocking_item_count": 0,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": true,
+      "identity": true,
+      "quantities": true,
+      "prices": true,
+      "events": true,
+      "capital_date": true
+    },
+    "scale_valid": true,
+    "capital_scale": 1.0,
+    "capital_position_date": "2026-06-30",
+    "capital_valid_to": "2026-06-30",
+    "capital_scale_sources": [
+      {
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+        "location": "DFP composição de capital ID161221 e FRE ID162033 / capital ID359998",
+        "record_id": "41fb76c8ae5d1216031899e3241eb3b54c7d058ecc871957b643175d43075f1a"
+      }
+    ],
+    "capital_scale_basis": "documented_sources_agree_on_units",
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2026-06-30",
+        "position_valid_to": "2026-06-30"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "07.628.528/0001-59",
+        "DT_REFER": "2026-06-30",
+        "VERSAO": "1",
+        "DENOM_CIA": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "102683444",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "102683444",
+        "QT_ACAO_ORDIN_TESOURO": "3067987",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "3067987"
+      }
+    ],
+    "capital_reconciliation": null,
+    "assets": [
+      {
+        "cnpj": "07628528000159",
+        "cvm": "020036",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "AGRO3",
+        "ticker_original": "AGRO3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "149147",
+        "source_reference": "2025-01-01",
+        "source_version": "1",
+        "source_trading_from": "2006-05-02",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 149147, referência 2025-01-01, versão 1",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "07628528000159",
+        "cvm": "020036",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "AGRO3",
+        "ticker_original": "AGRO3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "158785",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2006-05-02",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 158785, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "07628528000159",
+        "cvm": "020036",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "AGRO3",
+        "ticker_original": "AGRO3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "158785",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2006-05-02",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 158785, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "AGRO3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "identity_conflict": false,
+        "issued": 102683444,
+        "issued_exact": "102683444",
+        "treasury": 3067987,
+        "treasury_exact": "3067987",
+        "outstanding": 99615457,
+        "outstanding_exact": "99615457",
+        "precision": "exact_cross_source",
+        "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+        "quantity_location": "DFP composição de capital ID161221 e FRE ID162033 / capital ID359998",
+        "position_date": "2026-06-30",
+        "position_valid_to": "2026-06-30",
+        "position_basis": null,
+        "position_time": null,
+        "position_timezone": null,
+        "price": 18.219999313354492,
+        "price_date": "2026-06-30",
+        "price_provider": "yfinance",
+        "price_source": "https://finance.yahoo.com/quote/AGRO3.SA/history/",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": "1814993558.139493923582844",
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": "2026-06-30",
+        "quote_collected_at": "2026-11-15T03:01:42.370378+00:00",
+        "adjustment_basis": "reconstructed_trade_date",
+        "unit_evidence": {
+          "method": "exact_cross_source_counts",
+          "dfp_raw": {
+            "CNPJ_CIA": "07.628.528/0001-59",
+            "DT_REFER": "2026-06-30",
+            "VERSAO": "1",
+            "DENOM_CIA": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "102683444",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "102683444",
+            "QT_ACAO_ORDIN_TESOURO": "3067987",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "3067987"
+          },
+          "fre_records": [
+            {
+              "CNPJ_Companhia": "07.628.528/0001-59",
+              "Data_Referencia": "2026-06-30",
+              "Versao": "9",
+              "ID_Documento": "162033",
+              "Nome_Companhia": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+              "ID_Capital_Social": "359998",
+              "Tipo_Capital": "Capital Integralizado",
+              "Data_Autorizacao_Aprovacao": "2021-05-14",
+              "Valor_Capital": "1587987665.07",
+              "Prazo_Integralizacao": "",
+              "Quantidade_Acoes_Ordinarias": "102683444",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "102683444"
+            }
+          ],
+          "fre_sha256": "265910f4bda88a4fa39d54132c5848555ccabcb5d9a3cd5d4af1e7032ec81f9b",
+          "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+        },
+        "position_records": [
+          {
+            "cnpj": "07628528000159",
+            "document_id": "161221",
+            "reference": "2026-06-30",
+            "version": "1",
+            "position_date": "2026-06-30",
+            "valid_from": "2026-06-30",
+            "valid_to": "2026-06-30",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 102683444,
+            "treasury": 3067987,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+            "location": "DFP composição de capital ID161221 e FRE ID162033 / capital ID359998",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "07.628.528/0001-59",
+                "DT_REFER": "2026-06-30",
+                "VERSAO": "1",
+                "DENOM_CIA": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "102683444",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "102683444",
+                "QT_ACAO_ORDIN_TESOURO": "3067987",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "3067987"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "07.628.528/0001-59",
+                  "Data_Referencia": "2026-06-30",
+                  "Versao": "9",
+                  "ID_Documento": "162033",
+                  "Nome_Companhia": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+                  "ID_Capital_Social": "359998",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2021-05-14",
+                  "Valor_Capital": "1587987665.07",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "102683444",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "102683444"
+                }
+              ],
+              "fre_sha256": "265910f4bda88a4fa39d54132c5848555ccabcb5d9a3cd5d4af1e7032ec81f9b",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation",
+            "capital_record_id": "41fb76c8ae5d1216031899e3241eb3b54c7d058ecc871957b643175d43075f1a"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": null,
+        "capital_document_id": null,
+        "capital_document_type": null,
+        "capital_document_version": null,
+        "position_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+            "location": "DFP composição de capital ID161221 e FRE ID162033 / capital ID359998",
+            "record_id": "41fb76c8ae5d1216031899e3241eb3b54c7d058ecc871957b643175d43075f1a",
+            "capital_document_id": null,
+            "source_reference": null
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+            "location": "DFP composição de capital ID161221 e FRE ID162033 / capital ID359998",
+            "record_id": "41fb76c8ae5d1216031899e3241eb3b54c7d058ecc871957b643175d43075f1a",
+            "capital_document_id": null,
+            "source_reference": null
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": "ok"
+      }
+    ],
+    "quote_dates": [
+      "2026-06-30"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [],
+    "events": {
+      "verified": true,
+      "reason": "Posições documentais e fechamentos na mesma data; sem transporte temporal de quantidades.",
+      "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+      "interval": [
+        "2026-06-30",
+        "2026-06-30"
+      ],
+      "required_interval": [
+        "2026-06-30",
+        "2026-06-30"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "AGRO3",
+          "position_date": "2026-06-30",
+          "quote_date": "2026-06-30",
+          "required_interval": [
+            "2026-06-30",
+            "2026-06-30"
+          ],
+          "direction": "same_date",
+          "needs_reconciliation": false
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "AGRO3",
+          "from_date": "2026-06-30",
+          "to_date": "2026-06-30",
+          "quote_date_basis": "class_price",
+          "verified": true,
+          "mode": "same_position",
+          "reviews": [],
+          "capital_invariance_verified": false,
+          "capital_invariance_reviews": []
+        }
+      ],
+      "location": "DFP composição de capital ID161221 e FRE ID162033 / capital ID359998",
+      "reviews": []
+    },
+    "missing_evidence": [],
+    "source_research": [],
+    "quote_date_audit": [],
+    "market_cap": 1814993558.139494,
+    "partial_value": 1814993558.139494,
+    "yield_percent": 3.1354932222644383,
+    "supplier_estimates": [],
+    "issues": [],
+    "warnings": [
+      "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+    ]
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false,
+  "stage10_supplementary_research": [],
+  "active_information_missing": []
+}

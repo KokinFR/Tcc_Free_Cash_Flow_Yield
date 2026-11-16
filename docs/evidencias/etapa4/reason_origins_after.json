@@ -1,0 +1,986 @@
+{
+  "checked_at": "2026-11-13T19:05:25.683578+00:00",
+  "scope": "snapshots finais; contagens não se somam porque motivos se sobrepõem",
+  "runs": {
+    "current": "20261113T155704_72cd0900",
+    "latest": "20261113T160226_996e638f"
+  },
+  "categories": [
+    {
+      "prefix": "capex_ambiguo",
+      "source_file": "src/fcf/accounting.py",
+      "function": "analyze_cashflow",
+      "source_line_hints_at_audit": [
+        161
+      ],
+      "condition": "Subconta 6.02 continua economicamente ambígua e tem valor relevante ou desconhecido; composição líquida/compensada pode requerer abertura mesmo com resultado zero.",
+      "evidence_required": "Descrição/contexto/revisão que identifique aquisição operacional bruta ou exclusão.",
+      "frequency": {
+        "current": 451,
+        "latest": 451
+      }
+    },
+    {
+      "prefix": "capex_conflito_de_sinal",
+      "source_file": "src/fcf/accounting.py",
+      "function": "analyze_cashflow",
+      "source_line_hints_at_audit": [
+        169
+      ],
+      "condition": "Aquisições incluídas possuem sinais positivos e negativos no mesmo total sem revisão que esclareça.",
+      "evidence_required": "Convenção e natureza dos fluxos compatíveis; não compensar desembolsos silenciosamente.",
+      "frequency": {
+        "current": 1,
+        "latest": 1
+      }
+    },
+    {
+      "prefix": "capex_nao_identificado",
+      "source_file": "src/fcf/accounting.py",
+      "function": "analyze_cashflow",
+      "source_line_hints_at_audit": [
+        165
+      ],
+      "condition": "Não há subconta incluída como aquisição operacional após classificação e tratamento da hierarquia.",
+      "evidence_required": "Aquisição identificada ou prova explícita de CAPEX zero; total 6.02 não substitui.",
+      "frequency": {
+        "current": 443,
+        "latest": 443
+      }
+    },
+    {
+      "prefix": "capex_zero_liquido_sem_abertura",
+      "source_file": "src/fcf/accounting.py",
+      "function": "analyze_cashflow",
+      "source_line_hints_at_audit": [
+        148
+      ],
+      "condition": "Zero em rubrica explicitamente mista de aquisição e alienação sem abertura dos componentes brutos.",
+      "evidence_required": "Separação documental; zero genérico ou palavra líquido isolada não aciona o veto.",
+      "frequency": {
+        "current": 5,
+        "latest": 5
+      }
+    },
+    {
+      "prefix": "classe",
+      "source_file": "src/fcf/market.py",
+      "function": "validate_market",
+      "source_line_hints_at_audit": [
+        10,
+        15,
+        20,
+        21,
+        22,
+        23,
+        24,
+        34,
+        44,
+        46,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        74,
+        96
+      ],
+      "condition": "Falha de preço/identidade do fornecedor/moeda/ajuste/data ou classe não negociada, por classe. Ver sufixo de cada motivo.",
+      "evidence_required": "Preço positivo BRL, sem ajuste incompatível, fonte e pregão compatível com o cenário.",
+      "frequency": {
+        "current": 57,
+        "latest": 42
+      }
+    },
+    {
+      "prefix": "classes_capital_nao_reconciliadas",
+      "source_file": "src/fcf/market.py",
+      "function": "validate_market",
+      "source_line_hints_at_audit": [
+        68
+      ],
+      "condition": "Evidência não declara todas as classes verificadas e/ou falta fonte das classes; build_evidence não encontrou posições necessárias.",
+      "evidence_required": "Fechamento do conjunto de classes documentado, incluindo especiais sem negociação.",
+      "frequency": {
+        "current": 184,
+        "latest": 188
+      }
+    },
+    {
+      "prefix": "classes_duplicadas_ou_ausentes",
+      "source_file": "src/fcf/market.py",
+      "function": "validate_market",
+      "source_line_hints_at_audit": [
+        22
+      ],
+      "condition": "Lista de classes vazia, IDs de classe repetidos ou ticker duplicado dentro da evidência.",
+      "evidence_required": "Classes e identidades unívocas; não duplicar capital por ativos sobrepostos.",
+      "frequency": {
+        "current": 1,
+        "latest": 1
+      }
+    },
+    {
+      "prefix": "composicao_capital_ausente",
+      "source_file": "src/fcf/market.py",
+      "function": "validate_market",
+      "source_line_hints_at_audit": [
+        13
+      ],
+      "condition": "capital_rows não contém uma única linha da composição da identidade selecionada (zero linhas neste motivo).",
+      "evidence_required": "CNPJ/referência/versão e código CVM compatíveis, sem substituir versão.",
+      "frequency": {
+        "current": 338,
+        "latest": 333
+      }
+    },
+    {
+      "prefix": "consolidado_sem_conteudo_aplicabilidade_nao_comprovada",
+      "source_file": "src/fcf/statements.py",
+      "function": "select_statement",
+      "source_line_hints_at_audit": [
+        47
+      ],
+      "condition": "Quadro consolidado existe, mas não tem conteúdo útil e não há revisão válida que resolva escopo.",
+      "evidence_required": "Revisão societária documental; não escolher individual por valor maior.",
+      "frequency": {
+        "current": 2,
+        "latest": 2
+      }
+    },
+    {
+      "prefix": "conta_duplicada_mesmo_documento",
+      "source_file": "src/fcf/accounting.py",
+      "function": "analyze_cashflow",
+      "source_line_hints_at_audit": [
+        78
+      ],
+      "condition": "Código de conta relevante aparece mais de uma vez na mesma DFC/coluna ÚLTIMO.",
+      "evidence_required": "Unicidade/explicação documental; não somar duplicatas automaticamente.",
+      "frequency": {
+        "current": 3,
+        "latest": 3
+      }
+    },
+    {
+      "prefix": "cotacoes_compativeis_ausentes",
+      "source_file": "src/fcf/market.py",
+      "function": "validate_market",
+      "source_line_hints_at_audit": [
+        15
+      ],
+      "condition": "Retorno antecipado quando compose_evidence não produziu evidência de mercado para documento/data.",
+      "evidence_required": "Identidade vigente e cotação aplicável; ausência genérica não significa preço zero.",
+      "frequency": {
+        "current": 588,
+        "latest": 573
+      }
+    },
+    {
+      "prefix": "dfc_documento_selecionado_ausente",
+      "source_file": "src/fcf/accounting.py",
+      "function": "analyze_cashflow",
+      "source_line_hints_at_audit": [
+        55
+      ],
+      "condition": "Frame vazio: a versão selecionada não foi encontrada ou select_statement não pôde escolher demonstração.",
+      "evidence_required": "Conteúdo da DFC da identidade exata e aplicabilidade do quadro.",
+      "frequency": {
+        "current": 5,
+        "latest": 5
+      }
+    },
+    {
+      "prefix": "dfc_individual_incompleta",
+      "source_file": "src/fcf/statements.py",
+      "function": "select_statement",
+      "source_line_hints_at_audit": [
+        63
+      ],
+      "condition": "Escopo individual aplicável, mas nenhum método tem conteúdo útil ou prova explícita de DFC zero.",
+      "evidence_required": "DFC individual pertinente e dados necessários preenchidos.",
+      "frequency": {
+        "current": 3,
+        "latest": 3
+      }
+    },
+    {
+      "prefix": "dfc_integralmente_zerada_exige_comprovacao",
+      "source_file": "src/fcf/statements.py",
+      "function": "select_statement",
+      "source_line_hints_at_audit": [
+        65
+      ],
+      "condition": "Método do escopo aplicável contém somente zeros, sem revisão zero_validated válida.",
+      "evidence_required": "Prova de preenchimento/aplicabilidade; não confundir quadro zerado com FCO zero legítimo.",
+      "frequency": {
+        "current": 3,
+        "latest": 3
+      }
+    },
+    {
+      "prefix": "entregas_mesmo_dia_referencias_distintas",
+      "source_file": "src/fcf/selection.py",
+      "function": "select_documents",
+      "source_line_hints_at_audit": [
+        33
+      ],
+      "condition": "Última data de recebimento tem mais de uma referência; índice diário não prova ordem intradiária.",
+      "evidence_required": "Ordem/documento inequívoco; não desempatar referências pelo número da versão.",
+      "frequency": {
+        "current": 4,
+        "latest": 4
+      }
+    },
+    {
+      "prefix": "escala_quantidade_nao_verificada",
+      "source_file": "src/fcf/market.py",
+      "function": "validate_market",
+      "source_line_hints_at_audit": [
+        15,
+        29
+      ],
+      "condition": "Sem escala acionária explícita comprovada nem revisão exata válida; também emitida no retorno antecipado sem evidência.",
+      "evidence_required": "Fonte própria da unidade/precisão, distinta de ESCALA_MOEDA.",
+      "frequency": {
+        "current": 772,
+        "latest": 761
+      }
+    },
+    {
+      "prefix": "eventos_societarios_nao_verificados",
+      "source_file": "src/fcf/market.py",
+      "function": "validate_market",
+      "source_line_hints_at_audit": [
+        31
+      ],
+      "condition": "events_review e/ou events_review_source não foram comprovados por build_evidence no intervalo pertinente.",
+      "evidence_required": "Revisão com fonte/intervalo; posição e todas as cotações na mesma data dispensam transporte.",
+      "frequency": {
+        "current": 307,
+        "latest": 314
+      }
+    },
+    {
+      "prefix": "identidade_ativo_classe_nao_verificada",
+      "source_file": "src/fcf/market.py",
+      "function": "validate_market",
+      "source_line_hints_at_audit": [
+        15,
+        24
+      ],
+      "condition": "Classes não únicas, espécie fora de ON/PN, classe/fonte ausente, ticker ausente sem identificação de não negociada, ou conflito; também retorno sem evidência.",
+      "evidence_required": "Mapeamento documental de CNPJ/CVM/classe/ativo e vigência.",
+      "frequency": {
+        "current": 589,
+        "latest": 574
+      }
+    },
+    {
+      "prefix": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+      "source_file": "src/fcf/market.py",
+      "function": "validate_market",
+      "source_line_hints_at_audit": [
+        89
+      ],
+      "condition": "No latest, data/limite de validade da posição não incluem todos os pregões efetivos (ou faltam/ são inválidos).",
+      "evidence_required": "Posição e eventos até o pregão escolhido; conciliação aritmética anual não demonstra vigência atual.",
+      "frequency": {
+        "current": 0,
+        "latest": 314
+      }
+    },
+    {
+      "prefix": "quantidade",
+      "source_file": "src/fcf/market.py",
+      "function": "validate_market",
+      "source_line_hints_at_audit": [
+        15,
+        19,
+        29,
+        38,
+        42,
+        74,
+        81,
+        102
+      ],
+      "condition": "Conversão inteira falhou, espécie inválida ou tesouraria excedeu emitidas, por classe.",
+      "evidence_required": "Inteiros exatos não negativos; precisão preservada e tesouraria não superior às emitidas.",
+      "frequency": {
+        "current": 184,
+        "latest": 188
+      }
+    },
+    {
+      "prefix": "sem_acao_b3_identificada_no_cadastro_da_data",
+      "source_file": "src/fcf/pipeline.py",
+      "function": "_process",
+      "source_line_hints_at_audit": [
+        137
+      ],
+      "condition": "trading_status=no_equity_identified e nenhuma evidência de mercado: substitui os erros genéricos de mercado por ausência de ação na data.",
+      "evidence_required": "Cadastro FCA da data/ano; não é erro contábil.",
+      "frequency": {
+        "current": 317,
+        "latest": 332
+      }
+    },
+    {
+      "prefix": "valor_mercado_incompleto_precos",
+      "source_file": "src/fcf/market.py",
+      "function": "validate_market",
+      "source_line_hints_at_audit": [
+        103
+      ],
+      "condition": "checks.prices=false porque falta preço válido de classe líquida necessária ou as classes têm pregões diferentes.",
+      "evidence_required": "Todas as classes necessárias com cotações na mesma data compatível.",
+      "frequency": {
+        "current": 57,
+        "latest": 42
+      }
+    },
+    {
+      "prefix": "valor_mercado_incompleto_quantidades",
+      "source_file": "src/fcf/market.py",
+      "function": "validate_market",
+      "source_line_hints_at_audit": [
+        102
+      ],
+      "condition": "checks.quantities=false após integração, completude das classes, escala e reconciliação do capital.",
+      "evidence_required": "Todas as contagens emitidas/tesouraria por classe reconciliadas ou revisão exata justificada.",
+      "frequency": {
+        "current": 184,
+        "latest": 188
+      }
+    },
+    {
+      "prefix": "valor_mercado_nao_positivo_finito",
+      "source_file": "src/fcf/market.py",
+      "function": "validate_market",
+      "source_line_hints_at_audit": [
+        101
+      ],
+      "condition": "Soma reconstruída parcial não é finita/positiva; pode ser consequência da falta de quantidades, não sinal de preço zero.",
+      "evidence_required": "Quantidades e preços suficientes para total positivo e finito.",
+      "frequency": {
+        "current": 206,
+        "latest": 204
+      }
+    }
+  ],
+  "reasons": [
+    {
+      "code": "capex_ambiguo:6.02.01",
+      "origin_prefix": "capex_ambiguo",
+      "detail": null,
+      "frequency": {
+        "current": 110,
+        "latest": 110
+      }
+    },
+    {
+      "code": "capex_ambiguo:6.02.02",
+      "origin_prefix": "capex_ambiguo",
+      "detail": null,
+      "frequency": {
+        "current": 113,
+        "latest": 113
+      }
+    },
+    {
+      "code": "capex_ambiguo:6.02.03",
+      "origin_prefix": "capex_ambiguo",
+      "detail": null,
+      "frequency": {
+        "current": 89,
+        "latest": 89
+      }
+    },
+    {
+      "code": "capex_ambiguo:6.02.04",
+      "origin_prefix": "capex_ambiguo",
+      "detail": null,
+      "frequency": {
+        "current": 88,
+        "latest": 88
+      }
+    },
+    {
+      "code": "capex_ambiguo:6.02.05",
+      "origin_prefix": "capex_ambiguo",
+      "detail": null,
+      "frequency": {
+        "current": 71,
+        "latest": 71
+      }
+    },
+    {
+      "code": "capex_ambiguo:6.02.06",
+      "origin_prefix": "capex_ambiguo",
+      "detail": null,
+      "frequency": {
+        "current": 49,
+        "latest": 49
+      }
+    },
+    {
+      "code": "capex_ambiguo:6.02.07",
+      "origin_prefix": "capex_ambiguo",
+      "detail": null,
+      "frequency": {
+        "current": 29,
+        "latest": 29
+      }
+    },
+    {
+      "code": "capex_ambiguo:6.02.08",
+      "origin_prefix": "capex_ambiguo",
+      "detail": null,
+      "frequency": {
+        "current": 40,
+        "latest": 40
+      }
+    },
+    {
+      "code": "capex_ambiguo:6.02.09",
+      "origin_prefix": "capex_ambiguo",
+      "detail": null,
+      "frequency": {
+        "current": 23,
+        "latest": 23
+      }
+    },
+    {
+      "code": "capex_ambiguo:6.02.10",
+      "origin_prefix": "capex_ambiguo",
+      "detail": null,
+      "frequency": {
+        "current": 26,
+        "latest": 26
+      }
+    },
+    {
+      "code": "capex_ambiguo:6.02.11",
+      "origin_prefix": "capex_ambiguo",
+      "detail": null,
+      "frequency": {
+        "current": 24,
+        "latest": 24
+      }
+    },
+    {
+      "code": "capex_ambiguo:6.02.12",
+      "origin_prefix": "capex_ambiguo",
+      "detail": null,
+      "frequency": {
+        "current": 12,
+        "latest": 12
+      }
+    },
+    {
+      "code": "capex_ambiguo:6.02.13",
+      "origin_prefix": "capex_ambiguo",
+      "detail": null,
+      "frequency": {
+        "current": 13,
+        "latest": 13
+      }
+    },
+    {
+      "code": "capex_ambiguo:6.02.14",
+      "origin_prefix": "capex_ambiguo",
+      "detail": null,
+      "frequency": {
+        "current": 12,
+        "latest": 12
+      }
+    },
+    {
+      "code": "capex_ambiguo:6.02.15",
+      "origin_prefix": "capex_ambiguo",
+      "detail": null,
+      "frequency": {
+        "current": 2,
+        "latest": 2
+      }
+    },
+    {
+      "code": "capex_ambiguo:6.02.16",
+      "origin_prefix": "capex_ambiguo",
+      "detail": null,
+      "frequency": {
+        "current": 3,
+        "latest": 3
+      }
+    },
+    {
+      "code": "capex_ambiguo:6.02.17",
+      "origin_prefix": "capex_ambiguo",
+      "detail": null,
+      "frequency": {
+        "current": 3,
+        "latest": 3
+      }
+    },
+    {
+      "code": "capex_ambiguo:6.02.18",
+      "origin_prefix": "capex_ambiguo",
+      "detail": null,
+      "frequency": {
+        "current": 4,
+        "latest": 4
+      }
+    },
+    {
+      "code": "capex_ambiguo:6.02.19",
+      "origin_prefix": "capex_ambiguo",
+      "detail": null,
+      "frequency": {
+        "current": 4,
+        "latest": 4
+      }
+    },
+    {
+      "code": "capex_ambiguo:6.02.20",
+      "origin_prefix": "capex_ambiguo",
+      "detail": null,
+      "frequency": {
+        "current": 2,
+        "latest": 2
+      }
+    },
+    {
+      "code": "capex_conflito_de_sinal",
+      "origin_prefix": "capex_conflito_de_sinal",
+      "detail": null,
+      "frequency": {
+        "current": 1,
+        "latest": 1
+      }
+    },
+    {
+      "code": "capex_nao_identificado",
+      "origin_prefix": "capex_nao_identificado",
+      "detail": null,
+      "frequency": {
+        "current": 443,
+        "latest": 443
+      }
+    },
+    {
+      "code": "capex_zero_liquido_sem_abertura:6.02.01",
+      "origin_prefix": "capex_zero_liquido_sem_abertura",
+      "detail": null,
+      "frequency": {
+        "current": 2,
+        "latest": 2
+      }
+    },
+    {
+      "code": "capex_zero_liquido_sem_abertura:6.02.03",
+      "origin_prefix": "capex_zero_liquido_sem_abertura",
+      "detail": null,
+      "frequency": {
+        "current": 1,
+        "latest": 1
+      }
+    },
+    {
+      "code": "capex_zero_liquido_sem_abertura:6.02.07",
+      "origin_prefix": "capex_zero_liquido_sem_abertura",
+      "detail": null,
+      "frequency": {
+        "current": 1,
+        "latest": 1
+      }
+    },
+    {
+      "code": "capex_zero_liquido_sem_abertura:6.02.09",
+      "origin_prefix": "capex_zero_liquido_sem_abertura",
+      "detail": null,
+      "frequency": {
+        "current": 1,
+        "latest": 1
+      }
+    },
+    {
+      "code": "classe:ON:preco_ausente",
+      "origin_prefix": "classe",
+      "detail": "Nenhuma cotação aplicável, sem estado específico de fornecedor que a explique.",
+      "frequency": {
+        "current": 5,
+        "latest": 1
+      }
+    },
+    {
+      "code": "classe:ON:preco_bruto_brl_invalido",
+      "origin_prefix": "classe",
+      "detail": "Preço não positivo/não finito, moeda não BRL, adjusted diferente de false ou sem fonte.",
+      "frequency": {
+        "current": 1,
+        "latest": 0
+      }
+    },
+    {
+      "code": "classe:ON:yahoo_adjustment_unverified",
+      "origin_prefix": "classe",
+      "detail": "Sem preço selecionado e cobertura de ajustes do fornecedor não comprovada.",
+      "frequency": {
+        "current": 1,
+        "latest": 2
+      }
+    },
+    {
+      "code": "classe:ON:yahoo_identity_conflict",
+      "origin_prefix": "classe",
+      "detail": "Sem preço selecionado e metadados do símbolo/tipo de instrumento divergem da consulta.",
+      "frequency": {
+        "current": 1,
+        "latest": 1
+      }
+    },
+    {
+      "code": "classe:ON:yahoo_sem_historico_ou_fechamento_compativel",
+      "origin_prefix": "classe",
+      "detail": "Sem preço selecionado e última tentativa Yahoo no_history/no_completed_close.",
+      "frequency": {
+        "current": 44,
+        "latest": 34
+      }
+    },
+    {
+      "code": "classe:ONA:preco_ausente",
+      "origin_prefix": "classe",
+      "detail": "Nenhuma cotação aplicável, sem estado específico de fornecedor que a explique.",
+      "frequency": {
+        "current": 1,
+        "latest": 1
+      }
+    },
+    {
+      "code": "classe:ONB:yahoo_sem_historico_ou_fechamento_compativel",
+      "origin_prefix": "classe",
+      "detail": "Sem preço selecionado e última tentativa Yahoo no_history/no_completed_close.",
+      "frequency": {
+        "current": 1,
+        "latest": 0
+      }
+    },
+    {
+      "code": "classe:PN:preco_ausente",
+      "origin_prefix": "classe",
+      "detail": "Nenhuma cotação aplicável, sem estado específico de fornecedor que a explique.",
+      "frequency": {
+        "current": 2,
+        "latest": 0
+      }
+    },
+    {
+      "code": "classe:PN:preco_bruto_brl_invalido",
+      "origin_prefix": "classe",
+      "detail": "Preço não positivo/não finito, moeda não BRL, adjusted diferente de false ou sem fonte.",
+      "frequency": {
+        "current": 1,
+        "latest": 0
+      }
+    },
+    {
+      "code": "classe:PN:yahoo_adjustment_unverified",
+      "origin_prefix": "classe",
+      "detail": "Sem preço selecionado e cobertura de ajustes do fornecedor não comprovada.",
+      "frequency": {
+        "current": 1,
+        "latest": 2
+      }
+    },
+    {
+      "code": "classe:PN:yahoo_sem_historico_ou_fechamento_compativel",
+      "origin_prefix": "classe",
+      "detail": "Sem preço selecionado e última tentativa Yahoo no_history/no_completed_close.",
+      "frequency": {
+        "current": 8,
+        "latest": 6
+      }
+    },
+    {
+      "code": "classe:PNA:yahoo_sem_historico_ou_fechamento_compativel",
+      "origin_prefix": "classe",
+      "detail": "Sem preço selecionado e última tentativa Yahoo no_history/no_completed_close.",
+      "frequency": {
+        "current": 4,
+        "latest": 2
+      }
+    },
+    {
+      "code": "classe:PNB:yahoo_sem_historico_ou_fechamento_compativel",
+      "origin_prefix": "classe",
+      "detail": "Sem preço selecionado e última tentativa Yahoo no_history/no_completed_close.",
+      "frequency": {
+        "current": 4,
+        "latest": 4
+      }
+    },
+    {
+      "code": "classe:PNC:yahoo_sem_historico_ou_fechamento_compativel",
+      "origin_prefix": "classe",
+      "detail": "Sem preço selecionado e última tentativa Yahoo no_history/no_completed_close.",
+      "frequency": {
+        "current": 1,
+        "latest": 1
+      }
+    },
+    {
+      "code": "classe:PNE_GOLDEN:classe_sem_preco_negociado",
+      "origin_prefix": "classe",
+      "detail": "Classe documentada não negociada com quantidade líquida positiva; exige valoração própria, não preço zero nem preço de outra classe.",
+      "frequency": {
+        "current": 1,
+        "latest": 1
+      }
+    },
+    {
+      "code": "classes_capital_nao_reconciliadas",
+      "origin_prefix": "classes_capital_nao_reconciliadas",
+      "detail": null,
+      "frequency": {
+        "current": 184,
+        "latest": 188
+      }
+    },
+    {
+      "code": "classes_duplicadas_ou_ausentes",
+      "origin_prefix": "classes_duplicadas_ou_ausentes",
+      "detail": null,
+      "frequency": {
+        "current": 1,
+        "latest": 1
+      }
+    },
+    {
+      "code": "composicao_capital_ausente",
+      "origin_prefix": "composicao_capital_ausente",
+      "detail": null,
+      "frequency": {
+        "current": 338,
+        "latest": 333
+      }
+    },
+    {
+      "code": "consolidado_sem_conteudo_aplicabilidade_nao_comprovada",
+      "origin_prefix": "consolidado_sem_conteudo_aplicabilidade_nao_comprovada",
+      "detail": null,
+      "frequency": {
+        "current": 2,
+        "latest": 2
+      }
+    },
+    {
+      "code": "conta_duplicada_mesmo_documento",
+      "origin_prefix": "conta_duplicada_mesmo_documento",
+      "detail": null,
+      "frequency": {
+        "current": 3,
+        "latest": 3
+      }
+    },
+    {
+      "code": "cotacoes_compativeis_ausentes",
+      "origin_prefix": "cotacoes_compativeis_ausentes",
+      "detail": null,
+      "frequency": {
+        "current": 588,
+        "latest": 573
+      }
+    },
+    {
+      "code": "dfc_documento_selecionado_ausente",
+      "origin_prefix": "dfc_documento_selecionado_ausente",
+      "detail": null,
+      "frequency": {
+        "current": 5,
+        "latest": 5
+      }
+    },
+    {
+      "code": "dfc_individual_incompleta",
+      "origin_prefix": "dfc_individual_incompleta",
+      "detail": null,
+      "frequency": {
+        "current": 3,
+        "latest": 3
+      }
+    },
+    {
+      "code": "dfc_integralmente_zerada_exige_comprovacao",
+      "origin_prefix": "dfc_integralmente_zerada_exige_comprovacao",
+      "detail": null,
+      "frequency": {
+        "current": 3,
+        "latest": 3
+      }
+    },
+    {
+      "code": "entregas_mesmo_dia_referencias_distintas",
+      "origin_prefix": "entregas_mesmo_dia_referencias_distintas",
+      "detail": null,
+      "frequency": {
+        "current": 4,
+        "latest": 4
+      }
+    },
+    {
+      "code": "escala_quantidade_nao_verificada",
+      "origin_prefix": "escala_quantidade_nao_verificada",
+      "detail": null,
+      "frequency": {
+        "current": 772,
+        "latest": 761
+      }
+    },
+    {
+      "code": "eventos_societarios_nao_verificados",
+      "origin_prefix": "eventos_societarios_nao_verificados",
+      "detail": null,
+      "frequency": {
+        "current": 307,
+        "latest": 314
+      }
+    },
+    {
+      "code": "identidade_ativo_classe_nao_verificada",
+      "origin_prefix": "identidade_ativo_classe_nao_verificada",
+      "detail": null,
+      "frequency": {
+        "current": 589,
+        "latest": 574
+      }
+    },
+    {
+      "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+      "origin_prefix": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+      "detail": null,
+      "frequency": {
+        "current": 0,
+        "latest": 314
+      }
+    },
+    {
+      "code": "quantidade:ON:quantidade_ausente_ou_invalida",
+      "origin_prefix": "quantidade",
+      "detail": "Campo issued/treasury vazio, None, bool ou ilegível; nunca é convertido em zero.",
+      "frequency": {
+        "current": 175,
+        "latest": 181
+      }
+    },
+    {
+      "code": "quantidade:ONA:quantidade_ausente_ou_invalida",
+      "origin_prefix": "quantidade",
+      "detail": "Campo issued/treasury vazio, None, bool ou ilegível; nunca é convertido em zero.",
+      "frequency": {
+        "current": 2,
+        "latest": 2
+      }
+    },
+    {
+      "code": "quantidade:ONB:quantidade_ausente_ou_invalida",
+      "origin_prefix": "quantidade",
+      "detail": "Campo issued/treasury vazio, None, bool ou ilegível; nunca é convertido em zero.",
+      "frequency": {
+        "current": 1,
+        "latest": 0
+      }
+    },
+    {
+      "code": "quantidade:PN:quantidade_ausente_ou_invalida",
+      "origin_prefix": "quantidade",
+      "detail": "Campo issued/treasury vazio, None, bool ou ilegível; nunca é convertido em zero.",
+      "frequency": {
+        "current": 34,
+        "latest": 36
+      }
+    },
+    {
+      "code": "quantidade:PNA:quantidade_ausente_ou_invalida",
+      "origin_prefix": "quantidade",
+      "detail": "Campo issued/treasury vazio, None, bool ou ilegível; nunca é convertido em zero.",
+      "frequency": {
+        "current": 29,
+        "latest": 27
+      }
+    },
+    {
+      "code": "quantidade:PNB:quantidade_ausente_ou_invalida",
+      "origin_prefix": "quantidade",
+      "detail": "Campo issued/treasury vazio, None, bool ou ilegível; nunca é convertido em zero.",
+      "frequency": {
+        "current": 14,
+        "latest": 14
+      }
+    },
+    {
+      "code": "quantidade:PNC:quantidade_ausente_ou_invalida",
+      "origin_prefix": "quantidade",
+      "detail": "Campo issued/treasury vazio, None, bool ou ilegível; nunca é convertido em zero.",
+      "frequency": {
+        "current": 1,
+        "latest": 2
+      }
+    },
+    {
+      "code": "sem_acao_b3_identificada_no_cadastro_da_data",
+      "origin_prefix": "sem_acao_b3_identificada_no_cadastro_da_data",
+      "detail": null,
+      "frequency": {
+        "current": 317,
+        "latest": 332
+      }
+    },
+    {
+      "code": "valor_mercado_incompleto_precos",
+      "origin_prefix": "valor_mercado_incompleto_precos",
+      "detail": null,
+      "frequency": {
+        "current": 57,
+        "latest": 42
+      }
+    },
+    {
+      "code": "valor_mercado_incompleto_quantidades",
+      "origin_prefix": "valor_mercado_incompleto_quantidades",
+      "detail": null,
+      "frequency": {
+        "current": 184,
+        "latest": 188
+      }
+    },
+    {
+      "code": "valor_mercado_nao_positivo_finito",
+      "origin_prefix": "valor_mercado_nao_positivo_finito",
+      "detail": null,
+      "frequency": {
+        "current": 206,
+        "latest": 204
+      }
+    }
+  ],
+  "hypotheses": [
+    {
+      "hypothesis": "CNPJ textual diverge entre seções e perde dados na pré-indexação",
+      "verdict": "Não observado: nenhum dos 17 ZIPs apresentou mais de uma representação por CNPJ entre DFC/BPA/capital."
+    },
+    {
+      "hypothesis": "Uma linha null não pertinente invalida a DFC inteira antes da análise de necessidade",
+      "verdict": "Confirmado em repro sintético e corrigido em statements.py; nenhum quadro da base atual tinha state invalid."
+    },
+    {
+      "hypothesis": "Revisões de Petrobras/WEG/TIM/Vale não são consumidas",
+      "verdict": "Não observado: quatro revisões correspondem à identidade e nove contas revisadas foram consumidas; individual TIM correta."
+    },
+    {
+      "hypothesis": "Flags contábeis remanescentes travam as companhias da interseção",
+      "verdict": "Não observado no baseline: das 33 current, 31 travam só por eventos e 2 não têm pendências. As 34 latest travam só por eventos+vigência do capital."
+    }
+  ]
+}

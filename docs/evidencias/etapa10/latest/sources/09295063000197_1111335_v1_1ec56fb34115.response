@@ -1,0 +1,1972 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemalocation="http://www.w3.org/MarkUp/SCHEMA/xhtml11.xsd">
+<head id="ctl00_Head"><link href="../App_Themes/CVM/Calendar/Skins/CVM/Calendar.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Calendar/Skins/CVM/RadTimePicker.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Calendario.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/ComboBox/CVM/Styles.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/ComboBox/Skins/CVM/Styles.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/EditarConteudo.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Entrada.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Erro.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Estrutura.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Ferramentas.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Formulario.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/FormularioReferencia.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Grid.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Input/Skins/CVM/styles.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Login.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Logout.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Menu.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Pesquisa.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/PopUp.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/TabStrip.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Tabstrip/Scripts/3_6_2/tabstrip.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Tabstrip/Scripts/3_6_2/vtabstrip.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Tabstrip/Skins/CBLC/styles.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Tabstrip/Skins/CVM/styles.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Topo.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/TrocaSenha.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Upload/Skins/CVM/RadUpload.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Upload/Skins/CVM/RadUploadProgressArea.css" type="text/css" rel="stylesheet" /><link href="../App_Themes/CVM/Window/Skins/CVM/Window.css" type="text/css" rel="stylesheet" /><title>
+	ENET 
+</title><meta http-equiv="Cache-Control" content="no-cache, no-store" /><meta http-equiv="Pragma" content="no-cache, no-store" /><meta http-equiv="expires" content="Mon, 06 Jan 1990 00:00:01 GMT" />   
+	
+    
+	
+	<script type="text/javascript" src="/ENETCONSULTA/ruxitagentjs_ICANQVfgqrux_10345260810170330.js" data-dtconfig="rid=RID_-222243317|rpid=-199008182|domain=cvm.gov.br|reportUrl=/ENETCONSULTA/rb_3e3688fc-2b0e-4bc4-bbfb-2999b956e3bd|app=ca883f3beebf9526|srtbv=4|owasp=1|featureHash=ICANQVfgqrux|msl=153600|srsr=20000|rdnt=1|uxrgce=1|cuc=wj11fgxl|srms=2,2,1,|mel=100000|expw=1|dpvc=1|lastModification=1794577344246|tp=500,50,0|srbbv=3|agentUri=/ENETCONSULTA/ruxitagentjs_ICANQVfgqrux_10345260810170330.js"></script><script type="text/javascript">
+	
+		if (window.location.href.toUpperCase().indexOf('SHARED')<0){
+			document.write('<link rel="Stylesheet" href="../css/foundation-icons/foundation-icons.css" />');
+			document.write('<link rel="Stylesheet" href="../jquery/ui/jquery-ui.css" />');
+			
+			var script = document.createElement('script');
+			script.type='text/javascript';			
+			script.src = '/ENET/jquery/jquery-1.12.4.js';      
+			document.getElementsByTagName('head')[0].appendChild(script);
+
+			script = document.createElement('script');
+			script.type='text/javascript';			
+			script.src = '/ENET/jquery/ui/jquery-ui.js';      
+			document.getElementsByTagName('head')[0].appendChild(script);	
+			
+			script = document.createElement('script');
+			script.type='text/javascript';			
+			script.src = '/ENET/js/avisoGMUD.js?v=2';      
+			document.getElementsByTagName('head')[0].appendChild(script);			
+		}
+	
+	</script>
+    
+    
+
+	<style type="text/css">
+	    #divHistoricoNavegacao {
+			padding-left: 0px;
+		}
+		div.row.custom-timer {
+            width: 96%;
+            margin: 0 auto;
+        }
+
+
+           #divTempoManutencao {            
+            display: block;
+            float: right;
+            /*border: 1px solid #ccc;
+            border-radius: 3px;
+            box-shadow: inset 2px 2px#FFF;*/
+            color: #000;
+            font-size: 10px;
+            /*background-color: #f7f7f7;*/
+            padding: 0 10px 0;
+            display: inline-block;
+            color: #737272;
+            float: left !important;
+        }
+        #divTempoManutencao #iconeManutencao {
+            font-size: 30px;
+        }
+            #divTempoManutencao > div {
+                display: inline-block;
+                margin-left: 5px;
+                line-height: 14px;
+                letter-spacing: 0.2px;
+                text-align: left;
+            }
+            #divTempoManutencao > div > span {
+                display: block;
+                text-align: left;
+                font-weight: bold;
+                font-size: 12px;
+            }
+
+        .aviso-gmud {
+            width: 100%;
+            position: absolute;
+            height: 100vh;
+            left: 0px;
+            top: 0px;
+            z-index: 1000000;
+            background-color: rgba(102, 102, 102, 0.46);
+        }
+        .dn {
+            display: none;
+        }
+
+        .aviso-gmud .conteudo .box-1 .texto-informativo {
+            font-family: Verdana;
+            font-size: 16px;
+            letter-spacing: 0;
+            line-height: 26px;
+        }
+        .aviso-gmud .conteudo {
+            width: 55%;
+            box-sizing: border-box;
+            margin: 70px auto;
+            min-height: 330px;
+            background-color: #FFF;
+            border-radius: 5px;
+        }
+        .aviso-gmud .conteudo .box-1 .box-titulo p {
+            font-size: 24px;
+            color: #585a5b;
+            width: auto;
+            margin: 20px 0 0;
+            text-transform: uppercase;
+        }
+
+        .aviso-gmud .conteudo .box-1 .box-titulo {
+            width: 100%;
+            display: -ms-flexbox;
+            display: -webkit-flex;
+            display: flex;
+            -webkit-flex-direction: column;
+            -ms-flex-direction: column;
+            flex-direction: column;
+            -webkit-justify-content: center;
+            -ms-flex-pack: center;
+            justify-content: center;
+            -webkit-align-content: center;
+            -ms-flex-line-pack: center;
+            align-content: center;
+            -webkit-align-items: center;
+            -ms-flex-align: center;
+            align-items: center;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 20px;
+        }
+
+        .aviso-gmud .conteudo .box-1 {
+            width: 100%;
+            padding: 35px;
+            box-sizing: border-box;
+        }
+
+
+	    .aviso-gmud .conteudo .box-1 .link-continue {
+	        color: #FFF;
+	        font-size: 14px;
+	        padding: 10px 12px;
+	        letter-spacing: 0.3px;
+	        margin-top: 20px;
+	        display: block;
+	        width: 240px;
+	        text-align: center;
+	        border-radius: 0;
+	        margin: 25px auto 0;
+	        font-weight: bold;
+	        cursor: pointer;
+            transition: all .4ms;
+            border: 1px solid #002C63;
+            background: linear-gradient(to top, #002C63 0%, #002C63 100%);
+	    }
+
+        .aviso-gmud .conteudo .box-1 .link-continue:hover {
+            background: linear-gradient(to top, #003475 0%, #003475 100%);
+            border: 1px solid #003475;
+	    }
+
+         .aviso-gmud-re {
+            width: 400px;
+            position: absolute;
+            height: auto;
+            left: 0px;
+            top: 0px;
+            z-index: 1000000; 
+            border-radius: .25rem;
+            border: 1px solid #b9b9b9;
+        }
+        
+        .aviso-gmud-re .conteudo-re .box-1-re .texto-informativo-re {
+            font-family: Verdana;
+            font-size: 10px;
+            letter-spacing: 0;
+            line-height: 20px;
+        }
+        .aviso-gmud-re .conteudo-re {            
+            box-sizing: border-box;                        
+            background-color: #FFF;
+            border-radius: 5px;
+        }
+        .aviso-gmud-re .conteudo-re .box-1-re .box-titulo-re p {
+            font-size: 12px;
+            color: #585a5b;
+            width: auto;
+            margin: 15px 0 0;
+            text-transform: uppercase;
+        }
+
+        .aviso-gmud-re .conteudo-re .box-1-re .box-titulo-re {
+            width: 100%;
+            display: -ms-flexbox;
+            display: -webkit-flex;
+            display: flex;
+            -webkit-flex-direction: column;
+            -ms-flex-direction: column;
+            flex-direction: column;
+            -webkit-justify-content: center;
+            -ms-flex-pack: center;
+            justify-content: center;
+            -webkit-align-content: center;
+            -ms-flex-line-pack: center;
+            align-content: center;
+            -webkit-align-items: center;
+            -ms-flex-align: center;
+            align-items: center;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 10px;
+        }
+
+        .aviso-gmud-re .conteudo-re .box-1-re {
+            width: 100%;
+            padding: 35px;
+            box-sizing: border-box;
+        }
+
+        /*VÍDEO TUTORIAIS*/
+        .divTutoriais {
+	        margin-right: 30px;
+            margin-top: 5px;
+        }
+
+        .divTutoriais span {
+	        text-transform: uppercase;
+	        text-decoration: none;
+	        font-weight: bold;
+	        font-size: 16px;
+	        color: #002C63;
+	        cursor: pointer;
+        }
+
+        .divTutoriais span i {
+	        background: #002C63;
+	        border-radius: 50%;
+	        margin-right: 5px;
+	        padding: 3px 8px;
+	        color: #ffffff;
+        }
+
+        #dialogVideosTutoriais {
+	        padding: 0 !important;
+	        overflow: auto;
+        }
+
+        .video-content {
+	        border-bottom: 1px solid #E3E5E7;
+	        margin: 0 15px;
+        }
+
+        .video-content .video-title {
+	        text-transform: uppercase;
+	        font-weight: bold;
+	        font-size: 14px;
+	        padding: 15px 0;
+	        cursor: pointer;
+	        color: #333333;
+        }
+
+        .video-content .video-title i {
+	        float: right;
+            color: #333333 !important;
+        }
+
+        .video-content .video-title sub {
+	        position: relative;
+	        color: #666E7A;
+	        top: -4px;
+	        left: 5px;
+        }
+
+        .video-content .video-links {
+	        display: none;
+	        padding-bottom: 20px;
+	        margin-top: -10px;
+        }
+
+        .grid-container {
+	        display: grid;
+	        grid-row-gap: 20px;
+	        grid-column-gap: 30px;
+	        grid-template-columns: auto auto auto;
+	        padding: 10px 0;
+        }
+
+        .video-box a {
+	        text-decoration: none !important;
+	        color: #002C63 !important;
+	        align-items: center;
+            line-height: 16px;
+	        font-weight: bold;
+	        text-align: left;
+	        font-size: 14px;
+	        display: flex;
+        }
+
+        .video-box a i {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+	        background: #002C63;
+	        border-radius: 50%;
+	        margin-right: 5px;
+	        font-size: 26px;
+	        color: #ffffff;
+            height: 40px;
+            width: 40px;
+            min-width: 40px;
+        }
+
+        .divTutoriais span:hover, .video-box a:hover {
+            text-decoration: none !important;
+	        transition: all .4s;
+	        opacity: .8;
+        }
+
+        [aria-describedby="dialogVideosTutoriais"] {
+            font-family: Trebuchet MS,Tahoma,Verdana,Arial,sans-serif !important;
+            background: #ffffff !important
+        }
+
+        [aria-describedby="dialogVideosTutoriais"] h3 {
+            font-family: Trebuchet MS,Tahoma,Verdana,Arial,sans-serif !important;
+            margin-bottom: 0 !important;
+        }
+
+        [aria-describedby="dialogVideosTutoriais"] .ui-dialog-title{
+	        font-weight: bold;
+	        font-size: 16px;
+        }
+
+        [aria-describedby="dialogVideosTutoriais"] .ui-dialog-titlebar {
+	        background: #002C63 !important;
+        }
+
+        [aria-describedby="dialogVideosTutoriais"] .ui-button, [aria-describedby="dialogVideosTutoriais"] .ui-button-text{
+	        background-color: transparent !important;
+        }
+
+        [aria-describedby="dialogVideosTutoriais"] button.ui-dialog-titlebar-close {
+	        padding: 0 !important;
+        }
+
+        [aria-describedby="dialogVideosTutoriais"] button.ui-dialog-titlebar-close:focus {
+	        outline: none !important;
+        }
+
+        [aria-describedby="dialogVideosTutoriais"] button, [aria-describedby="dialogVideosTutoriais"] .button{
+            background: none !important;
+        }
+
+        [aria-describedby="dialogVideosTutoriais"] .ui-widget-header{
+            border: none;
+        }
+
+        [aria-describedby="dialogVideosTutoriais"]
+        .ui-state-default,
+        [aria-describedby="dialogVideosTutoriais"]
+        .ui-widget-content .ui-state-default,
+        [aria-describedby="dialogVideosTutoriais"]
+        .ui-widget-header .ui-state-default,
+        [aria-describedby="dialogVideosTutoriais"]
+        .ui-state-default .ui-icon {
+	        background-color: transparent !important;
+	        border: none !important;
+        }
+
+	</style>    
+
+<script type="text/javascript">
+
+        var tgs = new Array('div', 'td', 'th', 'label');
+        var tgsIgnore = new Array('divFonteMenor', 'divFonteMaior', 'divIdentUsuarioInstituicao', 'divHistoricoNavegacao', 'ctl00_pnlTitulo', 'divNovaPesquisa', 'divCaixa00Topo', 'divMenuSistemasAberto');
+        var szs = new Array('8', '9', '10', '12', '14');
+        var startSz = 2;
+        var blnIgnore = false;
+
+        //********************************************************************************
+        // Objetivo....: Alterar tamanho da fonte
+        // Premissas...: Não há.
+        // Entradas....: objeto chamador do evento (body, incremento)
+        // Retorno.....: Não há.
+        //********************************************************************************
+        function ChangeFontSize(trgt, inc) {
+
+            if (!document.getElementById) return
+
+            var d = document, cEl = null, sz = startSz, i, j, cTags;
+            sz += inc;
+            if (sz < 0) sz = 0;
+            if (sz > 4) sz = 4;
+            startSz = sz;
+            if (!(cEl = d.getElementById(trgt))) cEl = d.getElementsByTagName(trgt)[0];
+
+            cEl.style.fontSize = szs[sz];
+
+            for (i = 0; i < tgs.length; i++) {
+                cTags = cEl.getElementsByTagName(tgs[i]);
+                for (j = 0; j < cTags.length; j++) {
+                    blnIgnore = false;
+                    for (x = 0; x < tgsIgnore.length; x++) {
+                        if (cTags[j].id == tgsIgnore[x]) {
+                            blnIgnore = true;
+                        }
+                    }
+                    if (!blnIgnore)
+                        cTags[j].style.fontSize = szs[sz];
+                }
+            }
+        }
+
+        //********************************************************************************
+        // Objetivo....: Mostrar/Esconder painel de pesquisa
+        // Premissas...: Não há.
+        // Entradas....: Não há.
+        // Retorno.....: Não há.
+        //********************************************************************************
+        function ShowHideSist() {
+            var divFechado = document.getElementById("divMenuSistemaFechado");
+            var divAberto = document.getElementById("divMenuSistemaAberto");
+            var divFontes = document.getElementById("ctl00_pnlFontes");
+            var divSetaFiltro = document.getElementById("divSetaPesquisa");
+
+            if (divFechado.style.display == 'block' || divFechado.style.display == '') {
+                divAberto.style.display = 'block';
+                divFechado.style.display = 'none';
+                divFontes.style.display = 'none';
+            } else {
+                divFechado.style.display = 'block';
+                divAberto.style.display = 'none';
+                divFontes.style.display = 'block';
+            }
+        }
+function AbrirModalTutoriais() {
+        $("#dialogVideosTutoriais").dialog({
+        autoOpen: false,
+        modal: true,
+        height: 500,
+        width: 700,
+        appendTo: "form",
+        title: "Tutoriais",
+        open: function () {
+        },
+        close: function () {
+        },
+        show: {
+            effect: "blind"
+        },
+        hide: {
+            effect: "explode"
+        }
+    });
+    var dlg = document.getElementById("dialogVideosTutoriais");
+    $("#dialogVideosTutoriais").dialog("open");
+    $("#dialogVideosTutoriais").height(500);
+    $("#dialogVideosTutoriais").width(700);
+
+
+}
+    </script>
+	</head>
+<body>
+    <div id="divEstruturaPrincipal">
+        <form method="post" action="./Login.aspx" id="aspnetForm">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKLTI2MDcxOTI3OQ9kFgJmD2QWAgIDD2QWFAIBDw8WCB4DVG9wGwAAAAAAAAAAAQAAAB4FVGl0bGVlHgtOYXZpZ2F0ZVVybGUeBExlZnQbAAAAAAAAAAABAAAAZGQCAw8PFgIeBFRleHRlZGQCBQ8PFgIfBGRkZAIHDw8WAh4HVmlzaWJsZWhkFgICAQ8PFgIfBGVkZAIMDw8WAh8FaGRkAhAPDxYCHwVoZGQCEg8PFgIfBWdkZAIUDzwrAAUBAA8WAh8FaGRkAhYPDxYCHwVoZBYCAgEPDxYCHwRlZGQCGA9kFgICAQ9kFgJmD2QWAmYPZBYCAgEPDxYCHwVoZGRkkYjA3ugoC6Y67ZqMhPneC5EPCTWFdIOLFlNDeugEg/M=" />
+
+
+<script src="/ENETCONSULTA/WebResource.axd?d=Faa9dBmXcnCRwCvr9SF0-CWGD9DfKThTVzTyuW6pv1SyJAqkMpNSZ26oqOhmb_-47kqepS1oUHHH13LKu3zOrFDKt59aAqO6zpCdVkuewL_Nq0UYRU4R4y7t4UvlXyO3GtaRTImLxLGEtsL-WmsHuyeh5BA_BFlfr3tcQtcd2ISYqHSrtLRJp1PyjCKxe9i-0&amp;t=639226510928839236" type="text/javascript"></script>
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="0C37986C" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdAARAxUg1fui0WorqtJm3r1zzGEB5w8MqbP2h83X6agoB1igu2COoSqLcDjHIe0n+wE2d6Fz2f85rLz/Qsp1x+BMghiltrDZ+2LbsLVYKn7+m4FqlsedBbh0q8U0yUVIpnq4=" />
+            <div id="ctl00_WindowManager1_wrapper" style="position:absolute">
+	<!-- 1.9.4 --><script type="text/javascript" src="/ENETCONSULTA/WebResource.axd?d=CT-yvGUcxqTRW7OueHu78q38vra4lJkC5RQSp2TiYzt7A1DJcaGGW9zgjQy3p-O9ebHRw8wQK3LmsP_vYUQp41zkLGyQMQmzyOM6ptTCRkgTNirsAjsciV1_jim7VfwZzlidGc9yXFIrdsO5A3MRmhvrlWa5srEeZdaRGvPD4ybDl1HxvwrvyDUUpMBKNDV--puAof1FrAiMDMpfXs6Clvj3uR4YmrABQrvw2kQtpTQ1&amp;t=639226511108058052"></script><span id="ctl00_WindowManager1StyleSheetHolder" style="display:none;"></span><span id="ctl00_WindowManager1" style="width:0px;height:0px;"><span><input type="hidden" id="ctl00_WindowManager1_MinimizeTemplate" value="				
+			%3ctable border%3d%270%27 style%3d%27display%3ainline%27 id%3d%27RadWMinimized%7b0%7d%27 class%3d%27RadWMinimizedActive%27 cellspacing%3d%270%27 cellpadding%3d%270%27%3e
+			%3ctr class%3d%27RadWTitleRow%27%3e
+				%3ctd%3e
+					%3cimg class%3d%27RadWIcon%27 src%3d%27%7b3%7d%27 align%3d%27absmiddle%27 border%3d%270%27%3e
+				%3c/td%3e
+				%3ctd style%3d%27vertical-align%3amiddle%3b%27 nowrap%3e%3cdiv style%3d%27padding%3a1px%3bwidth%3a40px%3boverflow%3ahidden%27 
+				%3e%3cspan id%3d%27RadWMinimizedTitle%7b0%7d%27 onselectstart%3d%27return false%3b%27 class%3d%27RadWTitleText%27%3e%7b4%7d%3c/span%3e%3c/div%3e%3c/td%3e						
+				%3ctd nowrap%3e
+					%3cimg  class%3d%27RadWButton%27 style%3d%27vertical-align%3amiddle%3bborder%3a0%27 src%3d%27%7b2%7dImg/Restore.gif%27 id%3d%27RadWMinimizedRestore%7b0%7d%27 onclick%3d%27%7b1%7d.Restore%28%29%27/%3e
+				%3c/td%3e	
+				%3ctd nowrap%3e
+					%3cimg class%3d%27RadWButton%27 style%3d%27vertical-align%3amiddle%3bborder%3a0%27 src%3d%27%7b2%7dImg/Close.gif%27 id%3d%27RadWMinimizedClose%7b0%7d%27 onclick%3d%27%7b1%7d.Close%28%29%27/%3e
+				%3c/td%3e
+			%3c/tr%3e
+			%3c/table%3e	
+		" /><input type="hidden" id="ctl00_WindowManager1_AlertTemplate" value="
+		%3cstyle%3e
+		body
+		%7b
+			font%3a normal normal 10px Verdana%3b
+			overflow%3a hidden%3b
+			height%3a 100%25%3b
+			background%3aTransparent url%28%27%7b2%7dCssImg/MsgErroFundo.gif%27%29 repeat-x bottom%3b
+		%7d
+		 
+		.FixedDiv %7b
+			font%3a normal normal normal 10px Verdana%3b
+			color%3a %23000000%3b
+			text-align%3a center%3b
+		%7d
+		 
+		.Button %7b
+				width%3a100px%3b
+				height%3a22px%3b
+
+				margin%3a0px%3b
+				padding%3a0px 0px 3px 0px%3b
+				*padding%3a0px 0px 1px 0px%3b
+
+				text-align%3acenter%3b
+				font-family%3aVerdana%3b
+				font-size%3a 10px%3b
+				font-weight%3a bold%3b
+				color%3a %23ffffff%3b
+				
+				background-image%3aurl%28%7b2%7dCssImg/Botao01Fundo.gif%29%3b
+				background-repeat%3arepeat-x%3b
+				background-position%3acenter center%3b
+				background-color%3a%23ff0000%3b
+
+				border-top%3asolid 2px %23ffc9c9%3b
+				border-right%3asolid 2px %23dca6a6%3b
+				border-bottom%3asolid 2px %23dca6a6%3b
+				border-left%3asolid 2px %23ffc9c9%3b
+				
+				cursor%3apointer%3b
+		%7d
+		%3c/style%3e
+			%3cdiv class%3d%27FixedDiv%27%3e
+				%3cbr /%3e%3cbr /%3e
+				%7b6%7d
+				%3cbr /%3e%3cbr /%3e
+			%3c/div%3e
+			%3ccenter%3e
+				%3cbutton class%3d%22Button%22 onclick%3d%22GetRadWindow%28%29.Close%28%29%3b%22%3b%3e					
+					%3cscript%3e
+						document.write%28GetRadWindow%28%29.GetLocalizedString%28%22Ok%22%29%29%3b
+					%3c/script%3e			
+				%3c/button%3e
+			%3c/center%3e
+		" /><input type="hidden" id="ctl00_WindowManager1_ConfirmTemplate" value="				
+			%3cstyle%3e
+			body
+			%7b
+				font%3a normal normal 10px Verdana%3b
+				overflow%3a hidden%3b
+				height%3a 100%25%3b
+				background%3aTransparent url%28%27%7b2%7dCssImg/MsgErroFundo.gif%27%29 repeat-x bottom%3b
+			%7d
+			
+			.FixedDiv %7b
+				font%3a normal normal normal 10px Verdana%3b
+				color%3a %23000000%3b
+				text-align%3a center%3b
+			%7d
+			 
+			.Button %7b
+				width%3a100px%3b
+				height%3a22px%3b
+
+				margin%3a0px%3b
+				padding%3a0px 0px 3px 0px%3b
+				*padding%3a0px 0px 1px 0px%3b
+
+				text-align%3acenter%3b
+				font-family%3aVerdana%3b
+				font-size%3a 10px%3b
+				font-weight%3a bold%3b
+				color%3a %23ffffff%3b
+				
+				background-image%3aurl%28%7b2%7dCssImg/Botao01Fundo.gif%29%3b
+				background-repeat%3arepeat-x%3b
+				background-position%3acenter center%3b
+				background-color%3a%23ff0000%3b
+
+				border-top%3asolid 2px %23ffc9c9%3b
+				border-right%3asolid 2px %23dca6a6%3b
+				border-bottom%3asolid 2px %23dca6a6%3b
+				border-left%3asolid 2px %23ffc9c9%3b
+				
+				cursor%3apointer%3b
+			%7d
+			%3c/style%3e
+			%3cdiv class%3d%27FixedDiv%27%3e
+				%3cbr /%3e
+				%3cimg align%3d%27absmiddle%27 style%3d%27vertical-align%3amiddle%3bborder%3a0%27 src%3d%27%7b2%7dImg/AlertIcon.gif%27 /%3e
+				%7b6%7d
+			%3c/div%3e
+			%3cbr%3e
+			%3ccenter%3e
+				%3cbutton class%3d%22Button%22 onclick%3d%22GetRadWindow%28%29.ModalDialogCallBack%28true%29%22%3e
+					%3cscript%3e
+						document.write%28GetRadWindow%28%29.GetLocalizedString%28%22Sim%22%29%29%3b
+					%3c/script%3e
+				%3c/button%3e
+				%26nbsp%3b%26nbsp%3b
+				%3cbutton class%3d%22Button%22 onclick%3d%22GetRadWindow%28%29.ModalDialogCallBack%28false%29%22%3e
+					%3cscript%3e
+						document.write%28GetRadWindow%28%29.GetLocalizedString%28%22Não%22%29%29%3b
+					%3c/script%3e
+				%3c/button%3e
+			%3c/center%3e		
+		" /><input type="hidden" id="ctl00_WindowManager1_PromptTemplate" value="			
+			%3cstyle%3e
+			body
+			%7b
+				font%3a normal normal 10px Verdana%3b
+				overflow%3a hidden%3b
+				height%3a 100%25%3b
+				background%3aTransparent url%28%27%7b2%7dCssImg/MsgErroFundo.gif%27%29 repeat-x bottom%3b
+			%7d
+			
+			.FixedDiv %7b
+				font%3a normal normal normal 10px Verdana%3b
+				color%3a %23000000%3b
+				text-align%3a center%3b
+			%7d
+			 
+			.Button %7b
+				width%3a100px%3b
+				height%3a22px%3b
+
+				margin%3a0px%3b
+				padding%3a0px 0px 3px 0px%3b
+				*padding%3a0px 0px 1px 0px%3b
+
+				text-align%3acenter%3b
+				font-family%3aVerdana%3b
+				font-size%3a 10px%3b
+				font-weight%3a bold%3b
+				color%3a %23ffffff%3b
+				
+				background-image%3aurl%28%7b2%7dCssImg/Botao01Fundo.gif%29%3b
+				background-repeat%3arepeat-x%3b
+				background-position%3acenter center%3b
+				background-color%3a%23ff0000%3b
+
+				border-top%3asolid 2px %23ffc9c9%3b
+				border-right%3asolid 2px %23dca6a6%3b
+				border-bottom%3asolid 2px %23dca6a6%3b
+				border-left%3asolid 2px %23ffc9c9%3b
+				
+				cursor%3apointer%3b
+			%7d
+			%3c/style%3e
+			%3cdiv class%3d%27FixedDiv%27%3e
+			%3ccenter%3e
+				%3cbr /%3e
+				%3cimg align%3d%27absmiddle%27 style%3d%27vertical-align%3amiddle%3bborder%3a0%27 src%3d%27%7b2%7dImg/AlertIcon.gif%27 /%3e 
+				%7b6%7d%3cbr /%3e%3cbr /%3e
+				%3cinput type%3d%27textbox%27 style%3d%27width%3a200px%27 id%3d%27TextBox%27 style%3d%22border%3a solid 1px %23333%3b%22 /%3e
+			%3c/center%3e
+			%3cbr /%3e
+			%3ccenter%3e
+				%3cbutton class%3d%22Button%22 onclick%3d%22GetRadWindow%28%29.ModalDialogCallBack%28document.getElementById%28%27TextBox%27%29.value%29%3b%22%3e
+					%3cscript%3e
+						document.write%28GetRadWindow%28%29.GetLocalizedString%28%22Ok%22%29%29%3b
+					%3c/script%3e
+				%3c/button%3e
+				%3cbutton class%3d%22Button%22 onclick%3d%22GetRadWindow%28%29.Close%28%29%22%3e
+					%3cscript%3e
+						document.write%28GetRadWindow%28%29.GetLocalizedString%28%22Cancel%22%29%29%3b
+					%3c/script%3e
+				%3c/button%3e
+			%3c/center%3e	
+			%3c/div%3e	
+		" /><span id='RadWSplashHolder' style='display:none;'></span><script type='text/javascript'>/*<![CDATA[*/
+window.RadWLoc = null;
+if (window.loc) { RadWLoc = window.loc; }
+window.loc = localization_en_US = { };if (RadWLoc) { window.loc = RadWLoc; }RadWindowManagerInitialize( "ctl00_WindowManager1", "/ENETCONSULTA/", "/ENETCONSULTA/App_Themes/CVM/Window/Skins/CVM/", "en_US", false, "", false, 
+false,[['FocusNextWindow','CTRL+TAB'],['MinimizeAll','CTRL+F2'],['EscapeActiveWindow','ESC']], "", "SetControlFocus" , "", "", "", "", "", "0px", 
+"0px", "", "" , 0, 127, 1, false, true, true, false, "", 
+"", false, true, true, false, false);
+
+/*]]>*/</script></span></span>
+</div>
+            <div id="divTopo">
+                <div id="divTopoConteudo">
+                    <div id="divTopoConteudoBorda">
+                        <div id="divTopoApl">
+						<div id="divTopoAplLatEsq" style="width: 500px;">
+                            <div id="divTempoManutencao" style="display: none; padding-top: 5px;">
+                                 <img src="img/dialog-warning.png" alt="Alerta" style="width: 6%; height: 6%; float:left; " />									            
+					            <div style="float: left;">
+						            Prazo restante para manutenção programada:<span id="tempoManutencao">-</span>
+					            </div>
+				            </div>
+						</div>
+                            <div class="divLogoBOVESPANet"></div>
+                            <div class="divIdentificacao" style="display: flex;">
+                            <div class="divTutoriais">
+                                <span onclick="AbrirModalTutoriais()"><i class="fi-play"></i>Acessar Vídeos Tutoriais</span>
+                            </div>
+                                <h2 class="h2IdentificacaoSistema">
+                                    <span id="ctl00_lblApplicationName"></span>&nbsp;<span id="ctl00_lblVersion"></span></h2>
+                                
+                            </div>
+                            <div id="divIdentUsuarioInstituicao" class="divIdentUsuarioInstituicao">
+                                <span>
+                                    <span id="ctl00_lblLogin"></span><span id="ctl00_lblInstituicao"></span></span>
+                                
+                            </div>
+                            <div id="divTopoAplLatDir"></div>
+                        </div>
+                        <!--ESTRUTURA DO MENU DE ACESSOS-->
+                        <div class="divAreaLapSis">
+                            <!--LATERAL ESQUERDA DO MENU DE ACESSOS-->
+                            <div class="divAreaLapSisLatEsq"></div>
+                            <!--AGRUPAMENTO DE LAPELAS MENU DE ACESSOS-->
+                            <div class="divAreaLapAgrupamento">
+                                
+                            </div>
+                            <!--AGRUPAMENTO DE LAPELAS MENU DE ACESSOS-->
+                            <!--MENU DE SISTEMAS-->
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="divConteudo">
+	    <div style="display: none !important">
+                <div id="ctl00_pnlFontes" class="divSelTamFonte">
+	
+                    <div id="divFonteMenor" class="divSelTamFonteMenor" title="Diminuir Fonte" onclick="ChangeFontSize('body',-1);">A-</div>
+                    <div id="divFonteMaior" class="divSelTamFonteMaior" title="Aumentar Fonte" onclick="ChangeFontSize('body',1);">A+</div>
+                
+</div>
+		</div>
+		<div class="row custom-timer">
+                	<div id="divHistoricoNavegacao" class="divHistoricoNavegacao">
+			</div>
+				<div id="spanSessao" style="display: none;">
+					<i id="iconeSessao" class="fi-clock green"></i>
+					<div>
+						Tempo restante: <span id="tempoSessao">-</span>
+					</div>
+				</div>
+			</div>
+                <br />
+                
+			<div id="avisoEntregaDispensada" style="width: 90%; margin-left: 5%; height: auto; background-color: #11afd730; padding: 10px;
+			border: 1px solid #11AFD7; margin-top: 10px; margin-bottom: 20px; display:none;">
+				   <p style="margin: 0;padding: 10px 0px 10px 40px; width:100%; box-sizing: border-box; font-weight: bold; letter-spacing: 0.3px; background: url('img/ico-alerta-azul.svg') no-repeat;  background-size: auto 30px; background-position: left center;">
+				   Esse acesso permite envio de documentos iCVM476, sobre ofertas publicas de valores mobiliários com esforços restritos e a negociação desses valores mobiliários nos mercados regulamentados.
+
+			   </p>
+		   </div>
+
+			<div id="avisoEntregaFaseRegistro" style="width: 90%; margin-left: 5%; height: auto; background-color: #0eaf0e1f; padding: 10px;
+			border: 1px solid #0eaf0e; margin-top: 10px; margin-bottom: 20px; display:none;">
+				   <p style="margin: 0;padding: 10px 0px 10px 40px; width:100%; box-sizing: border-box; font-weight: bold; letter-spacing: 0.3px; background: url('img/ico-alerta-verde.svg') no-repeat;  background-size: auto 30px; background-position: left center;">
+				   Esse acesso permite envio de documento relativos aos requerimentos de registro de companhia aberta, previstos na Instrução RES CVM nº 80/22.
+			   </p>
+		   </div>
+            <div class="divContentPlaceHolder">
+			    
+
+    <!--Jquery-->
+
+     
+     <link rel="Stylesheet" href="../css/foundation-icons/foundation-icons.css" />
+
+    <link rel="Stylesheet" href="../css/iconfont/material-icons.css" />
+
+    <script src="../jquery/jquery-1.12.4.js" type="text/javascript"></script>
+
+    <script src="../jquery/ui/jquery-ui.js" type="text/javascript"></script>
+
+    <script src="../jquery/jquery.maskedinput.js" type="text/javascript"></script>
+
+    <script src="../js/mensagemModal.js" type="text/javascript"></script>
+
+    <link rel="Stylesheet" href="../jquery/ui/jquery-ui.css" />
+	
+	<script src="../js/avisoGMUD.js?v=2" type="text/javascript"></script>
+	
+
+    <!--Foundation-->
+
+    <style type="text/css">
+        .aviso-gmud {
+            width: 100%;
+            position: absolute;
+            height: 100vh;
+            left: 0px;
+            top: 0px;
+            z-index: 1000000;
+            background-color: rgba(102, 102, 102, 0.46);
+        }
+        .dn {
+            display: none;
+        }
+
+        .aviso-gmud .conteudo .box-1 .texto-informativo {
+            font-family: Verdana;
+            font-size: 16px;
+            letter-spacing: 0;
+            line-height: 26px;
+        }
+
+        .aviso-gmud .conteudo {
+            width: 55%;
+            box-sizing: border-box;
+            margin: 70px auto;
+            min-height: 330px;
+            background-color: #FFF;
+            border-radius: 5px;
+        }
+        .aviso-gmud .conteudo .box-1 .box-titulo p {
+            font-size: 24px;
+            color: #585a5b;
+            width: auto;
+            margin: 20px 0 0;
+            text-transform: uppercase;
+        }
+
+        .aviso-gmud .conteudo .box-1 .box-titulo {
+            width: 100%;
+            display: -ms-flexbox;
+            display: -webkit-flex;
+            display: flex;
+            -webkit-flex-direction: column;
+            -ms-flex-direction: column;
+            flex-direction: column;
+            -webkit-justify-content: center;
+            -ms-flex-pack: center;
+            justify-content: center;
+            -webkit-align-content: center;
+            -ms-flex-line-pack: center;
+            align-content: center;
+            -webkit-align-items: center;
+            -ms-flex-align: center;
+            align-items: center;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 20px;
+        }
+
+        .aviso-gmud .conteudo .box-1 {
+            width: 100%;
+            padding: 35px;
+            box-sizing: border-box;
+        }
+        input.btnBotao00Login {
+            float: right;
+            margin: 42px 1px 0 0;
+        }
+		fieldset {
+			line-height: 20px;
+		}
+
+        #dialogFaqEnet{
+            text-align: left !important;
+            padding: 0 !important;
+            overflow: auto;
+        }
+
+        .faq-content{
+            border-bottom: 1px solid #B2B6BC;
+            margin: 0 15px;
+        }
+
+        .faq-content .question{
+            text-transform: uppercase;
+            font-weight: bold;
+            font-size: 14px;
+            padding: 15px 0;
+            cursor: pointer;
+            color: #666E7A;
+        }
+
+        .faq-content .question i{
+            float: right;
+        }
+
+        .faq-content .answer{
+            display: none;
+            color: #666E7A;
+            padding-bottom: 20px;
+            margin-top: -10px;
+        }
+
+        .faq-content .answer a{
+            color: #0000F0;
+        }
+
+        @media screen and (min-width: 1920px)  {
+            #dialogFaqEnet{
+                height: 800px !important;
+            }
+        }
+
+        [aria-describedby="dialogFaqEnet"] .ui-dialog-title{
+            font-size: 16px;
+            font-weight: bold;
+        }
+		
+		.divTutoriais {
+			display: none !important;
+		}
+
+	</style>     
+   
+    
+
+    <script type="text/javascript">
+
+        window.onload = LoadControls;
+
+        var textoInformativo;
+        var dataFimGMUD;
+        var gmudTimer = {};
+        var qtdTick;
+
+        function getParameterByName(name, url) {
+            if (!url) url = window.location.href;
+            name = name.replace(/[\[\]]/g, "\\$&");
+            var regex = new RegExp("[?&]" + name + "(=([^&#]*)|&|#|$)"),
+                results = regex.exec(url);
+            if (!results) return null;
+            if (!results[2]) return '';
+            return decodeURIComponent(results[2].replace(/\+/g, " "));
+        }
+        function esconderSenha(event) {
+            event.preventDefault();
+            $('#ctl00_DefaultContent__login_ctl00_Password').attr('type', 'password');
+            $('#icoVisualizarSenha').attr('src', '../img/olho_cortado_36dp.png');
+        }
+
+        function mostrarSenha(event) {
+
+            event.preventDefault();
+                    
+            if ($('#ctl00_DefaultContent__login_ctl00_Password').attr('type') == 'password') {
+                $('#ctl00_DefaultContent__login_ctl00_Password').attr('type', 'text');
+                $('#icoVisualizarSenha').attr('src', '../img/olho_vis_36dp.png');
+            }
+            else {
+                $('#ctl00_DefaultContent__login_ctl00_Password').attr('type', 'password');
+                $('#icoVisualizarSenha').attr('src', '../img/olho_cortado_36dp.png');
+            }
+        }
+        function LoadControls() {
+			
+            // Verificando se Tela está bloqueada
+			
+			 qtdTick = 0;
+
+            var validacao = getParameterByName('ValidacaoGMUD');
+
+            if (validacao != 'S' || validacao == undefined) {
+
+                $.ajax({
+                    type: "POST",
+                    url: "../frmAvisoGMUD.aspx/RetornarBloqueioGMUD",
+                    contentType: "application/json; charset=utf-8",
+                    dataType: "json",
+                    async: "false",
+                    cache: "false",
+                    success: function (response) {
+
+                        if (response.d != '') {
+
+                            if (!response.d.startsWith('ERRO')) {
+
+                                $('.divJanelaSis').css('display', 'none');
+
+                                textoInformativo = response.d.split('@#@')[3];
+
+                                var temp = response.d.split('@#@')[2];
+
+                                var dataAtual = Date.now();
+
+                                var dataFimGMUD = new Date(temp.split('/')[2].split(' ')[0], temp.split('/')[1] - 1, temp.split('/')[0], temp.split(' ')[1].split(':')[0], temp.split(':')[1]);
+
+                                $('#avisoGMUD').css('display', 'block');
+
+                                var duracao = (dataFimGMUD.getTime() - dataAtual) / 1000;
+
+                                gmudTimer.updating = true;
+
+                                gmudTimer = new ContadorTimerRetornoGMUD(duracao);
+
+                                gmudTimer.onTick(formatTimer).start();
+
+                            }
+
+                        }
+                        else {
+                            $('#avisoGMUD').css('display', 'none');
+                            $('.divJanelaSis').css('display', 'block');
+                        }
+                    },
+                    error: function (response) {
+                       
+                    }
+                });
+
+            }
+            $.ajax({
+                type: "POST",
+                url: "../frmLoginAuxiliar.aspx/ApagarCookieBovespa",
+                contentType: "application/json; charset=utf-8",
+                dataType: "json",
+                async: "true",
+                cache: "false",
+                success: function (response) {
+                    console.log(response.d);
+                },
+                error: function (response) {
+                    console.log(response);
+                }
+            });
+
+            $.ajax({
+                type: "POST",
+                url: "../frmLoginAuxiliar.aspx/LoadControls",
+                contentType: "application/json; charset=utf-8",                
+                dataType: "json",
+                async: "true",
+                cache: "false",
+                success: function (response) {
+
+                    if (response.d != "0") {
+
+                        
+                        $('#spnSenha').css({ 'display': 'inline-block' });
+                        $('#spnCaracter').css({ 'display': 'inline-block' });
+                        $('#spnFaq').css({ 'display': 'inline-block' });
+                    }
+                    
+
+                },
+                error: function (response) {
+                    //$("#divSplash").hide();
+                    //MudaControles('end');
+                    //MensagemModal("Cadastro Companhia em Fase de Registro", response.responseText, "E");
+                }
+            });
+
+        }
+
+        function formatTimer(day, hour, minutes, seconds) {
+                      
+            var texto;
+
+            qtdTick++;
+
+            if (qtdTick > 300) {
+                LoadControls();
+            }
+
+            minutes = (hour * 60) + minutes;
+
+            minutes = minutes < 10 ? "0" + minutes : minutes;
+
+            texto = '<span style="font-size: 22px; font-weight: bold;">' + minutes + '</span>';
+
+            if (minutes == 1) {
+                texto = texto +' <span style="font-weight: bold;">minuto</span>';
+            }
+            else {
+                texto = texto + ' <span style="font-weight: bold;">minutos</span>';
+            }
+
+            texto = textoInformativo.replace("@@temporetorno@@", texto);
+
+            $('#textoInformativo').html(texto);
+        }
+
+        function ContadorTimerRetornoGMUD(duration, granularity) {
+            this.duration = duration;
+            this.granularity = granularity || 1000;
+            this.tickFtns = [];
+            this.running = false;
+            this.updating = false;                
+        }
+
+        ContadorTimerRetornoGMUD.prototype.start = function () {
+            if (this.running) {
+                return;
+            }
+            this.running = true;
+            var start = Date.now(),
+                that = this,
+                diff, obj;
+
+            (function timer() {
+                diff = that.duration - (((Date.now() - start) / 1000) | 0);
+
+                if (!that.updating) {
+                    if (diff > 0) {
+                        setTimeout(timer, that.granularity);
+                    } else {
+                        diff = 0;
+                        that.running = false;
+                    }
+                }
+
+                obj = ContadorTimerGMUD.parse(diff);
+                that.tickFtns.forEach(function (ftn) {
+                    ftn.call(this, obj.days, obj.hours, obj.minutes, obj.seconds);
+                }, that);
+            }());
+        };
+
+
+        ContadorTimerRetornoGMUD.prototype.onTick = function (ftn) {
+            if (typeof ftn === 'function') {
+                this.tickFtns.push(ftn);
+            }
+            return this;
+        };
+
+        ContadorTimerRetornoGMUD.prototype.expired = function () {
+            return !this.running;
+        };
+
+        ContadorTimerRetornoGMUD.parse = function (seconds) {
+
+            var dias = Math.floor(seconds / 86400);
+            seconds = seconds - (dias * 86400);
+
+            var horas = Math.floor(seconds / 3600);
+            seconds = seconds - (horas * 3600);
+
+            var minutos = Math.floor(seconds / 60);
+            var segundos = Math.floor(seconds % 60);
+
+            return {
+                'days': dias,
+                'hours': horas,
+                'minutes': minutos,
+                'seconds': segundos
+            };
+        };
+
+
+        function BeginProcess() {
+
+            var login = $("#hidLogin").val();
+            var nomeSolicitante = $("#txtNomeSolicitante").val();
+            var emailSolicitante = $("#txtEmailSolicitante").val();
+
+            $("#divSplash").show();
+
+            $.ajax({
+                type: "POST",
+                url: "../frmLoginAuxiliar.aspx/BeginProcess",
+                contentType: "application/json; charset=utf-8",
+                data: "{ login: '" + login + "', nomeSolicitante: '" + nomeSolicitante + "', emailSolicitante: '" + emailSolicitante + "'}",
+                dataType: "json",
+                async: "true",
+                cache: "false",
+                success: function (response) {
+
+                    if (response.d == "") {
+                        //$("#divSplash").hide();
+
+                        //MudaControles('end');
+
+                        MensagemModal("ENET", "Um e-mail de redefinição de senha foi encaminhado para o DRI ou Pessoa Equiparada, atualmente responsável pela companhia.", "I");
+
+                        //ListarCompanhias();
+
+                        $("#dialogResetSenha").dialog("close");
+
+                    }
+                    else {
+                        $("#divSplash").hide();
+                        //MudaControles('end');
+                        //$("#dialogResetSenha").dialog("close");
+                        MensagemModal("ENET", response.d, "E");
+                    }
+
+                },
+                error: function (response) {
+                    //$("#divSplash").hide();
+                    //MudaControles('end');
+                    $("#dialogResetSenha").dialog("close");
+                    MensagemModal("ENET", response.responseText, "E");
+                }
+            });
+
+        }
+
+
+        function AbrirModal() {
+
+            if ($("#ctl00_DefaultContent__login_ctl00_UserName").val().trim() == "") {
+                MensagemModal("ENET", "O preenchimento do campo Usuário é obrigatório para a redefinição da senha.", "I");
+                return;
+            }
+
+            $("#hidLogin").val($("#ctl00_DefaultContent__login_ctl00_UserName").val().trim());
+
+            
+            $("#spnMensagem").text("Deseja realmente solicitar uma nova senha para o login " + $("#hidLogin").val() + "?");
+
+
+            $("#dialogResetSenha").dialog({
+                autoOpen: false,
+                modal: true,
+                height: 110,
+                width: 624,
+                appendTo: "form",
+                title: "Esqueci minha senha",
+                open: function () {
+                },
+                close: function () {
+                },
+                show: {
+                    effect: "blind"
+                },
+                hide: {
+                    effect: "explode"
+                }
+            });
+            var dlg = document.getElementById("dialogResetSenha");
+            $("#dialogResetSenha").dialog("open");
+            $("#dialogResetSenha").height(150);
+            $("#dialogResetSenha").width(600);
+
+
+        }
+
+        function AbrirModalFaq() {
+            $("#dialogFaqEnet").dialog({
+                autoOpen: false,
+                modal: true,
+                height: 500,
+                width: 900,
+                appendTo: "form",
+                title: "Dúvidas frequentes",
+                open: function () {
+                },
+                close: function () {
+                },
+                show: {
+                    effect: "blind"
+                },
+                hide: {
+                    effect: "explode"
+                }
+            });
+            var dlg = document.getElementById("dialogFaqEnet");
+            $("#dialogFaqEnet").dialog("open");
+            $("#dialogFaqEnet").height(500);
+            $("#dialogFaqEnet").width(900);
+
+        }
+
+    </script> 
+
+    <div class="divConteudoDetalhe">
+			<div class="divJanelaSis">
+				<div class="divJanelaSisTopo">
+					<div class="divJanelaSisTopoLatEsq"></div>
+					<div class="divJanelaSisTitulo">Login de Sistema</div>
+					<div class="divJanelaSisTopoLatDir"></div>
+				</div>
+				<div class="divJanelaSisConteudo">
+					<div class="divJanelaSisCampos">
+                        <span id="ctl00_DefaultContent__login"><table cellspacing="0" cellpadding="0">
+	<tr>
+		<td>
+						<fieldset class="fldFormularioLogin" style="width: 230px; position: relative;">
+						    
+						    <label for="ctl00_DefaultContent__login_ctl00_UserName" id="ctl00_DefaultContent__login_ctl00_UserNameLabel">Usuário:</label>
+							<input name="ctl00$DefaultContent$_login$ctl00$UserName" type="text" id="ctl00_DefaultContent__login_ctl00_UserName" />
+							&nbsp;<br />
+							<label for="ctl00_DefaultContent__login_ctl00_Password" id="ctl00_DefaultContent__login_ctl00_PasswordLabel">Senha:</label>
+							<input name="ctl00$DefaultContent$_login$ctl00$Password" type="password" id="ctl00_DefaultContent__login_ctl00_Password" /><img src="../img/olho_cortado_36dp.png" id="icoVisualizarSenha" style="padding-top: 9px; opacity: 0.5;display: inline-block; width: 11%; cursor: pointer;" title="Mostrar Senha" onmousedown="mostrarSenha(event)" onmouseout="esconderSenha(event)" />
+                                        &nbsp;
+                            
+                            
+                            <div style="position: absolute; display: flex;">
+                                <span id="spnSenha" onclick="AbrirModal()" style="display: none; cursor: pointer;">Esqueci minha senha</span>
+                                <span id="spnCaracter" style="display: none; padding: 0 2px;">|</span>
+                                <span id="spnFaq" onclick="AbrirModalFaq()" style="display: none; cursor: pointer;">Dúvidas frequentes</span> 
+                            </div>
+						</fieldset>
+						<input type="submit" name="ctl00$DefaultContent$_login$ctl00$LoginButton" value="Entrar" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$DefaultContent$_login$ctl00$LoginButton&quot;, &quot;&quot;, true, &quot;_login&quot;, &quot;&quot;, false, false))" id="ctl00_DefaultContent__login_ctl00_LoginButton" class="btnBotao00 btnBotao00Login" />
+                            
+						</td>
+	</tr>
+</table></span>
+                          
+					</div>
+				</div>
+			</div>
+		</div>
+        <div id="dialogResetSenha" style="display: none;text-align: center;">
+
+            <div class="large-12-columns">
+                <input type="hidden" id="hidLogin" />
+                <span id="spnMensagem" style="font-size: larger;"> </span> 
+                
+            </div>
+            <div class="large-12-columns" style="text-align: center;">
+                <span style="font-size: larger;"> A sua solicitação será processada e enviada para o email do <b>DRI</b> ou Pessoa Equiparada, atualmente responsável pela companhia.</span>
+            </div>
+            <div class="large-12-columns">
+                
+                <span style="margin-left: -430px;font-size: larger;"><b>Dados do solicitante: </b></span>
+                <br />
+                <span style="font-size: larger;">Nome:</span> <input type="text" id="txtNomeSolicitante" style="width: 220px;" maxlength="100"  />&nbsp;&nbsp;&nbsp;
+                <span style="font-size: larger;">Email:</span> <input type="text" id="txtEmailSolicitante" style="width: 220px;" maxlength="100" />
+                <br />
+                <span>* Essas informações são para identificação do solicitante, a solicitação não será enviada para esse email.</span>
+            </div>
+            <div class="large-12-columns">
+
+
+                <input type="button" id="btnResetSenha" style="margin: 16px 264px 0px 0px;" value="Enviar Solicitação" class="btnBotao00 btnBotao00Login" onclick="BeginProcess();" />
+            </div>
+
+        </div>
+
+    <div id="dialogFaqEnet" style="display: none;text-align: center;">
+            <div class="large-12-columns">
+                
+                <div class="faq-content">
+                    <h3 class="question">
+                        O que é o sistema Empresas.Net (Enet)?
+                        <i class="fi-plus"></i>
+                    </h3>
+                    <p class="answer">
+                        O sistema Enet é o canal pelo qual companhias abertas, estrangeiras, incentivadas e em processo de solicitação
+                        de registro na Comissão de Valores Mobiliário (CVM) entregam documentos e informações periódicas ou eventuais
+                        a autarquia e, quando aplicável, à B3 S.A. - Brasil, Bolsa, Balcão, como entidade administradora de mercados
+                        organizados. 
+                    </p>
+                </div>
+
+                
+                <div class="faq-content">
+                    <h3 class="question">
+                        Quais informações devem ser encaminhadas por meio desse sistema?
+                        <i class="fi-plus"></i>
+                    </h3>
+                    <p class="answer">
+                        Informações periódicas e eventuais previstas nas Instruções CVM 480/09, 481/09 e 358/02 bem como em outros atos
+                        normativos do órgão ou adotadas por força da boa prática de governança corporativa. 
+                    </p>
+                </div>
+
+                
+                <div class="faq-content">
+                    <h3 class="question">
+                        Como as companhias em fase de registro na CVM podem obter login, senha e código?
+                        <i class="fi-plus"></i>
+                    </h3>
+                    <p class="answer">
+                        A solicitação de login provisório, senha e código para o envio, por meio do Enet, de documentos relativos a 
+                        requerimentos de registro de companhias abertas deve ser feita pelo diretor de Relações com Investidores (DRI)
+                        da companhia solicitante ou procurador por ele designado através do serviço de suporte externo a sistemas de
+                        informática da CVM pelo e-mail <a href="mailto:suporteexterno@cvm.gov.br">suporteexterno@cvm.gov.br</a>. <br />
+                        Para mais detalhes, consulte o ofício anual da Superintendência de Relações com Empresas (SEP), com orientações
+                        gerais sobre procedimentos a serem observados pelas companhias abertas, estrangeiras e incentivadas.
+                    </p>
+                </div>
+
+                
+                <div class="faq-content">
+                    <h3 class="question">
+                        Qual a diferença entre o ambiente web e o software Empresas.Net?
+                        <i class="fi-plus"></i>
+                    </h3>
+                    <p class="answer">
+                        O ambiente web do Enet, conhecido como IPE Online, é o meio pelo qual é possível encaminhar ou reapresentar
+                        documentos em formato PDF, por exemplo: fato relevante, comunicados ao mercado, atas, dentre outros. Da mesma
+                        forma, encontram-se	disponíveis na aba “Envio de Documentos” o Calendário de Eventos Corporativos, o Informe
+                        Brasileiro do Código de Governança, dentre outros. Também armazena a consulta aos documentos enviados e 
+                        protocolos de entrega. <br />
+                        O programa Empresas.Net, por sua vez, é o software instalado no computador do usuário, em que são criados, editados,
+                        validados e exportados os chamados Formulários Estruturados, tais como Formulários de Referência (FRE), Formulário
+                        Cadastral (FCA), Informações Trimestrais (ITR) e Demonstrações Financeiras Padronizadas (DFP), que, também, devem
+                        ser transmitidos através do módulo web, em “Envio de Documentos > Informações Periódicas e Eventuais”. <br />
+                        O ambiente web (IPE Online) e o programa Empresas.Net, em conjunto, compõem o sistema Enet.
+                    </p>
+                </div>
+
+                
+                <div class="faq-content">
+                    <h3 class="question">
+                        Qual o link para acessar o ambiente web?
+                        <i class="fi-plus"></i>
+                    </h3>
+                    <p class="answer">
+                        O ambiente web pode ser acessado pelos links: <a href="https://www.rad.cvm.gov.br/ENET" target="_blank">www.rad.cvm.gov.br/ENET</a> ou <a href="https://enet.b3.com.br/ENET" target="_blank">enet.b3.com.br/ENET</a>.
+                    </p>
+                </div>
+
+                
+                <div class="faq-content">
+                    <h3 class="question">
+                        Qual navegador devo utilizar para acessar o ambiente web? 
+                        <i class="fi-plus"></i>
+                    </h3>
+                    <p class="answer">
+                        Recomenda-se o Google Chrome como navegador padrão para utilização do sistema. Os demais navegadores
+                        podem apresentar limitações em determinadas funcionalidades. 
+                    </p>
+                </div>
+
+                
+                <div class="faq-content">
+                    <h3 class="question">
+                        Como altero/redefino minha senha?
+                        <i class="fi-plus"></i>
+                    </h3>
+                    <p class="answer">
+                        A cada 30 dias é necessário trocar ou redefinir a senha do usuário. Esse procedimento é apontado logo no
+                        momento do acesso. Na área de login da página inicial do ambiente web, insira o código do usuário e, na
+                        sequência, clique em “Esqueci minha senha”. Será enviado um e-mail com o link para cadastro de nova senha. <br />
+                        Caso tenha dificuldades para solicitar nova senha ou fazer login para envio de documentos, entre em contato
+                        com o serviço de suporte externo a sistemas de informática da CVM pelo e-mail <a href="mailto:suporteexterno@cvm.gov.br">suporteexterno@cvm.gov.br</a>  ou
+                        telefone 0800-944-3535, das 8h às 20h, em dias úteis.
+                    </p>
+                </div>
+
+                
+                <div class="faq-content">
+                    <h3 class="question">
+                        Como solicito mais usuários (login e senha) para a mesma companhia?
+                        <i class="fi-plus"></i>
+                    </h3>
+                    <p class="answer">
+                        Envie solicitação para o serviço de suporte externo a sistemas de informática da CVM pelo e-mail <a href="mailto:suporteexterno@cvm.gov.br">suporteexterno@cvm.gov.br</a> 
+                        ou ligue para 0800-944-3535, das 8h às 20h, em dias úteis.<br />
+                        <b>Importante: </b>o DRI que solicitar outros logins e senhas para serem utilizados por pessoas por ele autorizadas permanece responsável
+                        pelas informações periódicas e eventuais enviadas através desses logins e senhas. 
+                    </p>
+                </div>
+
+                
+                <div class="faq-content">
+                    <h3 class="question">
+                        Como procedo quando ocorre alteração do diretor responsável?
+                        <i class="fi-plus"></i>
+                    </h3>
+                    <p class="answer">
+                        A alteração do DRI deve ser feita por meio de atualização do Formulário Cadastral (FCA). 
+                    </p>
+                </div>
+
+                
+                <div class="faq-content">
+                    <h3 class="question">
+                        Dúvidas sobre utilização do software do Empresas.Net:
+                        <i class="fi-plus"></i>
+                    </h3>
+                    <p class="answer">
+                        <b>a)	Quem pode ter acesso?</b> <br />
+                        O acesso ao programa é liberado a todo participante. Contudo, o envio dos formulários criados através do sistema só poderá
+                        ser realizado por instituições (pessoa jurídica, PJ) que possuírem código CVM e as credenciais (login e senha) para acesso
+                        à página de envio (Módulo IPE Online). Caso não tenham sido atendidos todos os requisitos, o software servirá apenas como
+                        apoio para consulta das informações divulgadas.<br /> <br />
+                        <b>b)	Onde consigo encontrar o instalador?</b> <br />
+                        A versão mais recente do instalador do sistema sempre pode ser obtida no site da B3, em “Produtos e Serviços / Soluções para Emissores
+                        / Sistema Empresas.Net”. Ou, se preferir, acesse <a href="http://www.b3.com.br/pt_br/produtos-e-servicos/solucoes-para-emissores/sistema-empresas-net/" target="_blank">http://www.b3.com.br/pt_br/produtos-e-servicos/solucoes-para-emissores/sistema-empresas-net/</a>. <br /> <br />
+                        <b>c)	Como atualizo os dados cadastrais da companhia no sistema, a razão social, por exemplo?</b> <br />
+                        Ao clicar com o botão direito do mouse no código CVM / nome da companhia, será habilitada a opção “Editar Cadastro Companhia”. <br /> <br />
+                        <b>d)	Como gero nova versão de formulários estruturados (FRE, FCA, ITR e DFP)?</b> <br />
+                        Importe no sistema a última versão do formulário encaminhada à CVM. Após a importação do arquivo .zip, será habilitada no sistema
+                        a opção “Nova Versão”. <br /> <br />
+                        <b>e)	Como excluo documentos que estão importados no software? </b> <br />
+                        Para exclusão de documentos que estejam apenas ocupando espaço no sistema, selecione a versão e clique no ícone de lixeira
+                        localizado na faixa de opções da lateral esquerda. <br /> <br />
+                        <b>f)	Qual o tamanho máximo recomendado para o banco de dados? </b> <br />
+                        O limite suportado pelo software é de 70 MB. Ultrapassando esse tamanho, é provável que problemas possam ser apresentados. 
+                        Por isso, não é indicada a utilização do sistema como repositório de documentos, mantendo-se apenas os formulários em edição. 
+                        É possível verificar o tamanho do banco clicando no ícone “Ferramentas e Sobre”. <br /> <br />
+                        <b>g)	Como gero um arquivo em PDF?</b><br />
+                        Selecione a versão do documento, clique no ícone “Relatórios”, selecione os itens desejados e clique “Gerar PDF/Imprimir”. <br /> <br />
+                        <b>h)	O programa possui manual?</b> <br />
+                        Sim, na aba “Ajuda”, “Preenchimento de Formulários”, há um descritivo para cada tipo de informe.
+                    </p>
+                </div>
+
+                
+                <div class="faq-content">
+                    <h3 class="question">
+                        Como excluo um documento enviado errado?
+                        <i class="fi-plus"></i>
+                    </h3>
+                    <p class="answer">
+                        Não é possível excluir um documento. Mesmo quando cancelado ou reapresentado, ele continuará visível ao público. 
+                        A ocultação da informação deve ser solicitada à área técnica da CVM, com cópia para a B3. Caso fundamentada e 
+                        deferida pela CVM, é possível inibir a visualização do documento.
+                    </p>
+                </div>
+
+                
+                <div class="faq-content">
+                    <h3 class="question">
+                        Como visualizo um documento cancelado ou inativo?
+                        <i class="fi-plus"></i>
+                    </h3>
+                    <p class="answer">
+                        Acesse a aba “Documentos Enviados – IPE Online” e utilize a ferramenta de filtro localizada na lateral esquerda da página.
+                    </p>
+                </div>
+
+                
+                <div class="faq-content">
+                    <h3 class="question">
+                        Como visualizo o histórico de documentos enviados?
+                        <i class="fi-plus"></i>
+                    </h3>
+                    <p class="answer">
+                        Ao acessar a aba “Documentos Enviados – IPE Online”, na grade aparecerão apenas os documentos enviados desde
+                        o primeiro dia do mês anterior até o dia atual. Para realizar a consulta de todo o histórico, parametrize o filtro
+                        do sistema (ícone na esquerda da tela) e busque o período desejado.
+                    </p>
+                </div>
+
+                
+                <div class="faq-content">
+                    <h3 class="question">
+                        Como gero nova versão de documentos em formato PDF e de formulários contidos no IPE Online? 
+                        <i class="fi-plus"></i>
+                    </h3>
+                    <p class="answer">
+                        No ambiente web existem duas abas de documentos enviados. A reapresentação dos documentos em formato PDF
+                        é realizada exclusivamente na aba de “Documentos Enviados IPE Online”. É nela que estará habilitada,
+                        na coluna de ações, após a pesquisa pelo documento desejado, a opção para reapresentação. Assim, selecione,
+                        inclua o motivo e substitua o arquivo. <br />
+                        Para formulários como, por exemplo, o Calendário de Eventos Corporativos, a reapresentação é feita na própria
+                        página inicial de criação do documento. Ou seja, basta ir à aba “Envio de Documentos”, selecionar o formulário,
+                        e, na coluna de ações, o ícone de reapresentação estará habilitado para aqueles que já foram enviados.
+                    </p>
+                </div>
+
+                
+                <div class="faq-content">
+                    <h3 class="question">
+                        Onde o investidor pode consultar as informações divulgadas no Enet?
+                        <i class="fi-plus"></i>
+                    </h3>
+                    <p class="answer">
+                        No site da CVM ou através da <a href="https://www.rad.cvm.gov.br/ENET/frmConsultaExternaCVM.aspx" target="_blank">consulta externa</a> ao Enet.
+                        Também é possível consultar as informações de emissores com valores mobiliários admitidos à negociação na
+                        B3 na página individual de cada emissor no site da B3 ou no Plantão de Notícias.
+                    </p>
+                </div>
+
+                
+                <div class="faq-content">
+                    <h3 class="question">
+                        Qual o prazo para entrega de determinada informação periódica?
+                        <i class="fi-plus"></i>
+                    </h3>
+                    <p class="answer">
+                        É recomendado observar os prazos divulgados no calendário anual da CVM para cada tipo de emissor de valores
+                        mobiliários. <br />
+                        <b>Importante: </b>o atendimento relacionado ao conteúdo das informações a serem prestadas é realizado pela CVM.
+                    </p>
+                </div>
+
+                
+                <div class="faq-content">
+                    <h3 class="question">
+                        Como obtenho mais informações?
+                        <i class="fi-plus"></i>
+                    </h3>
+                    <p class="answer">
+                        No <a href="http://conteudo.cvm.gov.br/export/sites/cvm/menu/regulados/companhias/Manual-Sistema-de-Envio-de-Informacoes-Periodicas-e-Eventuais.pdf">Manual de Envio de Informações Periódicas e Eventuais</a> disponibilizado pela CVM.
+                        Recomenda-se, ainda, que o manual seja consultado em conjunto com o Ofício-Circular anualmente emitido pela SEP.
+                    </p>
+                </div>
+
+                
+                <div class="faq-content">
+                    <h3 class="question">
+                        Utilização por companhias dispensadas de registro na CVM
+                        <i class="fi-plus"></i>
+                    </h3>
+                    <p class="answer">
+                        <b>a)	Obtenção de login, senha e código</b><br />
+                        Para as companhias dispensadas de registro na CVM que utilizam a plataforma para atendimento ao disposto no
+                        art. 17 da ICVM 476/09, o login e a senha provisória para o primeiro acesso são enviados pela B3 ao e-mail
+                        do diretor responsável indicado no cadastro da companhia na B3. <br />
+                        Para recuperar a senha, utilize a funcionalidade “Esqueci minha senha” na tela inicial do sistema. Qualquer
+                        dificuldade, entre em contato com o suporte da B3 pelo telefone (11) 2565-5063. <br /> <br />
+                        <b>b)	Envio de demonstrações financeiras (DFs) para cumprimento de exigência da ICVM 476</b><br />
+                        O envio do documento é realizado, exclusivamente, através do ambiente web. Na aba “Envio de Documentos” > “IPE Online”, selecionar: <br />
+                        Categoria: Dados Econômico-Financeiros <br />
+                        Tipo: Demonstrações Financeiras Anuais Completas
+                    </p>
+                </div>
+
+                
+                <div class="faq-content">
+                    <h3 class="question">
+                        Suporte ao sistema
+                        <i class="fi-plus"></i>
+                    </h3>
+                    <p class="answer">
+                        Caso tenha dúvidas sobre a utilização e o funcionamento do sistema ou queira relatar problemas ou dificuldades
+                        no envio de documentos, entre em contato com a Superintendência de Suporte a Emissores da B3 nos dias úteis, das 8h às 20h,
+                        pelo telefone (11) 2565-5063, e-mail <a href="mailto:emissores.empresas@b3.com.br">emissores.empresas@b3.com.br</a> ou Portal Atende B3. <br />
+                        O atendimento normal (por e-mail e telefone) será estendido no penúltimo e no último dias úteis para a entrega dos 
+                        seguintes documentos: DFP, ITR, FRE e FCA.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    <div class="aviso-gmud dn" id="avisoGMUD">
+		<div class="conteudo">
+			<div class="box-1">
+				<div class="box-titulo">
+                    <img src="../img/outline_cancel_black_48dp.png" alt="Manutenção" style="width: 6%; height: 6%;" />					
+					<p>Aviso de Indisponibilidade do Sistema Empresas.NET</p>
+				</div>
+			    <p class="texto-informativo" id="textoInformativo">
+                    xxxxx
+                </p>
+			</div>			
+		</div>
+	</div>
+<img src="../img/olho_vis_36dp.png" id="icoVisualizarSenha2" style="padding-top: 9px; opacity: 0.0;display: inline-block; width: 11%; cursor: pointer;" title="Mostrar Senha" />
+    <script type="text/javascript">
+        //Acordeon FAQ ENET
+        var question = $('.question');
+
+        question.on("click", function () {
+            if (!$(this).hasClass('ativo')) {
+                question.next().slideUp();
+                question.removeClass('ativo');
+                question.find('i').removeClass('fi-minus');
+                question.find('i').addClass('fi-plus');
+                $(this).next().slideDown();
+                $(this).find('i').removeClass('fi-plus');
+                $(this).find('i').addClass('fi-minus');
+                $(this).addClass('ativo');
+            } else {
+                $(this).removeClass('ativo');
+                $(this).find('i').removeClass('fi-minus');
+                $(this).find('i').addClass('fi-plus');
+                $(this).next().slideUp();
+            }
+        });
+    </script>
+
+		    </div>
+		</div>
+            <br />
+            <br />
+            <div id="divRodape">
+                <div class="divRodapeConteudoLatEsq"></div>
+                <div id="divRodapeConteudo"></div>
+                <div class="divRodapeConteudoLatDir"></div>
+            </div>
+            
+        </form>
+    </div>
+     <div class="aviso-gmud dn" id="avisoGMUD">
+		<div class="conteudo">
+			<div class="box-1">
+				<div class="box-titulo">
+                    <img src="img/dialog-warning.png" alt="Alerta" style="width: 7%; height: 7%; " />					
+					<p>Aviso de Manutenção do Sistema Empresas.NET</p>
+				</div>
+			    <p class="texto-informativo" id="textoInformativo">
+                    xxxxx
+                </p>
+                <a class="link-continue" onclick="$('#avisoGMUD').hide();">Clique aqui para continuar</a>
+			</div>			
+		</div>
+	</div>
+
+
+    <div class="aviso-gmud-re dn" id="avisoGMUD-re">
+		<div class="conteudo-re">
+			<div class="box-1-re">
+				<div class="box-titulo-re">
+					
+						
+							<img src="img/dialog-warning.png" alt="Alerta" style="width: 15%; height: 15%; " />
+					
+
+                    
+
+					<p>Aviso de Manutenção do Sistema Empresas.NET</p>
+				</div>
+			    <p class="texto-informativo-re" id="textoInformativo-re">
+                    xxxxx
+                </p>                
+			</div>			
+		</div>
+	</div>
+
+    <div id="dialogVideosTutoriais" style="display: none;">
+        <div class="large-12">
+            
+            <div class="video-content">
+                <h3 class="video-title">
+                    Apresentação
+                    <sub>01</sub>
+                    <i class="fi-plus"></i>
+                </h3>
+                <div class="video-links">
+                    <div class="grid-container">
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/OYVCpRP5kOg" target="_blank">
+                                <i class="fi-play"></i>
+                                Sistema Empresas Net Apresentação
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+             
+            <div class="video-content">
+                <h3 class="video-title">
+                    IPE Online
+                    <sub>05</sub>
+                    <i class="fi-plus"></i>
+                </h3>
+                <div class="video-links">
+                    <div class="grid-container">
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/Qa5QCRo45jU" target="_blank">
+                                <i class="fi-play"></i>
+                                Envio de documento
+                            </a>
+                        </div>
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/D0dvwsN88To" target="_blank">
+                                <i class="fi-play"></i>
+                                Reapresentação 
+                            </a>
+                        </div>
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/PfxKEMy4IU4" target="_blank">
+                                <i class="fi-play"></i>
+                                Cancelar documento
+                            </a>
+                        </div>
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/xeBfg8neo7s" target="_blank">
+                                <i class="fi-play"></i>
+                                Envio em lote
+                            </a>
+                        </div>
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/YkVfkmNOU_8" target="_blank">
+                                <i class="fi-play"></i>
+                                Importar e Exportar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="video-content">
+                <h3 class="video-title">
+                    Formulário de Proventos
+                    <sub>03</sub>
+                    <i class="fi-plus"></i>
+                </h3>
+                <div class="video-links">
+                    <div class="grid-container">
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/vjO7ZErIy_g" target="_blank">
+                                <i class="fi-play"></i>
+                                Criação e envio
+                            </a>
+                        </div>
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/tr_fXOrEEVE" target="_blank">
+                                <i class="fi-play"></i>
+                                Pagamento à vista ou parcelado
+                            </a>
+                        </div>
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/zXu8XARsvVM" target="_blank">
+                                <i class="fi-play"></i>
+                                Reapresentação
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="video-content">
+                <h3 class="video-title">
+                    Calendário de eventos corporativos
+                    <sub>02</sub>
+                    <i class="fi-plus"></i>
+                </h3>
+                <div class="video-links">
+                    <div class="grid-container">
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/TdqEPyz6LuU" target="_blank">
+                                <i class="fi-play"></i>
+                                Criação e envio
+                            </a>
+                        </div>
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/NpplpMt9_os" target="_blank">
+                                <i class="fi-play"></i>
+                                Reapresentação
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="video-content">
+                <h3 class="video-title">
+                    Informe sobre o Código de Governança
+                    <sub>05</sub>
+                    <i class="fi-plus"></i>
+                </h3>
+                <div class="video-links">
+                    <div class="grid-container">
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/zUEBVMmkj5I" target="_blank">
+                                <i class="fi-play"></i>
+                                Criação e envio
+                            </a>
+                        </div>
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/RpdHKk0ICi8" target="_blank">
+                                <i class="fi-play"></i>
+                                Reapresentação
+                            </a>
+                        </div>
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/yuPJJkfinzg" target="_blank">
+                                <i class="fi-play"></i>
+                                Reaproveitamento de dados
+                            </a>
+                        </div>
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/jImbr9E-N6k" target="_blank">
+                                <i class="fi-play"></i>
+                                Importar dados
+                            </a>
+                        </div>
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/xcDAWfKLMz8" target="_blank">
+                                <i class="fi-play"></i>
+                                Exportar dados
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="video-content">
+                <h3 class="video-title">
+                    Formulário 358
+                    <sub>05</sub>
+                    <i class="fi-plus"></i>
+                </h3>
+                <div class="video-links">
+                    <div class="grid-container">
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/YyCx6AlFmJU" target="_blank">
+                                <i class="fi-play"></i>
+                                Envio e PDF do manual
+                            </a>
+                        </div>
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/p-qFlUdhGUE" target="_blank">
+                                <i class="fi-play"></i>
+                                 Envio Subsequente - Administradores de pessoas ligadas
+                            </a>
+                        </div>
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/vGi5jA1OZZg" target="_blank">
+                                <i class="fi-play"></i>
+                                 Reapresentação - Administadores de pessoas ligadas
+                            </a>
+                        </div>
+                         <div class="video-box grid-item">
+                            <a href="https://youtu.be/Hzn3Ca7qjXE" target="_blank">
+                                <i class="fi-play"></i>
+                                 Reapresentação e envio - Companhia controlada e coligada
+                            </a>
+                        </div>
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/qA6Am_0nrEc" target="_blank">
+                                <i class="fi-play"></i>
+                                 Reapresentação e envio do mês seguinte
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+			
+            <div class="video-content">
+                <h3 class="video-title">
+                    ITR Online
+                    <sub>01</sub>
+                    <i class="fi-plus"></i>
+                </h3>
+                <div class="video-links">
+                    <div class="grid-container">
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/XLz_AVyS4X8" target="_blank">
+                                <i class="fi-play"></i>
+                                Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+			
+            <div class="video-content">
+                <h3 class="video-title">
+                    FCA Online
+                    <sub>01</sub>
+                    <i class="fi-plus"></i>
+                </h3>
+                <div class="video-links">
+                    <div class="grid-container">
+                        <div class="video-box grid-item">
+                            <a href="https://youtu.be/_O-bDhMwCEM" target="_blank">
+                                <i class="fi-play"></i>
+                                Tutorial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+       <script type="text/javascript">
+           //Acordeon Tutoriais
+           var title = $('.video-title'),
+               content = $('.video-links');
+
+           title.on("click", function () {
+               if (!$(this).hasClass('ativo')) {
+                   title.next().slideUp();
+                   title.removeClass('ativo');
+                   title.find('i').removeClass('fi-minus');
+                   title.find('i').addClass('fi-plus');
+                   $(this).next().slideDown();
+                   $(this).find('i').removeClass('fi-plus');
+                   $(this).find('i').addClass('fi-minus');
+                   $(this).addClass('ativo');
+               } else {
+                   $(this).removeClass('ativo');
+                   $(this).find('i').removeClass('fi-minus');
+                   $(this).find('i').addClass('fi-plus');
+                   $(this).next().slideUp();
+               }
+           });
+       </script>
+</body>
+</html>

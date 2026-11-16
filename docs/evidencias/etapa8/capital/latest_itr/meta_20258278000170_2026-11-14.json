@@ -1,0 +1,70 @@
+{
+  "cnpj": "20258278000170",
+  "name": "OUROFINO S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "20258278000170",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "OUROFINO S.A.",
+    "CD_CVM": "023507",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155090",
+    "DT_RECEB": "2026-03-05",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155090",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "023507"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "requested_date": "2026-11-14",
+  "collected_at": "2026-11-15T02:20:45.086597+00:00",
+  "role": "market_capital_position_only",
+  "numerator_changed": false,
+  "temporal_transport_proven": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjM1MDciLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiIzIn0=",
+    "file": "docs/evidencias/etapa8/capital/latest_itr/index_20258278000170_2026-11-14.json",
+    "sha256": "ef18fb7dfb34d7d1667336a157cd9eba06d2b138ff63ab2c34455db245d6897f"
+  },
+  "expected": {
+    "cnpj": "20258278000170",
+    "cvm": "023507",
+    "document_id": "162391",
+    "type": "ITR",
+    "reference": "2026-09-30",
+    "version": "1"
+  },
+  "filing": {
+    "company": {
+      "codeCVM": "023507",
+      "companyName": "OUROFINO S.A.",
+      "tradingName": "OUROFINO S/A"
+    },
+    "dateReference": "30/09/2026",
+    "delivery": "Apresentação",
+    "deliveryDate": "12/11/2026 18:05:48",
+    "status": "Ativo",
+    "category": "ITR-Informações Trimestrais",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=162391",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162391&numVersao=1&numProtocolo=023507ITR300920260100162391-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-11-12T18:05:48",
+    "dateTimeReference": "2026-09-30T00:00:00",
+    "tradingName": "OUROFINO S.A."
+  },
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162391&numVersao=1&numProtocolo=023507ITR300920260100162391-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+  "path": "docs/evidencias/etapa8/capital/latest_itr/itr_20258278000170_162391_v1_bee4e2ff5484.zip",
+  "sha256": "bee4e2ff5484c272d6da64678b41bff93b042862c7fa3cc2531267f0911222c9",
+  "bytes": 4248,
+  "http_status": 200,
+  "status": "source_unavailable",
+  "issue": "resposta_nao_e_pacote_nativo_zip"
+}

@@ -1,0 +1,2139 @@
+[
+  {
+    "cnpj": "02421421000111",
+    "cvm": "024929",
+    "name": "TIM S.A.",
+    "sector": "Telecomunicações",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "02421421000111",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "TIM S.A.",
+      "CD_CVM": "024929",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "154688",
+      "DT_RECEB": "2026-02-10",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154688",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "024929"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_ind",
+    "statement_assessment": {
+      "chosen": "DFC_MI_ind",
+      "issues": [],
+      "warnings": [
+        "individual_pertinente_por_evidencia"
+      ],
+      "states": {
+        "DFC_MI_con": "zero_only",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "zero_only"
+      },
+      "evidence": {
+        "cnpj": "02421421000111",
+        "reference": "2025-12-31",
+        "version": "1",
+        "document_id": "154688",
+        "scope": "ind",
+        "source": "https://api.mziq.com/mzfilemanager/v2/d/4c4aa51f-1235-4aa1-8b83-adc92e8dacc3/197553f9-c229-4f09-b201-bcf48f2026d6?origin=2",
+        "location": "PDF físico30 nota1.1; físico51-52 nota14; físico110 nota40; SEC DF2024 nota14(a)",
+        "reason": "I-Systems é coligada49%, sem controle desde2021; Cozani incorporada2023; V8.Tech só adquirida30/01/2026. Quadro consolidado inteiramente zerado no CSV, individual reconcilia DFC do PDF. Decisão limitada à identidade154688.",
+        "reviewed_at": "2026-11-13",
+        "valid_until": "2027-11-13",
+        "revalidate_on": "nova DFP/reapresentação ou evento de controle; no máximo na validade"
+      },
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 13440069000.0,
+      "capex": 4541495000.0,
+      "fcf": null,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "13440069.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 13440069000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01"
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-3560621.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -3560621000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma"
+        },
+        {
+          "code": "6.02.01",
+          "description": "Ativos financeiros ao valor justo",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.02",
+          "description": "Adições ao imobilizado e intangível.",
+          "raw_value": "-4541495.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -4541495000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "capex_contribution": 4541495000.0
+        },
+        {
+          "code": "6.02.03",
+          "description": "Caixa recebido na venda de ativo imobilizado",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.04",
+          "description": "Outros",
+          "raw_value": "35095.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 35095000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "ambiguous",
+          "reason": "Ingresso líquido residual Outros de35.095MIL. A DFC o separa das adições operacionais, mas sua composição não foi localizada. Política conservadora mantém pendência; não atribui natureza por sinal.",
+          "review_source": "https://api.mziq.com/mzfilemanager/v2/d/4c4aa51f-1235-4aa1-8b83-adc92e8dacc3/197553f9-c229-4f09-b201-bcf48f2026d6?origin=2",
+          "review": {
+            "decision": "ambiguous",
+            "reason": "Ingresso líquido residual Outros de35.095MIL. A DFC o separa das adições operacionais, mas sua composição não foi localizada. Política conservadora mantém pendência; não atribui natureza por sinal.",
+            "source": "https://api.mziq.com/mzfilemanager/v2/d/4c4aa51f-1235-4aa1-8b83-adc92e8dacc3/197553f9-c229-4f09-b201-bcf48f2026d6?origin=2",
+            "location": "PDF físico15 DFC; composição não localizada",
+            "description": "Outros",
+            "raw_value": "35095.0000000000",
+            "scale": "MIL",
+            "currency": "REAL",
+            "sign": "positive",
+            "reviewed_at": "2026-11-13",
+            "valid_until": "2027-11-13",
+            "revalidate_on": "qualquer mudança de documento, versão, conta, valor ou descrição; no máximo na validade"
+          },
+          "capex_contribution": null
+        },
+        {
+          "code": "6.02.05",
+          "description": "Caixa proveniente da incorporação da TIM PArticipações",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.06",
+          "description": "Caixa proveniente da venda de 51% I-Systems (antiga FiberCo) (nota 1)",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.07",
+          "description": "Contraprestação na aquisição da Cozani, líquido de caixa adquirido",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.08",
+          "description": "Aumento de capital controlada Cozani",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.09",
+          "description": "Resgates de títulos e valores mobiliários",
+          "raw_value": "8002980.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 8002980000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.10",
+          "description": "Aplicações de títulos e valores mobiliários",
+          "raw_value": "-7492217.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -7492217000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.11",
+          "description": "Caixa proveniente da aquisição da Cozani",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.12",
+          "description": "Outros ativos financeiros",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.13",
+          "description": "Recuperação valores retidos - aquisicao Cozani",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.14",
+          "description": "Aporte 5G",
+          "raw_value": "-84984.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -84984000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fundo5G Upload Ventures Growth: ativo financeiro mensurado a valor justo por resultado, não infraestrutura operacional.",
+          "review_source": "https://api.mziq.com/mzfilemanager/v2/d/4c4aa51f-1235-4aa1-8b83-adc92e8dacc3/197553f9-c229-4f09-b201-bcf48f2026d6?origin=2",
+          "review": {
+            "decision": "exclude",
+            "reason": "Fundo5G Upload Ventures Growth: ativo financeiro mensurado a valor justo por resultado, não infraestrutura operacional.",
+            "source": "https://api.mziq.com/mzfilemanager/v2/d/4c4aa51f-1235-4aa1-8b83-adc92e8dacc3/197553f9-c229-4f09-b201-bcf48f2026d6?origin=2",
+            "location": "PDF físico49-50 nota12(ii), DFC físico15",
+            "description": "Aporte 5G",
+            "raw_value": "-84984.0000000000",
+            "scale": "MIL",
+            "currency": "REAL",
+            "sign": "negative",
+            "reviewed_at": "2026-11-13",
+            "valid_until": "2027-11-13",
+            "revalidate_on": "qualquer mudança de documento, versão, conta, valor ou descrição; no máximo na validade"
+          },
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.15",
+          "description": "Recebimento - Acordo com Banco C6",
+          "raw_value": "520000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 520000000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.03.07",
+          "description": "Pagamento de passivo de arrendamento",
+          "raw_value": "-1563393.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -1563393000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente"
+        },
+        {
+          "code": "6.03.08",
+          "description": "Juros pagos sobre passivo de arrendamento",
+          "raw_value": "-1646393.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -1646393000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente"
+        },
+        {
+          "code": "6.03.11",
+          "description": "Incentivos de arrendamentos recebidos",
+          "raw_value": "77918.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 77918000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente"
+        }
+      ],
+      "issues": [
+        "capex_ambiguo:6.02.04"
+      ],
+      "warnings": [],
+      "provisional_fcf": 8898574000.0,
+      "status": "pending"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "02.421.421/0001-11",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "TIM S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "2392125889",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "2392125889",
+        "QT_ACAO_ORDIN_TESOURO": "3457567",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "3457567"
+      }
+    ],
+    "market": {
+      "market_cap": 50974181991.48,
+      "partial_value": 50974181991.48,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "TIMS3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 150554, referência 2025-01-01, versão 2",
+          "identity_conflict": false,
+          "issued": "2392125889",
+          "treasury": "3457567",
+          "quantity_source": "https://api.mziq.com/mzfilemanager/v2/d/4c4aa51f-1235-4aa1-8b83-adc92e8dacc3/197553f9-c229-4f09-b201-bcf48f2026d6?origin=2",
+          "quantity_location": "PDF físico83 nota25(a) unidades; físico87 nota25(e) tesouraria3.458MIL arredondada, concilia CSV exato",
+          "precision": "exact",
+          "unit_evidence": null,
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "price": "21.34",
+          "price_date": "2025-12-30",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://api.mziq.com/mzfilemanager/v2/d/4c4aa51f-1235-4aa1-8b83-adc92e8dacc3/197553f9-c229-4f09-b201-bcf48f2026d6?origin=2",
+          "price_location": "PDF físico29 Mercado de Capitais, preço final2025; data efetiva inferida do último pregão B3; sem série retroajustada",
+          "price_evidence": {
+            "ticker": "TIMS3",
+            "date": "2025-12-30",
+            "price": "21.34",
+            "currency": "BRL",
+            "adjusted": "false",
+            "source": "https://api.mziq.com/mzfilemanager/v2/d/4c4aa51f-1235-4aa1-8b83-adc92e8dacc3/197553f9-c229-4f09-b201-bcf48f2026d6?origin=2",
+            "location": "PDF físico29 Mercado de Capitais, preço final2025; data efetiva inferida do último pregão B3; sem série retroajustada",
+            "ingestion_mode": "file_import"
+          },
+          "price_provider": "documented_import",
+          "alternative_quotes": [
+            {
+              "ticker": "TIMS3",
+              "symbol": "TIMS3.SA",
+              "date": "2025-12-30",
+              "price": 21.34000015258789,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:08:38.151881+00:00",
+              "source": "https://finance.yahoo.com/quote/TIMS3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "21.34000015258789",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "67c915e259ae590a3a070aa44e87138c2ef106e7c00ee5dc6a15753a2a0af77d",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\67c915e259ae590a3a070aa44e87138c2ef106e7c00ee5dc6a15753a2a0af77d_1794589718630854400.json.gz",
+              "snapshot_sha256": "c8ce8920666948be23ffe421a4e383ea16208ae4aadcf1f3a7ee4b9a63e75db1",
+              "requested_date": "2025-12-31",
+              "valuation_mode": "retrospective"
+            }
+          ],
+          "provider_status": "credential_required",
+          "outstanding": 2388668322,
+          "issued_exact": "2392125889",
+          "treasury_exact": "3457567",
+          "outstanding_exact": "2388668322",
+          "value": 50974181991.48,
+          "value_exact": "50974181991.48"
+        }
+      ],
+      "issues": [],
+      "warnings": [
+        "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+      ],
+      "evidence": {
+        "cnpj": "02421421000111",
+        "document_id": "154688",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "TIMS3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 150554, referência 2025-01-01, versão 2",
+            "identity_conflict": false,
+            "issued": "2392125889",
+            "treasury": "3457567",
+            "quantity_source": "https://api.mziq.com/mzfilemanager/v2/d/4c4aa51f-1235-4aa1-8b83-adc92e8dacc3/197553f9-c229-4f09-b201-bcf48f2026d6?origin=2",
+            "quantity_location": "PDF físico83 nota25(a) unidades; físico87 nota25(e) tesouraria3.458MIL arredondada, concilia CSV exato",
+            "precision": "exact",
+            "unit_evidence": null,
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "price": "21.34",
+            "price_date": "2025-12-30",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://api.mziq.com/mzfilemanager/v2/d/4c4aa51f-1235-4aa1-8b83-adc92e8dacc3/197553f9-c229-4f09-b201-bcf48f2026d6?origin=2",
+            "price_location": "PDF físico29 Mercado de Capitais, preço final2025; data efetiva inferida do último pregão B3; sem série retroajustada",
+            "price_evidence": {
+              "ticker": "TIMS3",
+              "date": "2025-12-30",
+              "price": "21.34",
+              "currency": "BRL",
+              "adjusted": "false",
+              "source": "https://api.mziq.com/mzfilemanager/v2/d/4c4aa51f-1235-4aa1-8b83-adc92e8dacc3/197553f9-c229-4f09-b201-bcf48f2026d6?origin=2",
+              "location": "PDF físico29 Mercado de Capitais, preço final2025; data efetiva inferida do último pregão B3; sem série retroajustada",
+              "ingestion_mode": "file_import"
+            },
+            "price_provider": "documented_import",
+            "alternative_quotes": [
+              {
+                "ticker": "TIMS3",
+                "symbol": "TIMS3.SA",
+                "date": "2025-12-30",
+                "price": 21.34000015258789,
+                "currency": "BRL",
+                "adjusted": "false",
+                "provider": "yfinance",
+                "collected_at": "2026-11-13T17:08:38.151881+00:00",
+                "source": "https://finance.yahoo.com/quote/TIMS3.SA/history/",
+                "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+                "yahoo_close": "21.34000015258789",
+                "split_factor_after_quote": "1",
+                "split_reconciliation_complete": true,
+                "adjustment_basis": "reconstructed_trade_date",
+                "events_observed_through": "2026-11-13",
+                "params": {
+                  "start": "2025-12-17",
+                  "end": "2026-11-14",
+                  "interval": "1d",
+                  "auto_adjust": false,
+                  "back_adjust": false,
+                  "actions": true,
+                  "repair": false,
+                  "keepna": true,
+                  "rounding": false,
+                  "prepost": false,
+                  "timeout": 15
+                },
+                "ingestion_mode": "provider",
+                "library_version": "1.8.0",
+                "query_id": "67c915e259ae590a3a070aa44e87138c2ef106e7c00ee5dc6a15753a2a0af77d",
+                "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\67c915e259ae590a3a070aa44e87138c2ef106e7c00ee5dc6a15753a2a0af77d_1794589718630854400.json.gz",
+                "snapshot_sha256": "c8ce8920666948be23ffe421a4e383ea16208ae4aadcf1f3a7ee4b9a63e75db1",
+                "requested_date": "2025-12-31",
+                "valuation_mode": "retrospective"
+              }
+            ],
+            "provider_status": "credential_required"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "mode": "automatic_cvm_fca",
+            "coverage_policy": 2,
+            "assets": 423,
+            "companies": 316
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:33:07.886006+00:00",
+            "capital_rows": 46,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "15d7e2b66148511758a826583e5eb318bcfe34512390c6da51bccf9e4731a90f"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "02421421000111",
+            "document_id": "154688",
+            "reference": "2025-12-31",
+            "version": "1",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "2392125889",
+            "treasury": "3457567",
+            "scale": "1",
+            "precision": "exact",
+            "source": "https://api.mziq.com/mzfilemanager/v2/d/4c4aa51f-1235-4aa1-8b83-adc92e8dacc3/197553f9-c229-4f09-b201-bcf48f2026d6?origin=2",
+            "location": "PDF físico83 nota25(a) unidades; físico87 nota25(e) tesouraria3.458MIL arredondada, concilia CSV exato",
+            "reconciliation_reason": "",
+            "ingestion_mode": "file_import"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ]
+          }
+        ],
+        "valuation_mode": "retrospective",
+        "valuation_date": "2025-12-31",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://api.mziq.com/mzfilemanager/v2/d/4c4aa51f-1235-4aa1-8b83-adc92e8dacc3/197553f9-c229-4f09-b201-bcf48f2026d6?origin=2",
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "TIMS3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "TIMS3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "class_price",
+            "verified": true,
+            "mode": "documented_review",
+            "reviews": [
+              {
+                "cnpj": "02421421000111",
+                "document_id": "154688",
+                "reference": "2025-12-31",
+                "from_date": "2025-12-30",
+                "to_date": "2025-12-31",
+                "status": "verified",
+                "source": "https://api.mziq.com/mzfilemanager/v2/d/4c4aa51f-1235-4aa1-8b83-adc92e8dacc3/197553f9-c229-4f09-b201-bcf48f2026d6?origin=2",
+                "location": "PDF físico83 nota25(a) unidades; físico87 nota25(e) tesouraria3.458MIL arredondada, concilia CSV exato",
+                "reason": "Revisão retrospectiva na referência: capital de31/12 conciliado ao relatório anual e preço de fechamento do mesmo exercício. Cancelamentos/recompras do exercício já refletidos na posição final; não se empregam quantidades atuais. Data30/12 inferida do calendário B3. Não é auditoria independente do livro intradiário.",
+                "ingestion_mode": "file_import",
+                "version": "",
+                "class_id": "",
+                "ticker": "",
+                "evidence_kind": "",
+                "quantities": "",
+                "supporting_sources": "",
+                "observed_events": "",
+                "expected_issued": "",
+                "expected_treasury": "",
+                "review_group": ""
+              }
+            ],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-30",
+          "2025-12-31"
+        ],
+        "events_review": "Cobertura documental completa dos intervalos efetivos por classe.",
+        "events_review_source": "https://api.mziq.com/mzfilemanager/v2/d/4c4aa51f-1235-4aa1-8b83-adc92e8dacc3/197553f9-c229-4f09-b201-bcf48f2026d6?origin=2",
+        "events_location": "PDF físico83 nota25(a) unidades; físico87 nota25(e) tesouraria3.458MIL arredondada, concilia CSV exato",
+        "events_interval": [
+          "2025-12-30",
+          "2025-12-31"
+        ],
+        "events_reviews_applicable": [
+          {
+            "cnpj": "02421421000111",
+            "document_id": "154688",
+            "reference": "2025-12-31",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "status": "verified",
+            "source": "https://api.mziq.com/mzfilemanager/v2/d/4c4aa51f-1235-4aa1-8b83-adc92e8dacc3/197553f9-c229-4f09-b201-bcf48f2026d6?origin=2",
+            "location": "PDF físico83 nota25(a) unidades; físico87 nota25(e) tesouraria3.458MIL arredondada, concilia CSV exato",
+            "reason": "Revisão retrospectiva na referência: capital de31/12 conciliado ao relatório anual e preço de fechamento do mesmo exercício. Cancelamentos/recompras do exercício já refletidos na posição final; não se empregam quantidades atuais. Data30/12 inferida do calendário B3. Não é auditoria independente do livro intradiário.",
+            "ingestion_mode": "file_import",
+            "version": "",
+            "class_id": "",
+            "ticker": "",
+            "evidence_kind": "",
+            "quantities": "",
+            "supporting_sources": "",
+            "observed_events": "",
+            "expected_issued": "",
+            "expected_treasury": "",
+            "review_group": ""
+          }
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": true,
+        "capital_date": true
+      },
+      "partial_value_exact": "50974181991.48",
+      "market_cap_exact": "50974181991.48",
+      "valuation_date": "2025-12-31",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2025-12-30"
+      ],
+      "price_sources": [
+        "documented_import"
+      ],
+      "supplier_observations": [
+        {
+          "query": {
+            "symbol": "TIMS3.SA",
+            "start": "2024-11-13",
+            "end": "2026-11-14",
+            "library_version": "1.8.0"
+          },
+          "collected_at": "2026-11-13T17:09:26.155527+00:00",
+          "used_in_valuation": false,
+          "scope": "supplier_estimate_unverified_company_vs_class",
+          "info": {
+            "symbol": "TIMS3.SA",
+            "currency": "BRL",
+            "marketCap": 51243786240,
+            "sharesOutstanding": 2376799012,
+            "floatShares": 2375515863
+          },
+          "shares_full": [
+            {
+              "date": "2024-11-14T00:00:00-03:00",
+              "shares": "2420600064"
+            },
+            {
+              "date": "2024-12-13T00:00:00-03:00",
+              "shares": "2521720064"
+            },
+            {
+              "date": "2024-12-14T00:00:00-03:00",
+              "shares": "2428529920"
+            },
+            {
+              "date": "2024-12-14T00:00:00-03:00",
+              "shares": "2420600064"
+            },
+            {
+              "date": "2025-01-04T00:00:00-03:00",
+              "shares": "2437390080"
+            },
+            {
+              "date": "2025-01-04T00:00:00-03:00",
+              "shares": "2420600064"
+            },
+            {
+              "date": "2025-02-07T00:00:00-03:00",
+              "shares": "2428410112"
+            },
+            {
+              "date": "2025-02-07T00:00:00-03:00",
+              "shares": "2420600064"
+            },
+            {
+              "date": "2025-02-12T00:00:00-03:00",
+              "shares": "2420600064"
+            },
+            {
+              "date": "2025-02-13T00:00:00-03:00",
+              "shares": "2420600064"
+            },
+            {
+              "date": "2025-02-14T00:00:00-03:00",
+              "shares": "2420600064"
+            },
+            {
+              "date": "2025-02-15T00:00:00-03:00",
+              "shares": "2420600064"
+            },
+            {
+              "date": "2025-02-18T00:00:00-03:00",
+              "shares": "2420600064"
+            },
+            {
+              "date": "2025-02-21T00:00:00-03:00",
+              "shares": "2420600064"
+            },
+            {
+              "date": "2025-02-22T00:00:00-03:00",
+              "shares": "2420600064"
+            },
+            {
+              "date": "2025-02-25T00:00:00-03:00",
+              "shares": "2436189952"
+            },
+            {
+              "date": "2025-02-25T00:00:00-03:00",
+              "shares": "2420600064"
+            },
+            {
+              "date": "2025-02-26T00:00:00-03:00",
+              "shares": "2420600064"
+            },
+            {
+              "date": "2025-02-27T00:00:00-03:00",
+              "shares": "2420600064"
+            },
+            {
+              "date": "2025-03-06T00:00:00-03:00",
+              "shares": "2420600064"
+            },
+            {
+              "date": "2025-03-08T00:00:00-03:00",
+              "shares": "2420600064"
+            },
+            {
+              "date": "2025-03-12T00:00:00-03:00",
+              "shares": "2420300032"
+            },
+            {
+              "date": "2025-03-13T00:00:00-03:00",
+              "shares": "2420300032"
+            },
+            {
+              "date": "2025-03-14T00:00:00-03:00",
+              "shares": "2420300032"
+            },
+            {
+              "date": "2025-03-18T00:00:00-03:00",
+              "shares": "2420300032"
+            },
+            {
+              "date": "2025-03-19T00:00:00-03:00",
+              "shares": "2420300032"
+            },
+            {
+              "date": "2025-03-20T00:00:00-03:00",
+              "shares": "2420300032"
+            },
+            {
+              "date": "2025-03-20T00:00:00-03:00",
+              "shares": "2425920000"
+            },
+            {
+              "date": "2025-03-25T00:00:00-03:00",
+              "shares": "2420300032"
+            },
+            {
+              "date": "2025-03-27T00:00:00-03:00",
+              "shares": "2420300032"
+            },
+            {
+              "date": "2025-03-28T00:00:00-03:00",
+              "shares": "2420300032"
+            },
+            {
+              "date": "2025-03-29T00:00:00-03:00",
+              "shares": "2420300032"
+            },
+            {
+              "date": "2025-04-02T00:00:00-03:00",
+              "shares": "2420300032"
+            },
+            {
+              "date": "2025-04-04T00:00:00-03:00",
+              "shares": "2420300032"
+            },
+            {
+              "date": "2025-04-05T00:00:00-03:00",
+              "shares": "2420300032"
+            },
+            {
+              "date": "2025-04-09T00:00:00-03:00",
+              "shares": "2420300032"
+            },
+            {
+              "date": "2025-04-11T00:00:00-03:00",
+              "shares": "2421720064"
+            },
+            {
+              "date": "2025-04-11T00:00:00-03:00",
+              "shares": "2420300032"
+            },
+            {
+              "date": "2025-04-12T00:00:00-03:00",
+              "shares": "2419800064"
+            },
+            {
+              "date": "2025-04-16T00:00:00-03:00",
+              "shares": "2419800064"
+            },
+            {
+              "date": "2025-04-17T00:00:00-03:00",
+              "shares": "2419800064"
+            },
+            {
+              "date": "2025-04-18T00:00:00-03:00",
+              "shares": "2419800064"
+            },
+            {
+              "date": "2025-04-23T00:00:00-03:00",
+              "shares": "2419800064"
+            },
+            {
+              "date": "2025-04-29T00:00:00-03:00",
+              "shares": "2419800064"
+            },
+            {
+              "date": "2025-05-01T00:00:00-03:00",
+              "shares": "2419800064"
+            },
+            {
+              "date": "2025-05-03T00:00:00-03:00",
+              "shares": "2419800064"
+            },
+            {
+              "date": "2025-05-07T00:00:00-03:00",
+              "shares": "2419800064"
+            },
+            {
+              "date": "2025-05-09T00:00:00-03:00",
+              "shares": "2491520000"
+            },
+            {
+              "date": "2025-05-09T00:00:00-03:00",
+              "shares": "2419800064"
+            },
+            {
+              "date": "2025-05-10T00:00:00-03:00",
+              "shares": "2419800064"
+            },
+            {
+              "date": "2025-05-13T00:00:00-03:00",
+              "shares": "2417700096"
+            },
+            {
+              "date": "2025-05-13T00:00:00-03:00",
+              "shares": "2466560000"
+            },
+            {
+              "date": "2025-05-16T00:00:00-03:00",
+              "shares": "2421360128"
+            },
+            {
+              "date": "2025-05-16T00:00:00-03:00",
+              "shares": "2417700096"
+            },
+            {
+              "date": "2025-05-17T00:00:00-03:00",
+              "shares": "2420140032"
+            },
+            {
+              "date": "2025-05-17T00:00:00-03:00",
+              "shares": "2417700096"
+            },
+            {
+              "date": "2025-05-30T00:00:00-03:00",
+              "shares": "2417700096"
+            },
+            {
+              "date": "2025-05-30T00:00:00-03:00",
+              "shares": "2427599872"
+            },
+            {
+              "date": "2025-05-31T00:00:00-03:00",
+              "shares": "2422660096"
+            },
+            {
+              "date": "2025-05-31T00:00:00-03:00",
+              "shares": "2417700096"
+            },
+            {
+              "date": "2025-06-06T00:00:00-03:00",
+              "shares": "2463520000"
+            },
+            {
+              "date": "2025-06-06T00:00:00-03:00",
+              "shares": "2417700096"
+            },
+            {
+              "date": "2025-06-07T00:00:00-03:00",
+              "shares": "2429760000"
+            },
+            {
+              "date": "2025-06-08T00:00:00-03:00",
+              "shares": "2417700096"
+            },
+            {
+              "date": "2025-06-13T00:00:00-03:00",
+              "shares": "2421169920"
+            },
+            {
+              "date": "2025-06-13T00:00:00-03:00",
+              "shares": "2417700096"
+            },
+            {
+              "date": "2025-07-04T00:00:00-03:00",
+              "shares": "24177000"
+            },
+            {
+              "date": "2025-07-04T00:00:00-03:00",
+              "shares": "2349230080"
+            },
+            {
+              "date": "2025-07-09T00:00:00-03:00",
+              "shares": "24730500"
+            },
+            {
+              "date": "2025-07-09T00:00:00-03:00",
+              "shares": "24177000"
+            },
+            {
+              "date": "2025-07-12T00:00:00-03:00",
+              "shares": "24177000"
+            },
+            {
+              "date": "2025-07-12T00:00:00-03:00",
+              "shares": "24599800"
+            },
+            {
+              "date": "2025-07-16T00:00:00-03:00",
+              "shares": "2417700096"
+            },
+            {
+              "date": "2025-07-23T00:00:00-03:00",
+              "shares": "2465179904"
+            },
+            {
+              "date": "2025-07-23T00:00:00-03:00",
+              "shares": "2417700096"
+            },
+            {
+              "date": "2025-07-24T00:00:00-03:00",
+              "shares": "2417700096"
+            },
+            {
+              "date": "2025-07-24T00:00:00-03:00",
+              "shares": "2400780032"
+            },
+            {
+              "date": "2025-07-25T00:00:00-03:00",
+              "shares": "2424979968"
+            },
+            {
+              "date": "2025-07-25T00:00:00-03:00",
+              "shares": "2417700096"
+            },
+            {
+              "date": "2025-07-26T00:00:00-03:00",
+              "shares": "2411650048"
+            },
+            {
+              "date": "2025-07-26T00:00:00-03:00",
+              "shares": "2417700096"
+            },
+            {
+              "date": "2025-07-31T00:00:00-03:00",
+              "shares": "2392329984"
+            },
+            {
+              "date": "2025-07-31T00:00:00-03:00",
+              "shares": "2417700096"
+            },
+            {
+              "date": "2025-08-12T00:00:00-03:00",
+              "shares": "2389920000"
+            },
+            {
+              "date": "2025-08-12T00:00:00-03:00",
+              "shares": "2417939968"
+            },
+            {
+              "date": "2025-08-13T00:00:00-03:00",
+              "shares": "2417939968"
+            },
+            {
+              "date": "2025-08-13T00:00:00-03:00",
+              "shares": "2478170112"
+            },
+            {
+              "date": "2025-08-20T00:00:00-03:00",
+              "shares": "2435269888"
+            },
+            {
+              "date": "2025-08-20T00:00:00-03:00",
+              "shares": "2417939968"
+            },
+            {
+              "date": "2025-08-21T00:00:00-03:00",
+              "shares": "2417939968"
+            },
+            {
+              "date": "2025-08-21T00:00:00-03:00",
+              "shares": "2419030016"
+            },
+            {
+              "date": "2025-08-27T00:00:00-03:00",
+              "shares": "2417939968"
+            },
+            {
+              "date": "2025-08-27T00:00:00-03:00",
+              "shares": "2420059904"
+            },
+            {
+              "date": "2025-09-10T00:00:00-03:00",
+              "shares": "2430749952"
+            },
+            {
+              "date": "2025-09-10T00:00:00-03:00",
+              "shares": "2417939968"
+            },
+            {
+              "date": "2025-09-11T00:00:00-03:00",
+              "shares": "2411970048"
+            },
+            {
+              "date": "2025-09-17T00:00:00-03:00",
+              "shares": "2411972189"
+            },
+            {
+              "date": "2025-09-25T00:00:00-03:00",
+              "shares": "2433994544"
+            },
+            {
+              "date": "2025-09-25T00:00:00-03:00",
+              "shares": "2411972189"
+            },
+            {
+              "date": "2025-10-03T00:00:00-03:00",
+              "shares": "2426520923"
+            },
+            {
+              "date": "2025-10-03T00:00:00-03:00",
+              "shares": "2411972189"
+            },
+            {
+              "date": "2025-10-10T00:00:00-03:00",
+              "shares": "2404920989"
+            },
+            {
+              "date": "2025-11-06T00:00:00-03:00",
+              "shares": "2404920989"
+            },
+            {
+              "date": "2025-11-07T00:00:00-03:00",
+              "shares": "2456988314"
+            },
+            {
+              "date": "2025-11-07T00:00:00-03:00",
+              "shares": "2404920989"
+            },
+            {
+              "date": "2025-11-08T00:00:00-03:00",
+              "shares": "2404920989"
+            },
+            {
+              "date": "2025-11-11T00:00:00-03:00",
+              "shares": "2404920989"
+            },
+            {
+              "date": "2025-11-12T00:00:00-03:00",
+              "shares": "2398240989"
+            },
+            {
+              "date": "2025-11-14T00:00:00-03:00",
+              "shares": "2417730960"
+            },
+            {
+              "date": "2025-11-15T00:00:00-03:00",
+              "shares": "2398240989"
+            },
+            {
+              "date": "2025-11-17T00:00:00-03:00",
+              "shares": "2411972190"
+            },
+            {
+              "date": "2025-12-11T00:00:00-03:00",
+              "shares": "2395282589"
+            },
+            {
+              "date": "2025-12-18T00:00:00-03:00",
+              "shares": "2392125889"
+            },
+            {
+              "date": "2025-12-18T00:00:00-03:00",
+              "shares": "2392125890"
+            },
+            {
+              "date": "2026-01-13T00:00:00-03:00",
+              "shares": "2388668322"
+            },
+            {
+              "date": "2026-08-12T00:00:00-03:00",
+              "shares": "2388669197"
+            },
+            {
+              "date": "2026-08-26T00:00:00-03:00",
+              "shares": "2375265291"
+            },
+            {
+              "date": "2026-10-13T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-10-14T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-10-15T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-10-16T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-10-17T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-10-18T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-10-19T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-10-20T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-10-21T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-10-22T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-10-23T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-10-24T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-10-25T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-10-26T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-10-27T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-10-28T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-10-29T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-10-30T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-10-31T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-11-01T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-11-02T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-11-03T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-11-04T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-11-05T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-11-06T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-11-07T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-11-08T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-11-09T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-11-10T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-11-11T00:00:00-03:00",
+              "shares": "2376775554"
+            },
+            {
+              "date": "2026-11-11T00:00:00-03:00",
+              "shares": "2376799012"
+            },
+            {
+              "date": "2026-11-12T00:00:00-03:00",
+              "shares": "2376799012"
+            },
+            {
+              "date": "2026-11-13T00:00:00-03:00",
+              "shares": "2376799012"
+            }
+          ],
+          "from_cache": true
+        }
+      ],
+      "source_research": []
+    },
+    "trading_status": "equity_identified",
+    "valuation_mode": "retrospective",
+    "scenario": "current",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "capex_ambiguo:6.02.04"
+    ],
+    "warnings": [
+      "individual_pertinente_por_evidencia",
+      "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+    ],
+    "tickers": [
+      "TIMS3"
+    ],
+    "rank": null
+  },
+  {
+    "cnpj": "51466860000156",
+    "cvm": "020516",
+    "name": "SAO MARTINHO S.A.",
+    "sector": "Agricultura (Açúcar, Álcool e Cana)",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "51466860000156",
+      "DT_REFER": "2026-03-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "SAO MARTINHO S.A.",
+      "CD_CVM": "020516",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "157941",
+      "DT_RECEB": "2026-05-25",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=157941",
+      "archive": "dfp_cia_aberta_2026.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "020516"
+      ],
+      "exercise": "2026",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 3224879000.0,
+      "capex": 1106204000.0,
+      "fcf": null,
+      "period": {
+        "start": "2025-04-01",
+        "end": "2026-03-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "3224879.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 3224879000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01"
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-4215626.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -4215626000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma"
+        },
+        {
+          "code": "6.02.01",
+          "description": "Aplicação de recursos em investimentos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.02",
+          "description": "Adições ao imobilizado e intangível",
+          "raw_value": "-1106204.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -1106204000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "capex_contribution": 1106204000.0
+        },
+        {
+          "code": "6.02.03",
+          "description": "Adições ao ativo (plantio e tratos)",
+          "raw_value": "-1411892.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -1411892000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "capex_contribution": null
+        },
+        {
+          "code": "6.02.04",
+          "description": "Aplicações financeiras",
+          "raw_value": "-1534989.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -1534989000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.05",
+          "description": "Recebimento de recursos pela venda de imobilizado",
+          "raw_value": "10150.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 10150000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.06",
+          "description": "Adiantamento para futuro aumento de capital",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.07",
+          "description": "Recebimento de dividendos",
+          "raw_value": "2716.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 2716000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.08",
+          "description": "Devolução de capital",
+          "raw_value": "559.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 559000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "A DFC anual identifica expressamente entrada de caixa por devolução de capital, separada das adições a ativos e da aquisição Nova Egito. Movimento de capital societário recebido não é desembolso de aquisição operacional. Revisão exclusiva desta conta; as duas demais ambiguidades permanecem e não há FCF/yield validado.",
+          "review_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1526656&numSequencia=1051362&numVersao=1",
+          "review": {
+            "decision": "exclude",
+            "reason": "A DFC anual identifica expressamente entrada de caixa por devolução de capital, separada das adições a ativos e da aquisição Nova Egito. Movimento de capital societário recebido não é desembolso de aquisição operacional. Revisão exclusiva desta conta; as duas demais ambiguidades permanecem e não há FCF/yield validado.",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1526656&numSequencia=1051362&numVersao=1",
+            "location": "PDF físico39, DFC consolidada; IPE 020516IPE310320260153811556-76; DFP157941V1 exercício01/04/2025–31/03/2026; conta6.02.08",
+            "description": "Devolução de capital",
+            "raw_value": "559.0000000000",
+            "scale": "MIL",
+            "currency": "REAL",
+            "sign": "positive",
+            "reviewed_at": "2026-11-13",
+            "valid_until": "2027-11-13",
+            "revalidate_on": "qualquer mudança de documento, versão, conta, valor ou descrição; no máximo na validade"
+          },
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.09",
+          "description": "Aquisição de ativos Nova Egito",
+          "raw_value": "-175966.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -175966000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "capex_contribution": null
+        },
+        {
+          "code": "6.03.01",
+          "description": "Pagamento de arrendamento e parceria",
+          "raw_value": "-696232.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -696232000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente"
+        }
+      ],
+      "issues": [
+        "capex_ambiguo:6.02.03",
+        "capex_ambiguo:6.02.09"
+      ],
+      "warnings": [],
+      "provisional_fcf": 2118675000.0,
+      "status": "pending"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "51.466.860/0001-56",
+        "DT_REFER": "2026-03-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "SAO MARTINHO S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "332435391",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "332435391",
+        "QT_ACAO_ORDIN_TESOURO": "9662100",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "9662100"
+      }
+    ],
+    "market": {
+      "market_cap": 6842794015.456478,
+      "partial_value": 6842794015.456478,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "SMTO3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 158133, referência 2026-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": 332435391,
+          "treasury": 9662100,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+          "quantity_location": "DFP composição de capital ID157941 e FRE ID159414 / capital ID355458",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "51.466.860/0001-56",
+              "DT_REFER": "2026-03-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "SAO MARTINHO S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "332435391",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "332435391",
+              "QT_ACAO_ORDIN_TESOURO": "9662100",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "9662100"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "51.466.860/0001-56",
+                "Data_Referencia": "2026-03-31",
+                "Versao": "11",
+                "ID_Documento": "159414",
+                "Nome_Companhia": "SAO MARTINHO S.A.",
+                "ID_Capital_Social": "355458",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2025-07-25",
+                "Valor_Capital": "4819108798.27",
+                "Prazo_Integralizacao": "N/A",
+                "Quantidade_Acoes_Ordinarias": "332435391",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "332435391"
+              },
+              {
+                "CNPJ_Companhia": "51.466.860/0001-56",
+                "Data_Referencia": "2026-03-31",
+                "Versao": "11",
+                "ID_Documento": "159414",
+                "Nome_Companhia": "SAO MARTINHO S.A.",
+                "ID_Capital_Social": "355459",
+                "Tipo_Capital": "Capital Emitido",
+                "Data_Autorizacao_Aprovacao": "2025-07-25",
+                "Valor_Capital": "4819108798.27",
+                "Prazo_Integralizacao": "N/A",
+                "Quantidade_Acoes_Ordinarias": "332435391",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "332435391"
+              }
+            ],
+            "fre_sha256": "265910f4bda88a4fa39d54132c5848555ccabcb5d9a3cd5d4af1e7032ec81f9b",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2026-03-31",
+          "position_valid_to": "2026-03-31",
+          "price": 21.200000762939453,
+          "price_date": "2026-03-31",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/SMTO3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "SMTO3",
+            "symbol": "SMTO3.SA",
+            "date": "2026-03-31",
+            "price": 21.200000762939453,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-13T17:08:18.255575+00:00",
+            "source": "https://finance.yahoo.com/quote/SMTO3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "21.200000762939453",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-13",
+            "params": {
+              "start": "2026-03-17",
+              "end": "2026-11-14",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "library_version": "1.8.0",
+            "query_id": "f461efc10775ffc8317749aa2ccd467e566529a803cac0b43b65aeb722d3a38b",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\f461efc10775ffc8317749aa2ccd467e566529a803cac0b43b65aeb722d3a38b_1794589698722629500.json.gz",
+            "snapshot_sha256": "b0da85297a6cba94842bb7b914590842fb34ff1c06f22db27c3ad31b6cebc5e0",
+            "requested_date": "2026-03-31",
+            "valuation_mode": "retrospective"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [],
+          "outstanding": 322773291,
+          "issued_exact": "332435391",
+          "treasury_exact": "9662100",
+          "outstanding_exact": "322773291",
+          "value": 6842794015.456478,
+          "value_exact": "6842794015.456478078549823"
+        }
+      ],
+      "issues": [],
+      "warnings": [
+        "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+      ],
+      "evidence": {
+        "cnpj": "51466860000156",
+        "document_id": "157941",
+        "reference": "2026-03-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "SMTO3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 158133, referência 2026-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": 332435391,
+            "treasury": 9662100,
+            "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+            "quantity_location": "DFP composição de capital ID157941 e FRE ID159414 / capital ID355458",
+            "precision": "exact_cross_source",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "51.466.860/0001-56",
+                "DT_REFER": "2026-03-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "SAO MARTINHO S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "332435391",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "332435391",
+                "QT_ACAO_ORDIN_TESOURO": "9662100",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "9662100"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "51.466.860/0001-56",
+                  "Data_Referencia": "2026-03-31",
+                  "Versao": "11",
+                  "ID_Documento": "159414",
+                  "Nome_Companhia": "SAO MARTINHO S.A.",
+                  "ID_Capital_Social": "355458",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-07-25",
+                  "Valor_Capital": "4819108798.27",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "332435391",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "332435391"
+                },
+                {
+                  "CNPJ_Companhia": "51.466.860/0001-56",
+                  "Data_Referencia": "2026-03-31",
+                  "Versao": "11",
+                  "ID_Documento": "159414",
+                  "Nome_Companhia": "SAO MARTINHO S.A.",
+                  "ID_Capital_Social": "355459",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-07-25",
+                  "Valor_Capital": "4819108798.27",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "332435391",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "332435391"
+                }
+              ],
+              "fre_sha256": "265910f4bda88a4fa39d54132c5848555ccabcb5d9a3cd5d4af1e7032ec81f9b",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "position_date": "2026-03-31",
+            "position_valid_to": "2026-03-31",
+            "price": 21.200000762939453,
+            "price_date": "2026-03-31",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/SMTO3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "SMTO3",
+              "symbol": "SMTO3.SA",
+              "date": "2026-03-31",
+              "price": 21.200000762939453,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:08:18.255575+00:00",
+              "source": "https://finance.yahoo.com/quote/SMTO3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "21.200000762939453",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2026-03-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "f461efc10775ffc8317749aa2ccd467e566529a803cac0b43b65aeb722d3a38b",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\f461efc10775ffc8317749aa2ccd467e566529a803cac0b43b65aeb722d3a38b_1794589698722629500.json.gz",
+              "snapshot_sha256": "b0da85297a6cba94842bb7b914590842fb34ff1c06f22db27c3ad31b6cebc5e0",
+              "requested_date": "2026-03-31",
+              "valuation_mode": "retrospective"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": []
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "mode": "automatic_cvm_fca",
+            "coverage_policy": 2,
+            "assets": 423,
+            "companies": 316
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:33:07.886006+00:00",
+            "capital_rows": 46,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "15d7e2b66148511758a826583e5eb318bcfe34512390c6da51bccf9e4731a90f"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "51466860000156",
+            "document_id": "157941",
+            "reference": "2026-03-31",
+            "version": "1",
+            "position_date": "2026-03-31",
+            "valid_from": "2026-03-31",
+            "valid_to": "2026-03-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 332435391,
+            "treasury": 9662100,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+            "location": "DFP composição de capital ID157941 e FRE ID159414 / capital ID355458",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "51.466.860/0001-56",
+                "DT_REFER": "2026-03-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "SAO MARTINHO S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "332435391",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "332435391",
+                "QT_ACAO_ORDIN_TESOURO": "9662100",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "9662100"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "51.466.860/0001-56",
+                  "Data_Referencia": "2026-03-31",
+                  "Versao": "11",
+                  "ID_Documento": "159414",
+                  "Nome_Companhia": "SAO MARTINHO S.A.",
+                  "ID_Capital_Social": "355458",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-07-25",
+                  "Valor_Capital": "4819108798.27",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "332435391",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "332435391"
+                },
+                {
+                  "CNPJ_Companhia": "51.466.860/0001-56",
+                  "Data_Referencia": "2026-03-31",
+                  "Versao": "11",
+                  "ID_Documento": "159414",
+                  "Nome_Companhia": "SAO MARTINHO S.A.",
+                  "ID_Capital_Social": "355459",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-07-25",
+                  "Valor_Capital": "4819108798.27",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "332435391",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "332435391"
+                }
+              ],
+              "fre_sha256": "265910f4bda88a4fa39d54132c5848555ccabcb5d9a3cd5d4af1e7032ec81f9b",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2026-03-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2026-03-31"
+            ]
+          }
+        ],
+        "valuation_mode": "retrospective",
+        "valuation_date": "2026-03-31",
+        "position_date": "2026-03-31",
+        "position_valid_to": "2026-03-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "SMTO3",
+            "from_date": "2026-03-31",
+            "to_date": "2026-03-31",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "SMTO3",
+            "from_date": "2026-03-31",
+            "to_date": "2026-03-31",
+            "quote_date_basis": "class_price",
+            "verified": true,
+            "mode": "same_position",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2026-03-31",
+          "2026-03-31"
+        ],
+        "events_review": "Posições documentais e fechamentos na mesma data; sem transporte temporal de quantidades.",
+        "events_review_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+        "events_location": "DFP composição de capital ID157941 e FRE ID159414 / capital ID355458",
+        "events_interval": [
+          "2026-03-31",
+          "2026-03-31"
+        ],
+        "events_reviews_applicable": []
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": true,
+        "capital_date": true
+      },
+      "partial_value_exact": "6842794015.456478078549823",
+      "market_cap_exact": "6842794015.456478078549823",
+      "valuation_date": "2026-03-31",
+      "position_date": "2026-03-31",
+      "quote_dates": [
+        "2026-03-31"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "source_research": []
+    },
+    "trading_status": "equity_identified",
+    "valuation_mode": "retrospective",
+    "scenario": "current",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "capex_ambiguo:6.02.03",
+      "capex_ambiguo:6.02.09"
+    ],
+    "warnings": [
+      "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+    ],
+    "tickers": [
+      "SMTO3"
+    ],
+    "rank": null
+  }
+]

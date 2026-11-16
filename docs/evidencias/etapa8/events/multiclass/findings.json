@@ -1,0 +1,527 @@
+[
+  {
+    "cnpj": "03847461000192",
+    "document": {
+      "cnpj": "03847461000192",
+      "cvm": "018724",
+      "document_id": "155757",
+      "type": "DFP",
+      "reference": "2025-12-31",
+      "version": "1"
+    },
+    "status": "treasury_source_conflict",
+    "reference": "2025-12-31",
+    "position_date": "2025-12-31",
+    "issued_exact": {
+      "ON": "137989898",
+      "PN": "255106712"
+    },
+    "treasury_exact": {
+      "ON": "1000",
+      "PN": "18382"
+    },
+    "reason": "O informe próprio identifica BRADESPAR como titular e tesouraria1000ON+18382PN, sem operações durante dezembro. Não se presumezero a partir do quadroMIL0/0 nem da tabela de demais acionistas30/12. Requer retificação/explicação formal do emissor que concilie as próprias com o balanço e o quadro de titulares.",
+    "numerator_changed": false,
+    "annual_source": {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155757&numVersao=1&numProtocolo=018724DFP311220250100155757-77&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "zip_file": "docs/evidencias/etapa8/capital/annual/dfp_03847461000192_155757_v1.zip",
+      "zip_sha256": "b177f611100ace440513482c7e565796c231b9e17ab548d0e788d83592202b44",
+      "pdf_member": "155757_018724_14112026224011.pdf",
+      "pdf_file": "docs/evidencias/etapa8/events/multiclass/dfp_03847461000192_155757_v1.pdf",
+      "pdf_sha256": "52c4e7364444ba45edfaefefb78d2ffe62174d30596b6723d43e9a796737d66a"
+    },
+    "annual_pages": [
+      2,
+      32
+    ],
+    "native_quantity_scale": "MIL",
+    "native_treasury_declared": {
+      "ON": "0",
+      "PN": "0",
+      "TOTAL": "0"
+    },
+    "native_zero_alone_accepted": false,
+    "monthly_sources": [
+      {
+        "cnpj": "03847461000192",
+        "ipe": {
+          "CNPJ_Companhia": "03.847.461/0001-92",
+          "Nome_Companhia": "BRADESPAR S/A",
+          "Codigo_CVM": "18724",
+          "Data_Referencia": "2025-12-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Consolidada",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-01-12",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "018724IPE011220250158766268-59",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466163&numSequencia=990869&numVersao=1"
+        },
+        "file": "docs/evidencias/etapa8/events/multiclass/03847461000192_monthly_990869_v1.pdf",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466163&numSequencia=990869&numVersao=1",
+        "requested_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466163&numSequencia=990869&numVersao=1",
+        "collected_at": "2026-11-15T03:37:52.400782+00:00",
+        "status": 200,
+        "final_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466163&numSequencia=990869&numVersao=1",
+        "bytes": 89100,
+        "sha256": "91ceaa57095b757a4ce18d56fa6af75f89fa590d6828e0cc60bcdaad1ffddc14",
+        "pages": 4
+      },
+      {
+        "cnpj": "03847461000192",
+        "ipe": {
+          "CNPJ_Companhia": "03.847.461/0001-92",
+          "Nome_Companhia": "BRADESPAR S/A",
+          "Codigo_CVM": "18724",
+          "Data_Referencia": "2025-12-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-01-12",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "018724IPE011220250199341793-22",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466161&numSequencia=990867&numVersao=1"
+        },
+        "file": "docs/evidencias/etapa8/events/multiclass/03847461000192_monthly_990867_v1.pdf",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466161&numSequencia=990867&numVersao=1",
+        "requested_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466161&numSequencia=990867&numVersao=1",
+        "collected_at": "2026-11-15T03:37:52.401553+00:00",
+        "status": 200,
+        "final_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466161&numSequencia=990867&numVersao=1",
+        "bytes": 82770,
+        "sha256": "9c8fec2b58bf24cc32806fed13eacd057248bc45bab19f5b09f2138f25cdb889",
+        "pages": 2
+      }
+    ],
+    "primary_own_monthly": {
+      "cnpj": "03847461000192",
+      "ipe": {
+        "CNPJ_Companhia": "03.847.461/0001-92",
+        "Nome_Companhia": "BRADESPAR S/A",
+        "Codigo_CVM": "18724",
+        "Data_Referencia": "2025-12-01",
+        "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+        "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+        "Especie": "",
+        "Assunto": "",
+        "Data_Entrega": "2026-01-12",
+        "Tipo_Apresentacao": "AP - Apresentação",
+        "Protocolo_Entrega": "018724IPE011220250199341793-22",
+        "Versao": "1",
+        "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466161&numSequencia=990867&numVersao=1"
+      },
+      "file": "docs/evidencias/etapa8/events/multiclass/03847461000192_monthly_990867_v1.pdf",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466161&numSequencia=990867&numVersao=1",
+      "requested_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466161&numSequencia=990867&numVersao=1",
+      "collected_at": "2026-11-15T03:37:52.401553+00:00",
+      "status": 200,
+      "final_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466161&numSequencia=990867&numVersao=1",
+      "bytes": 82770,
+      "sha256": "9c8fec2b58bf24cc32806fed13eacd057248bc45bab19f5b09f2138f25cdb889",
+      "pages": 2
+    }
+  },
+  {
+    "cnpj": "17161241000115",
+    "document": {
+      "cnpj": "17161241000115",
+      "cvm": "008818",
+      "document_id": "155528",
+      "type": "DFP",
+      "reference": "2025-12-31",
+      "version": "1"
+    },
+    "status": "exact_issued_and_own_zero_supported",
+    "reference": "2025-12-31",
+    "position_date": "2025-12-31",
+    "issued_exact": {
+      "ON": "19997",
+      "PN": "16727"
+    },
+    "treasury_exact": {
+      "ON": "0",
+      "PN": "0"
+    },
+    "reason": "Nota18a em reaisUNIDADE fixa19997ON+16727PN, total36724, sem multiplicação por1000. EPS físicos51–52 também emUNIDADE e próprias em traços. Informe próprio987733v1 tem zeros iniciais/finais por classe e linhas específicas NÃOHOUVE no dia30, quantidade0. Checkbox de operações está marcado, mas as duas operações textuais são nulas; não é interpretado como operação positiva ou dado ausente.",
+    "numerator_changed": false,
+    "annual_source": {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155528&numVersao=1&numProtocolo=008818DFP311220250100155528-78&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "zip_file": "docs/evidencias/etapa8/capital/annual/dfp_17161241000115_155528_v1.zip",
+      "zip_sha256": "43bc9bdff0d3e165cece7878a199c24629b2ed81c16e3b6150aae3088659a390",
+      "pdf_member": "155528_008818_14112026230437.pdf",
+      "pdf_file": "docs/evidencias/etapa8/events/multiclass/dfp_17161241000115_155528_v1.pdf",
+      "pdf_sha256": "a759021d3986133ed5dbe46a5a955900d79ce4164f61ee7eb266a70448a1771c"
+    },
+    "annual_pages": [
+      2,
+      51
+    ],
+    "native_quantity_scale": "MIL",
+    "native_treasury_declared": {
+      "ON": "0",
+      "PN": "0",
+      "TOTAL": "0"
+    },
+    "native_zero_alone_accepted": false,
+    "monthly_sources": [
+      {
+        "cnpj": "17161241000115",
+        "ipe": {
+          "CNPJ_Companhia": "17.161.241/0001-15",
+          "Nome_Companhia": "MINASMAQUINAS SA",
+          "Codigo_CVM": "8818",
+          "Data_Referencia": "2025-12-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Consolidada",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-01-02",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "008818IPE011220250113429340-87",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463028&numSequencia=987734&numVersao=1"
+        },
+        "file": "docs/evidencias/etapa8/events/multiclass/17161241000115_monthly_987734_v1.pdf",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463028&numSequencia=987734&numVersao=1",
+        "requested_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463028&numSequencia=987734&numVersao=1",
+        "collected_at": "2026-11-15T03:37:52.402493+00:00",
+        "status": 200,
+        "final_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463028&numSequencia=987734&numVersao=1",
+        "bytes": 76229,
+        "sha256": "ff40a3307ef9a6945eb07a046d4a240709a2b90d81cd99c3a74d608aa543bef1",
+        "pages": 1
+      },
+      {
+        "cnpj": "17161241000115",
+        "ipe": {
+          "CNPJ_Companhia": "17.161.241/0001-15",
+          "Nome_Companhia": "MINASMAQUINAS SA",
+          "Codigo_CVM": "8818",
+          "Data_Referencia": "2025-12-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-01-02",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "008818IPE011220250138436326-89",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463027&numSequencia=987733&numVersao=1"
+        },
+        "file": "docs/evidencias/etapa8/events/multiclass/17161241000115_monthly_987733_v1.pdf",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463027&numSequencia=987733&numVersao=1",
+        "requested_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463027&numSequencia=987733&numVersao=1",
+        "collected_at": "2026-11-15T03:37:52.404477+00:00",
+        "status": 200,
+        "final_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463027&numSequencia=987733&numVersao=1",
+        "bytes": 80139,
+        "sha256": "b31bb7cc6c6955c7e41bbcb32650236a817dbab4155478f8d2a8bbf82b1ec89c",
+        "pages": 1
+      }
+    ],
+    "primary_own_monthly": {
+      "cnpj": "17161241000115",
+      "ipe": {
+        "CNPJ_Companhia": "17.161.241/0001-15",
+        "Nome_Companhia": "MINASMAQUINAS SA",
+        "Codigo_CVM": "8818",
+        "Data_Referencia": "2025-12-01",
+        "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+        "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+        "Especie": "",
+        "Assunto": "",
+        "Data_Entrega": "2026-01-02",
+        "Tipo_Apresentacao": "AP - Apresentação",
+        "Protocolo_Entrega": "008818IPE011220250138436326-89",
+        "Versao": "1",
+        "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463027&numSequencia=987733&numVersao=1"
+      },
+      "file": "docs/evidencias/etapa8/events/multiclass/17161241000115_monthly_987733_v1.pdf",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463027&numSequencia=987733&numVersao=1",
+      "requested_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463027&numSequencia=987733&numVersao=1",
+      "collected_at": "2026-11-15T03:37:52.404477+00:00",
+      "status": 200,
+      "final_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463027&numSequencia=987733&numVersao=1",
+      "bytes": 80139,
+      "sha256": "b31bb7cc6c6955c7e41bbcb32650236a817dbab4155478f8d2a8bbf82b1ec89c",
+      "pages": 1
+    }
+  },
+  {
+    "cnpj": "33467572000134",
+    "document": {
+      "cnpj": "33467572000134",
+      "cvm": "011231",
+      "document_id": "155760",
+      "type": "DFP",
+      "reference": "2025-12-31",
+      "version": "1"
+    },
+    "status": "exact_issued_treasury_not_yet_exact",
+    "reference": "2025-12-31",
+    "position_date": "2025-12-31",
+    "issued_exact": {
+      "ON": "1587101",
+      "PN": "1360709"
+    },
+    "treasury_exact": null,
+    "reason": "Nota20a declara quantidades de ações exatas e aumento monetário2025 sem emissão. O único mensal coletado991092v1 é de administradores, não prova tesouraria própria. QuadroMIL0 exige nota negativa própria/posição exata ou julgamento de alcance anual que também comprove própriazero; não foi automaticamente promovido.",
+    "numerator_changed": false,
+    "annual_source": {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155760",
+      "zip_file": "docs/evidencias/etapa8/capital/annual/dfp_33467572000134_155760_v1.zip",
+      "zip_sha256": "8663f00f7e50bd50d4e5fd4ef79baa0f773086ec4bc53153c942df6c98b72748",
+      "pdf_member": "155760_011231_14112026231138.pdf",
+      "pdf_file": "docs/evidencias/etapa8/events/multiclass/dfp_33467572000134_155760_v1.pdf",
+      "pdf_sha256": "9bb278861adef07f1e74f3e1ef6cc677aadb253a249a9f589c64c685d16e85a4"
+    },
+    "annual_pages": [
+      2,
+      72
+    ],
+    "native_quantity_scale": "MIL",
+    "native_treasury_declared": {
+      "ON": "0",
+      "PN": "0",
+      "TOTAL": "0"
+    },
+    "native_zero_alone_accepted": false,
+    "monthly_sources": [
+      {
+        "cnpj": "33467572000134",
+        "ipe": {
+          "CNPJ_Companhia": "33.467.572/0001-34",
+          "Nome_Companhia": "TEKNO S.A. INDÚSTRIA E COMÉRCIO",
+          "Codigo_CVM": "11231",
+          "Data_Referencia": "2025-12-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Consolidada",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-01-12",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "011231IPE011220250170076833-39",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466386&numSequencia=991092&numVersao=1"
+        },
+        "file": "docs/evidencias/etapa8/events/multiclass/33467572000134_monthly_991092_v1.pdf",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466386&numSequencia=991092&numVersao=1",
+        "requested_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466386&numSequencia=991092&numVersao=1",
+        "collected_at": "2026-11-15T03:37:53.268289+00:00",
+        "status": 200,
+        "final_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466386&numSequencia=991092&numVersao=1",
+        "bytes": 86640,
+        "sha256": "942475da1f3dda1e3f5ddb63b3e2563731ee725f5aa13d4e4832fcc510d6f481",
+        "pages": 4
+      }
+    ]
+  },
+  {
+    "cnpj": "82640558000104",
+    "document": {
+      "cnpj": "82640558000104",
+      "cvm": "004146",
+      "document_id": "155758",
+      "type": "DFP",
+      "reference": "2025-12-31",
+      "version": "1"
+    },
+    "status": "exact_issued_treasury_not_yet_exact",
+    "reference": "2025-12-31",
+    "position_date": "2025-12-31",
+    "issued_exact": {
+      "ON": "2878404",
+      "PN": "3326971"
+    },
+    "treasury_exact": null,
+    "reason": "Nota20a fixa6205375ações de duas classes. Mensal990393v1 é de administradores; não é livro próprio. Falta prova própria suficiente para sair doMIL0, sem inferir exatidão por arredondamento.",
+    "numerator_changed": false,
+    "annual_source": {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155758&numVersao=1&numProtocolo=004146DFP311220250100155758-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "zip_file": "docs/evidencias/etapa8/capital/annual/dfp_82640558000104_155758_v1.zip",
+      "zip_sha256": "a361794efc343cb9bb478b2894d5cc99b16f68d0bab4bd0e2a98a96a1173a5dd",
+      "pdf_member": "155758_004146_14112026230811.pdf",
+      "pdf_file": "docs/evidencias/etapa8/events/multiclass/dfp_82640558000104_155758_v1.pdf",
+      "pdf_sha256": "7727f559de15851d430bc5d349e708d5c15897305c62c895328a2f16094b9ea4"
+    },
+    "annual_pages": [
+      2,
+      80
+    ],
+    "native_quantity_scale": "MIL",
+    "native_treasury_declared": {
+      "ON": "0",
+      "PN": "0",
+      "TOTAL": "0"
+    },
+    "native_zero_alone_accepted": false,
+    "monthly_sources": [
+      {
+        "cnpj": "82640558000104",
+        "ipe": {
+          "CNPJ_Companhia": "82.640.558/0001-04",
+          "Nome_Companhia": "KARSTEN SA",
+          "Codigo_CVM": "4146",
+          "Data_Referencia": "2025-12-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Consolidada",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-01-09",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "004146IPE011220250143651038-36",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465687&numSequencia=990393&numVersao=1"
+        },
+        "file": "docs/evidencias/etapa8/events/multiclass/82640558000104_monthly_990393_v1.pdf",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465687&numSequencia=990393&numVersao=1",
+        "requested_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465687&numSequencia=990393&numVersao=1",
+        "collected_at": "2026-11-15T03:37:53.301016+00:00",
+        "status": 200,
+        "final_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465687&numSequencia=990393&numVersao=1",
+        "bytes": 81795,
+        "sha256": "0539f91d6c16b687535b991c27a68a4bfa8da0cf9bf82306c1082df5bfc95cfe",
+        "pages": 2
+      }
+    ]
+  },
+  {
+    "cnpj": "84683671000194",
+    "document": {
+      "cnpj": "84683671000194",
+      "cvm": "011991",
+      "document_id": "155762",
+      "type": "DFP",
+      "reference": "2025-12-31",
+      "version": "1"
+    },
+    "status": "issued_and_treasury_precision_missing",
+    "reference": "2025-12-31",
+    "position_date": "2025-12-31",
+    "issued_exact": null,
+    "treasury_exact": null,
+    "reason": "Nota19 também informa apenas686MILON+1372MILPN, não unidades exatas; mensal988225v1 é de administradores. Faltam quantidade emitida e tesouraria exatas por classe, com posição efetiva e fonte primária.",
+    "numerator_changed": false,
+    "annual_source": {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155762&numVersao=1&numProtocolo=011991DFP311220250100155762-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "zip_file": "docs/evidencias/etapa8/capital/annual/dfp_84683671000194_155762_v1.zip",
+      "zip_sha256": "8fb4c1e52f5ebc338bbc39e83e725c451228ab708af453baedd1cc32f43f34e0",
+      "pdf_member": "155762_011991_14112026230811.pdf",
+      "pdf_file": "docs/evidencias/etapa8/events/multiclass/dfp_84683671000194_155762_v1.pdf",
+      "pdf_sha256": "2a5201b9a263ef24450ce88db371712f9d841c377c5f6cb50fb36331abd597ba"
+    },
+    "annual_pages": [
+      2,
+      71
+    ],
+    "native_quantity_scale": "MIL",
+    "native_treasury_declared": {
+      "ON": "0",
+      "PN": "0",
+      "TOTAL": "0"
+    },
+    "native_zero_alone_accepted": false,
+    "monthly_sources": [
+      {
+        "cnpj": "84683671000194",
+        "ipe": {
+          "CNPJ_Companhia": "84.683.671/0001-94",
+          "Nome_Companhia": "WETZEL S.A.",
+          "Codigo_CVM": "11991",
+          "Data_Referencia": "2025-12-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Consolidada",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-01-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "011991IPE011220250141401070-19",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463519&numSequencia=988225&numVersao=1"
+        },
+        "file": "docs/evidencias/etapa8/events/multiclass/84683671000194_monthly_988225_v1.pdf",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463519&numSequencia=988225&numVersao=1",
+        "requested_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463519&numSequencia=988225&numVersao=1",
+        "collected_at": "2026-11-15T03:37:53.303261+00:00",
+        "status": 200,
+        "final_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463519&numSequencia=988225&numVersao=1",
+        "bytes": 77911,
+        "sha256": "f4517cfbbae2f18025e16984bcd40569ab015b13afb92002c2351fff455697cf",
+        "pages": 1
+      }
+    ]
+  },
+  {
+    "cnpj": "92693019000189",
+    "document": {
+      "cnpj": "92693019000189",
+      "cvm": "000094",
+      "document_id": "155770",
+      "type": "DFP",
+      "reference": "2025-12-31",
+      "version": "1"
+    },
+    "status": "exact_issued_treasury_not_yet_exact",
+    "reference": "2025-12-31",
+    "position_date": "2025-12-31",
+    "issued_exact": {
+      "ON": "22907083",
+      "PN": "1025286"
+    },
+    "treasury_exact": null,
+    "reason": "Nota15a apresenta22907083ON+1025286PN exatas, total23932369. Mensal988228v1 é de administradores. Título genérico da nota de reservas engloba tesouraria, mas não é declaração de própriazero; falta fundamento específico suficiente além deMIL0.",
+    "numerator_changed": false,
+    "annual_source": {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155770&numVersao=1&numProtocolo=000094DFP311220250100155770-70&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "zip_file": "docs/evidencias/etapa8/capital/annual/dfp_92693019000189_155770_v1.zip",
+      "zip_sha256": "643d11eb64e3143d1bc1c84f42b711a85ba53076b27998288ad22e14b0337efc",
+      "pdf_member": "155770_000094_14112026230923.pdf",
+      "pdf_file": "docs/evidencias/etapa8/events/multiclass/dfp_92693019000189_155770_v1.pdf",
+      "pdf_sha256": "b81a74c1c8ffb390557e896e77cf381ec23cbc5334238c0780ec1ba34cc02fde"
+    },
+    "annual_pages": [
+      2,
+      56
+    ],
+    "native_quantity_scale": "MIL",
+    "native_treasury_declared": {
+      "ON": "0",
+      "PN": "0",
+      "TOTAL": "0"
+    },
+    "native_zero_alone_accepted": false,
+    "monthly_sources": [
+      {
+        "cnpj": "92693019000189",
+        "ipe": {
+          "CNPJ_Companhia": "92.693.019/0001-89",
+          "Nome_Companhia": "PANATLANTICA SA",
+          "Codigo_CVM": "94",
+          "Data_Referencia": "2025-12-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Consolidada",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-01-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "000094IPE011220250146930129-29",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463522&numSequencia=988228&numVersao=1"
+        },
+        "file": "docs/evidencias/etapa8/events/multiclass/92693019000189_monthly_988228_v1.pdf",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463522&numSequencia=988228&numVersao=1",
+        "requested_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463522&numSequencia=988228&numVersao=1",
+        "collected_at": "2026-11-15T03:37:53.309139+00:00",
+        "status": 200,
+        "final_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463522&numSequencia=988228&numVersao=1",
+        "bytes": 76587,
+        "sha256": "0e8dbc14d2e0dea1b61025811b6fcf4ff6a9b13d492b64cfdaf54770ee58fca8",
+        "pages": 1
+      }
+    ]
+  }
+]

@@ -1,0 +1,83 @@
+{
+  "cnpj": "43470988000165",
+  "name": "EVEN CONSTRUTORA E INCORPORADORA S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "43470988000165",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "EVEN CONSTRUTORA E INCORPORADORA S.A.",
+    "CD_CVM": "020524",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155582",
+    "DT_RECEB": "2026-03-23",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155582",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "020524"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T11:01:40.167844+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155582&numVersao=1&numProtocolo=020524DFP311220250100155582-61&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T11:01:56.351853+00:00",
+      "status": 200,
+      "bytes": 9129220,
+      "sha256": "cef652a05e9a758bf81ceb0df0e2d7395f23ee3c12babbb4448420886e9ee632",
+      "file": "docs/evidencias/etapa10/coverage/annual/raw_43470988000165_155582_attempt1_cef652a05e9a.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "43470988000165",
+    "cvm": "020524",
+    "document_id": "155582",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjA1MjQiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa10/coverage/annual/index_43470988000165_2026.json",
+    "sha256": "bfe76f28f05ececd9671fb015c88d7414a9a5f6ad7ee755e8dac643fb5438485"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "020524",
+      "companyName": "EVEN CONSTRUTORA E INCORPORADORA S.A.",
+      "tradingName": "EVEN"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "23/03/2026 17:32:23",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155582",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155582&numVersao=1&numProtocolo=020524DFP311220250100155582-61&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-23T17:32:23",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "EVEN CONSTRUTORA E INCORPORADORA S.A."
+  },
+  "members": [
+    "020524DFP31-12-2025v1.xml",
+    "155582_020524_15112026080214.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa10/coverage/annual/dfp_43470988000165_155582_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155582&numVersao=1&numProtocolo=020524DFP311220250100155582-61&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "cef652a05e9a758bf81ceb0df0e2d7395f23ee3c12babbb4448420886e9ee632",
+  "bytes": 9129220
+}

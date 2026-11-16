@@ -1,0 +1,92 @@
+{
+  "cnpj": "92754738000162",
+  "name": "LOJAS RENNER S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "92754738000162",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "2",
+    "DENOM_CIA": "LOJAS RENNER S.A.",
+    "CD_CVM": "008133",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155117",
+    "DT_RECEB": "2026-03-05",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155117",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "008133"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:09:38.485807+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155117&numVersao=2&numProtocolo=008133DFP311220250200155117-73&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:09:41.318696+00:00",
+      "status": 200,
+      "bytes": 4261,
+      "sha256": "3ef06e70a78f5183ffd089d7dc7ba47eb2e60e85b489419166d1c5f1111b418d",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_92754738000162_155117_attempt1_3ef06e70a78f.bin",
+      "issue": "resposta_nao_e_pacote_nativo_zip"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155117",
+      "collected_at": "2026-11-15T02:09:41.912494+00:00",
+      "status": 200,
+      "bytes": 10994970,
+      "sha256": "c1be98efb30820ec2e2fbbf5c57a0de8411d9fdf1bdf7b4a943e0059c883aadf",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_92754738000162_155117_attempt2_c1be98efb308.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "92754738000162",
+    "cvm": "008133",
+    "document_id": "155117",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "2"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiODEzMyIsImxhbmd1YWdlIjoicHQtYnIiLCJzdGF0dXMiOnRydWUsInllYXIiOiIyMDI2IiwidHlwZVJlcG9ydCI6IjQifQ==",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_92754738000162_2026.json",
+    "sha256": "b2c0b1f433fa16e48967557904b7cff3b3691918bc6d62474d08784d42720c65"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "008133",
+      "companyName": "LOJAS RENNER S.A.",
+      "tradingName": "LOJAS RENNER"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Reapresentação",
+    "deliveryDate": "05/03/2026 19:32:54",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "2",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155117",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155117&numVersao=2&numProtocolo=008133DFP311220250200155117-73&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-05T19:32:54",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "LOJAS RENNER S.A."
+  },
+  "members": [
+    "008133DFP31-12-2025v2.xml",
+    "155117_008133_14112026230957.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_92754738000162_155117_v2.zip",
+  "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155117",
+  "sha256": "c1be98efb30820ec2e2fbbf5c57a0de8411d9fdf1bdf7b4a943e0059c883aadf",
+  "bytes": 10994970
+}

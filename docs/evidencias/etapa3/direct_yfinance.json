@@ -1,0 +1,97 @@
+{
+  "version": "1.8.0",
+  "rows": {
+    "schema": {
+      "fields": [
+        {
+          "name": "Date",
+          "type": "datetime",
+          "tz": "America/Sao_Paulo"
+        },
+        {
+          "name": "Open",
+          "type": "number"
+        },
+        {
+          "name": "High",
+          "type": "number"
+        },
+        {
+          "name": "Low",
+          "type": "number"
+        },
+        {
+          "name": "Close",
+          "type": "number"
+        },
+        {
+          "name": "Adj Close",
+          "type": "number"
+        },
+        {
+          "name": "Volume",
+          "type": "integer"
+        },
+        {
+          "name": "Dividends",
+          "type": "number"
+        },
+        {
+          "name": "Stock Splits",
+          "type": "number"
+        }
+      ],
+      "primaryKey": [
+        "Date"
+      ],
+      "pandas_version": "1.4.0"
+    },
+    "data": [
+      {
+        "Date": "2025-12-23T03:00:00.000Z",
+        "Open": 47.8100013733,
+        "High": 48.2799987793,
+        "Low": 47.7200012207,
+        "Close": 48.2799987793,
+        "Adj Close": 47.9639129639,
+        "Volume": 4886100,
+        "Dividends": 0.0,
+        "Stock Splits": 0.0
+      },
+      {
+        "Date": "2025-12-26T03:00:00.000Z",
+        "Open": 48.0200004578,
+        "High": 48.75,
+        "Low": 47.9799995422,
+        "Close": 48.75,
+        "Adj Close": 48.4308319092,
+        "Volume": 1829300,
+        "Dividends": 0.0,
+        "Stock Splits": 0.0
+      },
+      {
+        "Date": "2025-12-29T03:00:00.000Z",
+        "Open": 48.9900016785,
+        "High": 49.0600013733,
+        "Low": 48.2700004578,
+        "Close": 48.7099990845,
+        "Adj Close": 48.3910942078,
+        "Volume": 3845900,
+        "Dividends": 0.0,
+        "Stock Splits": 0.0
+      },
+      {
+        "Date": "2025-12-30T03:00:00.000Z",
+        "Open": 48.7799987793,
+        "High": 49.0499992371,
+        "Low": 48.2799987793,
+        "Close": 48.5099983215,
+        "Adj Close": 48.1924057007,
+        "Volume": 4334800,
+        "Dividends": 0.0,
+        "Stock Splits": 0.0
+      }
+    ]
+  },
+  "metadata": "{'YF repair?': False,\n 'chartPreviousClose': 47.66,\n 'currency': 'BRL',\n 'currentTradingPeriod': {'post': {'end': Timestamp('2026-11-13 18:00:00-0300', tz='America/Sao_Paulo'),\n                                   'start': Timestamp('2026-11-13 17:00:00-0300', tz='America/Sao_Paulo')},\n                          'pre': {'end': Timestamp('2026-11-13 10:00:00-0300', tz='America/Sao_Paulo'),\n                                  'start': Timestamp('2026-11-13 09:45:00-0300', tz='America/Sao_Paulo')},\n                          'regular': {'end': Timestamp('2026-11-13 17:00:00-0300', tz='America/Sao_Paulo'),\n                                      'start': Timestamp('2026-11-13 10:00:00-0300', tz='America/Sao_Paulo')}},\n 'dataGranularity': '1d',\n 'exchangeName': 'SAO',\n 'exchangeTimezoneName': 'America/Sao_Paulo',\n 'fiftyTwoWeekHigh': 54.53,\n 'fiftyTwoWeekLow': 41.15,\n 'firstTradeDate': Timestamp('2000-01-03 10:00:00-0200', tz='America/Sao_Paulo'),\n 'fullExchangeName': 'São Paulo',\n 'fulldayChange': -0.51,\n 'fulldayChangePercent': -0.987,\n 'fulldayPrice': 51.14,\n 'gmtoffset': -10800,\n 'hasPrePostMarketData': False,\n 'instrumentType': 'EQUITY',\n 'longName': 'WEG S.A.',\n 'priceHint': 2,\n 'range': '',\n 'regularMarketChangePercent': -0.987,\n 'regularMarketDayHigh': 52.05,\n 'regularMarketDayLow': 50.93,\n 'regularMarketPrice': 51.14,\n 'regularMarketTime': Timestamp('2026-11-13 13:30:24-0300', tz='America/Sao_Paulo'),\n 'regularMarketVolume': 2454500,\n 'shortName': 'WEG         ON      NM',\n 'symbol': 'WEGE3.SA',\n 'timezone': 'BRT',\n 'tradingPeriods': '<lazy-loaded>',\n 'validRanges': ['1d',\n                 '5d',\n                 '1mo',\n                 '3mo',\n                 '6mo',\n                 '1y',\n                 '2y',\n                 '5y',\n                 '10y',\n                 'ytd',\n                 'max']}"
+}

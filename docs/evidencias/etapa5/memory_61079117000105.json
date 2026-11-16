@@ -1,0 +1,2440 @@
+{
+  "current": {
+    "cnpj": "61079117000105",
+    "cvm": "010456",
+    "name": "ALPARGATAS S.A.",
+    "sector": "Têxtil e Vestuário",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "61079117000105",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "ALPARGATAS S.A.",
+      "CD_CVM": "010456",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155116",
+      "DT_RECEB": "2026-03-05",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155116",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "010456"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 612229000.0,
+      "capex": 221599000.0,
+      "fcf": 390630000.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "612229.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 612229000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01"
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-221599.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -221599000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma"
+        },
+        {
+          "code": "6.02.01",
+          "description": "Aumento de Capital de Controladas e Aquisição de  Investimentos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.02",
+          "description": "Aquisição de Imobilizado e Intangível",
+          "raw_value": "-221599.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -221599000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "capex_contribution": 221599000.0
+        },
+        {
+          "code": "6.02.03",
+          "description": "Aplicações Financeiras",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.04",
+          "description": "Resgate Aplicações Financeiras",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.05",
+          "description": "Caixa líquido Consumido pelas Operações Descontinuadas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.06",
+          "description": "Dividendos/Juros s/ Capital Próprio Recebidos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.07",
+          "description": "Pagamento pela Aquisição de Empresa (Rothy´s e Ioasys)",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.08",
+          "description": "Recebimento pela venda de controlada",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.03.04",
+          "description": "Pagamento de Principal Arrendamento Mercantil IFRS 16",
+          "raw_value": "-43093.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -43093000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente"
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "61.079.117/0001-05",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "ALPARGATAS S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "339510689",
+        "QT_ACAO_PREF_CAP_INTEGR": "343551533",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "683062222",
+        "QT_ACAO_ORDIN_TESOURO": "32",
+        "QT_ACAO_PREF_TESOURO": "5209466",
+        "QT_ACAO_TOTAL_TESOURO": "5209498"
+      }
+    ],
+    "market": {
+      "market_cap": 7563924796.51993,
+      "partial_value": 7563924796.51993,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "ALPA3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 152781, referência 2025-01-01, versão 2",
+          "identity_conflict": false,
+          "issued": 339510689,
+          "treasury": 32,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "quantity_location": "DFP composição de capital ID155116 e FRE ID157989 / capital ID351889",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "61.079.117/0001-05",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "ALPARGATAS S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "339510689",
+              "QT_ACAO_PREF_CAP_INTEGR": "343551533",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "683062222",
+              "QT_ACAO_ORDIN_TESOURO": "32",
+              "QT_ACAO_PREF_TESOURO": "5209466",
+              "QT_ACAO_TOTAL_TESOURO": "5209498"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "61.079.117/0001-05",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "15",
+                "ID_Documento": "157989",
+                "Nome_Companhia": "ALPARGATAS S.A.",
+                "ID_Capital_Social": "351889",
+                "Tipo_Capital": "Capital Emitido",
+                "Data_Autorizacao_Aprovacao": "2025-09-10",
+                "Valor_Capital": "3088257381.33",
+                "Prazo_Integralizacao": "N/A",
+                "Quantidade_Acoes_Ordinarias": "339510689",
+                "Quantidade_Acoes_Preferenciais": "343551533",
+                "Quantidade_Total_Acoes": "683062222"
+              },
+              {
+                "CNPJ_Companhia": "61.079.117/0001-05",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "15",
+                "ID_Documento": "157989",
+                "Nome_Companhia": "ALPARGATAS S.A.",
+                "ID_Capital_Social": "351891",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2025-09-10",
+                "Valor_Capital": "3088257381.33",
+                "Prazo_Integralizacao": "N/A",
+                "Quantidade_Acoes_Ordinarias": "339510689",
+                "Quantidade_Acoes_Preferenciais": "343551533",
+                "Quantidade_Total_Acoes": "683062222"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "price": 10.380000114440918,
+          "price_date": "2025-12-30",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/ALPA3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "ALPA3",
+            "symbol": "ALPA3.SA",
+            "date": "2025-12-30",
+            "price": 10.380000114440918,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-13T17:02:24.775064+00:00",
+            "source": "https://finance.yahoo.com/quote/ALPA3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "10.380000114440918",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-13",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-14",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "library_version": "1.8.0",
+            "query_id": "dd4b15f938e493d1d34dc2e322261d422277f0ae24cad8e4ac143e7c59e3b9e1",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\dd4b15f938e493d1d34dc2e322261d422277f0ae24cad8e4ac143e7c59e3b9e1_1794589345254309400.json.gz",
+            "snapshot_sha256": "5427c7770bc386d5af5df670e5db281ac778badaed5e08dee143e98240700a9f",
+            "requested_date": "2025-12-31",
+            "valuation_mode": "retrospective"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [],
+          "yfinance_status": "ok",
+          "outstanding": 339510657,
+          "issued_exact": "339510689",
+          "treasury_exact": "32",
+          "outstanding_exact": "339510657",
+          "value": 3524120658.5139112,
+          "value_exact": "3524120658.513911257863126"
+        },
+        {
+          "class_id": "PN",
+          "kind": "PN",
+          "ticker": "ALPA4",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 152781, referência 2025-01-01, versão 2",
+          "identity_conflict": false,
+          "issued": 343551533,
+          "treasury": 5209466,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "quantity_location": "DFP composição de capital ID155116 e FRE ID157989 / capital ID351889",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "61.079.117/0001-05",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "ALPARGATAS S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "339510689",
+              "QT_ACAO_PREF_CAP_INTEGR": "343551533",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "683062222",
+              "QT_ACAO_ORDIN_TESOURO": "32",
+              "QT_ACAO_PREF_TESOURO": "5209466",
+              "QT_ACAO_TOTAL_TESOURO": "5209498"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "61.079.117/0001-05",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "15",
+                "ID_Documento": "157989",
+                "Nome_Companhia": "ALPARGATAS S.A.",
+                "ID_Capital_Social": "351889",
+                "Tipo_Capital": "Capital Emitido",
+                "Data_Autorizacao_Aprovacao": "2025-09-10",
+                "Valor_Capital": "3088257381.33",
+                "Prazo_Integralizacao": "N/A",
+                "Quantidade_Acoes_Ordinarias": "339510689",
+                "Quantidade_Acoes_Preferenciais": "343551533",
+                "Quantidade_Total_Acoes": "683062222"
+              },
+              {
+                "CNPJ_Companhia": "61.079.117/0001-05",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "15",
+                "ID_Documento": "157989",
+                "Nome_Companhia": "ALPARGATAS S.A.",
+                "ID_Capital_Social": "351891",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2025-09-10",
+                "Valor_Capital": "3088257381.33",
+                "Prazo_Integralizacao": "N/A",
+                "Quantidade_Acoes_Ordinarias": "339510689",
+                "Quantidade_Acoes_Preferenciais": "343551533",
+                "Quantidade_Total_Acoes": "683062222"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "price": 11.9399995803833,
+          "price_date": "2025-12-30",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/ALPA4.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "ALPA4",
+            "symbol": "ALPA4.SA",
+            "date": "2025-12-30",
+            "price": 11.9399995803833,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-13T17:02:26.519251+00:00",
+            "source": "https://finance.yahoo.com/quote/ALPA4.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "11.9399995803833",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-13",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-14",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "library_version": "1.8.0",
+            "query_id": "e37bcc5400ae8bf7dde89cc7f78f395d3a146c8473f569177cdc3d6c7161cdc9",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\e37bcc5400ae8bf7dde89cc7f78f395d3a146c8473f569177cdc3d6c7161cdc9_1794589347020084600.json.gz",
+            "snapshot_sha256": "ca7b11af65053b7ce07098edfa1c311aa42020d5a44e8678341689419ba55688",
+            "requested_date": "2025-12-31",
+            "valuation_mode": "retrospective"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [],
+          "yfinance_status": "ok",
+          "outstanding": 338342067,
+          "issued_exact": "343551533",
+          "treasury_exact": "5209466",
+          "outstanding_exact": "338342067",
+          "value": 4039804138.006018,
+          "value_exact": "4039804138.0060183742811"
+        }
+      ],
+      "issues": [],
+      "warnings": [
+        "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+      ],
+      "evidence": {
+        "cnpj": "61079117000105",
+        "document_id": "155116",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "ALPA3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 152781, referência 2025-01-01, versão 2",
+            "identity_conflict": false,
+            "issued": 339510689,
+            "treasury": 32,
+            "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "quantity_location": "DFP composição de capital ID155116 e FRE ID157989 / capital ID351889",
+            "precision": "exact_cross_source",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "61.079.117/0001-05",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "ALPARGATAS S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "339510689",
+                "QT_ACAO_PREF_CAP_INTEGR": "343551533",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "683062222",
+                "QT_ACAO_ORDIN_TESOURO": "32",
+                "QT_ACAO_PREF_TESOURO": "5209466",
+                "QT_ACAO_TOTAL_TESOURO": "5209498"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "61.079.117/0001-05",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "15",
+                  "ID_Documento": "157989",
+                  "Nome_Companhia": "ALPARGATAS S.A.",
+                  "ID_Capital_Social": "351889",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-09-10",
+                  "Valor_Capital": "3088257381.33",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "339510689",
+                  "Quantidade_Acoes_Preferenciais": "343551533",
+                  "Quantidade_Total_Acoes": "683062222"
+                },
+                {
+                  "CNPJ_Companhia": "61.079.117/0001-05",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "15",
+                  "ID_Documento": "157989",
+                  "Nome_Companhia": "ALPARGATAS S.A.",
+                  "ID_Capital_Social": "351891",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-09-10",
+                  "Valor_Capital": "3088257381.33",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "339510689",
+                  "Quantidade_Acoes_Preferenciais": "343551533",
+                  "Quantidade_Total_Acoes": "683062222"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "price": 10.380000114440918,
+            "price_date": "2025-12-30",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/ALPA3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "ALPA3",
+              "symbol": "ALPA3.SA",
+              "date": "2025-12-30",
+              "price": 10.380000114440918,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:02:24.775064+00:00",
+              "source": "https://finance.yahoo.com/quote/ALPA3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "10.380000114440918",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "dd4b15f938e493d1d34dc2e322261d422277f0ae24cad8e4ac143e7c59e3b9e1",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\dd4b15f938e493d1d34dc2e322261d422277f0ae24cad8e4ac143e7c59e3b9e1_1794589345254309400.json.gz",
+              "snapshot_sha256": "5427c7770bc386d5af5df670e5db281ac778badaed5e08dee143e98240700a9f",
+              "requested_date": "2025-12-31",
+              "valuation_mode": "retrospective"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [],
+            "yfinance_status": "ok"
+          },
+          {
+            "class_id": "PN",
+            "kind": "PN",
+            "ticker": "ALPA4",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 152781, referência 2025-01-01, versão 2",
+            "identity_conflict": false,
+            "issued": 343551533,
+            "treasury": 5209466,
+            "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "quantity_location": "DFP composição de capital ID155116 e FRE ID157989 / capital ID351889",
+            "precision": "exact_cross_source",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "61.079.117/0001-05",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "ALPARGATAS S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "339510689",
+                "QT_ACAO_PREF_CAP_INTEGR": "343551533",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "683062222",
+                "QT_ACAO_ORDIN_TESOURO": "32",
+                "QT_ACAO_PREF_TESOURO": "5209466",
+                "QT_ACAO_TOTAL_TESOURO": "5209498"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "61.079.117/0001-05",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "15",
+                  "ID_Documento": "157989",
+                  "Nome_Companhia": "ALPARGATAS S.A.",
+                  "ID_Capital_Social": "351889",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-09-10",
+                  "Valor_Capital": "3088257381.33",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "339510689",
+                  "Quantidade_Acoes_Preferenciais": "343551533",
+                  "Quantidade_Total_Acoes": "683062222"
+                },
+                {
+                  "CNPJ_Companhia": "61.079.117/0001-05",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "15",
+                  "ID_Documento": "157989",
+                  "Nome_Companhia": "ALPARGATAS S.A.",
+                  "ID_Capital_Social": "351891",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-09-10",
+                  "Valor_Capital": "3088257381.33",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "339510689",
+                  "Quantidade_Acoes_Preferenciais": "343551533",
+                  "Quantidade_Total_Acoes": "683062222"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "price": 11.9399995803833,
+            "price_date": "2025-12-30",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/ALPA4.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "ALPA4",
+              "symbol": "ALPA4.SA",
+              "date": "2025-12-30",
+              "price": 11.9399995803833,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:02:26.519251+00:00",
+              "source": "https://finance.yahoo.com/quote/ALPA4.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "11.9399995803833",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "e37bcc5400ae8bf7dde89cc7f78f395d3a146c8473f569177cdc3d6c7161cdc9",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\e37bcc5400ae8bf7dde89cc7f78f395d3a146c8473f569177cdc3d6c7161cdc9_1794589347020084600.json.gz",
+              "snapshot_sha256": "ca7b11af65053b7ce07098edfa1c311aa42020d5a44e8678341689419ba55688",
+              "requested_date": "2025-12-31",
+              "valuation_mode": "retrospective"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "mode": "automatic_cvm_fca",
+            "coverage_policy": 2,
+            "assets": 423,
+            "companies": 316
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "61079117000105",
+            "document_id": "155116",
+            "reference": "2025-12-31",
+            "version": "1",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 339510689,
+            "treasury": 32,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155116 e FRE ID157989 / capital ID351889",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "61.079.117/0001-05",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "ALPARGATAS S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "339510689",
+                "QT_ACAO_PREF_CAP_INTEGR": "343551533",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "683062222",
+                "QT_ACAO_ORDIN_TESOURO": "32",
+                "QT_ACAO_PREF_TESOURO": "5209466",
+                "QT_ACAO_TOTAL_TESOURO": "5209498"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "61.079.117/0001-05",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "15",
+                  "ID_Documento": "157989",
+                  "Nome_Companhia": "ALPARGATAS S.A.",
+                  "ID_Capital_Social": "351889",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-09-10",
+                  "Valor_Capital": "3088257381.33",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "339510689",
+                  "Quantidade_Acoes_Preferenciais": "343551533",
+                  "Quantidade_Total_Acoes": "683062222"
+                },
+                {
+                  "CNPJ_Companhia": "61.079.117/0001-05",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "15",
+                  "ID_Documento": "157989",
+                  "Nome_Companhia": "ALPARGATAS S.A.",
+                  "ID_Capital_Social": "351891",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-09-10",
+                  "Valor_Capital": "3088257381.33",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "339510689",
+                  "Quantidade_Acoes_Preferenciais": "343551533",
+                  "Quantidade_Total_Acoes": "683062222"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation"
+          },
+          {
+            "cnpj": "61079117000105",
+            "document_id": "155116",
+            "reference": "2025-12-31",
+            "version": "1",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "PN",
+            "kind": "PN",
+            "issued": 343551533,
+            "treasury": 5209466,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155116 e FRE ID157989 / capital ID351889",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "61.079.117/0001-05",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "ALPARGATAS S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "339510689",
+                "QT_ACAO_PREF_CAP_INTEGR": "343551533",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "683062222",
+                "QT_ACAO_ORDIN_TESOURO": "32",
+                "QT_ACAO_PREF_TESOURO": "5209466",
+                "QT_ACAO_TOTAL_TESOURO": "5209498"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "61.079.117/0001-05",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "15",
+                  "ID_Documento": "157989",
+                  "Nome_Companhia": "ALPARGATAS S.A.",
+                  "ID_Capital_Social": "351889",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-09-10",
+                  "Valor_Capital": "3088257381.33",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "339510689",
+                  "Quantidade_Acoes_Preferenciais": "343551533",
+                  "Quantidade_Total_Acoes": "683062222"
+                },
+                {
+                  "CNPJ_Companhia": "61.079.117/0001-05",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "15",
+                  "ID_Documento": "157989",
+                  "Nome_Companhia": "ALPARGATAS S.A.",
+                  "ID_Capital_Social": "351891",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-09-10",
+                  "Valor_Capital": "3088257381.33",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "339510689",
+                  "Quantidade_Acoes_Preferenciais": "343551533",
+                  "Quantidade_Total_Acoes": "683062222"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation"
+          }
+        ],
+        "valuation_mode": "retrospective",
+        "valuation_date": "2025-12-31",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "ALPA3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "class_price"
+          },
+          {
+            "class_id": "PN",
+            "ticker": "ALPA4",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "ALPA3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "class_price",
+            "verified": true,
+            "mode": "documented_review",
+            "reviews": [
+              {
+                "cnpj": "61079117000105",
+                "document_id": "155116",
+                "reference": "2025-12-31",
+                "from_date": "2025-12-30",
+                "to_date": "2025-12-31",
+                "status": "verified",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1",
+                "location": "annual_61079117000105_202512.pdf: páginas [72, 73], IPE 010456IPE311220250163751964-28; individual_61079117000105_202512.pdf: páginas [1], IPE 010456IPE011220250121526175-85",
+                "reason": "Nota 25.1 mostra a mesma quantidade ON 339.510.689 e PN 343.551.533 em 2025/2024. A redução de capital aprovada em setembro é expressamente sem cancelamento de ações, mantendo quantidades e participações. A nota 25.2 concilia o saldo de tesouraria por transferências, e o informe individual de dezembro declara nenhuma operação no mês para as duas classes: ON 32, PN 5.209.466. Não se atribui data efetiva desconhecida à aprovação de setembro.",
+                "ingestion_mode": "file_import",
+                "version": "1",
+                "class_id": "ON",
+                "ticker": "ALPA3",
+                "evidence_kind": "capital_invariance",
+                "quantities": "[\"issued\", \"treasury\"]",
+                "supporting_sources": "[{\"kind\": \"annual_capital_note\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1\", \"file\": \"annual_61079117000105_202512.pdf\", \"sha256\": \"2ab259623e7970ddd592f5c839bcb1f685a819d697b52d0f22c0c481fc8e83fb\", \"pages\": [72, 73], \"reference\": \"2025-12-31\", \"disclosed_at\": \"2026-03-05\", \"ipe_protocol\": \"010456IPE311220250163751964-28\", \"version\": \"1\"}, {\"kind\": \"individual_own_and_subsidiaries_monthly\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465802&numSequencia=990508&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465802&numSequencia=990508&numVersao=1\", \"file\": \"individual_61079117000105_202512.pdf\", \"sha256\": \"49eda193f07027eefebbd6b4e09613eeaa70c5ae127bffff062221476a38ece5\", \"pages\": [1], \"reference\": \"2025-12-01\", \"disclosed_at\": \"2026-01-09\", \"ipe_protocol\": \"010456IPE011220250121526175-85\", \"version\": \"1\"}]",
+                "observed_events": "[{\"kind\": \"capital_reduction_without_quantity_change\", \"approval_date\": \"2025-09-10\", \"effective_date\": null, \"quantity_effect\": false, \"effective_date_basis\": \"Data efetiva não necessária para a conclusão de invariância, pois a nota afirma que não há cancelamento nem alteração do número de ações.\"}]",
+                "expected_issued": "339510689",
+                "expected_treasury": "32",
+                "review_group": "stage5"
+              }
+            ],
+            "capital_invariance_verified": true,
+            "capital_invariance_reviews": [
+              {
+                "cnpj": "61079117000105",
+                "document_id": "155116",
+                "reference": "2025-12-31",
+                "from_date": "2025-12-30",
+                "to_date": "2025-12-31",
+                "status": "verified",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1",
+                "location": "annual_61079117000105_202512.pdf: páginas [72, 73], IPE 010456IPE311220250163751964-28; individual_61079117000105_202512.pdf: páginas [1], IPE 010456IPE011220250121526175-85",
+                "reason": "Nota 25.1 mostra a mesma quantidade ON 339.510.689 e PN 343.551.533 em 2025/2024. A redução de capital aprovada em setembro é expressamente sem cancelamento de ações, mantendo quantidades e participações. A nota 25.2 concilia o saldo de tesouraria por transferências, e o informe individual de dezembro declara nenhuma operação no mês para as duas classes: ON 32, PN 5.209.466. Não se atribui data efetiva desconhecida à aprovação de setembro.",
+                "ingestion_mode": "file_import",
+                "version": "1",
+                "class_id": "ON",
+                "ticker": "ALPA3",
+                "evidence_kind": "capital_invariance",
+                "quantities": "[\"issued\", \"treasury\"]",
+                "supporting_sources": "[{\"kind\": \"annual_capital_note\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1\", \"file\": \"annual_61079117000105_202512.pdf\", \"sha256\": \"2ab259623e7970ddd592f5c839bcb1f685a819d697b52d0f22c0c481fc8e83fb\", \"pages\": [72, 73], \"reference\": \"2025-12-31\", \"disclosed_at\": \"2026-03-05\", \"ipe_protocol\": \"010456IPE311220250163751964-28\", \"version\": \"1\"}, {\"kind\": \"individual_own_and_subsidiaries_monthly\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465802&numSequencia=990508&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465802&numSequencia=990508&numVersao=1\", \"file\": \"individual_61079117000105_202512.pdf\", \"sha256\": \"49eda193f07027eefebbd6b4e09613eeaa70c5ae127bffff062221476a38ece5\", \"pages\": [1], \"reference\": \"2025-12-01\", \"disclosed_at\": \"2026-01-09\", \"ipe_protocol\": \"010456IPE011220250121526175-85\", \"version\": \"1\"}]",
+                "observed_events": "[{\"kind\": \"capital_reduction_without_quantity_change\", \"approval_date\": \"2025-09-10\", \"effective_date\": null, \"quantity_effect\": false, \"effective_date_basis\": \"Data efetiva não necessária para a conclusão de invariância, pois a nota afirma que não há cancelamento nem alteração do número de ações.\"}]",
+                "expected_issued": "339510689",
+                "expected_treasury": "32",
+                "review_group": "stage5"
+              }
+            ]
+          },
+          {
+            "class_id": "PN",
+            "ticker": "ALPA4",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "class_price",
+            "verified": true,
+            "mode": "documented_review",
+            "reviews": [
+              {
+                "cnpj": "61079117000105",
+                "document_id": "155116",
+                "reference": "2025-12-31",
+                "from_date": "2025-12-30",
+                "to_date": "2025-12-31",
+                "status": "verified",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1",
+                "location": "annual_61079117000105_202512.pdf: páginas [72, 73], IPE 010456IPE311220250163751964-28; individual_61079117000105_202512.pdf: páginas [1], IPE 010456IPE011220250121526175-85",
+                "reason": "Nota 25.1 mostra a mesma quantidade ON 339.510.689 e PN 343.551.533 em 2025/2024. A redução de capital aprovada em setembro é expressamente sem cancelamento de ações, mantendo quantidades e participações. A nota 25.2 concilia o saldo de tesouraria por transferências, e o informe individual de dezembro declara nenhuma operação no mês para as duas classes: ON 32, PN 5.209.466. Não se atribui data efetiva desconhecida à aprovação de setembro.",
+                "ingestion_mode": "file_import",
+                "version": "1",
+                "class_id": "PN",
+                "ticker": "ALPA4",
+                "evidence_kind": "capital_invariance",
+                "quantities": "[\"issued\", \"treasury\"]",
+                "supporting_sources": "[{\"kind\": \"annual_capital_note\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1\", \"file\": \"annual_61079117000105_202512.pdf\", \"sha256\": \"2ab259623e7970ddd592f5c839bcb1f685a819d697b52d0f22c0c481fc8e83fb\", \"pages\": [72, 73], \"reference\": \"2025-12-31\", \"disclosed_at\": \"2026-03-05\", \"ipe_protocol\": \"010456IPE311220250163751964-28\", \"version\": \"1\"}, {\"kind\": \"individual_own_and_subsidiaries_monthly\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465802&numSequencia=990508&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465802&numSequencia=990508&numVersao=1\", \"file\": \"individual_61079117000105_202512.pdf\", \"sha256\": \"49eda193f07027eefebbd6b4e09613eeaa70c5ae127bffff062221476a38ece5\", \"pages\": [1], \"reference\": \"2025-12-01\", \"disclosed_at\": \"2026-01-09\", \"ipe_protocol\": \"010456IPE011220250121526175-85\", \"version\": \"1\"}]",
+                "observed_events": "[{\"kind\": \"capital_reduction_without_quantity_change\", \"approval_date\": \"2025-09-10\", \"effective_date\": null, \"quantity_effect\": false, \"effective_date_basis\": \"Data efetiva não necessária para a conclusão de invariância, pois a nota afirma que não há cancelamento nem alteração do número de ações.\"}]",
+                "expected_issued": "343551533",
+                "expected_treasury": "5209466",
+                "review_group": "stage5"
+              }
+            ],
+            "capital_invariance_verified": true,
+            "capital_invariance_reviews": [
+              {
+                "cnpj": "61079117000105",
+                "document_id": "155116",
+                "reference": "2025-12-31",
+                "from_date": "2025-12-30",
+                "to_date": "2025-12-31",
+                "status": "verified",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1",
+                "location": "annual_61079117000105_202512.pdf: páginas [72, 73], IPE 010456IPE311220250163751964-28; individual_61079117000105_202512.pdf: páginas [1], IPE 010456IPE011220250121526175-85",
+                "reason": "Nota 25.1 mostra a mesma quantidade ON 339.510.689 e PN 343.551.533 em 2025/2024. A redução de capital aprovada em setembro é expressamente sem cancelamento de ações, mantendo quantidades e participações. A nota 25.2 concilia o saldo de tesouraria por transferências, e o informe individual de dezembro declara nenhuma operação no mês para as duas classes: ON 32, PN 5.209.466. Não se atribui data efetiva desconhecida à aprovação de setembro.",
+                "ingestion_mode": "file_import",
+                "version": "1",
+                "class_id": "PN",
+                "ticker": "ALPA4",
+                "evidence_kind": "capital_invariance",
+                "quantities": "[\"issued\", \"treasury\"]",
+                "supporting_sources": "[{\"kind\": \"annual_capital_note\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1\", \"file\": \"annual_61079117000105_202512.pdf\", \"sha256\": \"2ab259623e7970ddd592f5c839bcb1f685a819d697b52d0f22c0c481fc8e83fb\", \"pages\": [72, 73], \"reference\": \"2025-12-31\", \"disclosed_at\": \"2026-03-05\", \"ipe_protocol\": \"010456IPE311220250163751964-28\", \"version\": \"1\"}, {\"kind\": \"individual_own_and_subsidiaries_monthly\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465802&numSequencia=990508&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465802&numSequencia=990508&numVersao=1\", \"file\": \"individual_61079117000105_202512.pdf\", \"sha256\": \"49eda193f07027eefebbd6b4e09613eeaa70c5ae127bffff062221476a38ece5\", \"pages\": [1], \"reference\": \"2025-12-01\", \"disclosed_at\": \"2026-01-09\", \"ipe_protocol\": \"010456IPE011220250121526175-85\", \"version\": \"1\"}]",
+                "observed_events": "[{\"kind\": \"capital_reduction_without_quantity_change\", \"approval_date\": \"2025-09-10\", \"effective_date\": null, \"quantity_effect\": false, \"effective_date_basis\": \"Data efetiva não necessária para a conclusão de invariância, pois a nota afirma que não há cancelamento nem alteração do número de ações.\"}]",
+                "expected_issued": "343551533",
+                "expected_treasury": "5209466",
+                "review_group": "stage5"
+              }
+            ]
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-30",
+          "2025-12-31"
+        ],
+        "events_review": "Cobertura documental completa dos intervalos efetivos por classe.",
+        "events_review_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1",
+        "events_location": "annual_61079117000105_202512.pdf: páginas [72, 73], IPE 010456IPE311220250163751964-28; individual_61079117000105_202512.pdf: páginas [1], IPE 010456IPE011220250121526175-85",
+        "events_interval": [
+          "2025-12-30",
+          "2025-12-31"
+        ],
+        "events_reviews_applicable": [
+          {
+            "cnpj": "61079117000105",
+            "document_id": "155116",
+            "reference": "2025-12-31",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "status": "verified",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1",
+            "location": "annual_61079117000105_202512.pdf: páginas [72, 73], IPE 010456IPE311220250163751964-28; individual_61079117000105_202512.pdf: páginas [1], IPE 010456IPE011220250121526175-85",
+            "reason": "Nota 25.1 mostra a mesma quantidade ON 339.510.689 e PN 343.551.533 em 2025/2024. A redução de capital aprovada em setembro é expressamente sem cancelamento de ações, mantendo quantidades e participações. A nota 25.2 concilia o saldo de tesouraria por transferências, e o informe individual de dezembro declara nenhuma operação no mês para as duas classes: ON 32, PN 5.209.466. Não se atribui data efetiva desconhecida à aprovação de setembro.",
+            "ingestion_mode": "file_import",
+            "version": "1",
+            "class_id": "ON",
+            "ticker": "ALPA3",
+            "evidence_kind": "capital_invariance",
+            "quantities": "[\"issued\", \"treasury\"]",
+            "supporting_sources": "[{\"kind\": \"annual_capital_note\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1\", \"file\": \"annual_61079117000105_202512.pdf\", \"sha256\": \"2ab259623e7970ddd592f5c839bcb1f685a819d697b52d0f22c0c481fc8e83fb\", \"pages\": [72, 73], \"reference\": \"2025-12-31\", \"disclosed_at\": \"2026-03-05\", \"ipe_protocol\": \"010456IPE311220250163751964-28\", \"version\": \"1\"}, {\"kind\": \"individual_own_and_subsidiaries_monthly\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465802&numSequencia=990508&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465802&numSequencia=990508&numVersao=1\", \"file\": \"individual_61079117000105_202512.pdf\", \"sha256\": \"49eda193f07027eefebbd6b4e09613eeaa70c5ae127bffff062221476a38ece5\", \"pages\": [1], \"reference\": \"2025-12-01\", \"disclosed_at\": \"2026-01-09\", \"ipe_protocol\": \"010456IPE011220250121526175-85\", \"version\": \"1\"}]",
+            "observed_events": "[{\"kind\": \"capital_reduction_without_quantity_change\", \"approval_date\": \"2025-09-10\", \"effective_date\": null, \"quantity_effect\": false, \"effective_date_basis\": \"Data efetiva não necessária para a conclusão de invariância, pois a nota afirma que não há cancelamento nem alteração do número de ações.\"}]",
+            "expected_issued": "339510689",
+            "expected_treasury": "32",
+            "review_group": "stage5"
+          },
+          {
+            "cnpj": "61079117000105",
+            "document_id": "155116",
+            "reference": "2025-12-31",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "status": "verified",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1",
+            "location": "annual_61079117000105_202512.pdf: páginas [72, 73], IPE 010456IPE311220250163751964-28; individual_61079117000105_202512.pdf: páginas [1], IPE 010456IPE011220250121526175-85",
+            "reason": "Nota 25.1 mostra a mesma quantidade ON 339.510.689 e PN 343.551.533 em 2025/2024. A redução de capital aprovada em setembro é expressamente sem cancelamento de ações, mantendo quantidades e participações. A nota 25.2 concilia o saldo de tesouraria por transferências, e o informe individual de dezembro declara nenhuma operação no mês para as duas classes: ON 32, PN 5.209.466. Não se atribui data efetiva desconhecida à aprovação de setembro.",
+            "ingestion_mode": "file_import",
+            "version": "1",
+            "class_id": "PN",
+            "ticker": "ALPA4",
+            "evidence_kind": "capital_invariance",
+            "quantities": "[\"issued\", \"treasury\"]",
+            "supporting_sources": "[{\"kind\": \"annual_capital_note\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1\", \"file\": \"annual_61079117000105_202512.pdf\", \"sha256\": \"2ab259623e7970ddd592f5c839bcb1f685a819d697b52d0f22c0c481fc8e83fb\", \"pages\": [72, 73], \"reference\": \"2025-12-31\", \"disclosed_at\": \"2026-03-05\", \"ipe_protocol\": \"010456IPE311220250163751964-28\", \"version\": \"1\"}, {\"kind\": \"individual_own_and_subsidiaries_monthly\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465802&numSequencia=990508&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465802&numSequencia=990508&numVersao=1\", \"file\": \"individual_61079117000105_202512.pdf\", \"sha256\": \"49eda193f07027eefebbd6b4e09613eeaa70c5ae127bffff062221476a38ece5\", \"pages\": [1], \"reference\": \"2025-12-01\", \"disclosed_at\": \"2026-01-09\", \"ipe_protocol\": \"010456IPE011220250121526175-85\", \"version\": \"1\"}]",
+            "observed_events": "[{\"kind\": \"capital_reduction_without_quantity_change\", \"approval_date\": \"2025-09-10\", \"effective_date\": null, \"quantity_effect\": false, \"effective_date_basis\": \"Data efetiva não necessária para a conclusão de invariância, pois a nota afirma que não há cancelamento nem alteração do número de ações.\"}]",
+            "expected_issued": "343551533",
+            "expected_treasury": "5209466",
+            "review_group": "stage5"
+          }
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": true,
+        "capital_date": true
+      },
+      "partial_value_exact": "7563924796.519929632144226",
+      "market_cap_exact": "7563924796.519929632144226",
+      "valuation_date": "2025-12-31",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2025-12-30"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "source_research": [
+        {
+          "cnpj": "61079117000105",
+          "name": "ALPARGATAS S.A.",
+          "scenario": "current",
+          "document_id": "155116",
+          "reference": "2025-12-31",
+          "version": "1",
+          "required_interval": [
+            "2025-12-30",
+            "2025-12-31"
+          ],
+          "classification": "documented_interval_invariance",
+          "status": "sufficient",
+          "supporting_sources": [
+            {
+              "kind": "annual_capital_note",
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1",
+              "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1",
+              "file": "annual_61079117000105_202512.pdf",
+              "sha256": "2ab259623e7970ddd592f5c839bcb1f685a819d697b52d0f22c0c481fc8e83fb",
+              "pages": [
+                72,
+                73
+              ],
+              "reference": "2025-12-31",
+              "disclosed_at": "2026-03-05",
+              "ipe_protocol": "010456IPE311220250163751964-28",
+              "version": "1"
+            },
+            {
+              "kind": "individual_own_and_subsidiaries_monthly",
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465802&numSequencia=990508&numVersao=1",
+              "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465802&numSequencia=990508&numVersao=1",
+              "file": "individual_61079117000105_202512.pdf",
+              "sha256": "49eda193f07027eefebbd6b4e09613eeaa70c5ae127bffff062221476a38ece5",
+              "pages": [
+                1
+              ],
+              "reference": "2025-12-01",
+              "disclosed_at": "2026-01-09",
+              "ipe_protocol": "010456IPE011220250121526175-85",
+              "version": "1"
+            }
+          ],
+          "missing_information": [],
+          "reason": "Nota 25.1 mostra a mesma quantidade ON 339.510.689 e PN 343.551.533 em 2025/2024. A redução de capital aprovada em setembro é expressamente sem cancelamento de ações, mantendo quantidades e participações. A nota 25.2 concilia o saldo de tesouraria por transferências, e o informe individual de dezembro declara nenhuma operação no mês para as duas classes: ON 32, PN 5.209.466. Não se atribui data efetiva desconhecida à aprovação de setembro.",
+          "observed_events": [
+            {
+              "kind": "capital_reduction_without_quantity_change",
+              "approval_date": "2025-09-10",
+              "effective_date": null,
+              "quantity_effect": false,
+              "effective_date_basis": "Data efetiva não necessária para a conclusão de invariância, pois a nota afirma que não há cancelamento nem alteração do número de ações."
+            }
+          ]
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "valuation_mode": "retrospective",
+    "scenario": "current",
+    "yield_percent": 5.1643823875631885,
+    "status": "calculado",
+    "issues": [],
+    "warnings": [
+      "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+    ],
+    "tickers": [
+      "ALPA3",
+      "ALPA4"
+    ],
+    "rank": 10
+  },
+  "latest": {
+    "cnpj": "61079117000105",
+    "cvm": "010456",
+    "name": "ALPARGATAS S.A.",
+    "sector": "Têxtil e Vestuário",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "61079117000105",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "ALPARGATAS S.A.",
+      "CD_CVM": "010456",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155116",
+      "DT_RECEB": "2026-03-05",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155116",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "010456"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 612229000.0,
+      "capex": 221599000.0,
+      "fcf": 390630000.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "612229.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 612229000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01"
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-221599.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -221599000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma"
+        },
+        {
+          "code": "6.02.01",
+          "description": "Aumento de Capital de Controladas e Aquisição de  Investimentos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.02",
+          "description": "Aquisição de Imobilizado e Intangível",
+          "raw_value": "-221599.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -221599000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "capex_contribution": 221599000.0
+        },
+        {
+          "code": "6.02.03",
+          "description": "Aplicações Financeiras",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.04",
+          "description": "Resgate Aplicações Financeiras",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.05",
+          "description": "Caixa líquido Consumido pelas Operações Descontinuadas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.06",
+          "description": "Dividendos/Juros s/ Capital Próprio Recebidos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.07",
+          "description": "Pagamento pela Aquisição de Empresa (Rothy´s e Ioasys)",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.08",
+          "description": "Recebimento pela venda de controlada",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.03.04",
+          "description": "Pagamento de Principal Arrendamento Mercantil IFRS 16",
+          "raw_value": "-43093.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -43093000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente"
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "61.079.117/0001-05",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "ALPARGATAS S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "339510689",
+        "QT_ACAO_PREF_CAP_INTEGR": "343551533",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "683062222",
+        "QT_ACAO_ORDIN_TESOURO": "32",
+        "QT_ACAO_PREF_TESOURO": "5209466",
+        "QT_ACAO_TOTAL_TESOURO": "5209498"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "partial_value": 8004061695.653558,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "ALPA3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 155583, referência 2026-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": 339510689,
+          "treasury": 32,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "quantity_location": "DFP composição de capital ID155116 e FRE ID157989 / capital ID351889",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "61.079.117/0001-05",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "ALPARGATAS S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "339510689",
+              "QT_ACAO_PREF_CAP_INTEGR": "343551533",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "683062222",
+              "QT_ACAO_ORDIN_TESOURO": "32",
+              "QT_ACAO_PREF_TESOURO": "5209466",
+              "QT_ACAO_TOTAL_TESOURO": "5209498"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "61.079.117/0001-05",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "15",
+                "ID_Documento": "157989",
+                "Nome_Companhia": "ALPARGATAS S.A.",
+                "ID_Capital_Social": "351889",
+                "Tipo_Capital": "Capital Emitido",
+                "Data_Autorizacao_Aprovacao": "2025-09-10",
+                "Valor_Capital": "3088257381.33",
+                "Prazo_Integralizacao": "N/A",
+                "Quantidade_Acoes_Ordinarias": "339510689",
+                "Quantidade_Acoes_Preferenciais": "343551533",
+                "Quantidade_Total_Acoes": "683062222"
+              },
+              {
+                "CNPJ_Companhia": "61.079.117/0001-05",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "15",
+                "ID_Documento": "157989",
+                "Nome_Companhia": "ALPARGATAS S.A.",
+                "ID_Capital_Social": "351891",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2025-09-10",
+                "Valor_Capital": "3088257381.33",
+                "Prazo_Integralizacao": "N/A",
+                "Quantidade_Acoes_Ordinarias": "339510689",
+                "Quantidade_Acoes_Preferenciais": "343551533",
+                "Quantidade_Total_Acoes": "683062222"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "price": 10.630000114440918,
+          "price_date": "2026-11-12",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/ALPA3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "ALPA3",
+            "symbol": "ALPA3.SA",
+            "date": "2026-11-12",
+            "price": 10.630000114440918,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-13T17:02:24.775064+00:00",
+            "source": "https://finance.yahoo.com/quote/ALPA3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "10.630000114440918",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-13",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-14",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "library_version": "1.8.0",
+            "query_id": "dd4b15f938e493d1d34dc2e322261d422277f0ae24cad8e4ac143e7c59e3b9e1",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\dd4b15f938e493d1d34dc2e322261d422277f0ae24cad8e4ac143e7c59e3b9e1_1794589345254309400.json.gz",
+            "snapshot_sha256": "5427c7770bc386d5af5df670e5db281ac778badaed5e08dee143e98240700a9f",
+            "requested_date": "2026-11-13",
+            "valuation_mode": "latest"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [],
+          "yfinance_status": "ok",
+          "outstanding": 339510657,
+          "issued_exact": "339510689",
+          "treasury_exact": "32",
+          "outstanding_exact": "339510657",
+          "value": 3608998322.7639112,
+          "value_exact": "3608998322.763911257863126"
+        },
+        {
+          "class_id": "PN",
+          "kind": "PN",
+          "ticker": "ALPA4",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 155583, referência 2026-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": 343551533,
+          "treasury": 5209466,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "quantity_location": "DFP composição de capital ID155116 e FRE ID157989 / capital ID351889",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "61.079.117/0001-05",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "ALPARGATAS S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "339510689",
+              "QT_ACAO_PREF_CAP_INTEGR": "343551533",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "683062222",
+              "QT_ACAO_ORDIN_TESOURO": "32",
+              "QT_ACAO_PREF_TESOURO": "5209466",
+              "QT_ACAO_TOTAL_TESOURO": "5209498"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "61.079.117/0001-05",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "15",
+                "ID_Documento": "157989",
+                "Nome_Companhia": "ALPARGATAS S.A.",
+                "ID_Capital_Social": "351889",
+                "Tipo_Capital": "Capital Emitido",
+                "Data_Autorizacao_Aprovacao": "2025-09-10",
+                "Valor_Capital": "3088257381.33",
+                "Prazo_Integralizacao": "N/A",
+                "Quantidade_Acoes_Ordinarias": "339510689",
+                "Quantidade_Acoes_Preferenciais": "343551533",
+                "Quantidade_Total_Acoes": "683062222"
+              },
+              {
+                "CNPJ_Companhia": "61.079.117/0001-05",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "15",
+                "ID_Documento": "157989",
+                "Nome_Companhia": "ALPARGATAS S.A.",
+                "ID_Capital_Social": "351891",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2025-09-10",
+                "Valor_Capital": "3088257381.33",
+                "Prazo_Integralizacao": "N/A",
+                "Quantidade_Acoes_Ordinarias": "339510689",
+                "Quantidade_Acoes_Preferenciais": "343551533",
+                "Quantidade_Total_Acoes": "683062222"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "price": 12.989999771118164,
+          "price_date": "2026-11-12",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/ALPA4.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "ALPA4",
+            "symbol": "ALPA4.SA",
+            "date": "2026-11-12",
+            "price": 12.989999771118164,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-13T17:02:26.519251+00:00",
+            "source": "https://finance.yahoo.com/quote/ALPA4.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "12.989999771118164",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-13",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-14",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "library_version": "1.8.0",
+            "query_id": "e37bcc5400ae8bf7dde89cc7f78f395d3a146c8473f569177cdc3d6c7161cdc9",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\e37bcc5400ae8bf7dde89cc7f78f395d3a146c8473f569177cdc3d6c7161cdc9_1794589347020084600.json.gz",
+            "snapshot_sha256": "ca7b11af65053b7ce07098edfa1c311aa42020d5a44e8678341689419ba55688",
+            "requested_date": "2026-11-13",
+            "valuation_mode": "latest"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [],
+          "yfinance_status": "ok",
+          "outstanding": 338342067,
+          "issued_exact": "343551533",
+          "treasury_exact": "5209466",
+          "outstanding_exact": "338342067",
+          "value": 4395063372.889647,
+          "value_exact": "4395063372.889646509004988"
+        }
+      ],
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "warnings": [],
+      "evidence": {
+        "cnpj": "61079117000105",
+        "document_id": "155116",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "ALPA3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 155583, referência 2026-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": 339510689,
+            "treasury": 32,
+            "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "quantity_location": "DFP composição de capital ID155116 e FRE ID157989 / capital ID351889",
+            "precision": "exact_cross_source",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "61.079.117/0001-05",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "ALPARGATAS S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "339510689",
+                "QT_ACAO_PREF_CAP_INTEGR": "343551533",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "683062222",
+                "QT_ACAO_ORDIN_TESOURO": "32",
+                "QT_ACAO_PREF_TESOURO": "5209466",
+                "QT_ACAO_TOTAL_TESOURO": "5209498"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "61.079.117/0001-05",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "15",
+                  "ID_Documento": "157989",
+                  "Nome_Companhia": "ALPARGATAS S.A.",
+                  "ID_Capital_Social": "351889",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-09-10",
+                  "Valor_Capital": "3088257381.33",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "339510689",
+                  "Quantidade_Acoes_Preferenciais": "343551533",
+                  "Quantidade_Total_Acoes": "683062222"
+                },
+                {
+                  "CNPJ_Companhia": "61.079.117/0001-05",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "15",
+                  "ID_Documento": "157989",
+                  "Nome_Companhia": "ALPARGATAS S.A.",
+                  "ID_Capital_Social": "351891",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-09-10",
+                  "Valor_Capital": "3088257381.33",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "339510689",
+                  "Quantidade_Acoes_Preferenciais": "343551533",
+                  "Quantidade_Total_Acoes": "683062222"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "price": 10.630000114440918,
+            "price_date": "2026-11-12",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/ALPA3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "ALPA3",
+              "symbol": "ALPA3.SA",
+              "date": "2026-11-12",
+              "price": 10.630000114440918,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:02:24.775064+00:00",
+              "source": "https://finance.yahoo.com/quote/ALPA3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "10.630000114440918",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "dd4b15f938e493d1d34dc2e322261d422277f0ae24cad8e4ac143e7c59e3b9e1",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\dd4b15f938e493d1d34dc2e322261d422277f0ae24cad8e4ac143e7c59e3b9e1_1794589345254309400.json.gz",
+              "snapshot_sha256": "5427c7770bc386d5af5df670e5db281ac778badaed5e08dee143e98240700a9f",
+              "requested_date": "2026-11-13",
+              "valuation_mode": "latest"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [],
+            "yfinance_status": "ok"
+          },
+          {
+            "class_id": "PN",
+            "kind": "PN",
+            "ticker": "ALPA4",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 155583, referência 2026-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": 343551533,
+            "treasury": 5209466,
+            "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "quantity_location": "DFP composição de capital ID155116 e FRE ID157989 / capital ID351889",
+            "precision": "exact_cross_source",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "61.079.117/0001-05",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "ALPARGATAS S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "339510689",
+                "QT_ACAO_PREF_CAP_INTEGR": "343551533",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "683062222",
+                "QT_ACAO_ORDIN_TESOURO": "32",
+                "QT_ACAO_PREF_TESOURO": "5209466",
+                "QT_ACAO_TOTAL_TESOURO": "5209498"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "61.079.117/0001-05",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "15",
+                  "ID_Documento": "157989",
+                  "Nome_Companhia": "ALPARGATAS S.A.",
+                  "ID_Capital_Social": "351889",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-09-10",
+                  "Valor_Capital": "3088257381.33",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "339510689",
+                  "Quantidade_Acoes_Preferenciais": "343551533",
+                  "Quantidade_Total_Acoes": "683062222"
+                },
+                {
+                  "CNPJ_Companhia": "61.079.117/0001-05",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "15",
+                  "ID_Documento": "157989",
+                  "Nome_Companhia": "ALPARGATAS S.A.",
+                  "ID_Capital_Social": "351891",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-09-10",
+                  "Valor_Capital": "3088257381.33",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "339510689",
+                  "Quantidade_Acoes_Preferenciais": "343551533",
+                  "Quantidade_Total_Acoes": "683062222"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "price": 12.989999771118164,
+            "price_date": "2026-11-12",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/ALPA4.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "ALPA4",
+              "symbol": "ALPA4.SA",
+              "date": "2026-11-12",
+              "price": 12.989999771118164,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:02:26.519251+00:00",
+              "source": "https://finance.yahoo.com/quote/ALPA4.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "12.989999771118164",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "e37bcc5400ae8bf7dde89cc7f78f395d3a146c8473f569177cdc3d6c7161cdc9",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\e37bcc5400ae8bf7dde89cc7f78f395d3a146c8473f569177cdc3d6c7161cdc9_1794589347020084600.json.gz",
+              "snapshot_sha256": "ca7b11af65053b7ce07098edfa1c311aa42020d5a44e8678341689419ba55688",
+              "requested_date": "2026-11-13",
+              "valuation_mode": "latest"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "mode": "automatic_cvm_fca",
+            "coverage_policy": 2,
+            "assets": 423,
+            "companies": 316
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "61079117000105",
+            "document_id": "155116",
+            "reference": "2025-12-31",
+            "version": "1",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 339510689,
+            "treasury": 32,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155116 e FRE ID157989 / capital ID351889",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "61.079.117/0001-05",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "ALPARGATAS S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "339510689",
+                "QT_ACAO_PREF_CAP_INTEGR": "343551533",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "683062222",
+                "QT_ACAO_ORDIN_TESOURO": "32",
+                "QT_ACAO_PREF_TESOURO": "5209466",
+                "QT_ACAO_TOTAL_TESOURO": "5209498"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "61.079.117/0001-05",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "15",
+                  "ID_Documento": "157989",
+                  "Nome_Companhia": "ALPARGATAS S.A.",
+                  "ID_Capital_Social": "351889",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-09-10",
+                  "Valor_Capital": "3088257381.33",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "339510689",
+                  "Quantidade_Acoes_Preferenciais": "343551533",
+                  "Quantidade_Total_Acoes": "683062222"
+                },
+                {
+                  "CNPJ_Companhia": "61.079.117/0001-05",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "15",
+                  "ID_Documento": "157989",
+                  "Nome_Companhia": "ALPARGATAS S.A.",
+                  "ID_Capital_Social": "351891",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-09-10",
+                  "Valor_Capital": "3088257381.33",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "339510689",
+                  "Quantidade_Acoes_Preferenciais": "343551533",
+                  "Quantidade_Total_Acoes": "683062222"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation"
+          },
+          {
+            "cnpj": "61079117000105",
+            "document_id": "155116",
+            "reference": "2025-12-31",
+            "version": "1",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "PN",
+            "kind": "PN",
+            "issued": 343551533,
+            "treasury": 5209466,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155116 e FRE ID157989 / capital ID351889",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "61.079.117/0001-05",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "ALPARGATAS S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "339510689",
+                "QT_ACAO_PREF_CAP_INTEGR": "343551533",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "683062222",
+                "QT_ACAO_ORDIN_TESOURO": "32",
+                "QT_ACAO_PREF_TESOURO": "5209466",
+                "QT_ACAO_TOTAL_TESOURO": "5209498"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "61.079.117/0001-05",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "15",
+                  "ID_Documento": "157989",
+                  "Nome_Companhia": "ALPARGATAS S.A.",
+                  "ID_Capital_Social": "351889",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-09-10",
+                  "Valor_Capital": "3088257381.33",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "339510689",
+                  "Quantidade_Acoes_Preferenciais": "343551533",
+                  "Quantidade_Total_Acoes": "683062222"
+                },
+                {
+                  "CNPJ_Companhia": "61.079.117/0001-05",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "15",
+                  "ID_Documento": "157989",
+                  "Nome_Companhia": "ALPARGATAS S.A.",
+                  "ID_Capital_Social": "351891",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-09-10",
+                  "Valor_Capital": "3088257381.33",
+                  "Prazo_Integralizacao": "N/A",
+                  "Quantidade_Acoes_Ordinarias": "339510689",
+                  "Quantidade_Acoes_Preferenciais": "343551533",
+                  "Quantidade_Total_Acoes": "683062222"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation"
+          }
+        ],
+        "valuation_mode": "latest",
+        "valuation_date": "2026-11-13",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "ALPA3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-12",
+            "quote_date_basis": "class_price"
+          },
+          {
+            "class_id": "PN",
+            "ticker": "ALPA4",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-12",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "ALPA3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-12",
+            "quote_date_basis": "class_price",
+            "verified": false,
+            "mode": "missing",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          },
+          {
+            "class_id": "PN",
+            "ticker": "ALPA4",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-12",
+            "quote_date_basis": "class_price",
+            "verified": false,
+            "mode": "missing",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-31",
+          "2026-11-12"
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "partial_value_exact": "8004061695.653557766868114",
+      "valuation_date": "2026-11-13",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2026-11-12"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "source_research": [
+        {
+          "cnpj": "61079117000105",
+          "name": "ALPARGATAS S.A.",
+          "cvm": "010456",
+          "sources": [
+            {
+              "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMTA0NTYiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+              "payload": {
+                "codeCVM": "10456",
+                "language": "pt-br"
+              },
+              "collected_at": "2026-11-13T19:20:56.176978+00:00",
+              "file": "b3_61079117000105_detail.json",
+              "status": 200,
+              "bytes": 780,
+              "sha256": "964560310c819c096ec00045116378d35a2998af9c23503d61059e9a3b94d886"
+            },
+            {
+              "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkFMUEEiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+              "payload": {
+                "issuingCompany": "ALPA",
+                "language": "pt-br"
+              },
+              "collected_at": "2026-11-13T19:20:56.413933+00:00",
+              "file": "b3_61079117000105_supplement.json",
+              "status": 200,
+              "bytes": 3428,
+              "sha256": "72ae3ef16d0d0fea1fb0b3f9aa2455d3cf71350ba24971e78e9482a695a0a6ff"
+            },
+            {
+              "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMTA0NTYiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+              "payload": {
+                "codeCVM": "10456",
+                "language": "pt-br"
+              },
+              "collected_at": "2026-11-13T19:20:56.684977+00:00",
+              "file": "b3_61079117000105_financial.json",
+              "status": 200,
+              "bytes": 5153,
+              "sha256": "1ee9a099fd83aabaebbc9dc0b5c2a50b7b08394cabd72f4b9e9e397995ec6e9a"
+            }
+          ],
+          "b3_issuer": "ALPA",
+          "status": "partial",
+          "issued_counts_b3": {
+            "numberCommonShares": "339.510.689",
+            "numberPreferredShares": "343.551.533",
+            "totalNumberShares": "683.062.222"
+          },
+          "capital_events": {
+            "stockDividends": [
+              {
+                "assetIssued": "BRALPAACNOR0",
+                "factor": "25,00000000000",
+                "approvedOn": "20/03/2019",
+                "isinCode": "BRALPAACNOR0",
+                "label": "BONIFICACAO",
+                "lastDatePrior": "20/03/2019",
+                "remarks": ""
+              },
+              {
+                "assetIssued": "BRALPAACNPR7",
+                "factor": "25,00000000000",
+                "approvedOn": "20/03/2019",
+                "isinCode": "BRALPAACNPR7",
+                "label": "BONIFICACAO",
+                "lastDatePrior": "20/03/2019",
+                "remarks": ""
+              },
+              {
+                "assetIssued": "BRALPAACNOR0",
+                "factor": "1.900,00000000000",
+                "approvedOn": "24/02/2010",
+                "isinCode": "BRALPAACNOR0",
+                "label": "DESDOBRAMENTO",
+                "lastDatePrior": "24/02/2010",
+                "remarks": ""
+              },
+              {
+                "assetIssued": "BRALPAACNPR7",
+                "factor": "1.900,00000000000",
+                "approvedOn": "24/02/2010",
+                "isinCode": "BRALPAACNPR7",
+                "label": "DESDOBRAMENTO",
+                "lastDatePrior": "24/02/2010",
+                "remarks": ""
+              },
+              {
+                "assetIssued": "BRALPAACNOR0",
+                "factor": "0,01000000000",
+                "approvedOn": "01/04/2005",
+                "isinCode": "BRALPAACNOR0",
+                "label": "GRUPAMENTO",
+                "lastDatePrior": "08/06/2005",
+                "remarks": ""
+              },
+              {
+                "assetIssued": "BRALPAACNPR7",
+                "factor": "0,01000000000",
+                "approvedOn": "01/04/2005",
+                "isinCode": "BRALPAACNPR7",
+                "label": "GRUPAMENTO",
+                "lastDatePrior": "08/06/2005",
+                "remarks": ""
+              }
+            ],
+            "subscriptions": [
+              {
+                "assetIssued": "BRALPAACNPR7",
+                "percentage": "143,00000000000",
+                "priceUnit": "5.102,84000000000",
+                "tradingPeriod": "01/01/1900 a 01/01/1900",
+                "subscriptionDate": "31/12/9999",
+                "approvedOn": "21/02/1990",
+                "isinCode": "BRALPAACNOR0",
+                "label": "SUBSCRICAO",
+                "lastDatePrior": "21/02/1990",
+                "remarks": ""
+              },
+              {
+                "assetIssued": "BRALPAACNPR7",
+                "percentage": "143,00000000000",
+                "priceUnit": "5.102,84000000000",
+                "tradingPeriod": "01/01/1900 a 01/01/1900",
+                "subscriptionDate": "31/12/9999",
+                "approvedOn": "21/02/1990",
+                "isinCode": "BRALPAACNPR7",
+                "label": "SUBSCRICAO",
+                "lastDatePrior": "21/02/1990",
+                "remarks": ""
+              }
+            ]
+          },
+          "capital_effective_date": null,
+          "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+          "capital_stock_composition": {
+            "title": "10/09/2025",
+            "results": [
+              {
+                "describle": "Ordinárias",
+                "value": "339.510.689"
+              },
+              {
+                "describle": "Preferenciais",
+                "value": "343.551.533"
+              },
+              {
+                "describle": "Total",
+                "value": "683.062.222"
+              }
+            ]
+          },
+          "shareholder_information_received": "09/10/2026",
+          "treasury_percentages": [
+            {
+              "describle": "AÇÕES TESOURARIA",
+              "on": "0,00",
+              "pn": "1,12",
+              "total": "0,57"
+            }
+          ],
+          "treasury_exact_count": null,
+          "outstandingShares": null,
+          "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base.",
+          "document": {
+            "id": "155116",
+            "reference": "2025-12-31",
+            "version": "1"
+          },
+          "quote_dates": [
+            "2026-11-12"
+          ],
+          "old_position_date": "2025-12-31",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-12"
+          ],
+          "class_ids": [
+            "ON",
+            "PN"
+          ],
+          "issued_comparison": {
+            "ON": {
+              "annual_issued": "339510689",
+              "b3_undated_issued": "339510689",
+              "same_value": true
+            },
+            "PN": {
+              "annual_issued": "343551533",
+              "b3_undated_issued": "343551533",
+              "same_value": true
+            }
+          },
+          "official_position_status": "partial",
+          "used_for_valuation": false,
+          "b3_detail_lastDate": "12/11/2026 23:09:41",
+          "b3_detail_lastDate_semantics": "Timestamp do detalhe cadastral sem vínculo documentado às quantidades; não utilizado como data-base de emitidas ou tesouraria.",
+          "cash_events_use": "Dividendos/JCP em dinheiro, inclusive pagamentos posteriores ao corte, não mudam por si as quantidades acionárias e não impõem reconciliação de capital.",
+          "events_after_cutoff_not_applied": [],
+          "events_known_in_interval": [],
+          "buyback_authorizations_in_window": [],
+          "buyback_limitation": "Autorização, prazo e limite de operação não comprovam compras executadas nem saldo final de tesouraria; data de deliberação não foi usada como data de posição.",
+          "ipe_documents_count": 74,
+          "ipe_max_delivery": "2026-11-06",
+          "ipe_limitation": "Índice semanal baixado alcança entregas até 06/11/2026; não prova inexistência de alterações até o pregão de 12/11/2026. Referência futura pode descrever calendário, sem provar ocorrência.",
+          "shared_sources": [
+            {
+              "file": "buyback.zip",
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/EVENTOS/RECOMPRA_ACOES/DADOS/cia_aberta_recompra_acoes.zip",
+              "status": 200,
+              "bytes": 89578,
+              "sha256": "69d83d554d5d6f15f98fcd09d44cfc9756f0519da221dc65e592830e7aeca9dc"
+            },
+            {
+              "file": "buyback_meta.zip",
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/EVENTOS/RECOMPRA_ACOES/META/meta_cia_aberta_recompra_acoes.zip",
+              "status": 200,
+              "bytes": 1259,
+              "sha256": "a8e29a639ffc02d2273fb7b792bfee0617ef61e2a5740ce9e53d1767d12af754"
+            },
+            {
+              "file": "ipe_2026.zip",
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2026.zip",
+              "status": 200,
+              "bytes": 1830877,
+              "sha256": "498337a805a0efb1f5856a79fa74c9507141b0b932ddf81f19a627dc46e5279e"
+            },
+            {
+              "file": "ipe_meta.txt",
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/META/meta_ipe_cia_aberta.txt",
+              "status": 200,
+              "bytes": 2333,
+              "sha256": "e3457feb72333581d1b7bd6888cdf8a253967ab6e7fb9d4f603b1a19393cd412"
+            }
+          ],
+          "missing_information": [
+            {
+              "requirement": "capital_date",
+              "classes": [
+                "ON",
+                "PN"
+              ],
+              "missing": "Emitidas e tesouraria exatas, com data-base no pregão 12/11/2026, ou posição anterior com ponte documental pertinente até o fechamento."
+            },
+            {
+              "requirement": "events",
+              "classes": [
+                "ON",
+                "PN"
+              ],
+              "missing": "Eficácia e efeito quantitativo dos eventos/recompras/conversões no intervalo 2025-12-31 a 2026-11-12, ou posição integral no mesmo fechamento que elimine o transporte."
+            }
+          ],
+          "scenario": "latest",
+          "document_id": "155116",
+          "reference": "2025-12-31",
+          "version": "1"
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "valuation_mode": "latest",
+    "scenario": "latest",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [],
+    "tickers": [
+      "ALPA3",
+      "ALPA4"
+    ],
+    "rank": null
+  }
+}

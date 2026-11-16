@@ -1,0 +1,83 @@
+{
+  "cnpj": "92693019000189",
+  "name": "PANATLANTICA S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "92693019000189",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "PANATLANTICA S.A.",
+    "CD_CVM": "000094",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155770",
+    "DT_RECEB": "2026-03-27",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155770",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "000094"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:08:55.445783+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155770&numVersao=1&numProtocolo=000094DFP311220250100155770-70&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:08:56.400253+00:00",
+      "status": 200,
+      "bytes": 7211251,
+      "sha256": "643d11eb64e3143d1bc1c84f42b711a85ba53076b27998288ad22e14b0337efc",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_92693019000189_155770_attempt1_643d11eb64e3.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "92693019000189",
+    "cvm": "000094",
+    "document_id": "155770",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiOTQiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_92693019000189_2026.json",
+    "sha256": "0fbfccf266331f2e0fe6bdb05f4fb42f14238558e73966de95469f33067d5c65"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "000094",
+      "companyName": "PANATLANTICA S.A.",
+      "tradingName": "PANATLANTICA"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "27/03/2026 10:24:23",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155770",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155770&numVersao=1&numProtocolo=000094DFP311220250100155770-70&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-27T10:24:23",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "PANATLANTICA S.A."
+  },
+  "members": [
+    "000094DFP31-12-2025v1.xml",
+    "155770_000094_14112026230923.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_92693019000189_155770_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155770&numVersao=1&numProtocolo=000094DFP311220250100155770-70&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "643d11eb64e3143d1bc1c84f42b711a85ba53076b27998288ad22e14b0337efc",
+  "bytes": 7211251
+}

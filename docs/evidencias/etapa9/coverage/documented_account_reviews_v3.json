@@ -1,0 +1,702 @@
+[
+  {
+    "cnpj": "00242184000104",
+    "reference": "2025-12-31",
+    "version": "1",
+    "document_id": "155869",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.04": {
+        "decision": "exclude",
+        "reason": "A assunção de caixa de 587 MIL corresponde exatamente ao caixa da Termov adquirido na combinação de negócios da nota 3.1, PDF físico49–50. A compra de participação de 23.838 MIL está separada. Não é aquisição operacional. As compras de frota de 551.462 MIL e as vendas de 335.901 MIL já integram o FCO consolidado declarado de 450.644 MIL em 6.01.02.16/18; não deduzir essas compras novamente como CAPEX em 6.02. A única aquisição operacional em 6.02 é intangível de 7 MIL. O valor formal deFCO450.644MIL não deve ser confundido com450.645MIL nas anuais completas complementares; a divergência está registrada separadamente em6.01 e impedeFCF.",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155869&numVersao=1&numProtocolo=026069DFP311220250100155869-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "source_sha256": "b4022a4d811f5fc47e2c3df944912d34580e6fbd3325fba6f04782fd798aaf45",
+        "source_pdf_sha256": "4134eba2b63dbec7213774c558f854c634c5d65129933df49445e7fca141f604",
+        "location": "DFP 155869 v1; PDF físico 23, 49, 50",
+        "description": "Assunção de caixa",
+        "raw_value": "587.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "positive",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+      },
+      "6.01": {
+        "decision": "ambiguous",
+        "documentary_conflict": true,
+        "reason": "O CSV e a DFC padronizada da DFP155869v1, físico22, declaram FCO450.644MIL. As demonstrações anuais completas2025 IPE1023259v1 físico29 e IPE1023264v2 físico30 declaram FCO450.645MIL na mesma coluna Consolidado2025, emMIL. A diferença de1MIL está documentada em duas versões e não é só erro textual de justificativa ou do release. Preservar FCO450.644MIL bruto e CAPEXde7MIL; não substituir pelo valor complementar nem liberarFCF até conciliação/retificação do emissor. A revisão de natureza do recebimento587MIL daTermov é válida por conta, mas não sana a divergência doFCO.",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "450644.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155869&numVersao=1&numProtocolo=026069DFP311220250100155869-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "source_file": "docs/evidencias/etapa9/coverage/pdf/00242184000104_155869_v1.pdf",
+        "source_sha256": "4134eba2b63dbec7213774c558f854c634c5d65129933df49445e7fca141f604",
+        "location": "DFP155869v1, PDF físico22; FCO6.01, Consolidado,01/01/2025–31/12/2025, ReaisMIL",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Qualquer mudança de documento/versão/período/coluna, valor, escala/moeda, ou conciliação formal das fontes; e validade.",
+        "counterevidence": [
+          {
+            "cnpj": "00242184000104",
+            "reference": "2025-12-31",
+            "period_start": "2025-01-01",
+            "period_end": "2025-12-31",
+            "scope": "consolidated",
+            "raw_value": "450645",
+            "scale": "MIL",
+            "currency": "REAL",
+            "file": "docs/evidencias/etapa9/coverage/supplementary/00242184000104_1023259_v1_0fad3088f26d.pdf",
+            "sha256": "0fad3088f26d2d074209603530ae375b6d72d65e319410ec2b660eaa98cb11b0",
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1498553&numSequencia=1023259&numVersao=1",
+            "location": "Anual completa CVM IPE1023259 v1; PDF físico29; DFC coluna Consolidado2025",
+            "source_ipe": {
+              "CNPJ_Companhia": "00.242.184/0001-04",
+              "Nome_Companhia": "ARMAC LOCAÇÃO, LOGÍSTICA E SERVIÇOS S.A.",
+              "Codigo_CVM": "26069",
+              "Data_Referencia": "2025-12-31",
+              "Categoria": "Dados Econômico-Financeiros",
+              "Tipo": "Demonstrações Financeiras Anuais Completas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-03-31",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "026069IPE311220250113265693-39",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1498553&numSequencia=1023259&numVersao=1"
+            }
+          },
+          {
+            "cnpj": "00242184000104",
+            "reference": "2025-12-31",
+            "period_start": "2025-01-01",
+            "period_end": "2025-12-31",
+            "scope": "consolidated",
+            "raw_value": "450645",
+            "scale": "MIL",
+            "currency": "REAL",
+            "file": "docs/evidencias/etapa9/coverage/supplementary/00242184000104_1023264_v2_6474b6f2a7a4.pdf",
+            "sha256": "6474b6f2a7a440bfa6898d4d220afc0885ba4866f87504701f61ede92cd6721e",
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1498558&numSequencia=1023264&numVersao=2",
+            "location": "Anual completa CVM IPE1023264 v2; PDF físico30; DFC coluna Consolidado2025",
+            "source_ipe": {
+              "CNPJ_Companhia": "00.242.184/0001-04",
+              "Nome_Companhia": "ARMAC LOCAÇÃO, LOGÍSTICA E SERVIÇOS S.A.",
+              "Codigo_CVM": "26069",
+              "Data_Referencia": "2025-12-31",
+              "Categoria": "Dados Econômico-Financeiros",
+              "Tipo": "Demonstrações Financeiras Anuais Completas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-03-31",
+              "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+              "Protocolo_Entrega": "026069IPE311220250226452476-34",
+              "Versao": "2",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1498558&numSequencia=1023264&numVersao=2"
+            }
+          }
+        ]
+      }
+    },
+    "supporting_sources": [
+      {
+        "kind": "selected_annual_cvm_native_package",
+        "file": "docs/evidencias/etapa9/coverage/annual/dfp_00242184000104_155869_v1.zip",
+        "sha256": "b4022a4d811f5fc47e2c3df944912d34580e6fbd3325fba6f04782fd798aaf45",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155869&numVersao=1&numProtocolo=026069DFP311220250100155869-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "pdf_file": "docs/evidencias/etapa9/coverage/pdf/00242184000104_155869_v1.pdf",
+        "pdf_sha256": "4134eba2b63dbec7213774c558f854c634c5d65129933df49445e7fca141f604",
+        "pages": [
+          23,
+          49,
+          50
+        ],
+        "reference": "2025-12-31",
+        "version": "1",
+        "scope": "DFC_MI_con"
+      },
+      {
+        "kind": "complete_annual_cvm_fco_counterevidence",
+        "file": "docs/evidencias/etapa9/coverage/supplementary/00242184000104_1023259_v1_0fad3088f26d.pdf",
+        "sha256": "0fad3088f26d2d074209603530ae375b6d72d65e319410ec2b660eaa98cb11b0",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1498553&numSequencia=1023259&numVersao=1",
+        "pages": [
+          29
+        ],
+        "reference": "2025-12-31",
+        "version": "1",
+        "scope": "consolidated",
+        "source_ipe": {
+          "CNPJ_Companhia": "00.242.184/0001-04",
+          "Nome_Companhia": "ARMAC LOCAÇÃO, LOGÍSTICA E SERVIÇOS S.A.",
+          "Codigo_CVM": "26069",
+          "Data_Referencia": "2025-12-31",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Anuais Completas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-03-31",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "026069IPE311220250113265693-39",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1498553&numSequencia=1023259&numVersao=1"
+        }
+      },
+      {
+        "kind": "complete_annual_cvm_fco_counterevidence",
+        "file": "docs/evidencias/etapa9/coverage/supplementary/00242184000104_1023264_v2_6474b6f2a7a4.pdf",
+        "sha256": "6474b6f2a7a440bfa6898d4d220afc0885ba4866f87504701f61ede92cd6721e",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1498558&numSequencia=1023264&numVersao=2",
+        "pages": [
+          30
+        ],
+        "reference": "2025-12-31",
+        "version": "2",
+        "scope": "consolidated",
+        "source_ipe": {
+          "CNPJ_Companhia": "00.242.184/0001-04",
+          "Nome_Companhia": "ARMAC LOCAÇÃO, LOGÍSTICA E SERVIÇOS S.A.",
+          "Codigo_CVM": "26069",
+          "Data_Referencia": "2025-12-31",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Anuais Completas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-03-31",
+          "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+          "Protocolo_Entrega": "026069IPE311220250226452476-34",
+          "Versao": "2",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1498558&numSequencia=1023264&numVersao=2"
+        }
+      }
+    ],
+    "scope": "Decisão de rubricas específicas do documento anual selecionado; sem alteração de FCO bruto, sem mudança de identidade/capital/preços/eventos."
+  },
+  {
+    "cnpj": "04821041000108",
+    "reference": "2025-12-31",
+    "version": "1",
+    "document_id": "155550",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.06": {
+        "decision": "exclude",
+        "reason": "A nota de patrimônio líquido, alínea g, define Transações de capital entre acionistas como mudanças de participação entre controladores e não controladores, sem perda de controle. O recebimento de 2.627 MIL em 6.02.06 é societário; aquisição de imobilizado/intangível tem linhas próprias na DFC. Não se infere exclusão pelo sinal do fluxo.",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155550&numVersao=1&numProtocolo=020613DFP311220250100155550-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "source_sha256": "7fed8fea53319403668bc9b47f2c608428fe24dce83008b04c45f4d768248349",
+        "source_pdf_sha256": "daa29ba72b94285b4b4f73d5ff91df45d721af3558f1113e5b74f306ef95148f",
+        "location": "DFP 155550 v1; PDF físico 27, 95",
+        "description": "Transações de capital entre acionistas",
+        "raw_value": "2627.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "positive",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+      }
+    },
+    "supporting_sources": [
+      {
+        "kind": "selected_annual_cvm_native_package",
+        "file": "docs/evidencias/etapa9/coverage/annual/dfp_04821041000108_155550_v1.zip",
+        "sha256": "7fed8fea53319403668bc9b47f2c608428fe24dce83008b04c45f4d768248349",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155550&numVersao=1&numProtocolo=020613DFP311220250100155550-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "pdf_file": "docs/evidencias/etapa9/coverage/pdf/04821041000108_155550_v1.pdf",
+        "pdf_sha256": "daa29ba72b94285b4b4f73d5ff91df45d721af3558f1113e5b74f306ef95148f",
+        "pages": [
+          27,
+          95
+        ],
+        "reference": "2025-12-31",
+        "version": "1",
+        "scope": "DFC_MI_con"
+      }
+    ],
+    "scope": "Decisão de rubricas específicas do documento anual selecionado; sem alteração de FCO bruto, sem mudança de identidade/capital/preços/eventos."
+  },
+  {
+    "cnpj": "06626253000151",
+    "reference": "2025-12-31",
+    "version": "1",
+    "document_id": "154977",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.12": {
+        "decision": "exclude",
+        "reason": "A nota 9.3 concilia os 6.564 MIL da DFC consolidada com dividendos e JCP recebidos da e-Pharma, distinguindo-os de imobilizado de 214.296 MIL e intangível de 47.132 MIL em linhas próprias. A descrição genérica Investimentos do CSV não modifica a natureza comprovada de recebimento de dividendos.",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154977&numVersao=1&numProtocolo=022608DFP311220250100154977-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "source_sha256": "59ea17ae46acdab80a261e02429cc88293ce6fb0ce44c8402298efbc262f05f5",
+        "source_pdf_sha256": "0c062a49843d031fb99bf2d980d369db5d9384feab376c13320d5fe198541a91",
+        "location": "DFP 154977 v1; PDF físico 22, 62",
+        "description": "Investimentos",
+        "raw_value": "6564.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "positive",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+      }
+    },
+    "supporting_sources": [
+      {
+        "kind": "selected_annual_cvm_native_package",
+        "file": "docs/evidencias/etapa9/coverage/annual/dfp_06626253000151_154977_v1.zip",
+        "sha256": "59ea17ae46acdab80a261e02429cc88293ce6fb0ce44c8402298efbc262f05f5",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154977&numVersao=1&numProtocolo=022608DFP311220250100154977-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "pdf_file": "docs/evidencias/etapa9/coverage/pdf/06626253000151_154977_v1.pdf",
+        "pdf_sha256": "0c062a49843d031fb99bf2d980d369db5d9384feab376c13320d5fe198541a91",
+        "pages": [
+          22,
+          62
+        ],
+        "reference": "2025-12-31",
+        "version": "1",
+        "scope": "DFC_MI_con"
+      }
+    ],
+    "scope": "Decisão de rubricas específicas do documento anual selecionado; sem alteração de FCO bruto, sem mudança de identidade/capital/preços/eventos."
+  },
+  {
+    "cnpj": "08467115000100",
+    "reference": "2025-12-31",
+    "version": "1",
+    "document_id": "155697",
+    "statement": "DFC_MI_ind",
+    "accounts": {
+      "6.02.04": {
+        "decision": "include",
+        "reason": "A DFC e a nota de ativos de contrato comprovam 1.250.016 MIL de desembolso de caixa em infraestrutura da distribuição de energia. A nota 11, alínea a, separa explicitamente o caixa das adições sem caixa (30.942 MIL fornecedores, 64.789 MIL obrigações, juros capitalizados e outros ajustes). A alínea b identifica postes, cabos, medidores, religadores e transformadores destinados à melhoria/expansão da rede. Usar o fluxo de caixa de 1.250.016 MIL, sem substituir por adições patrimoniais de 1.306.599 MIL nem somar ambos.",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155697&numVersao=1&numProtocolo=020648DFP311220250100155697-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "source_sha256": "a279126e4f782b06c9120c4ef372b571bdbf3e4547fe959b9eaa7870df7f18b6",
+        "source_pdf_sha256": "20faa479b299d848871200cbf17b408b176d9a00f8599e026e321c7d7edbcc72",
+        "location": "DFP 155697 v1; PDF físico 11, 57, 83",
+        "description": "Aquisições no ativo contratual",
+        "raw_value": "-1250016.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "negative",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+      }
+    },
+    "supporting_sources": [
+      {
+        "kind": "selected_annual_cvm_native_package",
+        "file": "docs/evidencias/etapa9/coverage/annual/dfp_08467115000100_155697_v1.zip",
+        "sha256": "a279126e4f782b06c9120c4ef372b571bdbf3e4547fe959b9eaa7870df7f18b6",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155697&numVersao=1&numProtocolo=020648DFP311220250100155697-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "pdf_file": "docs/evidencias/etapa9/coverage/pdf/08467115000100_155697_v1.pdf",
+        "pdf_sha256": "20faa479b299d848871200cbf17b408b176d9a00f8599e026e321c7d7edbcc72",
+        "pages": [
+          11,
+          57,
+          83
+        ],
+        "reference": "2025-12-31",
+        "version": "1",
+        "scope": "DFC_MI_ind"
+      }
+    ],
+    "scope": "Decisão de rubricas específicas do documento anual selecionado; sem alteração de FCO bruto, sem mudança de identidade/capital/preços/eventos."
+  },
+  {
+    "cnpj": "09042817000105",
+    "reference": "2025-12-31",
+    "version": "1",
+    "document_id": "155508",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.11": {
+        "decision": "exclude",
+        "reason": "Caixa e equivalentes recebidos em aquisição de controle de 12.530 MIL é caixa adquirido em combinação de negócios, separado da aquisição de imobilizado e intangível de 56.611 MIL e dos pagamentos por controladas. O próprio texto da DFC consolidada identifica sua natureza; não se deduz como aquisição operacional nem se usa o sinal positivo para inferir CAPEX zero.",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155508&numVersao=1&numProtocolo=025500DFP311220250100155508-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "source_sha256": "735f07f272ae03c8c2c9592678c5fe802baeb3f1424b5ad4ce5dfcf896612c4b",
+        "source_pdf_sha256": "c23f066cb5c5e6bf41afc581742bc3558699169b3d212eb0ce43c1870b310367",
+        "location": "DFP 155508 v1; PDF físico 23",
+        "description": "Caixa e equivalentes de caixa recebidos em aquisição de controle",
+        "raw_value": "12530.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "positive",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+      }
+    },
+    "supporting_sources": [
+      {
+        "kind": "selected_annual_cvm_native_package",
+        "file": "docs/evidencias/etapa9/coverage/annual/dfp_09042817000105_155508_v1.zip",
+        "sha256": "735f07f272ae03c8c2c9592678c5fe802baeb3f1424b5ad4ce5dfcf896612c4b",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155508&numVersao=1&numProtocolo=025500DFP311220250100155508-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "pdf_file": "docs/evidencias/etapa9/coverage/pdf/09042817000105_155508_v1.pdf",
+        "pdf_sha256": "c23f066cb5c5e6bf41afc581742bc3558699169b3d212eb0ce43c1870b310367",
+        "pages": [
+          23
+        ],
+        "reference": "2025-12-31",
+        "version": "1",
+        "scope": "DFC_MI_con"
+      }
+    ],
+    "scope": "Decisão de rubricas específicas do documento anual selecionado; sem alteração de FCO bruto, sem mudança de identidade/capital/preços/eventos."
+  },
+  {
+    "cnpj": "11992680000193",
+    "reference": "2025-12-31",
+    "version": "1",
+    "document_id": "154937",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.10": {
+        "decision": "exclude",
+        "reason": "O pagamento de 6.000 MIL refere-se à aquisição dos 25% residuais do capital social da Uniconsult, conforme a transação relevante V e a base de consolidação, de 75% para 100%. Trata-se de participação societária de sócios minoritários, separada das compras operacionais de imobilizado/intangível na DFC.",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154937&numVersao=1&numProtocolo=022497DFP311220250100154937-78&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "source_sha256": "44f06fad07378fbba7b4444d4b356fbbb2719338a1b184fc2be8bb542c31a8d8",
+        "source_pdf_sha256": "5d74dac39c5b0aeba8862322346e9aa4c163799b8a68f869203318fb687b6125",
+        "location": "DFP 154937 v1; PDF físico 25, 51, 53",
+        "description": "Valor pago na aquisição dos 25% de investimento da Uniconsult",
+        "raw_value": "-6000.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "negative",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+      }
+    },
+    "supporting_sources": [
+      {
+        "kind": "selected_annual_cvm_native_package",
+        "file": "docs/evidencias/etapa9/coverage/annual/dfp_11992680000193_154937_v1.zip",
+        "sha256": "44f06fad07378fbba7b4444d4b356fbbb2719338a1b184fc2be8bb542c31a8d8",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154937&numVersao=1&numProtocolo=022497DFP311220250100154937-78&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "pdf_file": "docs/evidencias/etapa9/coverage/pdf/11992680000193_154937_v1.pdf",
+        "pdf_sha256": "5d74dac39c5b0aeba8862322346e9aa4c163799b8a68f869203318fb687b6125",
+        "pages": [
+          25,
+          51,
+          53
+        ],
+        "reference": "2025-12-31",
+        "version": "1",
+        "scope": "DFC_MI_con"
+      }
+    ],
+    "scope": "Decisão de rubricas específicas do documento anual selecionado; sem alteração de FCO bruto, sem mudança de identidade/capital/preços/eventos."
+  },
+  {
+    "cnpj": "10760260000119",
+    "reference": "2025-12-31",
+    "version": "1",
+    "document_id": "155466",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.01": {
+        "decision": "include",
+        "reason": "A DFC consolidada anual, em MIL, apresenta desembolso identificado de ativo imobilizado de 3.647 MIL dentro de investimento, separado do intangível e das linhas societárias. A descrição abreviada não é um saldo patrimonial. Considerar uma vez este fluxo de caixa, preservando a unidade e sem incorporar transferências ou adições sem caixa da nota.",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155466&numVersao=1&numProtocolo=023310DFP311220250100155466-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "source_sha256": "6b293b9f4bb706eb9ea92e68998726566c0dc9439e8aae3c71242139c93ba6a4",
+        "source_pdf_sha256": "9ecf95314a4169b2f9e2a818ac2332c876447bec495009068b53e629f20c2538",
+        "location": "DFP 155466 v1; PDF físico 22, 60, 61",
+        "description": "Ativo imobilizado",
+        "raw_value": "-3647.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "negative",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+      },
+      "6.02.02": {
+        "decision": "include",
+        "reason": "A DFC consolidada anual apresenta desembolso de 118.128 MIL em ativo intangível. A nota de intangível identifica os investimentos em sistemas de informática/software e distingue baixas, amortização e conversão cambial. Usar o desembolso da DFC e não a variação do saldo ou os ajustes sem caixa.",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155466&numVersao=1&numProtocolo=023310DFP311220250100155466-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "source_sha256": "6b293b9f4bb706eb9ea92e68998726566c0dc9439e8aae3c71242139c93ba6a4",
+        "source_pdf_sha256": "9ecf95314a4169b2f9e2a818ac2332c876447bec495009068b53e629f20c2538",
+        "location": "DFP 155466 v1; PDF físico 22, 60, 61",
+        "description": "Ativo intangível",
+        "raw_value": "-118128.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "negative",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+      }
+    },
+    "supporting_sources": [
+      {
+        "kind": "selected_annual_cvm_native_package",
+        "file": "docs/evidencias/etapa9/coverage/annual/dfp_10760260000119_155466_v1.zip",
+        "sha256": "6b293b9f4bb706eb9ea92e68998726566c0dc9439e8aae3c71242139c93ba6a4",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155466&numVersao=1&numProtocolo=023310DFP311220250100155466-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "pdf_file": "docs/evidencias/etapa9/coverage/pdf/10760260000119_155466_v1.pdf",
+        "pdf_sha256": "9ecf95314a4169b2f9e2a818ac2332c876447bec495009068b53e629f20c2538",
+        "pages": [
+          22,
+          60,
+          61
+        ],
+        "reference": "2025-12-31",
+        "version": "1",
+        "scope": "DFC_MI_con"
+      }
+    ],
+    "scope": "Decisão de rubricas específicas do documento anual selecionado; sem alteração de FCO bruto, sem mudança de identidade/capital/preços/eventos."
+  },
+  {
+    "cnpj": "33113309000147",
+    "reference": "2025-12-31",
+    "version": "3",
+    "document_id": "155901",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.08": {
+        "decision": "exclude",
+        "reason": "O pagamento de earn out Flexdoc de 33.659 MIL é contraprestação por aquisição societária. A DFC completa o apresenta como Pagamento de obrigações por aquisição de investimentos e a base de consolidação identifica Flexdoc como controlada; os desembolsos de imobilizado 52.550 MIL e intangível 74.997 MIL são linhas independentes. Revisão vinculada à versão 3 selecionada, não reutilizada em outra versão.",
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155901",
+        "source_sha256": "6dcb85945d04340ec54367c8a14ad712d2c8bf9fc6ad24c50f13484f8c21f73e",
+        "source_pdf_sha256": "8fd2483caca62454262d30a63edf5e9bfd49470714f4f200e974cdec6a61bbba",
+        "location": "DFP 155901 v3; PDF físico 24, 86, 90",
+        "description": "Pagamento de earn out Flexdoc",
+        "raw_value": "-33659.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "negative",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+      }
+    },
+    "supporting_sources": [
+      {
+        "kind": "selected_annual_cvm_native_package",
+        "file": "docs/evidencias/etapa9/coverage/annual/dfp_33113309000147_155901_v3.zip",
+        "sha256": "6dcb85945d04340ec54367c8a14ad712d2c8bf9fc6ad24c50f13484f8c21f73e",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155901",
+        "pdf_file": "docs/evidencias/etapa9/coverage/pdf/33113309000147_155901_v3.pdf",
+        "pdf_sha256": "8fd2483caca62454262d30a63edf5e9bfd49470714f4f200e974cdec6a61bbba",
+        "pages": [
+          24,
+          86,
+          90
+        ],
+        "reference": "2025-12-31",
+        "version": "3",
+        "scope": "DFC_MI_con"
+      }
+    ],
+    "scope": "Decisão de rubricas específicas do documento anual selecionado; sem alteração de FCO bruto, sem mudança de identidade/capital/preços/eventos."
+  },
+  {
+    "cnpj": "56720428000163",
+    "reference": "2025-12-31",
+    "version": "2",
+    "document_id": "154585",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.02": {
+        "decision": "include",
+        "reason": "O aumento de intangível de 23 MIL é uma saída na DFC consolidada de investimento, separada de venda de imobilizado e aplicações financeiras. A nota14 identifica adição de 23 MIL em Tecnologia no consolidado, com amortização e câmbio em linhas separadas. A classificação usa o fluxo de caixa anual, não uma variação líquida do balanço. Revisão vinculada à versão2 selecionada.",
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+        "source_sha256": "c9e1a042fe55dd918c20819186475ac8edfdcc65c9963e56d688e704a14495f3",
+        "source_pdf_sha256": "27a6a6d13f1b74be201a0495ac080788c5a43d4a540d7bee81aeb73443893001",
+        "location": "DFP 154585 v2; PDF físico 23, 76",
+        "description": "Aumento do intangível",
+        "raw_value": "-23.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "negative",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+      }
+    },
+    "supporting_sources": [
+      {
+        "kind": "selected_annual_cvm_native_package",
+        "file": "docs/evidencias/etapa9/coverage/annual/dfp_56720428000163_154585_v2.zip",
+        "sha256": "c9e1a042fe55dd918c20819186475ac8edfdcc65c9963e56d688e704a14495f3",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+        "pdf_file": "docs/evidencias/etapa9/coverage/pdf/56720428000163_154585_v2.pdf",
+        "pdf_sha256": "27a6a6d13f1b74be201a0495ac080788c5a43d4a540d7bee81aeb73443893001",
+        "pages": [
+          23,
+          76
+        ],
+        "reference": "2025-12-31",
+        "version": "2",
+        "scope": "DFC_MI_con"
+      }
+    ],
+    "scope": "Decisão de rubricas específicas do documento anual selecionado; sem alteração de FCO bruto, sem mudança de identidade/capital/preços/eventos."
+  },
+  {
+    "cnpj": "61856571000117",
+    "reference": "2025-12-31",
+    "version": "1",
+    "document_id": "155069",
+    "statement": "DFC_MI_ind",
+    "accounts": {
+      "6.02.03": {
+        "decision": "include",
+        "reason": "A DFC individual anual apresenta saída de caixa de 1.452.748 MIL em adições ao ativo e ativos de contrato. As notas12/13 identificam infraestrutura da concessão de distribuição de gás, obras em andamento, tubulações, máquinas/equipamentos e intangível operacional; não se trata de aplicação financeira em títulos. Utiliza-se exclusivamente o desembolso da DFC; não somar as adições patrimoniais de 1.337.217 MIL, capitalização de juros de 79.018 MIL ou transferências de 1.489.118 MIL. O direito indenizável do contrato não transforma o caixa empregado na infraestrutura em compra de instrumento financeiro de carteira.",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155069&numVersao=1&numProtocolo=015636DFP311220250100155069-76&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "source_sha256": "e82fb2dc6970590d7373cfe0af0e9d69a03679171eb7aaf26bc3d4f53182b5cc",
+        "source_pdf_sha256": "9d508a6ccbdd14b27c20e1e4df03fed46315465fa3c2352b9cce21ffbe34117d",
+        "location": "DFP 155069 v1; PDF físico 8, 30, 31, 33",
+        "description": "Adições ao ativo e ativos de contrato",
+        "raw_value": "-1452748.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "negative",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+      }
+    },
+    "supporting_sources": [
+      {
+        "kind": "selected_annual_cvm_native_package",
+        "file": "docs/evidencias/etapa9/coverage/annual/dfp_61856571000117_155069_v1.zip",
+        "sha256": "e82fb2dc6970590d7373cfe0af0e9d69a03679171eb7aaf26bc3d4f53182b5cc",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155069&numVersao=1&numProtocolo=015636DFP311220250100155069-76&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "pdf_file": "docs/evidencias/etapa9/coverage/pdf/61856571000117_155069_v1.pdf",
+        "pdf_sha256": "9d508a6ccbdd14b27c20e1e4df03fed46315465fa3c2352b9cce21ffbe34117d",
+        "pages": [
+          8,
+          30,
+          31,
+          33
+        ],
+        "reference": "2025-12-31",
+        "version": "1",
+        "scope": "DFC_MI_ind"
+      }
+    ],
+    "scope": "Decisão de rubricas específicas do documento anual selecionado; sem alteração de FCO bruto, sem mudança de identidade/capital/preços/eventos."
+  },
+  {
+    "cnpj": "84683408000103",
+    "reference": "2025-12-31",
+    "version": "1",
+    "document_id": "155660",
+    "statement": "DFC_MI_ind",
+    "accounts": {
+      "6.02.01": {
+        "decision": "include",
+        "reason": "A DFC individual identifica desembolso de 23.128 MIL em Ativos Imobilizados e apresenta separadamente o recebimento na venda de imobilizado de 7.907 MIL. A nota10 confirma aquisições de 23.128 MIL em obras/imobilizado em andamento, separando baixas e depreciação. Não é fluxo líquido de compra e venda; usar o bruto desembolsado uma vez.",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155660&numVersao=1&numProtocolo=005207DFP311220250100155660-73&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "source_sha256": "769e312be46f8b6b5c9f96036ea2fc19782324ac7fed06b63193505f74294146",
+        "source_pdf_sha256": "4f638ffbf83756420e1b5086d5c26bdba27223476f542a9599cf399766937611",
+        "location": "DFP 155660 v1; PDF físico 8, 31, 32",
+        "description": "Ativos Imobilizados",
+        "raw_value": "-23128.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "negative",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+      },
+      "6.02.02": {
+        "decision": "include",
+        "reason": "A DFC individual identifica saída de 4.541 MIL em Ativos Intangíveis. A nota11 identifica sistemas aplicativos/software e concilia Aquisições4.541 MIL separadamente de amortizações1.388 MIL. Não usar a variação líquida do saldo de16.835−13.682 MIL como CAPEX.",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155660&numVersao=1&numProtocolo=005207DFP311220250100155660-73&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "source_sha256": "769e312be46f8b6b5c9f96036ea2fc19782324ac7fed06b63193505f74294146",
+        "source_pdf_sha256": "4f638ffbf83756420e1b5086d5c26bdba27223476f542a9599cf399766937611",
+        "location": "DFP 155660 v1; PDF físico 8, 31, 32",
+        "description": "Ativos Intangíveis",
+        "raw_value": "-4541.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "negative",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+      }
+    },
+    "supporting_sources": [
+      {
+        "kind": "selected_annual_cvm_native_package",
+        "file": "docs/evidencias/etapa9/coverage/annual/dfp_84683408000103_155660_v1.zip",
+        "sha256": "769e312be46f8b6b5c9f96036ea2fc19782324ac7fed06b63193505f74294146",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155660&numVersao=1&numProtocolo=005207DFP311220250100155660-73&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "pdf_file": "docs/evidencias/etapa9/coverage/pdf/84683408000103_155660_v1.pdf",
+        "pdf_sha256": "4f638ffbf83756420e1b5086d5c26bdba27223476f542a9599cf399766937611",
+        "pages": [
+          8,
+          31,
+          32
+        ],
+        "reference": "2025-12-31",
+        "version": "1",
+        "scope": "DFC_MI_ind"
+      }
+    ],
+    "scope": "Decisão de rubricas específicas do documento anual selecionado; sem alteração de FCO bruto, sem mudança de identidade/capital/preços/eventos."
+  },
+  {
+    "cnpj": "88610191000154",
+    "reference": "2025-12-31",
+    "version": "1",
+    "document_id": "155555",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.01": {
+        "decision": "include",
+        "reason": "A DFC consolidada anual declara a saída identificada de 25.175 MIL em imobilizado, separada de 2.722 MIL em intangíveis e de investimentos societários declarados zero no exercício. Sua natureza está comprovada pelo contexto da DFC de caixa; não usar o saldo, depreciação ou conversão cambial das notas para substituir o desembolso.",
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155555",
+        "source_sha256": "7e3499352aa4d8796e8134e6936f805a22913bbb909748b1450a5dc280694bc1",
+        "source_pdf_sha256": "2f309866e1b5843c8c751cd708c1cbdf48e5b2c26cf951ce26a391ebc8ca0746",
+        "location": "DFP 155555 v1; PDF físico 21",
+        "description": "Imobilizado",
+        "raw_value": "-25175.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "negative",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+      },
+      "6.02.02": {
+        "decision": "include",
+        "reason": "A DFC consolidada anual declara desembolso separado de 2.722 MIL em intangíveis. O valor é fluxo de investimento da DFC, não saldo nem amortização. Deduzir uma vez junto ao imobilizado, sem atribuir natureza econômica por sinal isolado.",
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155555",
+        "source_sha256": "7e3499352aa4d8796e8134e6936f805a22913bbb909748b1450a5dc280694bc1",
+        "source_pdf_sha256": "2f309866e1b5843c8c751cd708c1cbdf48e5b2c26cf951ce26a391ebc8ca0746",
+        "location": "DFP 155555 v1; PDF físico 21",
+        "description": "Intangíveis",
+        "raw_value": "-2722.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "negative",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+      }
+    },
+    "supporting_sources": [
+      {
+        "kind": "selected_annual_cvm_native_package",
+        "file": "docs/evidencias/etapa9/coverage/annual/dfp_88610191000154_155555_v1.zip",
+        "sha256": "7e3499352aa4d8796e8134e6936f805a22913bbb909748b1450a5dc280694bc1",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155555",
+        "pdf_file": "docs/evidencias/etapa9/coverage/pdf/88610191000154_155555_v1.pdf",
+        "pdf_sha256": "2f309866e1b5843c8c751cd708c1cbdf48e5b2c26cf951ce26a391ebc8ca0746",
+        "pages": [
+          21
+        ],
+        "reference": "2025-12-31",
+        "version": "1",
+        "scope": "DFC_MI_con"
+      }
+    ],
+    "scope": "Decisão de rubricas específicas do documento anual selecionado; sem alteração de FCO bruto, sem mudança de identidade/capital/preços/eventos."
+  }
+]

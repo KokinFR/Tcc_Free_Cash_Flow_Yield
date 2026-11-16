@@ -1,0 +1,92 @@
+{
+  "cnpj": "61584140000149",
+  "name": "REDE ENERGIA PARTICIPAÇÕES S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "61584140000149",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "REDE ENERGIA PARTICIPAÇÕES S.A.",
+    "CD_CVM": "003190",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155330",
+    "DT_RECEB": "2026-03-12",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155330",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "003190"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T03:36:49.642899+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155330&numVersao=1&numProtocolo=003190DFP311220250100155330-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T03:36:50.062002+00:00",
+      "status": 200,
+      "bytes": 4263,
+      "sha256": "a749d4fcb7ecb4d99aa19664f4d11d35c4d4b1030f3fb377545ae7bb3764d6ce",
+      "file": "docs/evidencias/etapa8/events/legacy_final/native_two/annual/raw_61584140000149_155330_attempt1_a749d4fcb7ec.bin",
+      "issue": "resposta_nao_e_pacote_nativo_zip"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155330",
+      "collected_at": "2026-11-15T03:36:50.517943+00:00",
+      "status": 200,
+      "bytes": 7239288,
+      "sha256": "960166e9074b860d1868fe78750a1ac3cf161f5c21f58e9dbb17e8cc1c7c8d09",
+      "file": "docs/evidencias/etapa8/events/legacy_final/native_two/annual/raw_61584140000149_155330_attempt2_960166e9074b.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "61584140000149",
+    "cvm": "003190",
+    "document_id": "155330",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMzE5MCIsImxhbmd1YWdlIjoicHQtYnIiLCJzdGF0dXMiOnRydWUsInllYXIiOiIyMDI2IiwidHlwZVJlcG9ydCI6IjQifQ==",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/events/legacy_final/native_two/annual/index_61584140000149_2026.json",
+    "sha256": "df765232087ed33de4e72d365933dfe2cee74483c50b0178d20abfd5249ff6ec"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "003190",
+      "companyName": "REDE ENERGIA PARTICIPAÇÕES S.A.",
+      "tradingName": "REDE ENERGIA"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "12/03/2026 20:05:23",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155330",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155330&numVersao=1&numProtocolo=003190DFP311220250100155330-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-12T20:05:23",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "REDE ENERGIA PARTICIPAÇÕES S.A."
+  },
+  "members": [
+    "003190DFP31-12-2025v1.xml",
+    "155330_003190_15112026003709.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/events/legacy_final/native_two/annual/dfp_61584140000149_155330_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155330",
+  "sha256": "960166e9074b860d1868fe78750a1ac3cf161f5c21f58e9dbb17e8cc1c7c8d09",
+  "bytes": 7239288
+}

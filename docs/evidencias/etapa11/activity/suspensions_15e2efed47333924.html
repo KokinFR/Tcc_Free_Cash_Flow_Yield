@@ -1,0 +1,81 @@
+<SCRIPT LANGUAGE="JavaScript">
+	//global variables
+	var layerRef="null",layerStyleRef="null",styleSwitch="null";
+	var currDrawerOpen="null";
+	function init(){
+        if (navigator.appName == "Netscape") {
+				layerStyleRef="layer.";
+				layerRef="document.layers";
+				styleSwitch="";
+        }else{
+				layerStyleRef="layer.style.";
+				layerRef="document.all";
+				styleSwitch=".style";
+		}
+	}
+
+function showLayer(layerName){
+	eval(layerRef+'["'+layerName+'"]'+styleSwitch+'.visibility="visible"');
+}
+	
+function hideLayer(layerName){
+	eval(layerRef+'["'+layerName+'"]'+styleSwitch+'.visibility="hidden"');
+}
+	
+</SCRIPT>
+
+<STYLE TYPE="text/css">
+#loading {position: absolute; top:20; left:300; z-index: 80000; width: 100; height: 100; }
+#done    {position: absolute;}
+</STYLE>
+</HEAD>
+<Body  onload="init();hideLayer('loading');showLayer('done');" text=#000000>
+
+
+<!--
+<div id="loading">
+<table width=100% height=100% >
+	<tr>
+	<td align=center><Br><Br><Br><Br><Br><Br><Br><Br>
+	<font face=Verdana size=2 color=darkblue><b>Carregando... </b></font>
+		</td>
+	</tr>
+</table>
+</div>
+-->
+
+<div id="done">
+<html><head>
+
+<style type='text/css'>
+<!--
+a {  text-decoration: none; font-weight: normal}
+.fontcab {  font-family: Arial; font-size:8pt; font-weight: bold; color:#000000}
+-->
+</style>
+<head>
+
+<Html>
+<Head>
+<Title>Resgistros Suspensos</title>
+
+<LINK REL="stylesheet" HREF="/Estilos.css">
+</HEAD>
+<Body bgcolor=FFFFFF Text="#000000" link="#00594B" alink="#00594B" vlink="#00594B" background="/images/mapa/fundo_.gif" bgproperties=Fixed>
+
+<h2 class='cabecalhoSistema'>SUSPENSÃO DE REGISTRO</h2>
+<h3 class"subTitulo">Posição em: domingo, 15 de novembro de 2026</h3><br>
+
+<HR>
+
+<p font>A COMISSÃO DE VALORES MOBILIÁRIOS - CVM, informa aos investidores e ao público em geral que continuam suspensos os registros de companhia
+aberta das empresas abaixo relacionadas por estarem há mais de 12 (doze) meses em atraso com a obrigação de prestar informações à CVM.</font></B><br>
+Em decorrência, continuam vedadas as negociações de valores mobiliários de emissão dessas sociedades nos mercados de bolsa de valores e balcão.</p>
+
+
+<hr><center><br><TABLE class="tabelaAbertaPadraoEsquerda tabelaTotal" BORDER=0 ALIGN=CENTER width=100% cellspacing=7><TR><TD><B><font>C.N.P.J</font></B></TD><TD><B><font>Denominação Social</font></B></TD><TD><B><font><B>Início da Situação</font></B></TD></TR><TR><TD align=left><font>08.773.135/0001-00</font></TD><TD align=left><font>2W ECOBANK S.A. - EM RECUPERAÇÃO JUDICIAL</TD><TD align=left><font>19/05/2026                    </font></TD></TR><TR><TD align=left><font>82.981.929/0001-03</font></TD><TD align=left><font>CIA INDUSTRIAL SCHLOSSER S.A.</TD><TD align=left><font>07/04/2026                    </font></TD></TR><TR><TD align=left><font>21.255.567/0001-89</font></TD><TD align=left><font>CIA TECIDOS SANTANENSE - EM RECUPERAÇÃO JUDICIAL</TD><TD align=left><font>19/05/2026                    </font></TD></TR><TR><TD align=left><font>86.550.951/0001-50</font></TD><TD align=left><font>MASSA FALIDA DE POMIFRUTAS S/A</TD><TD align=left><font>10/06/2026                    </font></TD></TR><TR><TD align=left><font>60.500.139/0001-26</font></TD><TD align=left><font>SARAIVA LIVREIROS S.A. - FALIDA</TD><TD align=left><font>10/06/2026                    </font></TD></TR><TR><TD align=left><font>13.584.310/0001-42</font></TD><TD align=left><font>SUGOI S.A.</TD><TD align=left><font>24/11/2025                    </font></TD></TR><TR><TD align=left><font>82.636.986/0001-55</font></TD><TD align=left><font>TEKA TECELAGEM KUEHNRICH SA - EM RECUPERAÇÃO JUDICIAL</TD><TD align=left><font>19/05/2026                    </font></TD></TR><TD align=left colspan=3><font><b>TOTAL 7 EMPRESAS</b></font></TD></TR></table>
+<br><br><br>
+<P ALIGN="Center"><a href="/atendimento.asp" TARGET="_self"><font face="verdana" size=1><B>Fale com a CVM</B></FONT></A></CENTER>
+<BR>
+</BODY>
+</HTML>

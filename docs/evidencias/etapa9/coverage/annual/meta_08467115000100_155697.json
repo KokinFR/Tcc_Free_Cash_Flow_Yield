@@ -1,0 +1,83 @@
+{
+  "cnpj": "08467115000100",
+  "name": "CIA ESTADUAL DE DISTRIB ENER ELET-CEEE-D",
+  "annual_document": {
+    "CNPJ_CIA": "08467115000100",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "CIA ESTADUAL DE DISTRIB ENER ELET-CEEE-D",
+    "CD_CVM": "020648",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155697",
+    "DT_RECEB": "2026-03-25",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155697",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "020648"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T05:22:06.335344+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155697&numVersao=1&numProtocolo=020648DFP311220250100155697-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T05:22:06.724918+00:00",
+      "status": 200,
+      "bytes": 6222012,
+      "sha256": "a279126e4f782b06c9120c4ef372b571bdbf3e4547fe959b9eaa7870df7f18b6",
+      "file": "docs/evidencias/etapa9/coverage/annual/raw_08467115000100_155697_attempt1_a279126e4f78.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "08467115000100",
+    "cvm": "020648",
+    "document_id": "155697",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjA2NDgiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa9/coverage/annual/index_08467115000100_2026.json",
+    "sha256": "2d360345cac3375b302b599999e974f0d84e4bb51e8d46acf15d3e2bf9ac7373"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "020648",
+      "companyName": "CIA ESTADUAL DE DISTRIB ENER ELET-CEEE-D",
+      "tradingName": "CEEE-D"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "25/03/2026 20:15:43",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155697",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155697&numVersao=1&numProtocolo=020648DFP311220250100155697-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-25T20:15:43",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "CIA ESTADUAL DE DISTRIB ENER ELET-CEEE-D"
+  },
+  "members": [
+    "020648DFP31-12-2025v1.xml",
+    "155697_020648_15112026022221.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa9/coverage/annual/dfp_08467115000100_155697_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155697&numVersao=1&numProtocolo=020648DFP311220250100155697-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "a279126e4f782b06c9120c4ef372b571bdbf3e4547fe959b9eaa7870df7f18b6",
+  "bytes": 6222012
+}

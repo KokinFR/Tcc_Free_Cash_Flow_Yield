@@ -1,0 +1,55 @@
+{
+  "collected_at": "2026-11-15T02:25:06.014678+00:00",
+  "tests_run": 35,
+  "failures": 0,
+  "errors": 0,
+  "successful": true,
+  "real_dfp_sample": {
+    "path": "docs/evidencias/etapa8/accounting/allos_annual_155236.zip",
+    "package_sha256": "7fac55ae53e42baa6079740e8e153e9dbdccb3c95449222b14ff350743c570dc",
+    "physical_page": 3,
+    "parsed": {
+      "source_document": {
+        "cnpj": "05878397000132",
+        "cvm": "022357",
+        "document_id": "155236",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "position_date": "2025-12-31",
+      "valid_to": "2025-12-31",
+      "scale": "1",
+      "issued": {
+        "ON": "504190947",
+        "PN": "0",
+        "total": "504190947"
+      },
+      "treasury": {
+        "ON": "5010167",
+        "PN": "0",
+        "total": "5010167"
+      },
+      "raw_values": {
+        "QT_ACAO_ORDIN_CAP_INTEGR": "504190947",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "504190947",
+        "QT_ACAO_ORDIN_TESOURO": "5010167",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "5010167"
+      },
+      "provenance": {
+        "package_sha256": "7fac55ae53e42baa6079740e8e153e9dbdccb3c95449222b14ff350743c570dc",
+        "xml_member": "022357DFP31-12-2025v1.xml",
+        "xml_sha256": "7e77a78ea60446c2f6b625e669a685fa18a62e4a5301b804f8e331cc37164fc8",
+        "pdf_member": "155236_022357_14112026224639.pdf",
+        "pdf_sha256": "33aeef595d3172f6918d219486eece491b8be84220ec6177e074a71f94601199",
+        "pdf_text_sha256": "79910b8e037e0ef90570b95768fb1bfe6aab96b4aa95647cd53aae9ef1494f5e",
+        "quantity_unit": "unidades",
+        "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>504190947</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>504190947</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>5010167</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>5010167</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+      },
+      "latest_validity_proven": false
+    },
+    "expected_quantities_match": true
+  }
+}

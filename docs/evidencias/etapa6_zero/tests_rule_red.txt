@@ -1,0 +1,62 @@
+C:\Users\KokinFR\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_ambiguous_declared_zero_is_audited_but_does_not_block_the_indicator (test_zero_impact.ZeroImpactPipelineTests.test_ambiguous_declared_zero_is_audited_but_does_not_block_the_indicator) ... ok
+test_counts_and_ranking_use_validated_values_including_actual_zero_fcf (test_zero_impact.ZeroImpactPipelineTests.test_counts_and_ranking_use_validated_values_including_actual_zero_fcf) ... FAIL
+test_missing_relevant_value_stays_missing_after_csv_read_and_blocks (test_zero_impact.ZeroImpactPipelineTests.test_missing_relevant_value_stays_missing_after_csv_read_and_blocks) ... ok
+test_net_zero_acquisition_disposal_does_not_prove_zero_gross_capex (test_zero_impact.ZeroImpactPipelineTests.test_net_zero_acquisition_disposal_does_not_prove_zero_gross_capex) ... ok
+test_nonzero_ambiguous_value_still_blocks_in_every_public_result (test_zero_impact.ZeroImpactPipelineTests.test_nonzero_ambiguous_value_still_blocks_in_every_public_result) ... ok
+test_opposite_nonzero_children_cannot_be_hidden_by_zero_parent (test_zero_impact.ZeroImpactPipelineTests.test_opposite_nonzero_children_cannot_be_hidden_by_zero_parent) ... ok
+test_requirements_and_exports_preserve_zero_observation_without_false_issue (test_zero_impact.ZeroImpactPipelineTests.test_requirements_and_exports_preserve_zero_observation_without_false_issue) ... FAIL
+test_whole_zero_dfc_requires_documentary_proof_before_the_analyzer (test_zero_impact.ZeroImpactPipelineTests.test_whole_zero_dfc_requires_documentary_proof_before_the_analyzer) ... ok
+test_zero_detail_cannot_explain_a_nonzero_investment_subtotal (test_zero_impact.ZeroImpactPipelineTests.test_zero_detail_cannot_explain_a_nonzero_investment_subtotal) ... ok
+test_zero_details_and_zero_subtotal_validate_zero_capex_without_included_account (test_zero_impact.ZeroImpactPipelineTests.test_zero_details_and_zero_subtotal_validate_zero_capex_without_included_account) ... FAIL
+
+======================================================================
+FAIL: test_counts_and_ranking_use_validated_values_including_actual_zero_fcf (test_zero_impact.ZeroImpactPipelineTests.test_counts_and_ranking_use_validated_values_including_actual_zero_fcf)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_zero_impact.py", line 198, in test_counts_and_ranking_use_validated_values_including_actual_zero_fcf
+    self.assertEqual((self.result_data["universe"], self.result_data["calculated"], self.result_data["pending"], self.result_data["fcf_available"]), (total, available, len(self.expected_pending), available))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: (9, 2, 7, 2) != (9, 3, 6, 3)
+
+First differing element 1:
+2
+3
+
+- (9, 2, 7, 2)
+?     ^  ^  ^
+
++ (9, 3, 6, 3)
+?     ^  ^  ^
+
+
+======================================================================
+FAIL: test_requirements_and_exports_preserve_zero_observation_without_false_issue (test_zero_impact.ZeroImpactPipelineTests.test_requirements_and_exports_preserve_zero_observation_without_false_issue)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_zero_impact.py", line 211, in test_requirements_and_exports_preserve_zero_observation_without_false_issue
+    self.assertEqual(audit["summary"]["cvm"]["counts"]["fcf"], len(self.expected_fcfs))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2 != 3
+
+======================================================================
+FAIL: test_zero_details_and_zero_subtotal_validate_zero_capex_without_included_account (test_zero_impact.ZeroImpactPipelineTests.test_zero_details_and_zero_subtotal_validate_zero_capex_without_included_account)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_zero_impact.py", line 134, in test_zero_details_and_zero_subtotal_validate_zero_capex_without_included_account
+    self.assertEqual((company["flow"]["fco"], company["flow"]["capex"], company["flow"]["fcf"]), (100000, 0, 100000))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: (100000.0, None, None) != (100000, 0, 100000)
+
+First differing element 1:
+None
+0
+
+- (100000.0, None, None)
++ (100000, 0, 100000)
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.167s
+
+FAILED (failures=3)

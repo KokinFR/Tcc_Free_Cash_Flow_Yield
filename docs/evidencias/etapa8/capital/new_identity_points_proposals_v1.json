@@ -1,0 +1,676 @@
+{
+  "capital": [
+    {
+      "cnpj": "02357251000153",
+      "cvm": "024872",
+      "document_id": "155771",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "kind": "ON",
+      "issued": "2576438",
+      "treasury": "0",
+      "scale": "1",
+      "precision": "exact_override",
+      "position_date": "2025-12-31",
+      "valid_from": "2025-12-31",
+      "valid_to": "2025-12-31",
+      "position_basis": "period_end",
+      "capital_document_id": "155771",
+      "capital_document_type": "DFP",
+      "capital_document_version": "1",
+      "source_reference": "2025-12-31",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155771&numVersao=1&numProtocolo=024872DFP311220250100155771-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "location": "Pacote CVM DFP 155771 v1; páginas físicas 2, 71.",
+      "reconciliation_reason": "O quadro CVM declara as seis contagens em unidades. A nota de capital declara a composição integral por 2.576.438 ações ordinárias. O ponto não depende de conhecer um ticker em 2025 e não cria essa identidade histórica.",
+      "unit_evidence": {
+        "method": "primary_annual_note_exact_quantities",
+        "source_document": {
+          "cnpj": "02357251000153",
+          "cvm": "024872",
+          "document_id": "155771",
+          "type": "DFP",
+          "reference": "2025-12-31",
+          "version": "1"
+        },
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "2576438",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "2576438",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        },
+        "provenance": {
+          "package_sha256": "e14104abde18d12b75fbb9164468f5294ebc2ad9abc3d43c73bd2b9dfef19a77",
+          "xml_member": "024872DFP31-12-2025v1.xml",
+          "xml_sha256": "59ae31fe53bbaea459aff2f473a2cd5608670d6fb63c25864aa3b70d47eba5be",
+          "pdf_member": "155771_024872_15112026001009.pdf",
+          "pdf_sha256": "0d704c816d27566a8ff505d24a41e92811dd8c789a1ac02bcc25a882099bf611",
+          "pdf_text_sha256": "1b900d53f7a49d57786dbcad630700ce739a4bdf5d403112b4a95ac9911c8ac9",
+          "quantity_unit": "unidades",
+          "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>2576438</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>2576438</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+        },
+        "physical_pages": [
+          2,
+          71
+        ],
+        "class_proof": "Nota de capital e tabela integral com 100% em ordinárias; PN zero explícito no quadro em unidades.",
+        "treasury_proof": "ON, PN e total de tesouraria iguais a zero explicitamente em unidades no quadro CVM.",
+        "historical_ticker_identity_inferred": false,
+        "role": "market_capital_position_only",
+        "numerator_changed": false
+      },
+      "ingestion_mode": "documented_primary_capital_without_historical_ticker_inference"
+    },
+    {
+      "cnpj": "02357251000153",
+      "cvm": "024872",
+      "document_id": "155771",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "kind": "ON",
+      "issued": "2576438",
+      "treasury": "0",
+      "scale": "1",
+      "precision": "exact_override",
+      "position_date": "2026-06-30",
+      "valid_from": "2026-06-30",
+      "valid_to": "2026-06-30",
+      "position_basis": "period_end",
+      "capital_document_id": "160952",
+      "capital_document_type": "ITR",
+      "capital_document_version": "1",
+      "source_reference": "2026-06-30",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=160952&numVersao=1&numProtocolo=024872ITR300620260100160952-73&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+      "location": "Pacote CVM ITR 160952 v1; páginas físicas 2, 54.",
+      "reconciliation_reason": "O quadro CVM declara as seis contagens em unidades. A nota de capital declara a composição integral por 2.576.438 ações ordinárias. O ponto não depende de conhecer um ticker em 2025 e não cria essa identidade histórica.",
+      "unit_evidence": {
+        "method": "primary_annual_note_exact_quantities",
+        "source_document": {
+          "cnpj": "02357251000153",
+          "cvm": "024872",
+          "document_id": "160952",
+          "type": "ITR",
+          "reference": "2026-06-30",
+          "version": "1"
+        },
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "2576438",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "2576438",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        },
+        "provenance": {
+          "package_sha256": "6325821cf4bb6c6d6c34dbd2834f07182c3e38ce2e28d81c35cfeb1f358920f4",
+          "xml_member": "024872ITR30-06-2026v1.xml",
+          "xml_sha256": "b74b3dc877922cb4e7b49ec8e7a60cd2c834b8d1a4ee43a13256c11eddc982aa",
+          "pdf_member": "160952_024872_15112026001006.pdf",
+          "pdf_sha256": "5b8db3f16c8df2284eb323fa458c553853db9caf6f32131b3e6b2c5f53757b23",
+          "pdf_text_sha256": "a39de4f662eb47fc640a296299ff94afe1147ccef74912c14a1b7782aa2e905d",
+          "quantity_unit": "unidades",
+          "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>2576438</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>2576438</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+        },
+        "physical_pages": [
+          2,
+          54
+        ],
+        "class_proof": "Nota de capital e tabela integral com 100% em ordinárias; PN zero explícito no quadro em unidades.",
+        "treasury_proof": "ON, PN e total de tesouraria iguais a zero explicitamente em unidades no quadro CVM.",
+        "historical_ticker_identity_inferred": false,
+        "role": "market_capital_position_only",
+        "numerator_changed": false
+      },
+      "ingestion_mode": "documented_primary_capital_without_historical_ticker_inference"
+    },
+    {
+      "cnpj": "59693110000129",
+      "cvm": "027910",
+      "document_id": "155642",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "kind": "ON",
+      "issued": "168608200",
+      "treasury": "13096200",
+      "scale": "1",
+      "precision": "exact_override",
+      "position_date": "2025-12-31",
+      "valid_from": "2025-12-31",
+      "valid_to": "2025-12-31",
+      "position_basis": "period_end",
+      "capital_document_id": "155642",
+      "capital_document_type": "DFP",
+      "capital_document_version": "1",
+      "source_reference": "2025-12-31",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155642&numVersao=1&numProtocolo=027910DFP311220250100155642-64&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "location": "Pacote CVM DFP 155642 v1; páginas físicas 2, 72.",
+      "reconciliation_reason": "Composição por classe reconstruída a partir do quadro CVM em unidades e da nota que distingue as duas preferenciais. O registro de capital não supõe negociação, ticker ou preço das PNA/PNB; seu valor continua pendente de fonte compatível.",
+      "unit_evidence": {
+        "method": "primary_annual_note_exact_quantities",
+        "source_document": {
+          "cnpj": "59693110000129",
+          "cvm": "027910",
+          "document_id": "155642",
+          "type": "DFP",
+          "reference": "2025-12-31",
+          "version": "1"
+        },
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "168608200",
+          "QT_ACAO_PREF_CAP_INTEGR": "149005540",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "317613740",
+          "QT_ACAO_ORDIN_TESOURO": "13096200",
+          "QT_ACAO_PREF_TESOURO": "13701500",
+          "QT_ACAO_TOTAL_TESOURO": "26797700"
+        },
+        "provenance": {
+          "package_sha256": "5556baddfe4b8b69e5fcbdcabdbab4fdf93537d02d583d8c3d65a8e2a011c086",
+          "xml_member": "027910DFP31-12-2025v1.xml",
+          "xml_sha256": "3bc4017bd8ef6f27ca478b48cef45037efd4571be58f861b1a310f8f851e3a12",
+          "pdf_member": "155642_027910_15112026001033.pdf",
+          "pdf_sha256": "632a5cda1a2b32e3b613fbb3784288106998016168b5355a9400f35b4d04617a",
+          "pdf_text_sha256": "f4153522366018682862af94a9ac908c1cfa33efe6958a54930d7f6092f69e60",
+          "quantity_unit": "unidades",
+          "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>168608200</Ordinarias>\n            <Preferenciais>149005540</Preferenciais>\n            <QtdeTotalAcoes>317613740</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>13096200</Ordinarias>\n            <Preferenciais>13701500</Preferenciais>\n            <QtdeTotalAcoes>26797700</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+        },
+        "physical_pages": [
+          2,
+          72
+        ],
+        "class_proof": "A nota distingue PNA resgatáveis não negociadas e PNB de 40 ações integralmente detidas pelo fundador. PNA = PN total menos as 40 PNB; não se usa proporção nem free float.",
+        "treasury_proof": "A tesouraria ON e o total PN são exatos no quadro em unidades. Como todas as 40 PNB estão com o fundador, PNB em tesouraria é zero e a tesouraria PN pertence integralmente à PNA. A nota confirma a PNA em tesouraria (em aproximação no anual e em unidades no ITR).",
+        "historical_ticker_identity_inferred": false,
+        "role": "market_capital_position_only",
+        "numerator_changed": false
+      },
+      "ingestion_mode": "documented_primary_capital_without_historical_ticker_inference"
+    },
+    {
+      "cnpj": "59693110000129",
+      "cvm": "027910",
+      "document_id": "155642",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "PNA",
+      "kind": "PN",
+      "issued": "149005500",
+      "treasury": "13701500",
+      "scale": "1",
+      "precision": "exact_override",
+      "position_date": "2025-12-31",
+      "valid_from": "2025-12-31",
+      "valid_to": "2025-12-31",
+      "position_basis": "period_end",
+      "capital_document_id": "155642",
+      "capital_document_type": "DFP",
+      "capital_document_version": "1",
+      "source_reference": "2025-12-31",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155642&numVersao=1&numProtocolo=027910DFP311220250100155642-64&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "location": "Pacote CVM DFP 155642 v1; páginas físicas 2, 72.",
+      "reconciliation_reason": "Composição por classe reconstruída a partir do quadro CVM em unidades e da nota que distingue as duas preferenciais. O registro de capital não supõe negociação, ticker ou preço das PNA/PNB; seu valor continua pendente de fonte compatível.",
+      "unit_evidence": {
+        "method": "primary_annual_note_exact_quantities",
+        "source_document": {
+          "cnpj": "59693110000129",
+          "cvm": "027910",
+          "document_id": "155642",
+          "type": "DFP",
+          "reference": "2025-12-31",
+          "version": "1"
+        },
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "168608200",
+          "QT_ACAO_PREF_CAP_INTEGR": "149005540",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "317613740",
+          "QT_ACAO_ORDIN_TESOURO": "13096200",
+          "QT_ACAO_PREF_TESOURO": "13701500",
+          "QT_ACAO_TOTAL_TESOURO": "26797700"
+        },
+        "provenance": {
+          "package_sha256": "5556baddfe4b8b69e5fcbdcabdbab4fdf93537d02d583d8c3d65a8e2a011c086",
+          "xml_member": "027910DFP31-12-2025v1.xml",
+          "xml_sha256": "3bc4017bd8ef6f27ca478b48cef45037efd4571be58f861b1a310f8f851e3a12",
+          "pdf_member": "155642_027910_15112026001033.pdf",
+          "pdf_sha256": "632a5cda1a2b32e3b613fbb3784288106998016168b5355a9400f35b4d04617a",
+          "pdf_text_sha256": "f4153522366018682862af94a9ac908c1cfa33efe6958a54930d7f6092f69e60",
+          "quantity_unit": "unidades",
+          "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>168608200</Ordinarias>\n            <Preferenciais>149005540</Preferenciais>\n            <QtdeTotalAcoes>317613740</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>13096200</Ordinarias>\n            <Preferenciais>13701500</Preferenciais>\n            <QtdeTotalAcoes>26797700</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+        },
+        "physical_pages": [
+          2,
+          72
+        ],
+        "class_proof": "A nota distingue PNA resgatáveis não negociadas e PNB de 40 ações integralmente detidas pelo fundador. PNA = PN total menos as 40 PNB; não se usa proporção nem free float.",
+        "treasury_proof": "A tesouraria ON e o total PN são exatos no quadro em unidades. Como todas as 40 PNB estão com o fundador, PNB em tesouraria é zero e a tesouraria PN pertence integralmente à PNA. A nota confirma a PNA em tesouraria (em aproximação no anual e em unidades no ITR).",
+        "historical_ticker_identity_inferred": false,
+        "role": "market_capital_position_only",
+        "numerator_changed": false
+      },
+      "ingestion_mode": "documented_primary_capital_without_historical_ticker_inference"
+    },
+    {
+      "cnpj": "59693110000129",
+      "cvm": "027910",
+      "document_id": "155642",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "PNB",
+      "kind": "PN",
+      "issued": "40",
+      "treasury": "0",
+      "scale": "1",
+      "precision": "exact_override",
+      "position_date": "2025-12-31",
+      "valid_from": "2025-12-31",
+      "valid_to": "2025-12-31",
+      "position_basis": "period_end",
+      "capital_document_id": "155642",
+      "capital_document_type": "DFP",
+      "capital_document_version": "1",
+      "source_reference": "2025-12-31",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155642&numVersao=1&numProtocolo=027910DFP311220250100155642-64&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "location": "Pacote CVM DFP 155642 v1; páginas físicas 2, 72.",
+      "reconciliation_reason": "Composição por classe reconstruída a partir do quadro CVM em unidades e da nota que distingue as duas preferenciais. O registro de capital não supõe negociação, ticker ou preço das PNA/PNB; seu valor continua pendente de fonte compatível.",
+      "unit_evidence": {
+        "method": "primary_annual_note_exact_quantities",
+        "source_document": {
+          "cnpj": "59693110000129",
+          "cvm": "027910",
+          "document_id": "155642",
+          "type": "DFP",
+          "reference": "2025-12-31",
+          "version": "1"
+        },
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "168608200",
+          "QT_ACAO_PREF_CAP_INTEGR": "149005540",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "317613740",
+          "QT_ACAO_ORDIN_TESOURO": "13096200",
+          "QT_ACAO_PREF_TESOURO": "13701500",
+          "QT_ACAO_TOTAL_TESOURO": "26797700"
+        },
+        "provenance": {
+          "package_sha256": "5556baddfe4b8b69e5fcbdcabdbab4fdf93537d02d583d8c3d65a8e2a011c086",
+          "xml_member": "027910DFP31-12-2025v1.xml",
+          "xml_sha256": "3bc4017bd8ef6f27ca478b48cef45037efd4571be58f861b1a310f8f851e3a12",
+          "pdf_member": "155642_027910_15112026001033.pdf",
+          "pdf_sha256": "632a5cda1a2b32e3b613fbb3784288106998016168b5355a9400f35b4d04617a",
+          "pdf_text_sha256": "f4153522366018682862af94a9ac908c1cfa33efe6958a54930d7f6092f69e60",
+          "quantity_unit": "unidades",
+          "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>168608200</Ordinarias>\n            <Preferenciais>149005540</Preferenciais>\n            <QtdeTotalAcoes>317613740</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>13096200</Ordinarias>\n            <Preferenciais>13701500</Preferenciais>\n            <QtdeTotalAcoes>26797700</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+        },
+        "physical_pages": [
+          2,
+          72
+        ],
+        "class_proof": "A nota distingue PNA resgatáveis não negociadas e PNB de 40 ações integralmente detidas pelo fundador. PNA = PN total menos as 40 PNB; não se usa proporção nem free float.",
+        "treasury_proof": "A tesouraria ON e o total PN são exatos no quadro em unidades. Como todas as 40 PNB estão com o fundador, PNB em tesouraria é zero e a tesouraria PN pertence integralmente à PNA. A nota confirma a PNA em tesouraria (em aproximação no anual e em unidades no ITR).",
+        "historical_ticker_identity_inferred": false,
+        "role": "market_capital_position_only",
+        "numerator_changed": false
+      },
+      "ingestion_mode": "documented_primary_capital_without_historical_ticker_inference"
+    },
+    {
+      "cnpj": "59693110000129",
+      "cvm": "027910",
+      "document_id": "155642",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "kind": "ON",
+      "issued": "146608200",
+      "treasury": "5307220",
+      "scale": "1",
+      "precision": "exact_override",
+      "position_date": "2026-09-30",
+      "valid_from": "2026-09-30",
+      "valid_to": "2026-09-30",
+      "position_basis": "period_end",
+      "capital_document_id": "162510",
+      "capital_document_type": "ITR",
+      "capital_document_version": "1",
+      "source_reference": "2026-09-30",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162510&numVersao=1&numProtocolo=027910ITR300920260100162510-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+      "location": "Pacote CVM ITR 162510 v1; páginas físicas 2, 70, 71.",
+      "reconciliation_reason": "Composição por classe reconstruída a partir do quadro CVM em unidades e da nota que distingue as duas preferenciais. O registro de capital não supõe negociação, ticker ou preço das PNA/PNB; seu valor continua pendente de fonte compatível.",
+      "unit_evidence": {
+        "method": "primary_annual_note_exact_quantities",
+        "source_document": {
+          "cnpj": "59693110000129",
+          "cvm": "027910",
+          "document_id": "162510",
+          "type": "ITR",
+          "reference": "2026-09-30",
+          "version": "1"
+        },
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "146608200",
+          "QT_ACAO_PREF_CAP_INTEGR": "146005540",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "292613740",
+          "QT_ACAO_ORDIN_TESOURO": "5307220",
+          "QT_ACAO_PREF_TESOURO": "10701500",
+          "QT_ACAO_TOTAL_TESOURO": "16008720"
+        },
+        "provenance": {
+          "package_sha256": "36a016c5d5889d128302ba121b92aac920338adca00c0191ad58ab6c18d10d7c",
+          "xml_member": "027910ITR30-09-2026v1.xml",
+          "xml_sha256": "667d9b83e513399cbe6400fb36b79a659015d86f61303d88b17dc0be395d12a2",
+          "pdf_member": "162510_027910_15112026001025.pdf",
+          "pdf_sha256": "874b9d36ee81902ddbaedaf7af772989d7108f99d455c9f4f1afc80d47e0fd1c",
+          "pdf_text_sha256": "8eff64bfb43da681f8274d8b043b5a5820d22359ce0d02d43bcbaba8de100c65",
+          "quantity_unit": "unidades",
+          "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>146608200</Ordinarias>\n            <Preferenciais>146005540</Preferenciais>\n            <QtdeTotalAcoes>292613740</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>5307220</Ordinarias>\n            <Preferenciais>10701500</Preferenciais>\n            <QtdeTotalAcoes>16008720</QtdeTotalAcoes>\n          </Tesouraria>\n          <ReceitaBruta>\n            <DataApuracaoReceitaBruta>30/09/2026</DataApuracaoReceitaBruta>\n            <DataApuracaoReceitaBrutaComparativo>30/09/2025</DataApuracaoReceitaBrutaComparativo>\n            <ValorReceitaBrutaConsolidada>0</ValorReceitaBrutaConsolidada>\n            <ValorReceitaBrutaConsolidadaComparativo>1685</ValorReceitaBrutaConsolidadaComparativo>\n          </ReceitaBruta>\n        </ComposicaoCapital>\n      "
+        },
+        "physical_pages": [
+          2,
+          70,
+          71
+        ],
+        "class_proof": "A nota distingue PNA resgatáveis não negociadas e PNB de 40 ações integralmente detidas pelo fundador. PNA = PN total menos as 40 PNB; não se usa proporção nem free float.",
+        "treasury_proof": "A tesouraria ON e o total PN são exatos no quadro em unidades. Como todas as 40 PNB estão com o fundador, PNB em tesouraria é zero e a tesouraria PN pertence integralmente à PNA. A nota confirma a PNA em tesouraria (em aproximação no anual e em unidades no ITR).",
+        "historical_ticker_identity_inferred": false,
+        "role": "market_capital_position_only",
+        "numerator_changed": false
+      },
+      "ingestion_mode": "documented_primary_capital_without_historical_ticker_inference"
+    },
+    {
+      "cnpj": "59693110000129",
+      "cvm": "027910",
+      "document_id": "155642",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "PNA",
+      "kind": "PN",
+      "issued": "146005500",
+      "treasury": "10701500",
+      "scale": "1",
+      "precision": "exact_override",
+      "position_date": "2026-09-30",
+      "valid_from": "2026-09-30",
+      "valid_to": "2026-09-30",
+      "position_basis": "period_end",
+      "capital_document_id": "162510",
+      "capital_document_type": "ITR",
+      "capital_document_version": "1",
+      "source_reference": "2026-09-30",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162510&numVersao=1&numProtocolo=027910ITR300920260100162510-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+      "location": "Pacote CVM ITR 162510 v1; páginas físicas 2, 70, 71.",
+      "reconciliation_reason": "Composição por classe reconstruída a partir do quadro CVM em unidades e da nota que distingue as duas preferenciais. O registro de capital não supõe negociação, ticker ou preço das PNA/PNB; seu valor continua pendente de fonte compatível.",
+      "unit_evidence": {
+        "method": "primary_annual_note_exact_quantities",
+        "source_document": {
+          "cnpj": "59693110000129",
+          "cvm": "027910",
+          "document_id": "162510",
+          "type": "ITR",
+          "reference": "2026-09-30",
+          "version": "1"
+        },
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "146608200",
+          "QT_ACAO_PREF_CAP_INTEGR": "146005540",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "292613740",
+          "QT_ACAO_ORDIN_TESOURO": "5307220",
+          "QT_ACAO_PREF_TESOURO": "10701500",
+          "QT_ACAO_TOTAL_TESOURO": "16008720"
+        },
+        "provenance": {
+          "package_sha256": "36a016c5d5889d128302ba121b92aac920338adca00c0191ad58ab6c18d10d7c",
+          "xml_member": "027910ITR30-09-2026v1.xml",
+          "xml_sha256": "667d9b83e513399cbe6400fb36b79a659015d86f61303d88b17dc0be395d12a2",
+          "pdf_member": "162510_027910_15112026001025.pdf",
+          "pdf_sha256": "874b9d36ee81902ddbaedaf7af772989d7108f99d455c9f4f1afc80d47e0fd1c",
+          "pdf_text_sha256": "8eff64bfb43da681f8274d8b043b5a5820d22359ce0d02d43bcbaba8de100c65",
+          "quantity_unit": "unidades",
+          "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>146608200</Ordinarias>\n            <Preferenciais>146005540</Preferenciais>\n            <QtdeTotalAcoes>292613740</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>5307220</Ordinarias>\n            <Preferenciais>10701500</Preferenciais>\n            <QtdeTotalAcoes>16008720</QtdeTotalAcoes>\n          </Tesouraria>\n          <ReceitaBruta>\n            <DataApuracaoReceitaBruta>30/09/2026</DataApuracaoReceitaBruta>\n            <DataApuracaoReceitaBrutaComparativo>30/09/2025</DataApuracaoReceitaBrutaComparativo>\n            <ValorReceitaBrutaConsolidada>0</ValorReceitaBrutaConsolidada>\n            <ValorReceitaBrutaConsolidadaComparativo>1685</ValorReceitaBrutaConsolidadaComparativo>\n          </ReceitaBruta>\n        </ComposicaoCapital>\n      "
+        },
+        "physical_pages": [
+          2,
+          70,
+          71
+        ],
+        "class_proof": "A nota distingue PNA resgatáveis não negociadas e PNB de 40 ações integralmente detidas pelo fundador. PNA = PN total menos as 40 PNB; não se usa proporção nem free float.",
+        "treasury_proof": "A tesouraria ON e o total PN são exatos no quadro em unidades. Como todas as 40 PNB estão com o fundador, PNB em tesouraria é zero e a tesouraria PN pertence integralmente à PNA. A nota confirma a PNA em tesouraria (em aproximação no anual e em unidades no ITR).",
+        "historical_ticker_identity_inferred": false,
+        "role": "market_capital_position_only",
+        "numerator_changed": false
+      },
+      "ingestion_mode": "documented_primary_capital_without_historical_ticker_inference"
+    },
+    {
+      "cnpj": "59693110000129",
+      "cvm": "027910",
+      "document_id": "155642",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "PNB",
+      "kind": "PN",
+      "issued": "40",
+      "treasury": "0",
+      "scale": "1",
+      "precision": "exact_override",
+      "position_date": "2026-09-30",
+      "valid_from": "2026-09-30",
+      "valid_to": "2026-09-30",
+      "position_basis": "period_end",
+      "capital_document_id": "162510",
+      "capital_document_type": "ITR",
+      "capital_document_version": "1",
+      "source_reference": "2026-09-30",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162510&numVersao=1&numProtocolo=027910ITR300920260100162510-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+      "location": "Pacote CVM ITR 162510 v1; páginas físicas 2, 70, 71.",
+      "reconciliation_reason": "Composição por classe reconstruída a partir do quadro CVM em unidades e da nota que distingue as duas preferenciais. O registro de capital não supõe negociação, ticker ou preço das PNA/PNB; seu valor continua pendente de fonte compatível.",
+      "unit_evidence": {
+        "method": "primary_annual_note_exact_quantities",
+        "source_document": {
+          "cnpj": "59693110000129",
+          "cvm": "027910",
+          "document_id": "162510",
+          "type": "ITR",
+          "reference": "2026-09-30",
+          "version": "1"
+        },
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "146608200",
+          "QT_ACAO_PREF_CAP_INTEGR": "146005540",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "292613740",
+          "QT_ACAO_ORDIN_TESOURO": "5307220",
+          "QT_ACAO_PREF_TESOURO": "10701500",
+          "QT_ACAO_TOTAL_TESOURO": "16008720"
+        },
+        "provenance": {
+          "package_sha256": "36a016c5d5889d128302ba121b92aac920338adca00c0191ad58ab6c18d10d7c",
+          "xml_member": "027910ITR30-09-2026v1.xml",
+          "xml_sha256": "667d9b83e513399cbe6400fb36b79a659015d86f61303d88b17dc0be395d12a2",
+          "pdf_member": "162510_027910_15112026001025.pdf",
+          "pdf_sha256": "874b9d36ee81902ddbaedaf7af772989d7108f99d455c9f4f1afc80d47e0fd1c",
+          "pdf_text_sha256": "8eff64bfb43da681f8274d8b043b5a5820d22359ce0d02d43bcbaba8de100c65",
+          "quantity_unit": "unidades",
+          "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>146608200</Ordinarias>\n            <Preferenciais>146005540</Preferenciais>\n            <QtdeTotalAcoes>292613740</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>5307220</Ordinarias>\n            <Preferenciais>10701500</Preferenciais>\n            <QtdeTotalAcoes>16008720</QtdeTotalAcoes>\n          </Tesouraria>\n          <ReceitaBruta>\n            <DataApuracaoReceitaBruta>30/09/2026</DataApuracaoReceitaBruta>\n            <DataApuracaoReceitaBrutaComparativo>30/09/2025</DataApuracaoReceitaBrutaComparativo>\n            <ValorReceitaBrutaConsolidada>0</ValorReceitaBrutaConsolidada>\n            <ValorReceitaBrutaConsolidadaComparativo>1685</ValorReceitaBrutaConsolidadaComparativo>\n          </ReceitaBruta>\n        </ComposicaoCapital>\n      "
+        },
+        "physical_pages": [
+          2,
+          70,
+          71
+        ],
+        "class_proof": "A nota distingue PNA resgatáveis não negociadas e PNB de 40 ações integralmente detidas pelo fundador. PNA = PN total menos as 40 PNB; não se usa proporção nem free float.",
+        "treasury_proof": "A tesouraria ON e o total PN são exatos no quadro em unidades. Como todas as 40 PNB estão com o fundador, PNB em tesouraria é zero e a tesouraria PN pertence integralmente à PNA. A nota confirma a PNA em tesouraria (em aproximação no anual e em unidades no ITR).",
+        "historical_ticker_identity_inferred": false,
+        "role": "market_capital_position_only",
+        "numerator_changed": false
+      },
+      "ingestion_mode": "documented_primary_capital_without_historical_ticker_inference"
+    },
+    {
+      "cnpj": "05917486000140",
+      "cvm": "025895",
+      "document_id": "155859",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "kind": "ON",
+      "issued": "63461000",
+      "treasury": "0",
+      "scale": "1",
+      "precision": "exact_override",
+      "position_date": "2025-12-31",
+      "valid_from": "2025-12-31",
+      "valid_to": "2025-12-31",
+      "position_basis": "period_end",
+      "capital_document_id": "155859",
+      "capital_document_type": "DFP",
+      "capital_document_version": "1",
+      "source_reference": "2025-12-31",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155859&numVersao=1&numProtocolo=025895DFP311220250100155859-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "location": "Pacote CVM DFP 155859 v1; páginas físicas 3, 106, 107.",
+      "reconciliation_reason": "A nota 19.1 anual declara por extenso sessenta e três milhões, quatrocentas e sessenta e uma mil ações ordinárias, equivalentes a 63.461.000. O informe individual CVM 989611 v1, da própria companhia, declara zero ON no início e no fim de dezembro de 2025 e nenhuma operação. O zero do quadro em MIL não foi convertido automaticamente em uma quantidade exata.",
+      "unit_evidence": {
+        "method": "primary_annual_note_exact_quantities",
+        "source_document": {
+          "cnpj": "05917486000140",
+          "cvm": "025895",
+          "document_id": "155859",
+          "type": "DFP",
+          "reference": "2025-12-31",
+          "version": "1"
+        },
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "63461",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "63461",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        },
+        "provenance": {
+          "package_sha256": "9e262e2620fcb26d696b1efd13d17f810609b15d16705205f90d5e5dc5ce6216",
+          "xml_member": "025895DFP31-12-2025v1.xml",
+          "xml_sha256": "c8dafcea4a1707388b3028755dc6145dc4e51cf44ec8f9afa87330e578093c1c",
+          "pdf_member": "155859_025895_15112026000958.pdf",
+          "pdf_sha256": "01b28589259c4bbf1ec239f50bd4b34919892df51b33549116ca4c6486bf4a26"
+        },
+        "physical_pages": [
+          3,
+          106,
+          107
+        ],
+        "class_proof": "A nota 19.1 declara todo o capital em ordinárias nominativas, sem valor nominal.",
+        "treasury_proof": "Informe próprio, CNPJ 05.917.486/0001-40, mês 12/2025: saldo final ON 0 em quantidade, sem escala monetária.",
+        "historical_ticker_identity_inferred": false,
+        "role": "market_capital_position_only",
+        "numerator_changed": false,
+        "supporting_sources": [
+          {
+            "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/05917486000140_monthly_989611_v1.pdf",
+            "sha256": "837b24c30784e6775174fef12a19e3394f3ea6c64ddc4c080a55807f58a4f10e",
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464905&numSequencia=989611&numVersao=1",
+            "document_id": "989611",
+            "physical_page": 1
+          },
+          {
+            "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/05917486000140_monthly_989611_v1.txt",
+            "sha256": "4a729c7c377ee0599234fbe2fdd579c30b0e890aa5db76cd8452d45e939304a7"
+          }
+        ]
+      },
+      "ingestion_mode": "documented_primary_capital_without_historical_ticker_inference"
+    }
+  ],
+  "source_files": [
+    {
+      "file": "docs/evidencias/etapa8/capital/annual/dfp_02357251000153_155771_v1.zip",
+      "sha256": "e14104abde18d12b75fbb9164468f5294ebc2ad9abc3d43c73bd2b9dfef19a77",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155771&numVersao=1&numProtocolo=024872DFP311220250100155771-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1"
+    },
+    {
+      "file": "docs/evidencias/etapa8/capital/latest_itr/itr_02357251000153_160952_v1_6325821cf4bb.zip",
+      "sha256": "6325821cf4bb6c6d6c34dbd2834f07182c3e38ce2e28d81c35cfeb1f358920f4",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=160952&numVersao=1&numProtocolo=024872ITR300620260100160952-73&descTipo=Informações Trimestrais&CodigoInstituicao=1"
+    },
+    {
+      "file": "docs/evidencias/etapa8/capital/annual/dfp_59693110000129_155642_v1.zip",
+      "sha256": "5556baddfe4b8b69e5fcbdcabdbab4fdf93537d02d583d8c3d65a8e2a011c086",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155642&numVersao=1&numProtocolo=027910DFP311220250100155642-64&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1"
+    },
+    {
+      "file": "docs/evidencias/etapa8/capital/annual/dfp_59693110000129_155642_v1.zip",
+      "sha256": "5556baddfe4b8b69e5fcbdcabdbab4fdf93537d02d583d8c3d65a8e2a011c086",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155642&numVersao=1&numProtocolo=027910DFP311220250100155642-64&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1"
+    },
+    {
+      "file": "docs/evidencias/etapa8/capital/annual/dfp_59693110000129_155642_v1.zip",
+      "sha256": "5556baddfe4b8b69e5fcbdcabdbab4fdf93537d02d583d8c3d65a8e2a011c086",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155642&numVersao=1&numProtocolo=027910DFP311220250100155642-64&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1"
+    },
+    {
+      "file": "docs/evidencias/etapa8/capital/latest_itr/itr_59693110000129_162510_v1_36a016c5d588.zip",
+      "sha256": "36a016c5d5889d128302ba121b92aac920338adca00c0191ad58ab6c18d10d7c",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162510&numVersao=1&numProtocolo=027910ITR300920260100162510-76&descTipo=Informações Trimestrais&CodigoInstituicao=1"
+    },
+    {
+      "file": "docs/evidencias/etapa8/capital/latest_itr/itr_59693110000129_162510_v1_36a016c5d588.zip",
+      "sha256": "36a016c5d5889d128302ba121b92aac920338adca00c0191ad58ab6c18d10d7c",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162510&numVersao=1&numProtocolo=027910ITR300920260100162510-76&descTipo=Informações Trimestrais&CodigoInstituicao=1"
+    },
+    {
+      "file": "docs/evidencias/etapa8/capital/latest_itr/itr_59693110000129_162510_v1_36a016c5d588.zip",
+      "sha256": "36a016c5d5889d128302ba121b92aac920338adca00c0191ad58ab6c18d10d7c",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162510&numVersao=1&numProtocolo=027910ITR300920260100162510-76&descTipo=Informações Trimestrais&CodigoInstituicao=1"
+    },
+    {
+      "file": "docs/evidencias/etapa8/capital/annual/dfp_05917486000140_155859_v1.zip",
+      "sha256": "9e262e2620fcb26d696b1efd13d17f810609b15d16705205f90d5e5dc5ce6216",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155859&numVersao=1&numProtocolo=025895DFP311220250100155859-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1"
+    },
+    {
+      "file": "docs/evidencias/etapa8/capital/new_identity_notes/02357251000153_DFP_155771.json",
+      "sha256": "6f03149cc2b51a379d489198fad4001e211a4c37b10241f2aa800694532a0606"
+    },
+    {
+      "file": "docs/evidencias/etapa8/capital/new_identity_notes/02357251000153_ITR_160952.json",
+      "sha256": "297035146c7b264963da139531e202e7e493f0b5f9bb94334d6e664b09423426"
+    },
+    {
+      "file": "docs/evidencias/etapa8/capital/new_identity_notes/05917486000140_DFP_155859.json",
+      "sha256": "9f8902a8f9d8bc107d8e522fb54ba057a84cf90a66851ede8e2c8c1ba72d2778"
+    },
+    {
+      "file": "docs/evidencias/etapa8/capital/new_identity_notes/05917486000140_ITR_162357.json",
+      "sha256": "e3f480d91a868f3539f1c3fafbe7d567ba5205b3cbc0d26061f6f376e585e16f"
+    },
+    {
+      "file": "docs/evidencias/etapa8/capital/new_identity_notes/59693110000129_DFP_155642.json",
+      "sha256": "e6c0cadcd4d0156ebd112b1c4bbc656d3666f8098b27180ef958c0089742afe9"
+    },
+    {
+      "file": "docs/evidencias/etapa8/capital/new_identity_notes/59693110000129_ITR_162510.json",
+      "sha256": "049f7c41b77d46f27264ce27635afa0bd4808ebf7b044859ab7f2c56ba862ab4"
+    },
+    {
+      "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/05917486000140_monthly_989611_v1.pdf",
+      "sha256": "837b24c30784e6775174fef12a19e3394f3ea6c64ddc4c080a55807f58a4f10e",
+      "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464905&numSequencia=989611&numVersao=1",
+      "document_id": "989611",
+      "physical_page": 1
+    },
+    {
+      "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/05917486000140_monthly_989611_v1.txt",
+      "sha256": "4a729c7c377ee0599234fbe2fdd579c30b0e890aa5db76cd8452d45e939304a7"
+    }
+  ],
+  "historical_ticker_identity_inferred": false,
+  "temporal_transport_proven": false,
+  "numerator_changed": false,
+  "companies": [
+    "02357251000153",
+    "05917486000140",
+    "59693110000129"
+  ],
+  "pending": "Pontos documentais apenas. Identidade e preços históricos, todas as classes e intervalos de eventos continuam separados."
+}

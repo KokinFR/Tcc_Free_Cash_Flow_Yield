@@ -1,0 +1,31 @@
+test_annual_native_package_with_explicit_units_is_sufficient_without_fre (test_capital8.AnnualPrimaryCapitalTests.test_annual_native_package_with_explicit_units_is_sufficient_without_fre) ... ERROR
+test_official_primary_annual_pdf_does_not_require_second_representation (test_capital8.AnnualPrimaryCapitalTests.test_official_primary_annual_pdf_does_not_require_second_representation) ... ERROR
+test_thousands_or_mixed_reference_never_become_exact_share_counts (test_capital8.AnnualPrimaryCapitalTests.test_thousands_or_mixed_reference_never_become_exact_share_counts) ... ok
+test_wrong_type_and_version_do_not_relabel_a_quarter_as_an_annual (test_capital8.AnnualPrimaryCapitalTests.test_wrong_type_and_version_do_not_relabel_a_quarter_as_an_annual) ... ok
+
+======================================================================
+ERROR: test_annual_native_package_with_explicit_units_is_sufficient_without_fre (test_capital8.AnnualPrimaryCapitalTests.test_annual_native_package_with_explicit_units_is_sufficient_without_fre)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital8.py", line 15, in test_annual_native_package_with_explicit_units_is_sufficient_without_fre
+    result=parse_native_capital(raw,EXPECTED,DFP_TEXT)
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\src\fcf\cvm_capital.py", line 80, in parse_native_capital
+    if expected.get('type')!='ITR':raise ValueError('tipo_documento_incompativel')
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: tipo_documento_incompativel
+
+======================================================================
+ERROR: test_official_primary_annual_pdf_does_not_require_second_representation (test_capital8.AnnualPrimaryCapitalTests.test_official_primary_annual_pdf_does_not_require_second_representation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital8.py", line 28, in test_official_primary_annual_pdf_does_not_require_second_representation
+    result=parse_official_pdf_capital(b'%PDF-1.4 primary-fixture',EXPECTED,DFP_TEXT,DFP_TEXT)
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\src\fcf\cvm_capital.py", line 50, in parse_official_pdf_capital
+    if expected.get('type')!='ITR':raise ValueError('tipo_documento_incompativel')
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: tipo_documento_incompativel
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.025s
+
+FAILED (errors=2)

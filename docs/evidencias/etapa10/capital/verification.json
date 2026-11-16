@@ -1,0 +1,75 @@
+{
+  "assertions": [
+    {
+      "check": "own_monthly_identity_month_quantities",
+      "sequence": "990180",
+      "passed": true
+    },
+    {
+      "check": "own_monthly_identity_month_quantities",
+      "sequence": "990185",
+      "passed": true
+    },
+    {
+      "check": "own_monthly_identity_month_quantities",
+      "sequence": "989984",
+      "passed": true
+    },
+    {
+      "check": "unifique_exact_bonus_and_issued_bridge",
+      "passed": true
+    },
+    {
+      "check": "petroreconcavo_gross_movements_and_specific_ilp2023_residual166",
+      "passed": true
+    },
+    {
+      "check": "petroreconcavo_native_xml_identity_version",
+      "passed": true
+    }
+  ],
+  "physical_refs_verified": 30,
+  "market_simulation": [
+    {
+      "cnpj": "02255187000108",
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": true,
+        "capital_date": true
+      },
+      "market_cap": 1930563673.0878146,
+      "issues": []
+    },
+    {
+      "cnpj": "12420164000157",
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": true,
+        "capital_date": true
+      },
+      "market_cap": 448447783.80697775,
+      "issues": []
+    },
+    {
+      "cnpj": "15141799000103",
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": true,
+        "capital_date": true
+      },
+      "market_cap": 2848152465.905571,
+      "issues": []
+    }
+  ],
+  "scope": "source_binding_and_market_arithmetic_only_not_production_or_universal_economic_certification",
+  "active_files_modified": false
+}

@@ -1,0 +1,1209 @@
+{
+  "reviewed_at": "2026-11-15T03:09:59.017183+00:00",
+  "companies": [
+    {
+      "cnpj": "00194724000113",
+      "name": "AUREN OPERAÇÕES S.A.",
+      "tickers": [
+        "AESO3"
+      ],
+      "expected": {
+        "cnpj": "00194724000113",
+        "cvm": "026174",
+        "document_id": "155042",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155042&numVersao=1&numProtocolo=026174DFP311220250100155042-66&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_00194724000113_155042_v1.zip",
+      "package_sha256": "cc51daf0e06e06245210960445b4752c78b006301479d1b23aa9232568cf8f23",
+      "pdf_member": "155042_026174_14112026231027.pdf",
+      "pdf_sha256": "24d0b648f0551048b20e4fc4ce9120bb3b79a7cbc62f3ab50995b5664be73798",
+      "pages": 98,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/00194724000113_155042_v1.txt",
+      "text_sha256": "8dfc32a262451d62813edae1122a1643e6677220936d8e3848b507ee84382251",
+      "matching_pages": [
+        12,
+        13,
+        24,
+        25,
+        26,
+        33,
+        74
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "0",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "0"
+      },
+      "xml_company": {
+        "CodigoCvm": "026174",
+        "RazaoSocialEmpresa": "Auren Operações S.A.",
+        "CnpjEmpresa": "00194724000113",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>2804265</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>2804265</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "026174DFP31-12-2025v1.xml"
+    },
+    {
+      "cnpj": "01957772000189",
+      "name": "SUL 116 PARTICIPAÇÕES S.A. - EM LIQUIDAÇÃO",
+      "tickers": [
+        "OPTS3"
+      ],
+      "expected": {
+        "cnpj": "01957772000189",
+        "cvm": "016438",
+        "document_id": "155932",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155932&numVersao=1&numProtocolo=016438DFP311220250100155932-65&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_01957772000189_155932_v1.zip",
+      "package_sha256": "f08877c560a88d90050438dcb650f906efa7153e94829d8e26fb097ad30a439e",
+      "pdf_member": "155932_016438_14112026231030.pdf",
+      "pdf_sha256": "b51460db7d679bb4f9b206593f50979a22dc6850d81fcccf59c66a2418b39a20",
+      "pages": 62,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/01957772000189_155932_v1.txt",
+      "text_sha256": "c088f3ac38c80ad52b6f823f900b10fb79f3411ae462270b50c329d0b21caa45",
+      "matching_pages": [
+        17,
+        18,
+        19,
+        28,
+        29,
+        53,
+        54
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "00",
+        "Preferenciais": "00",
+        "QtdeTotalAcoes": "0"
+      },
+      "xml_company": {
+        "CodigoCvm": "016438",
+        "RazaoSocialEmpresa": "SUL 116 PARTICIPACOES S.A.",
+        "CnpjEmpresa": "01957772000189",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>83596903</Ordinarias>\n            <Preferenciais>00</Preferenciais>\n            <QtdeTotalAcoes>83596903</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>00</Ordinarias>\n            <Preferenciais>00</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "016438DFP31-12-2025v1.xml"
+    },
+    {
+      "cnpj": "03014553000191",
+      "name": "TPI - TRIUNFO PARTICIP. E INVEST. S.A.",
+      "tickers": [
+        "TPIS3"
+      ],
+      "expected": {
+        "cnpj": "03014553000191",
+        "cvm": "019330",
+        "document_id": "155158",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155158&numVersao=1&numProtocolo=019330DFP311220250100155158-77&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_03014553000191_155158_v1.zip",
+      "package_sha256": "a59f5e9ca5a2fef2048f7e0f33507588437df378012467c1e63c5c2e09d58c6c",
+      "pdf_member": "155158_019330_14112026223924.pdf",
+      "pdf_sha256": "5ab022ec33c6126d1b6ceec8f8b8e8ca6b267f52dd23ad6e6d6cc2362ee65f84",
+      "pages": 117,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/03014553000191_155158_v1.txt",
+      "text_sha256": "bc1f62c851b1df08d43a746a99dbdd4226029697a97a65e8141e9ce84c465bde",
+      "matching_pages": [
+        12,
+        13,
+        14,
+        20,
+        25,
+        26,
+        27,
+        92
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "623",
+        "Preferenciais": "00",
+        "QtdeTotalAcoes": "623"
+      },
+      "xml_company": {
+        "CodigoCvm": "019330",
+        "RazaoSocialEmpresa": "TPI - TRIUNFO PARTICIP. E INVEST. S.A.",
+        "CnpjEmpresa": "03014553000191",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>44000</Ordinarias>\n            <Preferenciais>00</Preferenciais>\n            <QtdeTotalAcoes>44000</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>623</Ordinarias>\n            <Preferenciais>00</Preferenciais>\n            <QtdeTotalAcoes>623</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "019330DFP31-12-2025v1.xml"
+    },
+    {
+      "cnpj": "07689002000189",
+      "name": "EMBRAER S.A.",
+      "tickers": [
+        "EMBJ3"
+      ],
+      "expected": {
+        "cnpj": "07689002000189",
+        "cvm": "020087",
+        "document_id": "155126",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155126&numVersao=1&numProtocolo=020087DFP311220250100155126-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_07689002000189_155126_v1.zip",
+      "package_sha256": "7c1292aca573b995a23da768fe5f4052a6d5894b895addb52bb1609644a2442a",
+      "pdf_member": "155126_020087_14112026230121.pdf",
+      "pdf_sha256": "11c17674f590a28e5f46d2375fc43fee74c6dc6310690dc87a41c87ce092d0cc",
+      "pages": 216,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/07689002000189_155126_v1.txt",
+      "text_sha256": "7f1da2fe16e5e1d862e0792932e3ac5dc3684f6a960c85c1931fc664b2f78912",
+      "matching_pages": [
+        14,
+        15,
+        16,
+        23,
+        29,
+        30,
+        31
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "17699",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "17699"
+      },
+      "xml_company": {
+        "CodigoCvm": "020087",
+        "RazaoSocialEmpresa": "EMBRAER S.A.",
+        "CnpjEmpresa": "07689002000189",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>740465</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>740465</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>17699</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>17699</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "020087DFP31-12-2025v1.xml"
+    },
+    {
+      "cnpj": "10338320000100",
+      "name": "AFLUENTE TRANSMISSÃO DE ENERGIA ELÉTRICA S/A",
+      "tickers": [
+        "AFLT3"
+      ],
+      "expected": {
+        "cnpj": "10338320000100",
+        "cvm": "022179",
+        "document_id": "154731",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154731&numVersao=1&numProtocolo=022179DFP311220250100154731-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_10338320000100_154731_v1.zip",
+      "package_sha256": "32886ee1f4d92377a5622a39e7a22c599953b120ba9ed19c92993efeed4ae926",
+      "pdf_member": "154731_022179_14112026230223.pdf",
+      "pdf_sha256": "25ef29e6d16f8ebc03cab88566db03db5b5b13a411946a82a967e5412367bf23",
+      "pages": 75,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/10338320000100_154731_v1.txt",
+      "text_sha256": "eb5fedc4c7809c9877b2058d7a2a91efc13ed55ef4c6fd8185e228e7b50d3b80",
+      "matching_pages": [
+        12,
+        61,
+        63
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "0",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "0"
+      },
+      "xml_company": {
+        "CodigoCvm": "022179",
+        "RazaoSocialEmpresa": "AFLUENTE TRANSMISSÃO DE ENERGIA ELÉTRICA S/A",
+        "CnpjEmpresa": "10338320000100",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>63085</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>63085</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "022179DFP31-12-2025v1.xml"
+    },
+    {
+      "cnpj": "12108897000150",
+      "name": "D1000 VAREJO FARMA PARTICIPAÇÕES S.A.",
+      "tickers": [
+        "DMVF3"
+      ],
+      "expected": {
+        "cnpj": "12108897000150",
+        "cvm": "025046",
+        "document_id": "155683",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "2"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155683",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_12108897000150_155683_v2.zip",
+      "package_sha256": "0b1df639602f7e0f6103a981414585cc30e84f4c0c76b2ebb255bb3a28a4e562",
+      "pdf_member": "155683_025046_14112026230256.pdf",
+      "pdf_sha256": "c35d3079bc5c59046a7cac73b6787c69c15491b0d39143d25b6082af79f722fe",
+      "pages": 111,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/12108897000150_155683_v2.txt",
+      "text_sha256": "a0eda0d9da11f6765f09467ce8268c881d7bfbb2f69a64a47e97848f8dff3d80",
+      "matching_pages": [
+        20,
+        21,
+        22,
+        90,
+        91
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "0",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "0"
+      },
+      "xml_company": {
+        "CodigoCvm": "025046",
+        "RazaoSocialEmpresa": "D1000 VAREJO FARMA PARTICIPAÇÕES S.A.",
+        "CnpjEmpresa": "12108897000150",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>50603</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>50603</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "025046DFP31-12-2025v2.xml"
+    },
+    {
+      "cnpj": "16670085000155",
+      "name": "LOCALIZA RENT A CAR S.A.",
+      "tickers": [
+        "RENT3"
+      ],
+      "expected": {
+        "cnpj": "16670085000155",
+        "cvm": "019739",
+        "document_id": "154953",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154953&numVersao=1&numProtocolo=019739DFP311220250100154953-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_16670085000155_154953_v1.zip",
+      "package_sha256": "28480e1ead62872706fbc6ad3a97450d648390b7c9de73ac4ef8112df81bd33a",
+      "pdf_member": "154953_019739_14112026230341.pdf",
+      "pdf_sha256": "f06bb4015808bcaa5bac82fd54f4ae1bb07a1b8f9e7f1992aba3664c576d6e9b",
+      "pages": 180,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/16670085000155_154953_v1.txt",
+      "text_sha256": "31a43f73491ee9ca7316c150f8934cf9d054ac8477eaa001f31376d284592940",
+      "matching_pages": [
+        12,
+        13,
+        14,
+        20,
+        25,
+        26,
+        27,
+        87,
+        115,
+        148,
+        157,
+        176
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "28136325",
+        "Preferenciais": "1082149",
+        "QtdeTotalAcoes": "29218474"
+      },
+      "xml_company": {
+        "CodigoCvm": "019739",
+        "RazaoSocialEmpresa": "Localiza Rent a Car S.A.",
+        "CnpjEmpresa": "16670085000155",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>1082620720</Ordinarias>\n            <Preferenciais>41638625</Preferenciais>\n            <QtdeTotalAcoes>1124259345</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>28136325</Ordinarias>\n            <Preferenciais>1082149</Preferenciais>\n            <QtdeTotalAcoes>29218474</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "019739DFP31-12-2025v1.xml"
+    },
+    {
+      "cnpj": "16922038000151",
+      "name": "ENJOEI S.A.",
+      "tickers": [
+        "ENJU3"
+      ],
+      "expected": {
+        "cnpj": "16922038000151",
+        "cvm": "025259",
+        "document_id": "155646",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155646&numVersao=1&numProtocolo=025259DFP311220250100155646-60&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_16922038000151_155646_v1.zip",
+      "package_sha256": "dcce916e37b69a6d6b263518b962e9a32a1627198066269323a61edfcce1b219",
+      "pdf_member": "155646_025259_14112026230421.pdf",
+      "pdf_sha256": "a0d809f868735b4194171f06e1d5c367c101796cd29351bc8eb64362d354028d",
+      "pages": 107,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/16922038000151_155646_v1.txt",
+      "text_sha256": "f7ee711fe4db2899c04569d60663dd2eb23a7afd192d9f260bdd65451279806c",
+      "matching_pages": [
+        12,
+        13,
+        24,
+        25,
+        26,
+        74,
+        87
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "0",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "0"
+      },
+      "xml_company": {
+        "CodigoCvm": "025259",
+        "RazaoSocialEmpresa": "ENJOEI S.A.",
+        "CnpjEmpresa": "16922038000151",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>205017</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>205017</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "025259DFP31-12-2025v1.xml"
+    },
+    {
+      "cnpj": "20247322000147",
+      "name": "ALLIED TECNOLOGIA S.A.",
+      "tickers": [
+        "ALLD3"
+      ],
+      "expected": {
+        "cnpj": "20247322000147",
+        "cvm": "025330",
+        "document_id": "155691",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155691&numVersao=1&numProtocolo=025330DFP311220250100155691-76&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_20247322000147_155691_v1.zip",
+      "package_sha256": "6e31ec87144f6d88c45d0405b9e7a0a2188c5bda67bf93ab3cc5f528878d711a",
+      "pdf_member": "155691_025330_14112026230445.pdf",
+      "pdf_sha256": "b98ffd8343fc57325eed8b7611debac95780590babd593094cf00551004192db",
+      "pages": 105,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/20247322000147_155691_v1.txt",
+      "text_sha256": "04e89c7e476d0dd6e3e9ae9552489366aafb1b43e2d1b1bfc6b808e1fc65c47b",
+      "matching_pages": [
+        12,
+        13,
+        24,
+        25,
+        26,
+        87
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "0",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "0"
+      },
+      "xml_company": {
+        "CodigoCvm": "025330",
+        "RazaoSocialEmpresa": "ALLIED TECNOLOGIA S.A.",
+        "CnpjEmpresa": "20247322000147",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>94931</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>94931</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "025330DFP31-12-2025v1.xml"
+    },
+    {
+      "cnpj": "27093558000115",
+      "name": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+      "tickers": [
+        "MILS3"
+      ],
+      "expected": {
+        "cnpj": "27093558000115",
+        "cvm": "022012",
+        "document_id": "155467",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155467&numVersao=1&numProtocolo=022012DFP311220250100155467-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_27093558000115_155467_v1.zip",
+      "package_sha256": "2431a82c70b3369768fbafbdc5c6f79041045f80a9a12dd020707320a76e69cc",
+      "pdf_member": "155467_022012_14112026230450.pdf",
+      "pdf_sha256": "263d88a3c39ff62b62da4bf0f36951434ccede762d5549a6984bd799255fafc8",
+      "pages": 166,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/27093558000115_155467_v1.txt",
+      "text_sha256": "baf3386b7f091c76723cc954f42695676e0466cf53a6f861f47802966ea80782",
+      "matching_pages": [
+        13,
+        14,
+        15,
+        21,
+        27,
+        28,
+        29,
+        36,
+        49,
+        52,
+        76,
+        77,
+        120,
+        121,
+        155
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "7502",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "7502"
+      },
+      "xml_company": {
+        "CodigoCvm": "022012",
+        "RazaoSocialEmpresa": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+        "CnpjEmpresa": "27093558000115",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>234178</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>234178</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>7502</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>7502</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "022012DFP31-12-2025v1.xml"
+    },
+    {
+      "cnpj": "33041260065290",
+      "name": "GRUPO CASAS BAHIA S.A. - EM RECUPERAÇÃO JUDICIAL",
+      "tickers": [
+        "BHIA3"
+      ],
+      "expected": {
+        "cnpj": "33041260065290",
+        "cvm": "006505",
+        "document_id": "155289",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155289",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_33041260065290_155289_v1.zip",
+      "package_sha256": "57428635a665c714a6c541b467d2cc6d26930f42a51b988403429109eaabfbb2",
+      "pdf_member": "155289_006505_14112026230455.pdf",
+      "pdf_sha256": "f42fcc011882926a8bdafdd72cfe6dfaa4e8b1f89ff20b2c1df022e5dec52927",
+      "pages": 114,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/33041260065290_155289_v1.txt",
+      "text_sha256": "945751fda780677d4df4b34f8ceae44fae57aae02092760f7dff4bbd01c37002",
+      "matching_pages": [
+        13,
+        18,
+        19,
+        21,
+        76,
+        95,
+        103
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "15",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "15"
+      },
+      "xml_company": {
+        "CodigoCvm": "006505",
+        "RazaoSocialEmpresa": "Grupo Casas Bahia S.A.",
+        "CnpjEmpresa": "33041260065290",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>653878</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>653878</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>15</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>15</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "006505DFP31-12-2025v1.xml"
+    },
+    {
+      "cnpj": "33938119000169",
+      "name": "CIA DISTRIB DE GAS DO RIO DE JANEIRO-CEG",
+      "tickers": [
+        "CEGR3"
+      ],
+      "expected": {
+        "cnpj": "33938119000169",
+        "cvm": "016616",
+        "document_id": "155814",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155814&numVersao=1&numProtocolo=016616DFP311220250100155814-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_33938119000169_155814_v1.zip",
+      "package_sha256": "4066a7cebe6cedc197540a5d008a6ea432e0acaed163d4f42f07ed4974f8d185",
+      "pdf_member": "155814_016616_14112026230504.pdf",
+      "pdf_sha256": "0efc3c3d051e00078b997cb5dec7b8814b9bad2bca677091ad2a833e12b0f15e",
+      "pages": 47,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/33938119000169_155814_v1.txt",
+      "text_sha256": "531009db5c3b04eea8696cb8e9b9d4f49ae4e3dcac108a57aed4992d446e812c",
+      "matching_pages": [
+        12,
+        13,
+        14,
+        38
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "12206",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "12206"
+      },
+      "xml_company": {
+        "CodigoCvm": "016616",
+        "RazaoSocialEmpresa": "CIA DISTRIB DE GAS DO RIO DE JANEIRO-CEG",
+        "CnpjEmpresa": "33938119000169",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>259638</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>259638</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>12206</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>12206</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "016616DFP31-12-2025v1.xml"
+    },
+    {
+      "cnpj": "40337136000106",
+      "name": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+      "tickers": [
+        "LAND3"
+      ],
+      "expected": {
+        "cnpj": "40337136000106",
+        "cvm": "026000",
+        "document_id": "155400",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_40337136000106_155400_v1.zip",
+      "package_sha256": "bcfbe25382959a3c550046cbd36077335d5c8cf9975277f53cb5bef8712e1c08",
+      "pdf_member": "155400_026000_14112026230529.pdf",
+      "pdf_sha256": "026d8c7ee65ca65d80612d93d0a0d75cc6185e3c86d9e32556eaae72c90232df",
+      "pages": 120,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/40337136000106_155400_v1.txt",
+      "text_sha256": "2d4055898244ec788719b3c0e182425193b2675ec80dd368d2f69e9f60f424ff",
+      "matching_pages": [
+        12,
+        13,
+        23,
+        24,
+        25,
+        41,
+        54,
+        55,
+        96,
+        97,
+        98
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "20",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "20"
+      },
+      "xml_company": {
+        "CodigoCvm": "026000",
+        "RazaoSocialEmpresa": "Terra Santa Propriedades Agrícolas S.A.",
+        "CnpjEmpresa": "40337136000106",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>96227</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>96227</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>20</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>20</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "026000DFP31-12-2025v1.xml"
+    },
+    {
+      "cnpj": "43776517000180",
+      "name": "CIA SANEAMENTO BASICO EST SAO PAULO",
+      "tickers": [
+        "SBSP3"
+      ],
+      "expected": {
+        "cnpj": "43776517000180",
+        "cvm": "014443",
+        "document_id": "155830",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "2"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155830&numVersao=2&numProtocolo=014443DFP311220250200155830-67&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_43776517000180_155830_v2.zip",
+      "package_sha256": "2330de06e09627996dd92a31cf90be340c24fccba0b4ba5ecf3d40ea3aec2a6f",
+      "pdf_member": "155830_014443_14112026230608.pdf",
+      "pdf_sha256": "0de59355cb71a5b80da4face31217b1bcc28062b6fad1977aa5c3db0707939b9",
+      "pages": 140,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/43776517000180_155830_v2.txt",
+      "text_sha256": "9dbbfc175374e60f7f935edabcc02728796e22f55d5fee8ee49f0abe1649eda5",
+      "matching_pages": [
+        12,
+        13,
+        14,
+        20,
+        26,
+        27,
+        28,
+        35,
+        58,
+        59,
+        116,
+        120,
+        133,
+        134
+      ],
+      "original_parser_issue": "subclasses_ou_ativos_nao_univocos:PN",
+      "raw_xml_capital": {
+        "Ordinarias": "3554431",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "3554431"
+      },
+      "xml_company": {
+        "CodigoCvm": "014443",
+        "RazaoSocialEmpresa": "CIA SANEAMENTO BASICO EST SAO PAULO",
+        "CnpjEmpresa": "43776517000180",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "1",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>703773868</Ordinarias>\n            <Preferenciais>1</Preferenciais>\n            <QtdeTotalAcoes>703773869</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>3554431</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>3554431</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "014443DFP31-12-2025v2.xml"
+    },
+    {
+      "cnpj": "45453214000151",
+      "name": "PROFARMA DISTRIB PROD FARMACEUTICOS S.A.",
+      "tickers": [
+        "PFRM3"
+      ],
+      "expected": {
+        "cnpj": "45453214000151",
+        "cvm": "020346",
+        "document_id": "155768",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "2"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155768&numVersao=2&numProtocolo=020346DFP311220250200155768-64&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_45453214000151_155768_v2.zip",
+      "package_sha256": "7851964df4fd0e0d8cc67701999c7e652a00c2d098527199e93d640dcfbce7b7",
+      "pdf_member": "155768_020346_14112026230559.pdf",
+      "pdf_sha256": "1de3b2c025a4447b621653cd5fdf22169669f55db5be532f35e40c696e4f5668",
+      "pages": 139,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/45453214000151_155768_v2.txt",
+      "text_sha256": "089a8e73ee0d420c10d81791185ef6e524d4f8eda12e5ea8f56904fbd1272f30",
+      "matching_pages": [
+        13,
+        14,
+        15,
+        21,
+        27,
+        28,
+        29,
+        51,
+        110
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "1202",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "1202"
+      },
+      "xml_company": {
+        "CodigoCvm": "020346",
+        "RazaoSocialEmpresa": "PROFARMA DISTRIB PROD FARMACEUTICOS S.A.",
+        "CnpjEmpresa": "45453214000151",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>123813</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>123813</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>1202</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>1202</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "020346DFP31-12-2025v2.xml"
+    },
+    {
+      "cnpj": "47960950000121",
+      "name": "MAGAZINE LUIZA S.A.",
+      "tickers": [
+        "MGLU3"
+      ],
+      "expected": {
+        "cnpj": "47960950000121",
+        "cvm": "022470",
+        "document_id": "155314",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155314",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_47960950000121_155314_v1.zip",
+      "package_sha256": "8a073ad7a490489c4c4ae5b80f51cc25e019091d053e5482acb5940f8da742e5",
+      "pdf_member": "155314_022470_14112026230608.pdf",
+      "pdf_sha256": "f0549e288baa12ed1b17b20efc2a0b66a92065a5497878abf8de079d1607f90e",
+      "pages": 64,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/47960950000121_155314_v1.txt",
+      "text_sha256": "3df4e20327d3366752f3a3c7e60649c9cc5de18b463cbdb6acae34104c98e016",
+      "matching_pages": [
+        12,
+        13,
+        19,
+        24,
+        25,
+        26,
+        45
+      ],
+      "original_parser_issue": "subclasses_ou_ativos_nao_univocos:ON",
+      "raw_xml_capital": {
+        "Ordinarias": "1343449",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "1343449"
+      },
+      "xml_company": {
+        "CodigoCvm": "022470",
+        "RazaoSocialEmpresa": "MAGAZINE LUIZA S.A.",
+        "CnpjEmpresa": "47960950000121",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "1",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>775945010</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>775945010</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>1343449</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>1343449</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "022470DFP31-12-2025v1.xml"
+    },
+    {
+      "cnpj": "50926955000142",
+      "name": "VULCABRAS S.A.",
+      "tickers": [
+        "VULC3"
+      ],
+      "expected": {
+        "cnpj": "50926955000142",
+        "cvm": "011762",
+        "document_id": "155033",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155033",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_50926955000142_155033_v1.zip",
+      "package_sha256": "53ec51e76dfbff0731b1222b3df70629ae97c57414004ffd6070efaf09322bab",
+      "pdf_member": "155033_011762_14112026230627.pdf",
+      "pdf_sha256": "83c0326d9cd1c8685f13af386aadabd837aeb1f63ec365d20b18fa24cd316eba",
+      "pages": 72,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/50926955000142_155033_v1.txt",
+      "text_sha256": "6a2c84eff2d7620d70a2b95c7ed0d15d9dad0363839b623d3f3a6a235a9f0e58",
+      "matching_pages": [
+        16,
+        22,
+        23,
+        24
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "3869",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "3869"
+      },
+      "xml_company": {
+        "CodigoCvm": "011762",
+        "RazaoSocialEmpresa": "VULCABRAS S.A.",
+        "CnpjEmpresa": "50926955000142",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>316502</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>316502</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>3869</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>3869</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "011762DFP31-12-2025v1.xml"
+    },
+    {
+      "cnpj": "58119199000151",
+      "name": "BRADSAÚDE S.A.",
+      "tickers": [
+        "ODPV3"
+      ],
+      "expected": {
+        "cnpj": "58119199000151",
+        "cvm": "020125",
+        "document_id": "154958",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154958&numVersao=1&numProtocolo=020125DFP311220250100154958-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_58119199000151_154958_v1.zip",
+      "package_sha256": "066b14b8e6e33e4bd88d91fa5530eb55132be7038bb98d88a17d49f858697184",
+      "pdf_member": "154958_020125_14112026231105.pdf",
+      "pdf_sha256": "dd0ec56d0a39eeaf7e2007af5c5e77e487fb1425a172218a787d27f93721be23",
+      "pages": 107,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/58119199000151_154958_v1.txt",
+      "text_sha256": "ed79e553b9940f39390e87060c9b652ad8f00ec0b16ba7e9d6a30ee2e59d6f46",
+      "matching_pages": [
+        18,
+        19,
+        26,
+        31,
+        50,
+        53,
+        57,
+        68,
+        89,
+        90,
+        96,
+        97,
+        98
+      ],
+      "original_parser_issue": "companhia_pdf_incompativel",
+      "raw_xml_capital": {
+        "Ordinarias": "732100",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "732100"
+      },
+      "xml_company": {
+        "CodigoCvm": "020125",
+        "RazaoSocialEmpresa": "ODONTOPREV S.A.",
+        "CnpjEmpresa": "58119199000151",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "1",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>545825286</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>545825286</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>732100</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>732100</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "020125DFP31-12-2025v1.xml"
+    },
+    {
+      "cnpj": "59418806000147",
+      "name": "TRACK & FIELD CO S.A.",
+      "tickers": [
+        "TFCO4"
+      ],
+      "expected": {
+        "cnpj": "59418806000147",
+        "cvm": "025208",
+        "document_id": "155199",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155199",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_59418806000147_155199_v1.zip",
+      "package_sha256": "07eabbd15636b1f9aedf3eb5c1d4d5048db2f8293638f13184839d2065db93b6",
+      "pdf_member": "155199_025208_14112026230706.pdf",
+      "pdf_sha256": "6e0c4c6d87848ab70b5b248c3b7e75cb4571830661234857e5b48ddaa878d283",
+      "pages": 102,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/59418806000147_155199_v1.txt",
+      "text_sha256": "c058498dfa35c00164827a59462448c1f3a75846462904dfd616279ba24f4bb8",
+      "matching_pages": [
+        12,
+        13,
+        18,
+        23,
+        24,
+        25,
+        55,
+        71,
+        80,
+        81
+      ],
+      "original_parser_issue": "subclasses_ou_ativos_nao_univocos:ON",
+      "raw_xml_capital": {
+        "Ordinarias": "0",
+        "Preferenciais": "1730117",
+        "QtdeTotalAcoes": "1730117"
+      },
+      "xml_company": {
+        "CodigoCvm": "025208",
+        "RazaoSocialEmpresa": "TRACK & FIELD CO S.A.",
+        "CnpjEmpresa": "59418806000147",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "1",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>877251375</Ordinarias>\n            <Preferenciais>65492864</Preferenciais>\n            <QtdeTotalAcoes>942744239</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>1730117</Preferenciais>\n            <QtdeTotalAcoes>1730117</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "025208DFP31-12-2025v1.xml"
+    },
+    {
+      "cnpj": "76627504000106",
+      "name": "INEPAR S.A. INDUSTRIA E CONSTRUCOES EM RECUPERACAO JUDICIAL",
+      "tickers": [
+        "INEP3"
+      ],
+      "expected": {
+        "cnpj": "76627504000106",
+        "cvm": "007595",
+        "document_id": "156100",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156100&numVersao=1&numProtocolo=007595DFP311220250100156100-70&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_76627504000106_156100_v1.zip",
+      "package_sha256": "fa99efdc338d0e68c9ecfdfa73aaf863b1241495dab7ea44de22fa9b1f9665f4",
+      "pdf_member": "156100_007595_14112026231217.pdf",
+      "pdf_sha256": "33220c3d5f212e7e370619c833a0902ef598cc24c7ae7ef5e467396d82cecf7e",
+      "pages": 118,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/76627504000106_156100_v1.txt",
+      "text_sha256": "d17d23557287a9cb200c09459ea8a9c9ca15bb6cf26216cfdb82fafed726099a",
+      "matching_pages": [
+        12,
+        13,
+        14,
+        25,
+        26,
+        27,
+        73,
+        101,
+        104
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "0",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "0"
+      },
+      "xml_company": {
+        "CodigoCvm": "007595",
+        "RazaoSocialEmpresa": "INEPAR S.A. INDUSTRIA E CONSTRUCOES EM RECUPERACAO JUDICIAL",
+        "CnpjEmpresa": "76627504000106",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>36324</Ordinarias>\n            <Preferenciais>12627</Preferenciais>\n            <QtdeTotalAcoes>48951</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "007595DFP31-12-2025v1.xml"
+    },
+    {
+      "cnpj": "84683374000149",
+      "name": "TUPY S.A.",
+      "tickers": [
+        "TUPY3"
+      ],
+      "expected": {
+        "cnpj": "84683374000149",
+        "cvm": "006343",
+        "document_id": "155493",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155493",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_84683374000149_155493_v1.zip",
+      "package_sha256": "a823bac2a432d7e4aa82c5869b0a81f626b1991be0e64384c6d4569d49578422",
+      "pdf_member": "155493_006343_14112026230745.pdf",
+      "pdf_sha256": "ed36a7207dd39e71c69a468075b67d615a142b35f0a3624e19ce925d5d13c49f",
+      "pages": 107,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/84683374000149_155493_v1.txt",
+      "text_sha256": "6d2bef63338eb98fdebb7466c7fc5e0183733ceb72c4f500be73c516cc413567",
+      "matching_pages": [
+        12,
+        13,
+        19,
+        24,
+        25,
+        26,
+        82,
+        84
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "1373",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "1373"
+      },
+      "xml_company": {
+        "CodigoCvm": "006343",
+        "RazaoSocialEmpresa": "TUPY S.A.",
+        "CnpjEmpresa": "84683374000149",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>132450</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>132450</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>1373</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>1373</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "006343DFP31-12-2025v1.xml"
+    },
+    {
+      "cnpj": "88610126000129",
+      "name": "FRASLE MOBILITY S.A.",
+      "tickers": [
+        "FRAS3"
+      ],
+      "expected": {
+        "cnpj": "88610126000129",
+        "cvm": "006211",
+        "document_id": "155265",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155265&numVersao=1&numProtocolo=006211DFP311220250100155265-69&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_88610126000129_155265_v1.zip",
+      "package_sha256": "697f65e1ade28b0367baab651d42b6ab14c4f3eeb20e6070812d82a149cae87e",
+      "pdf_member": "155265_006211_14112026230842.pdf",
+      "pdf_sha256": "744f7bd5f7d21eb24440635b6f509115fdadd36b4f7df0934d8462d53950173b",
+      "pages": 130,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/88610126000129_155265_v1.txt",
+      "text_sha256": "ba7313132193106b93266abaa8fa9674c17d4635588aa177a308db64f41bdab4",
+      "matching_pages": [
+        15,
+        20,
+        21,
+        63,
+        111
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "3000",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "3000"
+      },
+      "xml_company": {
+        "CodigoCvm": "006211",
+        "RazaoSocialEmpresa": "FRASLE MOBILITY S.A.",
+        "CnpjEmpresa": "88610126000129",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>277335</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>277335</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>3000</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>3000</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "006211DFP31-12-2025v1.xml"
+    },
+    {
+      "cnpj": "91983056000169",
+      "name": "KEPLER WEBER S.A.",
+      "tickers": [
+        "KEPL3"
+      ],
+      "expected": {
+        "cnpj": "91983056000169",
+        "cvm": "007870",
+        "document_id": "154901",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154901&numVersao=1&numProtocolo=007870DFP311220250100154901-70&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_91983056000169_154901_v1.zip",
+      "package_sha256": "4e5788488dfe3bc100f669901c4e25fdc34a5c4108e3f8f904a5bac98b596741",
+      "pdf_member": "154901_007870_14112026230919.pdf",
+      "pdf_sha256": "c78e7de024a79ee5c99ab939ce0e59768d1c4a9e477fe5e55513588695975fc6",
+      "pages": 113,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/91983056000169_154901_v1.txt",
+      "text_sha256": "163f20bef9a040c576660e8fc8a3da4fe1ba4b5149650162370d5f664005e4d8",
+      "matching_pages": [
+        12,
+        13,
+        19,
+        24,
+        25,
+        26,
+        51,
+        57,
+        98
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "6388",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "6388"
+      },
+      "xml_company": {
+        "CodigoCvm": "007870",
+        "RazaoSocialEmpresa": "KEPLER WEBER S.A.",
+        "CnpjEmpresa": "91983056000169",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>179720</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>179720</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>6388</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>6388</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "007870DFP31-12-2025v1.xml"
+    },
+    {
+      "cnpj": "92754738000162",
+      "name": "LOJAS RENNER S.A.",
+      "tickers": [
+        "LREN3"
+      ],
+      "expected": {
+        "cnpj": "92754738000162",
+        "cvm": "008133",
+        "document_id": "155117",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "2"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155117",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_92754738000162_155117_v2.zip",
+      "package_sha256": "c1be98efb30820ec2e2fbbf5c57a0de8411d9fdf1bdf7b4a943e0059c883aadf",
+      "pdf_member": "155117_008133_14112026230957.pdf",
+      "pdf_sha256": "09afb9455836892fc413b47bb148c3c971835e87a15eb360aed2b38319f3d03b",
+      "pages": 133,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/92754738000162_155117_v2.txt",
+      "text_sha256": "0315ab678966dcebff1ee9d9b7f714fd791dc395adc5b509e3482f02d90fccee",
+      "matching_pages": [
+        13,
+        14,
+        15,
+        28,
+        29,
+        30,
+        42,
+        110,
+        111
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "24646",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "24646"
+      },
+      "xml_company": {
+        "CodigoCvm": "008133",
+        "RazaoSocialEmpresa": "LOJAS RENNER S.A.",
+        "CnpjEmpresa": "92754738000162",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>1006845</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>1006845</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>24646</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>24646</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "008133DFP31-12-2025v2.xml"
+    },
+    {
+      "cnpj": "96418264021802",
+      "name": "LOJAS QUERO QUERO S.A.",
+      "tickers": [
+        "LJQQ3"
+      ],
+      "expected": {
+        "cnpj": "96418264021802",
+        "cvm": "025038",
+        "document_id": "155058",
+        "type": "DFP",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155058&numVersao=1&numProtocolo=025038DFP311220250100155058-76&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_96418264021802_155058_v1.zip",
+      "package_sha256": "4ed62fa1c9f73341b6e8b756a8491236688284358652d1a6bf89427618a6e166",
+      "pdf_member": "155058_025038_14112026231004.pdf",
+      "pdf_sha256": "58a0222feba8926abed7079f547113564a44dd25429e5e1459eae84f2ecc5bc6",
+      "pages": 117,
+      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/96418264021802_155058_v1.txt",
+      "text_sha256": "265326458c3bfbcf645348f6db41e9c1509885eb71c661d8f9e0615ac9afb7bf",
+      "matching_pages": [
+        12,
+        13,
+        14,
+        24,
+        25,
+        26,
+        91,
+        94
+      ],
+      "original_parser_issue": "pagina_capital_ausente_ou_nao_univoca",
+      "raw_xml_capital": {
+        "Ordinarias": "0",
+        "Preferenciais": "0",
+        "QtdeTotalAcoes": "0"
+      },
+      "xml_company": {
+        "CodigoCvm": "025038",
+        "RazaoSocialEmpresa": "Lojas Quero Quero S.A.",
+        "CnpjEmpresa": "96418264021802",
+        "TipoEmpresa": "1"
+      },
+      "xml_share_scale": "2",
+      "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>206917</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>206917</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      ",
+      "xml_member": "025038DFP31-12-2025v1.xml"
+    }
+  ]
+}

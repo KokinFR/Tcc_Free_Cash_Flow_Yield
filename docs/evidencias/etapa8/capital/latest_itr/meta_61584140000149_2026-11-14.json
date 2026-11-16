@@ -1,0 +1,76 @@
+{
+  "cnpj": "61584140000149",
+  "name": "REDE ENERGIA PARTICIPAÇÕES S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "61584140000149",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "REDE ENERGIA PARTICIPAÇÕES S.A.",
+    "CD_CVM": "003190",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155330",
+    "DT_RECEB": "2026-03-12",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155330",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "003190"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "requested_date": "2026-11-14",
+  "collected_at": "2026-11-15T02:22:26.051871+00:00",
+  "role": "market_capital_position_only",
+  "numerator_changed": false,
+  "temporal_transport_proven": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMzE5MCIsImxhbmd1YWdlIjoicHQtYnIiLCJzdGF0dXMiOnRydWUsInllYXIiOiIyMDI2IiwidHlwZVJlcG9ydCI6IjMifQ==",
+    "file": "docs/evidencias/etapa8/capital/latest_itr/index_61584140000149_2026-11-14.json",
+    "sha256": "6a6561d9585d4bb316d3bad5dad5f8412fc3a26aa9c83341589cbd3f0ce5b873"
+  },
+  "expected": {
+    "cnpj": "61584140000149",
+    "cvm": "003190",
+    "document_id": "162230",
+    "type": "ITR",
+    "reference": "2026-09-30",
+    "version": "1"
+  },
+  "filing": {
+    "company": {
+      "codeCVM": "003190",
+      "companyName": "REDE ENERGIA PARTICIPAÇÕES S.A.",
+      "tradingName": "REDE ENERGIA"
+    },
+    "dateReference": "30/09/2026",
+    "delivery": "Apresentação",
+    "deliveryDate": "10/11/2026 18:19:38",
+    "status": "Ativo",
+    "category": "ITR-Informações Trimestrais",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=162230",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162230&numVersao=1&numProtocolo=003190ITR300920260100162230-74&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-11-10T18:19:38",
+    "dateTimeReference": "2026-09-30T00:00:00",
+    "tradingName": "REDE ENERGIA PARTICIPAÇÕES S.A."
+  },
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162230&numVersao=1&numProtocolo=003190ITR300920260100162230-74&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+  "path": "docs/evidencias/etapa8/capital/latest_itr/itr_61584140000149_162230_v1_90bcac58162c.zip",
+  "sha256": "90bcac58162cffb6d1f6cbb569185e4573aa4b16a796c733f32011d38fddb8a1",
+  "bytes": 6210061,
+  "http_status": 200,
+  "members": [
+    "003190ITR30-09-2026v1.xml",
+    "162230_003190_14112026232240.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraITR.xml"
+  ],
+  "status": "package_obtained"
+}

@@ -1,0 +1,83 @@
+{
+  "cnpj": "15141799000103",
+  "name": "CIA FERRO LIGAS DA BAHIA - FERBASA",
+  "annual_document": {
+    "CNPJ_CIA": "15141799000103",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "CIA FERRO LIGAS DA BAHIA - FERBASA",
+    "CD_CVM": "003069",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155153",
+    "DT_RECEB": "2026-03-06",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155153",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "003069"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T10:58:06.000657+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155153&numVersao=1&numProtocolo=003069DFP311220250100155153-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T10:58:11.494535+00:00",
+      "status": 200,
+      "bytes": 7211441,
+      "sha256": "93191fcbaa49fd89865583c0d87f95d9124d253d5191e6c54b29a386068482ea",
+      "file": "docs/evidencias/etapa10/coverage/annual/raw_15141799000103_155153_attempt1_93191fcbaa49.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "15141799000103",
+    "cvm": "003069",
+    "document_id": "155153",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMzA2OSIsImxhbmd1YWdlIjoicHQtYnIiLCJzdGF0dXMiOnRydWUsInllYXIiOiIyMDI2IiwidHlwZVJlcG9ydCI6IjQifQ==",
+    "status": 200,
+    "file": "docs/evidencias/etapa10/coverage/annual/index_15141799000103_2026.json",
+    "sha256": "6ec61b65d65363d7e349f532f08cb03d0c8f19dc9e3c6ceb920ca6e6b2e90bf5"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "003069",
+      "companyName": "CIA FERRO LIGAS DA BAHIA - FERBASA",
+      "tradingName": "FERBASA"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "06/03/2026 18:39:07",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155153",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155153&numVersao=1&numProtocolo=003069DFP311220250100155153-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-06T18:39:07",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "CIA FERRO LIGAS DA BAHIA - FERBASA"
+  },
+  "members": [
+    "003069DFP31-12-2025v1.xml",
+    "155153_003069_15112026075829.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa10/coverage/annual/dfp_15141799000103_155153_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155153&numVersao=1&numProtocolo=003069DFP311220250100155153-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "93191fcbaa49fd89865583c0d87f95d9124d253d5191e6c54b29a386068482ea",
+  "bytes": 7211441
+}

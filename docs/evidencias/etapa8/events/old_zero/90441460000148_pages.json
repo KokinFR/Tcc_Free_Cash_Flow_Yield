@@ -1,0 +1,346 @@
+{
+  "source": {
+    "cnpj": "90441460000148",
+    "name": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+    "annual_document": {
+      "CNPJ_CIA": "90441460000148",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+      "CD_CVM": "022780",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155736",
+      "DT_RECEB": "2026-03-26",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155736",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "022780"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "source_file": "docs/evidencias/etapa5/historical/annual_90441460000148_202512.pdf",
+    "sha256": "b5f58233de2fd37a27bec6a8831f29c8cf1a4d4b361ac722a1899ff258b6619c",
+    "pages": [
+      44,
+      45,
+      46,
+      47
+    ],
+    "excerpt": "90441460000148_annual_excerpt.txt",
+    "status": "extracted",
+    "sources": [
+      {
+        "kind": "annual_capital_note",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1496186&numSequencia=1020892&numVersao=1",
+        "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1496186&numSequencia=1020892&numVersao=1",
+        "file": "../../etapa5/historical/annual_90441460000148_202512.pdf",
+        "sha256": "b5f58233de2fd37a27bec6a8831f29c8cf1a4d4b361ac722a1899ff258b6619c",
+        "pages": [
+          45
+        ],
+        "reference": "2025-12-31",
+        "disclosed_at": "2026-03-26",
+        "ipe_protocol": "022780IPE311220250115988713-07",
+        "version": "1"
+      }
+    ]
+  },
+  "document": {
+    "CNPJ_CIA": "90441460000148",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+    "CD_CVM": "022780",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155736",
+    "DT_RECEB": "2026-03-26",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155736",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "022780"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "class_positions": [
+    {
+      "class_id": "ON",
+      "kind": "ON",
+      "ticker": "UCAS3",
+      "tradable": null,
+      "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+      "identity_conflict": false,
+      "issued": 66086364,
+      "issued_exact": "66086364",
+      "treasury": 0,
+      "treasury_exact": "0",
+      "outstanding": 66086364,
+      "outstanding_exact": "66086364",
+      "precision": "exact_cross_source",
+      "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+      "quantity_location": "DFP composição de capital ID155736 e FRE ID157324 / capital ID350995",
+      "position_date": "2025-12-31",
+      "position_valid_to": "2025-12-31",
+      "position_basis": null,
+      "position_time": null,
+      "position_timezone": null,
+      "price": 1.409999966621399,
+      "price_date": "2025-12-30",
+      "price_provider": "yfinance",
+      "price_source": "https://finance.yahoo.com/quote/UCAS3.SA/history/",
+      "currency": "BRL",
+      "adjusted": false,
+      "value_exact": "93181771.034129624503236",
+      "quote_requested_date": "2025-12-31",
+      "quote_collected_at": "2026-11-13T17:08:51.415861+00:00",
+      "adjustment_basis": "reconstructed_trade_date",
+      "unit_evidence": {
+        "method": "exact_cross_source_counts",
+        "dfp_raw": {
+          "CNPJ_CIA": "90.441.460/0001-48",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "66086364",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "66086364",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        },
+        "fre_records": [
+          {
+            "CNPJ_Companhia": "90.441.460/0001-48",
+            "Data_Referencia": "2025-12-31",
+            "Versao": "4",
+            "ID_Documento": "157324",
+            "Nome_Companhia": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+            "ID_Capital_Social": "350995",
+            "Tipo_Capital": "Capital Emitido",
+            "Data_Autorizacao_Aprovacao": "2012-04-25",
+            "Valor_Capital": "187708920.96",
+            "Prazo_Integralizacao": "",
+            "Quantidade_Acoes_Ordinarias": "66086364",
+            "Quantidade_Acoes_Preferenciais": "0",
+            "Quantidade_Total_Acoes": "66086364"
+          },
+          {
+            "CNPJ_Companhia": "90.441.460/0001-48",
+            "Data_Referencia": "2025-12-31",
+            "Versao": "4",
+            "ID_Documento": "157324",
+            "Nome_Companhia": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+            "ID_Capital_Social": "350997",
+            "Tipo_Capital": "Capital Integralizado",
+            "Data_Autorizacao_Aprovacao": "2012-04-25",
+            "Valor_Capital": "187708920.96",
+            "Prazo_Integralizacao": "",
+            "Quantidade_Acoes_Ordinarias": "66086364",
+            "Quantidade_Acoes_Preferenciais": "0",
+            "Quantidade_Total_Acoes": "66086364"
+          }
+        ],
+        "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+        "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+      },
+      "position_records": [
+        {
+          "cnpj": "90441460000148",
+          "document_id": "155736",
+          "reference": "2025-12-31",
+          "version": "1",
+          "position_date": "2025-12-31",
+          "valid_from": "2025-12-31",
+          "valid_to": "2025-12-31",
+          "class_id": "ON",
+          "kind": "ON",
+          "issued": 66086364,
+          "treasury": 0,
+          "scale": "1",
+          "precision": "exact_cross_source",
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155736 e FRE ID157324 / capital ID350995",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "90.441.460/0001-48",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "66086364",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "66086364",
+              "QT_ACAO_ORDIN_TESOURO": "0",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "0"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "90.441.460/0001-48",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "4",
+                "ID_Documento": "157324",
+                "Nome_Companhia": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+                "ID_Capital_Social": "350995",
+                "Tipo_Capital": "Capital Emitido",
+                "Data_Autorizacao_Aprovacao": "2012-04-25",
+                "Valor_Capital": "187708920.96",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "66086364",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "66086364"
+              },
+              {
+                "CNPJ_Companhia": "90.441.460/0001-48",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "4",
+                "ID_Documento": "157324",
+                "Nome_Companhia": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+                "ID_Capital_Social": "350997",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2012-04-25",
+                "Valor_Capital": "187708920.96",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "66086364",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "66086364"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "ingestion_mode": "automatic_cvm_reconciliation",
+          "capital_record_id": "8f3db373435730ee58e78b34300ea0283334f40ad5237a66430793922ac64ffc"
+        }
+      ],
+      "quantity_conflict": null,
+      "quantity_conflict_reason": null,
+      "source_reference": null,
+      "capital_document_id": null,
+      "capital_document_type": null,
+      "capital_document_version": null,
+      "position_sources": [
+        {
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155736 e FRE ID157324 / capital ID350995",
+          "record_id": "8f3db373435730ee58e78b34300ea0283334f40ad5237a66430793922ac64ffc",
+          "capital_document_id": null,
+          "source_reference": null
+        }
+      ],
+      "quantity_sources": [
+        {
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155736 e FRE ID157324 / capital ID350995",
+          "record_id": "8f3db373435730ee58e78b34300ea0283334f40ad5237a66430793922ac64ffc",
+          "capital_document_id": null,
+          "source_reference": null
+        }
+      ],
+      "conflict_dates": null,
+      "provider_status": null
+    }
+  ],
+  "pages": [
+    {
+      "page": 13,
+      "terms": [
+        "fluxo de caixa"
+      ],
+      "text": "Página 11 de 14\r\nFluxo de caixa\r\nApesar do prejuízo líquido no ano, o fluxo de caixa das atividades operacionais atingiu R$ 23,4 milhões, \r\n(-21,3%), enquanto as disponibilidades geradas pelas atividades operacionais atingiram R$ 26,7 \r\nmilhões, (+99%). Os principais movimentos para a geração de caixa foram: compensação de tributos,\r\ncom crédito extraordinário, gerados ao longo do ano e os adiantamentos de clientes. Esses foram \r\nsignificativamente superiores aos de 2024 devido à dinâmica dos repasses de preço realizados ao longo \r\ndo ano, que ocorreram entre o terceiro e o quarto trimestre, enquanto em 2024, tivemos um repasse \r\nde preços no primeiro trimestre. Seguimos com investimentos consideráveis em ativos imobilizados. \r\nJá nas atividades de financiamento, concluímos a captação dos recursos aprovados junto à FINEP. Essa \r\noperação totalizou R$ 66 milhões, com R$ 49,2 milhões, da primeira tranche, captados em 2023 e o \r\nremanescente, segunda e terceira tranche, R$ 16,8 milhões, concluídas em 2025. Captamos também \r\nR$ 35,0 milhões junto ao BNDES no âmbito do Programa Brasil Soberano do Governo Federal, \r\nconforme Fato Relevante divulgado em 15 de outubro e R$ 10,0 milhões no âmbito do Programa de \r\nApoio às Empresas Gaúchas Exportadoras, conforme Fato Relevante divulgado em 11 de dezembro.\r\nFluxo de caixa 2024 2025 Δ\r\nFluxo de caixa das atividades operacionais 29.705 23.377 -21,3%\r\nVariação nos ativos e passivos (16.248) 3.357 -120,7%\r\nDisponibilidades geradas pelas atividades operacionais 13.457 26.734 +98,7%\r\nFluxo de caixa nas atividades de investimento (47.852) (37.677) -21,3%\r\nFluxo de caixa gerado nas atividades de financiamento 1.577 41.306 +2519%\r\nEfeito da variação cambial no caixa e equivalentes de caixa (1.767) 2.566 -245,2%\r\nAumento (redução) de caixa e aplicações financeiras (34.585) 32.929 -195,2%\r\nEndividamento\r\nEndividamento 31/12/2025 31/12/2024\r\nDívida de Curto Prazo 12.078 1.577 \r\nDívida de Longo Prazo 123.077 70.831 \r\nDívida Bruta 135.155 72.408 \r\nCaixa e Equivalentes de Caixa 38.944 10.341 \r\nAplicações Financeiras 29.173 24.847 \r\nDisponibilidades 68.117 35.188 \r\nDívida Líquida / (Caixa excedente) 67.038 37.220 \r\nEBITDA UDM 7.252 17.808 \r\nDívida Líquida/EBITDA 9,24 x 2,09 x\r\nEmpréstimos Cronograma de Amortização\r\nOperação¹ Indexador Taxa de Juros \r\n(a.a.)\r\nVencimento \r\nFinal Total 2026 2027 2028 2029 2030 2031 até o \r\nvencimento\r\nFINEP TR+ 3,30% out/33 65.844 9.690 9.530 9.530 9.530 9.530 18.034 \r\nNota Comercial IPCA+ 12,01% ago/44 23.959 486 452 506 567 635 21.313 \r\nBNDES Pré-fixado 5,50% out/30 35.401 1.872 8.747 8.747 8.747 7.288 - \r\nBRDE IPCA+ 4,00% dez/30 9.951 30 2.500 2.500 2.500 2.421 - \r\nTotal 135.155 12.078 21.229 21.283 21.344 19.874 39.347 \r\n¹ Todas as operações em moeda nacional"
+    },
+    {
+      "page": 15,
+      "terms": [
+        "capital social"
+      ],
+      "text": "Página 13 de 14\r\nEm atendimento à Lei nº 6.404, de 15 de dezembro de 1976 (Lei das Sociedades por Ações), \r\nespecificamente ao disposto no art. 133, § 6º, incluído pela Lei nº 15.177, de 2025, a Unicasa presta as \r\nseguintes informações considerando os funcionários do Brasil: \r\nCategorias Número de Mulheres Percentual de Mulheres\r\n2024 2025 2024 2025\r\nConselho de Administração 1 1 20,0% 20,0%\r\nDiretoria Estatutária 0,0% 0,0%\r\nGerência/Coordenação 9 11 32,1% 35,5%\r\nSuperior 34 44 57,6% 65,7%\r\nTécnico 54 58 58,1% 58,0%\r\nOperacional 128 157 44,6% 46,7%\r\nAdministrativo 22 24 81,5% 85,7%\r\nAprendizes 8 11 42,1% 52,4%\r\nTotal 256 306 49,0% 51,8%\r\nCategorias Relação Salarial de Mulheres\r\n2024 2025\r\nConselho de Administração N/A¹ N/A¹\r\nDiretoria Estatutária 0,0% 0,0%\r\nGerência/Coordenação 78,5% 84,1%\r\nSuperior 87,7% 91,3%\r\nTécnico 91,8% 92,4%\r\nOperacional 87,2% 86,9%\r\nAdministrativo 94,3% 96,3%\r\nAprendizes 100,0% 100,0%\r\nTotal 78,0% 82,6%\r\n¹A integrante do Conselho de Administração renunciou à remuneração.\r\nFATOS ADMINISTRATIVOS\r\nNo dia 02 de junho de 2025, comunicamos, via Comunicado ao Mercado, a renúncia do Diretor \r\nIndustrial, cargo que permanece vago até o momento.\r\nMERCADO DE CAPITAIS\r\nNo encerramento do exercício social de 2025, a ação da Companhia, UCAS3, estava cotada a R$ 1,41, \r\no que representa um valor de mercado de cerca de R$ 93,2 milhões, 25,8% menor do que no \r\nencerramento do exercício social de 2024, quando o valor de mercado foi R$ 173,8 milhões e UCAS3\r\nestava cotada R$ 1,90. No ano, foram negociadas 17,6 milhões de ações em cerca de 147,1 mil negócios\r\ncom volume financeiro de R$ 25,9 milhões. Na média diária, foram realizados 588 negócios envolvendo\r\n70 mil ações com volume financeiro de R$ 103 mil. \r\nAs ações da Unicasa estão listadas no Novo Mercado, segmento da B3 que reúne companhias com o \r\nmais elevado nível de governança corporativa. O capital social da Unicasa está dividido em 66.086.364 \r\nde ações das quais, aproximadamente, 44,4% estão em circulação. O valor patrimonial da ação no \r\nencerramento do exercício social de 2025 é de R$ 2,73."
+    },
+    {
+      "page": 17,
+      "terms": [
+        "mutacoes do patrimonio",
+        "fluxos de caixa"
+      ],
+      "text": "www.pwc.com.br\r\nPricewaterhouseCoopers Auditores Independentes Ltda.\r\nAv. Carlos Gomes, 1122, Condomínio Carlos Gomes \r\nSquare, Torre A, Sala 1203, Porto Alegre, RS, \r\nBrasil, 90470-282\r\nT: +55 (11) 4004-8000\r\nRelatório do auditor independente \r\nsobre as demonstrações financeiras\r\nindividuais e consolidadas\r\nAos Administradores e Acionistas\r\nUnicasa Indústria de Móveis S.A.\r\nOpinião\r\nExaminamos as demonstrações financeiras individuais da Unicasa Indústria de Móveis S.A.\r\n(\"Companhia\"), que compreendem os balanços patrimoniais em 31 de dezembro de 2025 e as \r\nrespectivas demonstrações de resultados, dos resultados abrangentes, das mutações do \r\npatrimônio líquido e dos fluxos de caixa para o exercício findo nessa data, assim como as \r\ndemonstrações financeiras consolidadas da Companhia e suas controladas (\"Consolidado\"), \r\nque compreendem os balanços patrimoniais consolidados em 31 de dezembro de 2025 e as \r\nrespectivas demonstrações consolidadas de resultados, dos resultados abrangentes, das \r\nmutações do patrimônio líquido e dos fluxos de caixa para o exercício findo nessa data, bem \r\ncomo as correspondentes notas explicativas, incluindo as políticas contábeis materiais e \r\noutras informações elucidativas.\r\nEm nossa opinião, as demonstrações financeiras acima referidas apresentam \r\nadequadamente, em todos os aspectos relevantes, a posição patrimonial e financeira da \r\nCompanhia e da Companhia e suas controladas em 31 de dezembro de 2025, o desempenho \r\nde suas operações e os seus respectivos fluxos de caixa, bem como o desempenho consolidado \r\nde suas operações e os seus fluxos de caixa consolidados para o exercício findo nessa data, de \r\nacordo com as práticas contábeis adotadas no Brasil e as normas contábeis internacionais \r\n(IFRS Accounting Standards) emitidas pelo International Accounting Standards \r\nBoard (IASB).\r\nBase para opinião\r\nNossa auditoria foi conduzida de acordo com as normas brasileiras e internacionais de \r\nauditoria. Nossas responsabilidades, em conformidade com tais normas, estão descritas na \r\nseção intitulada \"Responsabilidades do auditor pela auditoria das demonstrações financeiras\r\nindividuais e consolidadas\". Somos independentes em relação à Companhia e suas \r\ncontroladas, de acordo com os princípios éticos relevantes previstos no Código de Ética \r\nProfissional do Contador e nas normas profissionais emitidas pelo Conselho Federal de \r\nContabilidade, aplicáveis a auditorias de demonstrações financeiras de entidades de interesse \r\npúblico no Brasil, e cumprimos com as demais responsabilidades éticas conforme essas \r\nnormas. Acreditamos que a evidência de auditoria obtida é suficiente e apropriada para \r\nfundamentar nossa opinião."
+    },
+    {
+      "page": 23,
+      "terms": [
+        "capital social"
+      ],
+      "text": "UNICASA INDÚSTRIA DE MÓVEIS S.A. \r\nBalanços patrimoniais – cont. \r\nEm 31 de dezembro de 2025 e 2024 \r\n(Em milhares de Reais) \r\nControladora Consolidado \r\nNota 31/12/2025 31/12/2024 31/12/2025 31/12/2024 \r\nPassivo \r\nPassivo Circulante \r\n Empréstimos e Financiamentos 15 12.078 1.577 12.078 1.577 \r\n Arrendamentos a pagar 16 - - 3.717 4.323 \r\n Fornecedores 7.359 8.412 8.506 8.654 \r\n Obrigações tributárias 1.330 2.464 1.393 2.506 \r\n Juros sobre o capital próprio a pagar 20.d - 10.546 - 10.546 \r\n Salários e encargos sociais 6.714 5.824 6.742 5.841 \r\n Passivos contratuais 18 38.675 29.396 50.819 38.264 \r\n Outros passivos circulantes 19 3.213 2.305 3.923 3.101 \r\n Total do passivo circulante 69.369 60.524 87.178 74.812 \r\n \r\nNão circulante \r\n Empréstimos e Financiamentos 15 123.077 70.831 123.077 70.831 \r\n Arrendamentos a pagar 16 - - 17.139 23.376 \r\n Provisões 17.a 6.073 4.178 6.073 4.178 \r\n Imposto de renda e contribuição social diferidos 14 - 776 - 776 \r\n Outros passivos não circulantes 19 1.183 620 1.183 620 \r\n Total do passivo não circulante 130.333 76.405 147.472 99.781 \r\n \r\nPatrimônio líquido \r\n Capital social 20.a 147.000 147.000 147.000 147.000 \r\n Reserva legal 20.b 5.966 5.966 5.966 5.966 \r\n Reserva de lucros 20.b 26.217 37.766 26.217 37.766 \r\n Ajustes Acumulados de Conversão 20.c 1.230 1.650 1.230 1.650 \r\n Total do patrimônio líquido 180.413 192.382 180.413 192.382 \r\n \r\nTotal do Passivo e Patrimônio líquido 380.115 329.311 415.063 366.975 \r\n \r\nAs notas explicativas da Administração são parte integrante das demonstrações financeiras individuais e consolidadas. "
+    },
+    {
+      "page": 26,
+      "terms": [
+        "capital social",
+        "mutacoes do patrimonio"
+      ],
+      "text": "UNICASA INDÚSTRIA DE MÓVEIS S.A. \r\nDemonstrações das mutações do patrimônio líquido \r\nExercícios findos em 31 de dezembro de 2025 e 2024 \r\n(Valores expressos em milhares de Reais) \r\nReserva de lucros \r\nNota Capital Social \r\nReserva \r\nLegal \r\nRetenção de \r\nLucros \r\nResultados \r\nAcumulados \r\nOutros Resultados \r\nabrangentes Total \r\nSaldos em 31 de dezembro de 2023 147.000 5.343 37.941 - (289) 189.995 \r\nLucro líquido do exercício - - 12.449 - 12.449 \r\nDestinação do lucro: \r\nReserva legal 20.b - 623 - (623) - - \r\nRetenção de Lucros 20.b - - (175) 175 - - \r\nDistribuição de dividendos na forma de JSCP (Min. obrigatório) 20.d - - - (2.956) - (2.956) \r\nDistribuição de dividendos na forma de JSCP (Adicional) 20.d - - - (9.045) - (9.045) \r\nOutros Resultados Abrangentes: 20.c \r\nAjustes de conversão do exercício - - - - 1.939 1.939 \r\nSaldos em 31 de dezembro de 2024 147.000 5.966 37.766 - 1.650 192.382 \r\nPrejuízo líquido do exercício - - - (11.549) - (11.549) \r\nDestinação do lucro: \r\nReserva legal 20.b - - - - - - \r\nRetenção de Lucros 20.b - - (11.549) 11.549 - - \r\nOutros Resultados Abrangentes: 20.c \r\nAjustes de conversão do exercício - - - - (420) (420) \r\nSaldos em 31 de dezembro de 2025 147.000 5.966 26.217 - 1.230 180.413 "
+    },
+    {
+      "page": 27,
+      "terms": [
+        "fluxos de caixa",
+        "fluxo de caixa"
+      ],
+      "text": "UNICASA INDÚSTRIA DE MÓVEIS S.A. \r\nDemonstrações dos fluxos de caixa \r\nExercícios findos em 31 de dezembro de 2025 e 2024 \r\n(Valores expressos em milhares de Reais) \r\n Controladora Consolidado \r\nFluxo de caixa das atividades operacionais: Nota 31/12/2025 31/12/2024 31/12/2025 31/12/2024 \r\n(Prejuízo) lucro líquido do exercício (11.549) 12.449 (11.549) 12.449 \r\n Ajuste para conciliar o resultado: Depreciação e amortização 12 e 13 12.037 8.429 17.958 14.235 \r\nImposto de Renda e Contribuição Social 14 (1.476) 1.211 (581) (1.863) \r\nJuros sobre empréstimos 15 7.727 3.718 7.727 3.718 \r\nVariação cambial – clientes 5 2.743 (3.267) 2.743 (3.267) \r\nProvisão para riscos trabalhistas, tributários, cíveis 17 1.895 (1.040) 1.895 (1.040) \r\nProvisão para obsolescência 6 682 546 682 546 \r\nPerdas esperadas com créditos de devedores \r\nduvidosos \r\n5 2.626 1.059 2.626 1059 \r\nVariação Cambial – fornecedores - (589) 801 (589) 801 \r\nOutras provisões - 100 (431) 6 24 \r\nBaixas líquidas do ativo imobilizado e intangível 12 e 13 494 2.135 2.459 3.043 \r\nResultado de equivalência patrimonial 11 16.040 7.552 - - 30.730 33.162 23.377 29.705 \r\nDecréscimo (acréscimo) em ativos: Contas a receber de clientes 5 399 (8.396) (5.993) (3.728) \r\n Estoques 6 (3.537) 1.067 (3.854) 1.090 \r\n Impostos a recuperar 9 3.677 (4.082) 3.673 (1.963) \r\n Empréstimos concedidos 8 (3.467) 813 (3.467) 813 \r\n Outros ativos circulantes e não circulantes \r\n10 e \r\n17.b (461) 1.819 (1.420) (145) \r\n Ativos não circulantes mantidos para venda 287 (780) 287 (780) \r\n \r\n(Decréscimo) acréscimo em passivos: \r\n Fornecedores - (464) 1.356 441 1.299 \r\n Passivos contratuais 18 9.279 (8.424) 12.555 (8.582) \r\n Obrigações tributárias - (1.134) 740 (1.113) 763 \r\n Outros passivos circulantes e não circulantes 19 2.258 193 2.279 210 \r\nCaixa gerado (aplicado) nas atividades \r\noperacionais 37.567 17.468 26.765 18.682 \r\n Pagamento de imposto de renda e contribuição social 14 (31) (3.354) (31) (3.770) \r\n Pagamento de IRRF sobre JCP - (1.455) - (1.455) \r\nCaixa líquido gerado (aplicado) nas atividades \r\noperacionais 37.536 12.659 26.734 13.457 \r\n \r\nFluxo de caixa das atividades de investimento: Aplicações financeiras 4 (4.326) 18.826 (4.326) 18.826 \r\n Integralização de capital em controlada 11 (20.976) (24.278) - - \r\n Aquisições de imobilizado 12 (26.179) (27.091) (37.085) (46.658) \r\n Aquisições de intangível 13 (592) (1.194) (592) (1.194) \r\nCaixa líquido gerado (aplicado) nas atividades de \r\ninvestimento (52.073) (33.737) (42.003) (29.026) \r\n \r\nFluxo de caixa das atividades de financiamento: Captação de empréstimos 15 61.682 23.536 61.682 23.536 \r\n Pagamentos de empréstimos 15 (2.334) (4.853) (2.334) (4.853) \r\n Pagamento de juros sobre empréstimos 15 (4.328) (3.002) (4.328) (3.002) \r\n Pagamento de juros sobre o capital próprio 20.d (10.546) (11.672) (10.546) (11.672) \r\n Pagamento de arrendamento 16 - - (2.140) (1.210) \r\n Pagamento de juros sobre arrendamento 16 - - (1.028) (1.222) \r\nCaixa gerado (aplicado) nas atividades de \r\nfinanciamento 44.474 4.009 41.306 1.577 \r\n Efeito da variação cambial no caixa e equivalentes de \r\ncaixa - - 2.566 (1.767) \r\nAumento (redução) de caixa e equivalentes de caixa 29.937 (17.069) 28.603 (15.759) \r\n Demonstração da variação de Caixa e equivalentes de \r\ncaixa: No início do período 3 6.920 23.989 10.341 26.100 \r\n No final do período 3 36.857 6.920 38.944 10.341 \r\nAumento (redução) de caixa e equivalentes de caixa 29.937 (17.069) 28.603 (15.759) \r\n \r\nAs notas explicativas da Administração são parte integrante das demonstrações financeiras individuais e consolidadas. "
+    },
+    {
+      "page": 34,
+      "terms": [
+        "fluxos de caixa"
+      ],
+      "text": "UNICASA INDÚSTRIA DE MÓVEIS S.A. \r\nNotas explicativas da Administração sobre as demonstrações financeiras individuais e consolidadas \r\nExercícios findos em 31 de dezembro de 2025 e 2024 \r\n(Expressos em milhares de Reais, exceto quando indicado de outra forma) \r\n3. Caixas, equivalentes de caixa \r\nOs saldos de caixa e equivalentes de caixa não possuem restrições para uso, têm vencimento original de curto prazo, \r\nsão de alta liquidez e prontamente conversíveis em um montante conhecido de caixa e estão sujeitas a um \r\ninsignificante risco de mudança de valor. \r\n Controladora Consolidado \r\nIndexador 31/12/2025 31/12/2024 31/12/2025 31/12/2024 \r\n \r\nCaixa e bancos-moeda nacional 11.166 2.414 11.313 2.528 \r\nCaixa e bancos-moeda estrangeira - - 1.940 3.307 \r\nEquivalentes de caixa | CDB CDI 21.168 4.506 25.691 4.506 \r\nEquivalentes de caixa | Compromissadas CDI 4.523 - - - \r\nTotal 36.857 6.920 38.944 10.341 \r\n \r\n4. Aplicações financeiras \r\nA companhia prioriza segurança e liquidez na aplicação de recursos em instrumentos financeiros. São combinados \r\no grau de rating de crédito do produto específico e da instituição financeira que o emite. As aplicações são registradas \r\npelo valor de aquisição, atualizadas até a data dos balanços, aproximando-se de seu valor justo, não excedendo ao \r\nseu valor de mercado ou de realização \r\n Controladora Consolidado \r\nIndexador 31/12/2025 31/12/2024 31/12/2025 31/12/2024 \r\nModalidade \r\nCertificado de depósito bancário | CDB CDI 16.484 13.461 16.484 13.461 \r\nLetra Financeira CDI 12.689 11.386 12.689 11.386 \r\nTotal 29.173 24.847 29.173 24.847 \r\n \r\nAtivo Circulante 16.484 24.847 16.484 24.847 \r\nAtivo Não Circulante 12.689 - 12.689 - \r\n 29.173 24.847 29.173 24.847 \r\n \r\n5. Contas a receber de clientes \r\nRepresentam os valores a receber de clientes pela venda de mercadorias no curso normal das atividades da \r\nCompanhia, são acrescidas de variação cambial, quando aplicável, e posteriormente mensuradas ao custo \r\namortizado, deduzidos das provisões para perdas de crédito esperadas em contas a receber. Caso o prazo de \r\nrecebimento seja equivalente a um ano ou menos, são classificadas no ativo circulante, do contrário, estão \r\napresentadas no ativo não circulante. As transações de contas a receber de clientes foram ajustadas a seu valor \r\npresente, levando em consideração os fluxos de caixa das transações e a taxa de juros implícita dos respectivos \r\nativos. \r\nControladora Consolidado \r\n31/12/2025 31/12/2024 31/12/2025 31/12/2024 \r\nNo mercado nacional: \r\nDe terceiros 39.652 34.630 42.282 38.472 \r\nDe partes relacionadas (Nota 25) 132 71 132 71 \r\nNo mercado externo: De terceiros 4.665 5.078 4.665 5.078 \r\nDe partes relacionadas (Nota 25) 5.565 13.169 - - \r\nCheques a receber 546 546 546 546 \r\n 50.560 53.494 47.625 44.167 \r\n (-) Perdas de crédito esperadas (PPCE) (6.036) (3.410) (6.036) (3.410) \r\n(-) Ajuste a valor presente – AVP (1.255) (1.047) (1.255) (1.047) \r\n 43.269 49.037 40.334 39.710 \r\n Contas a receber de clientes – CP 29.033 36.180 26.098 26.853 \r\nContas a receber de clientes – LP 14.236 12.857 14.236 12.857 \r\n 43.269 49.037 40.334 39.710 \r\nOs prazos médios de recebimento, ponderados pelo prazo médio de vencimento do faturamento, em 31 de \r\ndezembro de 2025 e 31 de dezembro de 2024, foram de 36 e 37 dias, respectivamente. "
+    },
+    {
+      "page": 37,
+      "terms": [
+        "capital social",
+        "fluxo de caixa"
+      ],
+      "text": "UNICASA INDÚSTRIA DE MÓVEIS S.A. \r\nNotas explicativas da Administração sobre as demonstrações financeiras individuais e consolidadas \r\nExercícios findos em 31 de dezembro de 2025 e 2024 \r\n(Expressos em milhares de Reais, exceto quando indicado de outra forma) \r\n10. Outros ativos \r\nControladora Consolidado \r\n31/12/2025 31/12/2024 31/12/2025 31/12/2024 \r\nOutros ativos – circulante: Despesas antecipadas (a) 3.815 3.305 7.855 4.705 \r\n Adiantamentos e antecipações 973 1.033 1.023 2.344 \r\nTotal 4.788 4.338 8.878 7.049 \r\nOutros ativos – não circulante: Outros ativos (b) 42 48 3.347 3.774 \r\nTotal 42 48 3.347 3.774 \r\na) Refere-se principalmente a despesas de marketing e de comissões. \r\nEste valor se refere a caução de aluguel das lojas Dell Anno NYC e Miami. \r\n11. Investimentos em controladas \r\nO investimento em controlada é avaliado com base no método de equivalência patrimonial conforme CPC 18 (R2). \r\nOs principais saldos da controlada são os seguintes: \r\nUnicasa Comércio de Móveis Ltda Unicasa Holding, LLC \r\n31/12/2025 31/12/2024 31/12/2025 31/12/2024 \r\nAtivo circulante 255 216 8.036 10.720 \r\nAtivo não circulante 27.722 19.567 34.912 48.021 \r\nPassivo Circulante e não circulante 594 502 37.998 50.330 \r\nPatrimônio líquido 27.383 19.281 4.950 8.410 \r\nCapital social 46.499 38.299 39.865 30.033 \r\n \r\nUnicasa Comércio de Móveis Ltda Unicasa Holding, LLC \r\n31/12/2025 31/12/2024 31/12/2025 31/12/2024 \r\nReceita líquida 0 6 22.811 26.446 \r\nLucro líquido / (Prejuízo) do período na controlada (98) 128 (15.816) (7.930) \r\n% Participação 99,99% 99,99% 100,00% 100,00% \r\nEquivalência patrimonial antes das eliminações (98) 131 (15.816) (7.930) \r\nEfeito do lucro não realizado - - (126) 247 \r\nResultado de equivalência patrimonial (98) 131 (15.942) (7.683) \r\n A movimentação do investimento em controladas está demonstrada a seguir: \r\nControladora \r\n31/12/2025 31/12/2024 \r\nSaldo do investimento em controladas no início do exercício 27.198 8.533 \r\nIntegralização de capital na controlada (a) 20.976 24.278 \r\nResultado de equivalência patrimonial (16.040) (7.552) \r\nOutros resultados abrangentes (420) 1.939 \r\nSaldo do investimento em controladas no final do exercício 31.714 27.198 \r\na) Os Membros da Diretoria da Companhia, aprovaram o aumento do capital na controlada Unicasa Holding LLC, em 04 de setembro de 2025, \r\nno valor de (R$ 6.416), através da utilização do contas a receber da subsidiária Unicasa North América LLC. Em 17 de outubro de 2025 foi \r\naprovado o aumento do capital na controlada Unicasa Holding LLC, no valor de (R$ 6.360), através da utilização do contas a receber da \r\nsubsidiária Dell Anno Miami LLC. Embora as operações tenham envolvido fechamentos de câmbio entre as empresas do grupo, o efeito líquido \r\nno fluxo de caixa consolidado da companhia foi nulo. \r\n12. Imobilizado \r\nRegistrado ao custo de aquisição, formação ou construção, líquido de créditos de PIS/COFINS e ICMS e a \r\ncontrapartida está registrada como impostos a recuperar. Um item de imobilizado é baixado quando vendido ou \r\nquando nenhum benefício econômico futuro for esperado do seu uso ou venda. O ganho ou perda resultante da \r\nbaixa do ativo, calculado como sendo a diferença entre o valor líquido da venda e o valor contábil do ativo, são \r\nincluídos na demonstração do resultado do período em que o ativo for baixado. \r\n "
+    },
+    {
+      "page": 45,
+      "terms": [
+        "capital social",
+        "tesouraria"
+      ],
+      "text": "UNICASA INDÚSTRIA DE MÓVEIS S.A. \r\nNotas explicativas da Administração sobre as demonstrações financeiras individuais e consolidadas \r\nExercícios findos em 31 de dezembro de 2025 e 2024 \r\n(Expressos em milhares de Reais, exceto quando indicado de outra forma) \r\nA movimentação da provisão para riscos trabalhistas, tributários e cíveis está demonstrada a seguir: \r\nControladora e Consolidado \r\n31/12/2025 31/12/2024 \r\nSaldo no início do exercício 4.178 5.111 \r\nAdições 2.186 1.320 \r\nRecuperações / realizações (291) (2.253)\r\nSaldo no final do exercício 6.073 4.178 \r\n18. Passivos Contratuais \r\nSão valores recebidos antecipadamente dos revendedores exclusivos por conta do fornecimento futuro de \r\nmercadorias. \r\nControladora Consolidado \r\n31/12/2025 31/12/2024 31/12/2025 31/12/2024 \r\nPassivos Contratuais 38.675 29.396 50.819 38.264 \r\nTotal 38.675 29.396 50.819 38.264 \r\n19. Outros passivos \r\nControladora Consolidado \r\n31/12/2025 31/12/2024 31/12/2025 31/12/2024 \r\nOutros passivos - circulante: \r\n Outras provisões (a) 698 1.259 1.325 1.980\r\n Arrendamento – Leases (b) 431 475 431 475\r\n Outros passivos 2.084 803 2.167 878\r\n3.213 2.537 3.923 3.333\r\n \r\nOutros passivos – não circulante: \r\n Outras provisões (a) 661 - 661 - \r\n Arrendamento – Leases (b) 522 388 522 388 \r\n 1.183 388 1.183 388\r\na) Esse é composto por provisões de folha de pagamento e honorários advocatícios. \r\nb) Dentro do contexto da aplicação do CPC 06 (R2), a Companhia avaliou sua carteira de contratos e estes foram classificados na isenção \r\nda norma por se tratar de ativo de baixo valor. No exercício, foi reconhecido em despesa o montante de R$ 514 (R$ 489 em 31 de \r\ndezembro de 2024. \r\n20. Patrimônio líquido \r\na. Capital social \r\nO capital social da Companhia totaliza R$ 147.000 em 31 de dezembro de 2025 e 31 de dezembro de 2024, \r\ndividido em 66.086.364 ações ordinárias, nominativas e sem valor nominal. \r\nA seguir apresentamos a composição acionária da Companhia: \r\nAcionista 2025 31/12/2025 31/12/2024 \r\nAções ON % Ações ON % \r\nAlexandre Grendene Bartelle 27.569.065 41,72% 27.569.065 41,72% \r\nKelly Zietolie 598.116 0,91% 598.116 0,91% \r\nCamila Zietolie 2.144.636 3,25% 2.144.636 3,25% \r\nIsabela Zietolie 2.144.636 3,25% 2.144.636 3,25% \r\nLaura Zietolie 2.144.636 3,25% 2.144.636 3,25% \r\nRenata Vendruscolo Zietolie 2.144.637 3,25% 2.144.637 3,25% \r\nAdministradores 832.200 1,26% 832.200 1,26% \r\nAções em Tesouraria - - - - \r\nFree Float 28.508.438 43,14% 28.508.438 43,14% \r\nTotal 66.086.364 100% 66.086.364 100% "
+    },
+    {
+      "page": 46,
+      "terms": [
+        "capital social"
+      ],
+      "text": "UNICASA INDÚSTRIA DE MÓVEIS S.A. \r\nNotas explicativas da Administração sobre as demonstrações financeiras individuais e consolidadas \r\nExercícios findos em 31 de dezembro de 2025 e 2024 \r\n(Expressos em milhares de Reais, exceto quando indicado de outra forma) \r\nb. Reservas e retenção de lucros \r\nReserva legal \r\nÉ constituída em conformidade com a Lei das Sociedades por Ações e o Estatuto Social, à razão de 5% do lucro \r\nlíquido apurado em cada exercício até atingir o limite de 20% do capital social. O exercício de 2025 gerou prejuízo, \r\nassim não foi constituída a Reserva Legal. \r\nRetenção de Lucros \r\nA reserva retenção de lucros foi constituída nos termos do artigo 196 da Lei nº 6.404/76, tem a finalidade de \r\nassegurar investimentos em bens de ativo imobilizado, acréscimo de capital de giro e planos de expansão de sua \r\nrede. É formada com saldo do lucro do exercício ajustado, após dele deduzidos os dividendos mínimos \r\nobrigatórios, e terá como limite máximo montante que não poderá exceder, em conjunto com a reserva legal, o \r\ntotal do capital social. Em decorrência do prejuízo líquido apurado no exercício, a Administração proporá na \r\nAssembleia Geral Ordinária de Acionistas que o valor seja absorvido pela reserva de retenção de lucros, no \r\nmontante de R$11.549. A retenção de lucros acumulada até 31 de dezembro de 2025 é de R$ 26.217 (R$ 37.766 \r\nem 31 de dezembro de 2024). \r\nc. Outros resultados abrangentes \r\nCorresponde ao efeito acumulado de conversão cambial da moeda funcional para a moeda original das \r\ndemonstrações financeiras da controlada do exterior, apurados sobre os investimentos societários mantidos \r\nno exterior, avaliados pelo método de equivalência patrimonial. Esse efeito acumulado será revertido para o \r\nresultado do período como ganho ou perda, quando da alienação ou baixa do investimento. \r\nd. Dividendos e juros sobre capital próprio \r\nDe acordo com o estatuto social, o dividendo mínimo obrigatório é computado com base em 25% do lucro líquido \r\nremanescente do exercício após constituições das reservas previstas em lei. Em 31 de dezembro de 2025 não \r\nforam propostos dividendos e juros sobre o capital em razão da Companhia ter apresentado prejuízo. \r\ne. Resultado por ação \r\nConforme requerido pelo IAS 33/CPC 41 - Resultado por ação, as tabelas a seguir reconciliam o lucro aos \r\nmontantes usados para calcular o lucro por ação básico. \r\nResultado básico por ação \r\nPara os exercícios findos em 31 de dezembro de 2025 e 2024, a Companhia apresentou resultado por ação básico, \r\ncalculado mediante a divisão do lucro líquido do período pela média ponderada de ações em circulação, conforme \r\ndemonstrado abaixo: \r\nControladora e Consolidado \r\n2025 2024 \r\n(Prejuízo) lucro líquido do exercício (11.549) 12.449 \r\nMédia ponderada de ações ordinárias em circulação (em milhares) 66.086 66.086 \r\nResultado por ação – básico (R$) (0,1748) 0,1884 "
+    },
+    {
+      "page": 49,
+      "terms": [
+        "fluxos de caixa"
+      ],
+      "text": "UNICASA INDÚSTRIA DE MÓVEIS S.A. \r\nNotas explicativas da Administração sobre as demonstrações financeiras individuais e consolidadas \r\nExercícios findos em 31 de dezembro de 2025 e 2024 \r\n(Expressos em milhares de Reais, exceto quando indicado de outra forma) \r\nCONSOLIDADO Natureza operação Relacionamento 31/12/2025 31/12/2024 \r\nATIVO 132 71 \r\nContas a Receber de Clientes \r\nEven Construtora e Incorporadora S.A. Venda móveis Controlada por acionistas 6 - \r\nTelasul Indústria de Móveis S.A. Venda móveis Controlada por acionistas 120 - \r\nPessoas físicas Venda móveis Pessoas ligadas e profissionais \r\nchaves da Administração \r\n6 71 \r\nPASSIVO 23.959 23.160 \r\nEmpréstimos e Financiamentos \r\nMK NM Fundo de Investimento Multimercado \r\nCrédito Privado Investimento no Exterior \r\n Nota Comercial Controlada por acionistas 23.959 23.160 \r\n \r\n 31/12/2025 31/12/2024 \r\nRESULTADO (2.012) (641) \r\nReceita de vendas Even Construtora e Incorporadora S.A. Venda móveis Controlada por acionistas 1.734 498 \r\nGrendene S.A. Venda móveis Controlada por acionistas 2 - \r\nTelasul Indústria de Móveis S.A. Venda móveis Controlada por acionistas 120 - \r\nPessoas físicas Venda móveis Pessoas ligadas e profissionais \r\nchaves da Administração \r\n18 96 \r\nDespesa com Financiamento MK NM Fundo de Investimento Multimercado \r\nCrédito Privado Investimento no Exterior \r\nJuros Nota Comercial Controlada por acionistas (3.886) (1.235) \r\nAs operações envolvendo a Companhia e suas partes relacionadas, são efetuadas em condições acordadas entre \r\nas partes, que não diferem das condições normais de mercado. \r\nNão houve garantias prestadas ou recebidas em relação a quaisquer contas a receber ou a pagar. Em \r\ngarantia relativa à Nota Comercial, foi constituído um contrato de alienação fiduciária. Todos os saldos serão \r\nquitados em moeda corrente. \r\nRemuneração da Administração \r\nA Companhia pagou aos seus administradores (Diretoria Estatutária e Conselho de Administração), remuneração \r\nno valor total de R$ 3.160 no exercício findo em 31 de dezembro de 2025 (R$ 3.605 em 31 de dezembro de 2024). \r\nA Companhia não oferece as suas pessoas chave, benefícios de remuneração nas categorias de: (i) benefício pós￾emprego, (ii) benefício de longo prazo, (iii) benefício de rescisão de contrato de trabalho e (iv) remuneração \r\nbaseada em ações. \r\n26. Instrumentos financeiros \r\nA Companhia determina a classificação dos seus ativos e passivos financeiros no momento do seu reconhecimento \r\ninicial de acordo com o modelo de negócio no qual o ativo é gerenciado e suas respectivas características de fluxos \r\nde caixa contratuais, conforme o CPC 48/ IFRS 9. \r\nOs instrumentos financeiros da Companhia mensurados pelo custo amortizado, são mantidos com a finalidade de \r\nrecebimento ou pagamento de fluxos de caixa contratuais, que constituem principal e juros, registrados pelo seu \r\nvalor original e deduzidos de provisão para perdas e ajuste a valor presente quando aplicável. Os instrumentos \r\nfinanceiros e seus saldos em aberto em 31 de dezembro de 2025 e 31 de dezembro 2024, estão evidenciados a \r\nseguir: "
+    },
+    {
+      "page": 51,
+      "terms": [
+        "fluxos de caixa"
+      ],
+      "text": "UNICASA INDÚSTRIA DE MÓVEIS S.A. \r\nNotas explicativas da Administração sobre as demonstrações financeiras individuais e consolidadas \r\nExercícios findos em 31 de dezembro de 2025 e 2024 \r\n(Expressos em milhares de Reais, exceto quando indicado de outra forma) \r\nNão realizamos operações com instrumentos derivativos ou qualquer outro tipo de operação com propósito \r\nespeculativo. \r\nRisco de mercado \r\nO risco de mercado é o risco de que o valor justo dos fluxos de caixa futuros de um instrumento financeiro flutue \r\ndevido a variações nos preços de mercado. Os preços de mercado englobam três tipos de risco: risco de taxa de \r\njuros, risco cambial e risco de preço que pode ser de commodities, entre outros. Instrumentos financeiros afetados \r\npelo risco de mercado incluem empréstimos a receber e contas a pagar a fornecedores. \r\nI. Risco de taxa de juros \r\nRisco de taxas de juros é o risco de que o valor justo dos fluxos de caixa futuros de um instrumento financeiro flutue \r\ndevido a variações nas taxas de juros de mercado. A exposição da Companhia ao risco de mudanças nas taxas \r\nde juros de mercado refere-se, principalmente, às obrigações de longo prazo sujeitas a taxas de juros variáveis. \r\nPara mitigar o risco de taxa de juros dos empréstimos a pagar, a Companhia adota como prática, diversificar as \r\ncaptações de recursos em termos de taxas pré-fixadas ou pós-fixadas. Os rendimentos oriundos das aplicações \r\nfinanceiras, bem como as despesas financeiras provenientes dos empréstimos da Companhia, são afetados pelas \r\nvariações das taxas de juros, tais com TR, IPCA e CDI. \r\nII. Riscos cambiais \r\nContas a pagar e contas a receber em moeda estrangeira \r\nEm 31 de dezembro de 2025, a Companhia apresenta saldo no contas a receber por vendas ao mercado externo \r\nequivalente a USD 1.860 (em 31 de dezembro de 2024 equivalente a USD 2.947). No mesmo período, apresenta \r\no saldo de fornecedores do exterior de EUR 503 (EUR 739). \r\nOs resultados da Companhia estão suscetíveis à incidência de variações, em função dos efeitos da volatilidade da \r\ntaxa de câmbio sobre as transações atreladas às moedas estrangeiras, principalmente em operações de \r\nexportação de produtos. A Companhia ajusta a sua estrutura de custos e os seus preços de venda de forma a \r\nassimilar as oscilações de câmbio. \r\nSensibilidade a taxas de câmbio \r\nCom a finalidade de verificar a sensibilidade dos indexadores dos ativos e passivos em moeda estrangeira, com \r\nrepresentatividade, foram definidos dois cenários diferentes para analisar a sensibilidade sobre as oscilações da \r\ntaxa de câmbio. As composições dessa análise são a deterioração da taxa de câmbio em 25% e 50% em relação \r\nà taxa de câmbio de 31 de dezembro de 2025. Essas premissas foram definidas com base na expectativa da \r\nAdministração para as variações da taxa de câmbio nas datas de vencimento dos respectivos contratos sujeitos a \r\nestes riscos. \r\nContas a receber em moeda estrangeira \r\nCenários de Sensibilidade Saldo do contas a \r\nreceber - Dólar\r\nSaldo do contas a \r\nreceber - R$ Cotação Dólar Impactos no lucro antes da \r\ntributação\r\nCenário provável (valor contábil) 1.860 10.233 5,5018 - \r\nCenário possível - 25% 1.860 7.675 4,1264 (2.558) \r\nCenário possível - 50% 1.860 5.117 2,7509 (5.117) \r\nFornecedores em moeda estrangeira \r\nCenários de Sensibilidade Saldo do contas a \r\nreceber - EURO \r\nSaldo do contas \r\na receber - R$ Cotação EURO Impactos no lucro antes da \r\ntributação \r\nCenário provável (valor contábil) 503 3.253 6.4679 - \r\nCenário possível - 25% 503 4.067 8,0849 (813) \r\nCenário possível - 50% 503 4.880 9,7019 (1.627) "
+    },
+    {
+      "page": 53,
+      "terms": [
+        "capital social",
+        "fluxos de caixa"
+      ],
+      "text": "UNICASA INDÚSTRIA DE MÓVEIS S.A. \r\nNotas explicativas da Administração sobre as demonstrações financeiras individuais e consolidadas \r\nExercícios findos em 31 de dezembro de 2025 e 2024 \r\n(Expressos em milhares de Reais, exceto quando indicado de outra forma) \r\nVencimento 2026 2027 2028 2029 2030 2031 2032 até \r\nvencimento Total \r\nEmpréstimos Bancários - FINEP 9.690 9.530 9.530 9.530 9.530 9.530 8.504 65.844 \r\nNota Comercial Escritural 486 452 506 567 635 711 20.602 23.959 \r\nBanco Safra 1.872 8.747 8.747 8.747 7.288 - - 35.401 \r\nBRDE 30 2.500 2.500 2.500 2.421 - - 9.951 \r\nTotal 12.078 21.229 21.283 21.344 19.874 10.241 29.106 135.155 \r\nGestão do capital social\r\nA Companhia administra a estrutura do capital e a ajusta considerando as mudanças nas condições econômicas. \r\nA estrutura de capital decorre da escolha entre capital próprio (aportes de capital e retenção de lucros) e capital \r\nde terceiros que a Companhia faz para financiar suas operações. A administração tem como prática de \r\nfinanciamento o capital próprio gerado por sua atividade, e monitora seu endividamento de modo a otimizar seus \r\nfluxos de caixa e seu valor presente. Não houve alterações quanto aos objetivos, políticas ou processos durante o \r\nexercício findo em 31 de dezembro de 2025 e o exercício findo em 31 de dezembro de 2024. \r\nO índice de alavancagem financeiro está demonstrado a seguir: \r\nControladora Consolidado \r\n31/12/2025 31/12/2024 31/12/2025 31/12/2024 \r\nEmpréstimos e financiamentos 135.155 72.408 135.155 72.408 \r\n(-) Caixa e equivalente de caixa (36.857) (6.920) (38.944) (10.341) \r\n(-) Aplicações financeiras (29.173) (24.847) (29.173) (24.847) \r\n(Caixa excedente) / Dívida líquida 69.125 40.641 67.038 37.220 \r\n \r\n \r\nPatrimônio líquido 180.413 192.382 180.413 192.382 \r\nÍndice de alavancagem financeira 38,31% 21,12% 37,16% 19,34% \r\n28. Seguros\r\nA Companhia mantém apólices de seguros que, foram definidas por orientação de especialistas, contratando no \r\nmercado coberturas compatíveis com o seu porte e operação. As coberturas foram contratadas por montantes \r\nconsiderados suficientes pela administração para cobrir eventuais sinistros, considerando a natureza da sua \r\natividade, os riscos envolvidos em suas operações. As principais categorias de seguros estão demonstradas a \r\nseguir: \r\n Período de vigência \r\nCobertura De Até Moeda Importância segurada \r\nIncêndio, queda de raio, explosão e implosão 2025 2026 BRL 280.050\r\nResponsabilidade civil geral: \r\nNacional 2025 2026 BRL 45.000 \r\nProdutos exterior geral 2025 2026 BRL 55.000 \r\nResponsabilidade civil para administradores – D&O 2025 2026 BRL 35.000 \r\n29. Informação por segmento \r\nA Companhia tem como operações a industrialização e comercialização de móveis planejados. Os produtos da \r\nCompanhia, embora sejam destinados a diversos públicos, não são controlados e gerenciados pela \r\nAdministração (Diretores e conselho de administração) como segmentos independentes, sendo os resultados da \r\nCompanhia, administrados, monitorados e avaliados de forma integrada como um único segmento operacional. \r\nA receita bruta está apresentada líquida do IPI a seguir, conforme a segregação por marca e canal de vendas: \r\n Consolidado \r\n 2025 2024 \r\nMercado interno: \r\nExclusivas 188.591 183.140 \r\nMultimarca 23.486 21.786 \r\nUnicasa Corporate 14.700 9.262 \r\nOutras receitas 1.635 1.078 \r\n228.411 215.266 \r\nMercado externo: 56.948 53.543 \r\nTotal da receita bruta de vendas 285.359 268.809 \r\n "
+    }
+  ]
+}

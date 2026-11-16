@@ -1,0 +1,182 @@
+[
+  {
+    "name": "vlmo_2026.zip",
+    "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/VLMO/DADOS/vlmo_cia_aberta_2026.zip",
+    "http_status": 200,
+    "bytes": 594525,
+    "sha256": "059adb0746e6574bfe63807bcde732d1f200001bedd321f01824868a54a939b0",
+    "members": [
+      {
+        "name": "vlmo_cia_aberta_2026.csv",
+        "bytes": 1584781
+      },
+      {
+        "name": "vlmo_cia_aberta_con_2026.csv",
+        "bytes": 8563793
+      }
+    ],
+    "tables": [
+      {
+        "member": "vlmo_cia_aberta_2026.csv",
+        "rows": 4181,
+        "columns": [
+          "CNPJ_Companhia",
+          "Nome_Companhia",
+          "Data_Referencia",
+          "Versao",
+          "Codigo_CVM",
+          "Categoria",
+          "Tipo",
+          "Data_Entrega",
+          "Tipo_Apresentacao",
+          "Motivo_Reapresentacao",
+          "Protocolo_Entrega",
+          "Link_Download"
+        ],
+        "sample": [
+          {
+            "CNPJ_Companhia": "00.000.000/0001-91",
+            "Nome_Companhia": "BANCO DO BRASIL S.A.",
+            "Data_Referencia": "2026-01-01",
+            "Versao": "1",
+            "Codigo_CVM": "1023",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Data_Entrega": "2026-02-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Motivo_Reapresentacao": "",
+            "Protocolo_Entrega": "001023IPE010120260101902748-30",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1475060&numSequencia=999766&numVersao=1"
+          },
+          {
+            "CNPJ_Companhia": "00.000.000/0001-91",
+            "Nome_Companhia": "BANCO DO BRASIL S.A.",
+            "Data_Referencia": "2026-01-01",
+            "Versao": "2",
+            "Codigo_CVM": "1023",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Data_Entrega": "2026-03-10",
+            "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+            "Motivo_Reapresentacao": "Posição da Sra Vanessa Notário, cônjuge do Sr Marcio Roberto Albero, membro do COTEI em razão da posse em 19/01/2026.",
+            "Protocolo_Entrega": "001023IPE010120260279009257-98",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487814&numSequencia=1012520&numVersao=2"
+          },
+          {
+            "CNPJ_Companhia": "00.000.000/0001-91",
+            "Nome_Companhia": "BANCO DO BRASIL S.A.",
+            "Data_Referencia": "2026-02-01",
+            "Versao": "1",
+            "Codigo_CVM": "1023",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Data_Entrega": "2026-03-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Motivo_Reapresentacao": "",
+            "Protocolo_Entrega": "001023IPE010220260190787562-46",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487816&numSequencia=1012522&numVersao=1"
+          }
+        ]
+      },
+      {
+        "member": "vlmo_cia_aberta_con_2026.csv",
+        "rows": 44251,
+        "columns": [
+          "CNPJ_Companhia",
+          "Nome_Companhia",
+          "Data_Referencia",
+          "Versao",
+          "Tipo_Empresa",
+          "Empresa",
+          "Tipo_Cargo",
+          "Tipo_Movimentacao",
+          "Descricao_Movimentacao",
+          "Tipo_Operacao",
+          "Tipo_Ativo",
+          "Caracteristica_Valor_Mobiliario",
+          "Intermediario",
+          "Data_Movimentacao",
+          "Quantidade",
+          "Preco_Unitario",
+          "Volume"
+        ],
+        "sample": [
+          {
+            "CNPJ_Companhia": "00.000.000/0001-91",
+            "Nome_Companhia": "BANCO DO BRASIL S.A.",
+            "Data_Referencia": "2026-01-01",
+            "Versao": "1",
+            "Tipo_Empresa": "Companhia",
+            "Empresa": "BCO BRASIL S.A.",
+            "Tipo_Cargo": "",
+            "Tipo_Movimentacao": "Saldo Inicial",
+            "Descricao_Movimentacao": "",
+            "Tipo_Operacao": "Crédito",
+            "Tipo_Ativo": "Ações",
+            "Caracteristica_Valor_Mobiliario": "ON",
+            "Intermediario": "",
+            "Data_Movimentacao": "",
+            "Quantidade": "0",
+            "Preco_Unitario": "",
+            "Volume": ""
+          },
+          {
+            "CNPJ_Companhia": "00.000.000/0001-91",
+            "Nome_Companhia": "BANCO DO BRASIL S.A.",
+            "Data_Referencia": "2026-01-01",
+            "Versao": "1",
+            "Tipo_Empresa": "Companhia",
+            "Empresa": "BCO BRASIL S.A.",
+            "Tipo_Cargo": "Controlador ou Vinculado",
+            "Tipo_Movimentacao": "Saldo Inicial",
+            "Descricao_Movimentacao": "",
+            "Tipo_Operacao": "Crédito",
+            "Tipo_Ativo": "Ações",
+            "Caracteristica_Valor_Mobiliario": "ON",
+            "Intermediario": "",
+            "Data_Movimentacao": "",
+            "Quantidade": "5730834168",
+            "Preco_Unitario": "",
+            "Volume": ""
+          },
+          {
+            "CNPJ_Companhia": "00.000.000/0001-91",
+            "Nome_Companhia": "BANCO DO BRASIL S.A.",
+            "Data_Referencia": "2026-01-01",
+            "Versao": "1",
+            "Tipo_Empresa": "Companhia",
+            "Empresa": "BCO BRASIL S.A.",
+            "Tipo_Cargo": "Conselho de Administração ou Vinculado",
+            "Tipo_Movimentacao": "Saldo Inicial",
+            "Descricao_Movimentacao": "",
+            "Tipo_Operacao": "Crédito",
+            "Tipo_Ativo": "Ações",
+            "Caracteristica_Valor_Mobiliario": "ON",
+            "Intermediario": "",
+            "Data_Movimentacao": "",
+            "Quantidade": "106186",
+            "Preco_Unitario": "",
+            "Volume": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "vlmo_meta.zip",
+    "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/VLMO/META/meta_vlmo_cia_aberta.zip",
+    "http_status": 200,
+    "bytes": 1188,
+    "sha256": "a4d4cdd769b3a3ec9cc69cf0d102a88a901c2607dfd1541f45c70e67fb452c70",
+    "members": [
+      {
+        "name": "meta_vlmo_cia_aberta.txt",
+        "bytes": 2159
+      },
+      {
+        "name": "meta_vlmo_cia_aberta_con.txt",
+        "bytes": 2836
+      }
+    ]
+  }
+]

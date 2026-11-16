@@ -1,0 +1,2132 @@
+{
+  "run_id": "20261115T033937_36481ffc",
+  "scenario": "current",
+  "company": {
+    "cnpj": "56720428000163",
+    "cvm": "007510",
+    "name": "ROMI S.A.",
+    "sector": "Máquinas, Equipamentos, Veículos e Peças",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "56720428000163",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "2",
+      "DENOM_CIA": "ROMI S.A.",
+      "CD_CVM": "007510",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "154585",
+      "DT_RECEB": "2026-02-04",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "007510"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 178239000.0,
+      "capex": 186005000.0,
+      "fcf": -7766000.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "178239.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 178239000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-171462.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -171462000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Aquisição de imobilizado",
+          "raw_value": "-185982.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -185982000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 185982000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "Aumento do intangível",
+          "raw_value": "-23.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -23000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "O aumento de intangível de 23 MIL é uma saída na DFC consolidada de investimento, separada de venda de imobilizado e aplicações financeiras. A nota14 identifica adição de 23 MIL em Tecnologia no consolidado, com amortização e câmbio em linhas separadas. A classificação usa o fluxo de caixa anual, não uma variação líquida do balanço. Revisão vinculada à versão2 selecionada.",
+          "review_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+          "review": {
+            "decision": "include",
+            "reason": "O aumento de intangível de 23 MIL é uma saída na DFC consolidada de investimento, separada de venda de imobilizado e aplicações financeiras. A nota14 identifica adição de 23 MIL em Tecnologia no consolidado, com amortização e câmbio em linhas separadas. A classificação usa o fluxo de caixa anual, não uma variação líquida do balanço. Revisão vinculada à versão2 selecionada.",
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+            "source_sha256": "c9e1a042fe55dd918c20819186475ac8edfdcc65c9963e56d688e704a14495f3",
+            "source_pdf_sha256": "27a6a6d13f1b74be201a0495ac080788c5a43d4a540d7bee81aeb73443893001",
+            "location": "DFP 154585 v2; PDF físico 23, 76",
+            "description": "Aumento do intangível",
+            "raw_value": "-23.0000000000",
+            "scale": "MIL",
+            "currency": "REAL",
+            "sign": "negative",
+            "reviewed_at": "2026-11-15",
+            "valid_until": "2027-11-15",
+            "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+          },
+          "economic_decision": "include",
+          "capex_contribution": 23000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.03",
+          "description": "Venda de imobilizado",
+          "raw_value": "14634.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 14634000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.04",
+          "description": "Aplicações financeiras",
+          "raw_value": "-91.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -91000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "observations": [],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "56.720.428/0001-63",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "2",
+        "DENOM_CIA": "ROMI S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "93170747",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "93170747",
+        "QT_ACAO_ORDIN_TESOURO": "0",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "0"
+      }
+    ],
+    "market": {
+      "market_cap": 747229433.5901833,
+      "partial_value": 747229433.5901833,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "ROMI3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 144146, referência 2025-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": 93170747,
+          "treasury": 0,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "quantity_location": "DFP composição de capital ID154585 e FRE ID155823 / capital ID348248",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "56.720.428/0001-63",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "2",
+              "DENOM_CIA": "ROMI S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "93170747",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "93170747",
+              "QT_ACAO_ORDIN_TESOURO": "0",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "0"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "56.720.428/0001-63",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "6",
+                "ID_Documento": "155823",
+                "Nome_Companhia": "ROMI S.A.",
+                "ID_Capital_Social": "348248",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2024-03-26",
+                "Valor_Capital": "1001432789.79",
+                "Prazo_Integralizacao": "04/04/2024",
+                "Quantidade_Acoes_Ordinarias": "93170747",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "93170747"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "56720428000163",
+              "document_id": "154585",
+              "reference": "2025-12-31",
+              "version": "2",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": 93170747,
+              "treasury": 0,
+              "scale": "1",
+              "precision": "exact_cross_source",
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID154585 e FRE ID155823 / capital ID348248",
+              "unit_evidence": {
+                "method": "exact_cross_source_counts",
+                "dfp_raw": {
+                  "CNPJ_CIA": "56.720.428/0001-63",
+                  "DT_REFER": "2025-12-31",
+                  "VERSAO": "2",
+                  "DENOM_CIA": "ROMI S.A.",
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "93170747",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "93170747",
+                  "QT_ACAO_ORDIN_TESOURO": "0",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "0"
+                },
+                "fre_records": [
+                  {
+                    "CNPJ_Companhia": "56.720.428/0001-63",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "6",
+                    "ID_Documento": "155823",
+                    "Nome_Companhia": "ROMI S.A.",
+                    "ID_Capital_Social": "348248",
+                    "Tipo_Capital": "Capital Integralizado",
+                    "Data_Autorizacao_Aprovacao": "2024-03-26",
+                    "Valor_Capital": "1001432789.79",
+                    "Prazo_Integralizacao": "04/04/2024",
+                    "Quantidade_Acoes_Ordinarias": "93170747",
+                    "Quantidade_Acoes_Preferenciais": "0",
+                    "Quantidade_Total_Acoes": "93170747"
+                  }
+                ],
+                "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+              },
+              "ingestion_mode": "automatic_cvm_reconciliation",
+              "capital_record_id": "93d239042db86137c800329d096c166c8714f125d289eb5c5debec3852a15110"
+            }
+          ],
+          "position_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID154585 e FRE ID155823 / capital ID348248",
+              "record_id": "93d239042db86137c800329d096c166c8714f125d289eb5c5debec3852a15110",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID154585 e FRE ID155823 / capital ID348248",
+              "record_id": "93d239042db86137c800329d096c166c8714f125d289eb5c5debec3852a15110",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "price": 8.020000457763672,
+          "price_date": "2025-12-30",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/ROMI3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "ROMI3",
+            "symbol": "ROMI3.SA",
+            "date": "2025-12-30",
+            "price": 8.020000457763672,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-13T17:07:52.002530+00:00",
+            "source": "https://finance.yahoo.com/quote/ROMI3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "8.020000457763672",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-13",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-14",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "library_version": "1.8.0",
+            "query_id": "7f5f37eb474fb3bf3a94c10d5cbc967a3969d2c02cf103dc3e97e60ab691b32b",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\7f5f37eb474fb3bf3a94c10d5cbc967a3969d2c02cf103dc3e97e60ab691b32b_1794589672591200400.json.gz",
+            "snapshot_sha256": "94ba98d00ce3236f0888c6a04d96a184884de43be6014ee273fbe536e0085965",
+            "requested_date": "2025-12-31",
+            "valuation_mode": "retrospective"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [],
+          "outstanding": 93170747,
+          "issued_exact": "93170747",
+          "treasury_exact": "0",
+          "outstanding_exact": "93170747",
+          "value": 747229433.5901833,
+          "value_exact": "747229433.590183269702984"
+        }
+      ],
+      "issues": [],
+      "warnings": [
+        "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+      ],
+      "evidence": {
+        "cnpj": "56720428000163",
+        "document_id": "154585",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "ROMI3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 144146, referência 2025-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": 93170747,
+            "treasury": 0,
+            "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "quantity_location": "DFP composição de capital ID154585 e FRE ID155823 / capital ID348248",
+            "precision": "exact_cross_source",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "56.720.428/0001-63",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "2",
+                "DENOM_CIA": "ROMI S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "93170747",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "93170747",
+                "QT_ACAO_ORDIN_TESOURO": "0",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "0"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "56.720.428/0001-63",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "6",
+                  "ID_Documento": "155823",
+                  "Nome_Companhia": "ROMI S.A.",
+                  "ID_Capital_Social": "348248",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2024-03-26",
+                  "Valor_Capital": "1001432789.79",
+                  "Prazo_Integralizacao": "04/04/2024",
+                  "Quantidade_Acoes_Ordinarias": "93170747",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "93170747"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "position_records": [
+              {
+                "cnpj": "56720428000163",
+                "document_id": "154585",
+                "reference": "2025-12-31",
+                "version": "2",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": 93170747,
+                "treasury": 0,
+                "scale": "1",
+                "precision": "exact_cross_source",
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID154585 e FRE ID155823 / capital ID348248",
+                "unit_evidence": {
+                  "method": "exact_cross_source_counts",
+                  "dfp_raw": {
+                    "CNPJ_CIA": "56.720.428/0001-63",
+                    "DT_REFER": "2025-12-31",
+                    "VERSAO": "2",
+                    "DENOM_CIA": "ROMI S.A.",
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "93170747",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "93170747",
+                    "QT_ACAO_ORDIN_TESOURO": "0",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "0"
+                  },
+                  "fre_records": [
+                    {
+                      "CNPJ_Companhia": "56.720.428/0001-63",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "6",
+                      "ID_Documento": "155823",
+                      "Nome_Companhia": "ROMI S.A.",
+                      "ID_Capital_Social": "348248",
+                      "Tipo_Capital": "Capital Integralizado",
+                      "Data_Autorizacao_Aprovacao": "2024-03-26",
+                      "Valor_Capital": "1001432789.79",
+                      "Prazo_Integralizacao": "04/04/2024",
+                      "Quantidade_Acoes_Ordinarias": "93170747",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "93170747"
+                    }
+                  ],
+                  "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                  "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+                },
+                "ingestion_mode": "automatic_cvm_reconciliation",
+                "capital_record_id": "93d239042db86137c800329d096c166c8714f125d289eb5c5debec3852a15110"
+              }
+            ],
+            "position_sources": [
+              {
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID154585 e FRE ID155823 / capital ID348248",
+                "record_id": "93d239042db86137c800329d096c166c8714f125d289eb5c5debec3852a15110",
+                "capital_document_id": null,
+                "source_reference": null
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID154585 e FRE ID155823 / capital ID348248",
+                "record_id": "93d239042db86137c800329d096c166c8714f125d289eb5c5debec3852a15110",
+                "capital_document_id": null,
+                "source_reference": null
+              }
+            ],
+            "price": 8.020000457763672,
+            "price_date": "2025-12-30",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/ROMI3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "ROMI3",
+              "symbol": "ROMI3.SA",
+              "date": "2025-12-30",
+              "price": 8.020000457763672,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:07:52.002530+00:00",
+              "source": "https://finance.yahoo.com/quote/ROMI3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "8.020000457763672",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "7f5f37eb474fb3bf3a94c10d5cbc967a3969d2c02cf103dc3e97e60ab691b32b",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\7f5f37eb474fb3bf3a94c10d5cbc967a3969d2c02cf103dc3e97e60ab691b32b_1794589672591200400.json.gz",
+              "snapshot_sha256": "94ba98d00ce3236f0888c6a04d96a184884de43be6014ee273fbe536e0085965",
+              "requested_date": "2025-12-31",
+              "valuation_mode": "retrospective"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": []
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "56720428000163",
+            "document_id": "154585",
+            "reference": "2025-12-31",
+            "version": "2",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 93170747,
+            "treasury": 0,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID154585 e FRE ID155823 / capital ID348248",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "56.720.428/0001-63",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "2",
+                "DENOM_CIA": "ROMI S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "93170747",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "93170747",
+                "QT_ACAO_ORDIN_TESOURO": "0",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "0"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "56.720.428/0001-63",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "6",
+                  "ID_Documento": "155823",
+                  "Nome_Companhia": "ROMI S.A.",
+                  "ID_Capital_Social": "348248",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2024-03-26",
+                  "Valor_Capital": "1001432789.79",
+                  "Prazo_Integralizacao": "04/04/2024",
+                  "Quantidade_Acoes_Ordinarias": "93170747",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "93170747"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation",
+            "capital_record_id": "93d239042db86137c800329d096c166c8714f125d289eb5c5debec3852a15110"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ],
+            "records": [
+              {
+                "cnpj": "56720428000163",
+                "document_id": "154585",
+                "reference": "2025-12-31",
+                "version": "2",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": 93170747,
+                "treasury": 0,
+                "scale": "1",
+                "precision": "exact_cross_source",
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID154585 e FRE ID155823 / capital ID348248",
+                "unit_evidence": {
+                  "method": "exact_cross_source_counts",
+                  "dfp_raw": {
+                    "CNPJ_CIA": "56.720.428/0001-63",
+                    "DT_REFER": "2025-12-31",
+                    "VERSAO": "2",
+                    "DENOM_CIA": "ROMI S.A.",
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "93170747",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "93170747",
+                    "QT_ACAO_ORDIN_TESOURO": "0",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "0"
+                  },
+                  "fre_records": [
+                    {
+                      "CNPJ_Companhia": "56.720.428/0001-63",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "6",
+                      "ID_Documento": "155823",
+                      "Nome_Companhia": "ROMI S.A.",
+                      "ID_Capital_Social": "348248",
+                      "Tipo_Capital": "Capital Integralizado",
+                      "Data_Autorizacao_Aprovacao": "2024-03-26",
+                      "Valor_Capital": "1001432789.79",
+                      "Prazo_Integralizacao": "04/04/2024",
+                      "Quantidade_Acoes_Ordinarias": "93170747",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "93170747"
+                    }
+                  ],
+                  "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                  "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+                },
+                "ingestion_mode": "automatic_cvm_reconciliation",
+                "capital_record_id": "93d239042db86137c800329d096c166c8714f125d289eb5c5debec3852a15110"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "93d239042db86137c800329d096c166c8714f125d289eb5c5debec3852a15110"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "retrospective",
+        "valuation_date": "2025-12-31",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "capital_scale_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID154585 e FRE ID155823 / capital ID348248",
+            "record_id": "93d239042db86137c800329d096c166c8714f125d289eb5c5debec3852a15110"
+          }
+        ],
+        "capital_scale_basis": "documented_sources_agree_on_units",
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "ROMI3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "ROMI3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "class_price",
+            "verified": true,
+            "mode": "documented_review",
+            "reviews": [
+              {
+                "cnpj": "56720428000163",
+                "cvm": "007510",
+                "document_id": "154585",
+                "reference": "2025-12-31",
+                "version": "2",
+                "class_id": "ON",
+                "ticker": "ROMI3",
+                "from_date": "2025-12-30",
+                "to_date": "2025-12-31",
+                "status": "verified",
+                "evidence_kind": "capital_invariance",
+                "quantities": [
+                  "issued",
+                  "treasury"
+                ],
+                "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+                "source_sha256": "c9e1a042fe55dd918c20819186475ac8edfdcc65c9963e56d688e704a14495f3",
+                "location": "DFP154585v2; PDF físico2 composição,23–25 DFC/DMPL completas,92–93 notas19 e lucro por ação",
+                "reason": "O instrumento anual completo de 2025 reconcilia a composição exata de 93.170.747 ON e nenhuma PN, a DMPL com transações de capital discriminadas exclusivamente em JCP e dividendos de controlada, e a DFC de financiamento com todas as entradas/saídas de empréstimos e proventos. A nota19 identifica a última bonificação em26/03/2024 e sua emissão4.436.702ON, sem transportar esse evento antigo para o intervalo2025. A nota de EPS declara inexistência de contratos ou instrumentos com potencial diluidor. A composição informa tesourariaON0, sem programa/fluxo/plano acionário ou movimento residual em ações próprias no instrumento anual completo. O intervalo30–31/12/2025 é subconjunto da cobertura conciliada do instrumento; não é inferência só por igualdade de saldos ou por ausência de eventos em API.",
+                "supporting_sources": [
+                  {
+                    "kind": "selected_annual_complete_dmpl_dfc_capital_and_instruments",
+                    "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+                    "file": "docs/evidencias/etapa9/coverage/annual/dfp_56720428000163_154585_v2.zip",
+                    "sha256": "c9e1a042fe55dd918c20819186475ac8edfdcc65c9963e56d688e704a14495f3",
+                    "pdf_file": "docs/evidencias/etapa9/coverage/pdf/56720428000163_154585_v2.pdf",
+                    "pdf_sha256": "27a6a6d13f1b74be201a0495ac080788c5a43d4a540d7bee81aeb73443893001",
+                    "pages": [
+                      2,
+                      23,
+                      24,
+                      25,
+                      92,
+                      93
+                    ],
+                    "source_document": {
+                      "cnpj": "56720428000163",
+                      "cvm": "007510",
+                      "document_id": "154585",
+                      "type": "DFP",
+                      "reference": "2025-12-31",
+                      "version": "2"
+                    },
+                    "scope": [
+                      "2025-01-01",
+                      "2025-12-31"
+                    ]
+                  }
+                ],
+                "expected_position": {
+                  "issued": "93170747",
+                  "treasury": "0",
+                  "position_date": "2025-12-31"
+                },
+                "classification": "sufficient_complete_annual_scope_judgment",
+                "documentary_judgment": "Julgamento específico de suficiência do documento anual completo com notas/DFC/DMPL e composição exata; não existe frase literal de inexistência de operação em30–31/12. O informe990248 é de administradores e não é usado como livro de tesouraria da emissora. O registro VLMO com cargo em branco também não recebe semântica automática de ações próprias.",
+                "automatic_zero_or_missing_api_pass": false,
+                "reconciliation_arithmetic": {
+                  "financing_mil_components": [
+                    -57029,
+                    292575,
+                    -120438,
+                    -28155,
+                    217818,
+                    -174014,
+                    -23746
+                  ],
+                  "financing_mil_total": 107011,
+                  "issued_on_units": 93170747,
+                  "treasury_on_units": 0,
+                  "dmpl_issuer_capital_transaction": "JCP67.089MIL; dividendo1.076MIL pertence à não controladora, não emissão de ações da Romi"
+                },
+                "financial_components_not_modified": true
+              }
+            ],
+            "capital_invariance_verified": true,
+            "capital_invariance_reviews": [
+              {
+                "cnpj": "56720428000163",
+                "cvm": "007510",
+                "document_id": "154585",
+                "reference": "2025-12-31",
+                "version": "2",
+                "class_id": "ON",
+                "ticker": "ROMI3",
+                "from_date": "2025-12-30",
+                "to_date": "2025-12-31",
+                "status": "verified",
+                "evidence_kind": "capital_invariance",
+                "quantities": [
+                  "issued",
+                  "treasury"
+                ],
+                "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+                "source_sha256": "c9e1a042fe55dd918c20819186475ac8edfdcc65c9963e56d688e704a14495f3",
+                "location": "DFP154585v2; PDF físico2 composição,23–25 DFC/DMPL completas,92–93 notas19 e lucro por ação",
+                "reason": "O instrumento anual completo de 2025 reconcilia a composição exata de 93.170.747 ON e nenhuma PN, a DMPL com transações de capital discriminadas exclusivamente em JCP e dividendos de controlada, e a DFC de financiamento com todas as entradas/saídas de empréstimos e proventos. A nota19 identifica a última bonificação em26/03/2024 e sua emissão4.436.702ON, sem transportar esse evento antigo para o intervalo2025. A nota de EPS declara inexistência de contratos ou instrumentos com potencial diluidor. A composição informa tesourariaON0, sem programa/fluxo/plano acionário ou movimento residual em ações próprias no instrumento anual completo. O intervalo30–31/12/2025 é subconjunto da cobertura conciliada do instrumento; não é inferência só por igualdade de saldos ou por ausência de eventos em API.",
+                "supporting_sources": [
+                  {
+                    "kind": "selected_annual_complete_dmpl_dfc_capital_and_instruments",
+                    "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+                    "file": "docs/evidencias/etapa9/coverage/annual/dfp_56720428000163_154585_v2.zip",
+                    "sha256": "c9e1a042fe55dd918c20819186475ac8edfdcc65c9963e56d688e704a14495f3",
+                    "pdf_file": "docs/evidencias/etapa9/coverage/pdf/56720428000163_154585_v2.pdf",
+                    "pdf_sha256": "27a6a6d13f1b74be201a0495ac080788c5a43d4a540d7bee81aeb73443893001",
+                    "pages": [
+                      2,
+                      23,
+                      24,
+                      25,
+                      92,
+                      93
+                    ],
+                    "source_document": {
+                      "cnpj": "56720428000163",
+                      "cvm": "007510",
+                      "document_id": "154585",
+                      "type": "DFP",
+                      "reference": "2025-12-31",
+                      "version": "2"
+                    },
+                    "scope": [
+                      "2025-01-01",
+                      "2025-12-31"
+                    ]
+                  }
+                ],
+                "expected_position": {
+                  "issued": "93170747",
+                  "treasury": "0",
+                  "position_date": "2025-12-31"
+                },
+                "classification": "sufficient_complete_annual_scope_judgment",
+                "documentary_judgment": "Julgamento específico de suficiência do documento anual completo com notas/DFC/DMPL e composição exata; não existe frase literal de inexistência de operação em30–31/12. O informe990248 é de administradores e não é usado como livro de tesouraria da emissora. O registro VLMO com cargo em branco também não recebe semântica automática de ações próprias.",
+                "automatic_zero_or_missing_api_pass": false,
+                "reconciliation_arithmetic": {
+                  "financing_mil_components": [
+                    -57029,
+                    292575,
+                    -120438,
+                    -28155,
+                    217818,
+                    -174014,
+                    -23746
+                  ],
+                  "financing_mil_total": 107011,
+                  "issued_on_units": 93170747,
+                  "treasury_on_units": 0,
+                  "dmpl_issuer_capital_transaction": "JCP67.089MIL; dividendo1.076MIL pertence à não controladora, não emissão de ações da Romi"
+                },
+                "financial_components_not_modified": true
+              }
+            ]
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-30",
+          "2025-12-31"
+        ],
+        "events_review": "Cobertura documental completa dos intervalos efetivos por classe.",
+        "events_review_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+        "events_location": "DFP154585v2; PDF físico2 composição,23–25 DFC/DMPL completas,92–93 notas19 e lucro por ação",
+        "events_interval": [
+          "2025-12-30",
+          "2025-12-31"
+        ],
+        "events_reviews_applicable": [
+          {
+            "cnpj": "56720428000163",
+            "cvm": "007510",
+            "document_id": "154585",
+            "reference": "2025-12-31",
+            "version": "2",
+            "class_id": "ON",
+            "ticker": "ROMI3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "status": "verified",
+            "evidence_kind": "capital_invariance",
+            "quantities": [
+              "issued",
+              "treasury"
+            ],
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+            "source_sha256": "c9e1a042fe55dd918c20819186475ac8edfdcc65c9963e56d688e704a14495f3",
+            "location": "DFP154585v2; PDF físico2 composição,23–25 DFC/DMPL completas,92–93 notas19 e lucro por ação",
+            "reason": "O instrumento anual completo de 2025 reconcilia a composição exata de 93.170.747 ON e nenhuma PN, a DMPL com transações de capital discriminadas exclusivamente em JCP e dividendos de controlada, e a DFC de financiamento com todas as entradas/saídas de empréstimos e proventos. A nota19 identifica a última bonificação em26/03/2024 e sua emissão4.436.702ON, sem transportar esse evento antigo para o intervalo2025. A nota de EPS declara inexistência de contratos ou instrumentos com potencial diluidor. A composição informa tesourariaON0, sem programa/fluxo/plano acionário ou movimento residual em ações próprias no instrumento anual completo. O intervalo30–31/12/2025 é subconjunto da cobertura conciliada do instrumento; não é inferência só por igualdade de saldos ou por ausência de eventos em API.",
+            "supporting_sources": [
+              {
+                "kind": "selected_annual_complete_dmpl_dfc_capital_and_instruments",
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+                "file": "docs/evidencias/etapa9/coverage/annual/dfp_56720428000163_154585_v2.zip",
+                "sha256": "c9e1a042fe55dd918c20819186475ac8edfdcc65c9963e56d688e704a14495f3",
+                "pdf_file": "docs/evidencias/etapa9/coverage/pdf/56720428000163_154585_v2.pdf",
+                "pdf_sha256": "27a6a6d13f1b74be201a0495ac080788c5a43d4a540d7bee81aeb73443893001",
+                "pages": [
+                  2,
+                  23,
+                  24,
+                  25,
+                  92,
+                  93
+                ],
+                "source_document": {
+                  "cnpj": "56720428000163",
+                  "cvm": "007510",
+                  "document_id": "154585",
+                  "type": "DFP",
+                  "reference": "2025-12-31",
+                  "version": "2"
+                },
+                "scope": [
+                  "2025-01-01",
+                  "2025-12-31"
+                ]
+              }
+            ],
+            "expected_position": {
+              "issued": "93170747",
+              "treasury": "0",
+              "position_date": "2025-12-31"
+            },
+            "classification": "sufficient_complete_annual_scope_judgment",
+            "documentary_judgment": "Julgamento específico de suficiência do documento anual completo com notas/DFC/DMPL e composição exata; não existe frase literal de inexistência de operação em30–31/12. O informe990248 é de administradores e não é usado como livro de tesouraria da emissora. O registro VLMO com cargo em branco também não recebe semântica automática de ações próprias.",
+            "automatic_zero_or_missing_api_pass": false,
+            "reconciliation_arithmetic": {
+              "financing_mil_components": [
+                -57029,
+                292575,
+                -120438,
+                -28155,
+                217818,
+                -174014,
+                -23746
+              ],
+              "financing_mil_total": 107011,
+              "issued_on_units": 93170747,
+              "treasury_on_units": 0,
+              "dmpl_issuer_capital_transaction": "JCP67.089MIL; dividendo1.076MIL pertence à não controladora, não emissão de ações da Romi"
+            },
+            "financial_components_not_modified": true
+          }
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": true,
+        "capital_date": true
+      },
+      "valuation_state": "complete",
+      "reconstruction_state": "complete",
+      "component_coverage": {
+        "expected_classes": 1,
+        "valued_classes": 1,
+        "invalid_component": false
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "partial_value_exact": "747229433.590183269702984",
+      "market_cap_exact": "747229433.590183269702984",
+      "valuation_date": "2025-12-31",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2025-12-30"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "source_research": []
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "current",
+      "requested_date": "2025-12-31",
+      "assessment_date": "2025-12-31",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2025-12-31",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "source_reference": "2025-01-01",
+            "valid_from": "2025-01-01",
+            "valid_to": "2025-12-31",
+            "ticker": "ROMI3",
+            "ticker_original": "ROMI3",
+            "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+            "location": "valor_mobiliario + geral; FCA ID 144146, referência 2025-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2025-12-31",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "1938-04-19",
+            "DT_CANCEL": "",
+            "DT_REG": "1938-04-19",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": -1.0393059548908574,
+    "valuation_mode": "retrospective",
+    "scenario": "current",
+    "yield_percent": -1.0393059548908574,
+    "status": "calculado",
+    "issues": [],
+    "warnings": [
+      "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+    ],
+    "tickers": [
+      "ROMI3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "complete",
+        "label": "Indicador completo",
+        "codes": []
+      },
+      "causes": [],
+      "consequences": [],
+      "all_issues": [],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": 65
+  },
+  "requirements": {
+    "cnpj": "56720428000163",
+    "cvm": "007510",
+    "name": "ROMI S.A.",
+    "scenario": "current",
+    "valuation_date": "2025-12-31",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "56720428000163",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "2",
+      "DENOM_CIA": "ROMI S.A.",
+      "CD_CVM": "007510",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "154585",
+      "DT_RECEB": "2026-02-04",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "007510"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": 178239000.0,
+    "capex": 186005000.0,
+    "fcf": -7766000.0,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": true,
+    "accounting_status": "validated",
+    "accounting_issues": [],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "178239.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 178239000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "-171462.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -171462000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Aquisição de imobilizado",
+        "raw_value": "-185982.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -185982000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 185982000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.02",
+        "description": "Aumento do intangível",
+        "raw_value": "-23.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -23000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 23000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "O aumento de intangível de 23 MIL é uma saída na DFC consolidada de investimento, separada de venda de imobilizado e aplicações financeiras. A nota14 identifica adição de 23 MIL em Tecnologia no consolidado, com amortização e câmbio em linhas separadas. A classificação usa o fluxo de caixa anual, não uma variação líquida do balanço. Revisão vinculada à versão2 selecionada.",
+        "normalization_issue": null,
+        "review_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585"
+      },
+      {
+        "code": "6.02.03",
+        "description": "Venda de imobilizado",
+        "raw_value": "14634.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 14634000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Receita de alienação não é desembolso de aquisição",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.04",
+        "description": "Aplicações financeiras",
+        "raw_value": "-91.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -91000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "current",
+      "requested_date": "2025-12-31",
+      "assessment_date": "2025-12-31",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2025-12-31",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "source_reference": "2025-01-01",
+            "valid_from": "2025-01-01",
+            "valid_to": "2025-12-31",
+            "ticker": "ROMI3",
+            "ticker_original": "ROMI3",
+            "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+            "location": "valor_mobiliario + geral; FCA ID 144146, referência 2025-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2025-12-31",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "1938-04-19",
+            "DT_CANCEL": "",
+            "DT_REG": "1938-04-19",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "complete",
+        "label": "Indicador completo",
+        "codes": []
+      },
+      "causes": [],
+      "consequences": [],
+      "all_issues": [],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "complete",
+    "valuation_state": "complete",
+    "reconstruction_state": "complete",
+    "component_coverage": {
+      "expected_classes": 1,
+      "valued_classes": 1,
+      "invalid_component": false
+    },
+    "accounting_observations": [],
+    "accounting_observation_count": 0,
+    "accounting_blocking_item_count": 0,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": true,
+      "identity": true,
+      "quantities": true,
+      "prices": true,
+      "events": true,
+      "capital_date": true
+    },
+    "scale_valid": true,
+    "capital_scale": 1.0,
+    "capital_position_date": "2025-12-31",
+    "capital_valid_to": "2025-12-31",
+    "capital_scale_sources": [
+      {
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "location": "DFP composição de capital ID154585 e FRE ID155823 / capital ID348248",
+        "record_id": "93d239042db86137c800329d096c166c8714f125d289eb5c5debec3852a15110"
+      }
+    ],
+    "capital_scale_basis": "documented_sources_agree_on_units",
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "56.720.428/0001-63",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "2",
+        "DENOM_CIA": "ROMI S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "93170747",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "93170747",
+        "QT_ACAO_ORDIN_TESOURO": "0",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "0"
+      }
+    ],
+    "capital_reconciliation": null,
+    "assets": [
+      {
+        "cnpj": "56720428000163",
+        "cvm": "007510",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "ROMI3",
+        "ticker_original": "ROMI3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "144146",
+        "source_reference": "2025-01-01",
+        "source_version": "1",
+        "source_trading_from": "2007-03-23",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 144146, referência 2025-01-01, versão 1",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "56720428000163",
+        "cvm": "007510",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "ROMI3",
+        "ticker_original": "ROMI3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "154385",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2007-03-23",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 154385, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "56720428000163",
+        "cvm": "007510",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "ROMI3",
+        "ticker_original": "ROMI3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "144146",
+        "source_reference": "2025-01-01",
+        "source_version": "1",
+        "source_trading_from": "2007-03-23",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 144146, referência 2025-01-01, versão 1",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "ROMI3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "identity_conflict": false,
+        "issued": 93170747,
+        "issued_exact": "93170747",
+        "treasury": 0,
+        "treasury_exact": "0",
+        "outstanding": 93170747,
+        "outstanding_exact": "93170747",
+        "precision": "exact_cross_source",
+        "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "quantity_location": "DFP composição de capital ID154585 e FRE ID155823 / capital ID348248",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "position_basis": null,
+        "position_time": null,
+        "position_timezone": null,
+        "price": 8.020000457763672,
+        "price_date": "2025-12-30",
+        "price_provider": "yfinance",
+        "price_source": "https://finance.yahoo.com/quote/ROMI3.SA/history/",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": "747229433.590183269702984",
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": "2025-12-31",
+        "quote_collected_at": "2026-11-13T17:07:52.002530+00:00",
+        "adjustment_basis": "reconstructed_trade_date",
+        "unit_evidence": {
+          "method": "exact_cross_source_counts",
+          "dfp_raw": {
+            "CNPJ_CIA": "56.720.428/0001-63",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "2",
+            "DENOM_CIA": "ROMI S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "93170747",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "93170747",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          },
+          "fre_records": [
+            {
+              "CNPJ_Companhia": "56.720.428/0001-63",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "6",
+              "ID_Documento": "155823",
+              "Nome_Companhia": "ROMI S.A.",
+              "ID_Capital_Social": "348248",
+              "Tipo_Capital": "Capital Integralizado",
+              "Data_Autorizacao_Aprovacao": "2024-03-26",
+              "Valor_Capital": "1001432789.79",
+              "Prazo_Integralizacao": "04/04/2024",
+              "Quantidade_Acoes_Ordinarias": "93170747",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "93170747"
+            }
+          ],
+          "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+          "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+        },
+        "position_records": [
+          {
+            "cnpj": "56720428000163",
+            "document_id": "154585",
+            "reference": "2025-12-31",
+            "version": "2",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 93170747,
+            "treasury": 0,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID154585 e FRE ID155823 / capital ID348248",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "56.720.428/0001-63",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "2",
+                "DENOM_CIA": "ROMI S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "93170747",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "93170747",
+                "QT_ACAO_ORDIN_TESOURO": "0",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "0"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "56.720.428/0001-63",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "6",
+                  "ID_Documento": "155823",
+                  "Nome_Companhia": "ROMI S.A.",
+                  "ID_Capital_Social": "348248",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2024-03-26",
+                  "Valor_Capital": "1001432789.79",
+                  "Prazo_Integralizacao": "04/04/2024",
+                  "Quantidade_Acoes_Ordinarias": "93170747",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "93170747"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation",
+            "capital_record_id": "93d239042db86137c800329d096c166c8714f125d289eb5c5debec3852a15110"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": null,
+        "capital_document_id": null,
+        "capital_document_type": null,
+        "capital_document_version": null,
+        "position_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID154585 e FRE ID155823 / capital ID348248",
+            "record_id": "93d239042db86137c800329d096c166c8714f125d289eb5c5debec3852a15110",
+            "capital_document_id": null,
+            "source_reference": null
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID154585 e FRE ID155823 / capital ID348248",
+            "record_id": "93d239042db86137c800329d096c166c8714f125d289eb5c5debec3852a15110",
+            "capital_document_id": null,
+            "source_reference": null
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": null
+      }
+    ],
+    "quote_dates": [
+      "2025-12-30"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [],
+    "events": {
+      "verified": true,
+      "reason": "Cobertura documental completa dos intervalos efetivos por classe.",
+      "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+      "interval": [
+        "2025-12-30",
+        "2025-12-31"
+      ],
+      "required_interval": [
+        "2025-12-30",
+        "2025-12-31"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "ROMI3",
+          "position_date": "2025-12-31",
+          "quote_date": "2025-12-30",
+          "required_interval": [
+            "2025-12-30",
+            "2025-12-31"
+          ],
+          "direction": "backward",
+          "needs_reconciliation": true
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "ROMI3",
+          "from_date": "2025-12-30",
+          "to_date": "2025-12-31",
+          "quote_date_basis": "class_price",
+          "verified": true,
+          "mode": "documented_review",
+          "reviews": [
+            {
+              "cnpj": "56720428000163",
+              "cvm": "007510",
+              "document_id": "154585",
+              "reference": "2025-12-31",
+              "version": "2",
+              "class_id": "ON",
+              "ticker": "ROMI3",
+              "from_date": "2025-12-30",
+              "to_date": "2025-12-31",
+              "status": "verified",
+              "evidence_kind": "capital_invariance",
+              "quantities": [
+                "issued",
+                "treasury"
+              ],
+              "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+              "source_sha256": "c9e1a042fe55dd918c20819186475ac8edfdcc65c9963e56d688e704a14495f3",
+              "location": "DFP154585v2; PDF físico2 composição,23–25 DFC/DMPL completas,92–93 notas19 e lucro por ação",
+              "reason": "O instrumento anual completo de 2025 reconcilia a composição exata de 93.170.747 ON e nenhuma PN, a DMPL com transações de capital discriminadas exclusivamente em JCP e dividendos de controlada, e a DFC de financiamento com todas as entradas/saídas de empréstimos e proventos. A nota19 identifica a última bonificação em26/03/2024 e sua emissão4.436.702ON, sem transportar esse evento antigo para o intervalo2025. A nota de EPS declara inexistência de contratos ou instrumentos com potencial diluidor. A composição informa tesourariaON0, sem programa/fluxo/plano acionário ou movimento residual em ações próprias no instrumento anual completo. O intervalo30–31/12/2025 é subconjunto da cobertura conciliada do instrumento; não é inferência só por igualdade de saldos ou por ausência de eventos em API.",
+              "supporting_sources": [
+                {
+                  "kind": "selected_annual_complete_dmpl_dfc_capital_and_instruments",
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+                  "file": "docs/evidencias/etapa9/coverage/annual/dfp_56720428000163_154585_v2.zip",
+                  "sha256": "c9e1a042fe55dd918c20819186475ac8edfdcc65c9963e56d688e704a14495f3",
+                  "pdf_file": "docs/evidencias/etapa9/coverage/pdf/56720428000163_154585_v2.pdf",
+                  "pdf_sha256": "27a6a6d13f1b74be201a0495ac080788c5a43d4a540d7bee81aeb73443893001",
+                  "pages": [
+                    2,
+                    23,
+                    24,
+                    25,
+                    92,
+                    93
+                  ],
+                  "source_document": {
+                    "cnpj": "56720428000163",
+                    "cvm": "007510",
+                    "document_id": "154585",
+                    "type": "DFP",
+                    "reference": "2025-12-31",
+                    "version": "2"
+                  },
+                  "scope": [
+                    "2025-01-01",
+                    "2025-12-31"
+                  ]
+                }
+              ],
+              "expected_position": {
+                "issued": "93170747",
+                "treasury": "0",
+                "position_date": "2025-12-31"
+              },
+              "classification": "sufficient_complete_annual_scope_judgment",
+              "documentary_judgment": "Julgamento específico de suficiência do documento anual completo com notas/DFC/DMPL e composição exata; não existe frase literal de inexistência de operação em30–31/12. O informe990248 é de administradores e não é usado como livro de tesouraria da emissora. O registro VLMO com cargo em branco também não recebe semântica automática de ações próprias.",
+              "automatic_zero_or_missing_api_pass": false,
+              "reconciliation_arithmetic": {
+                "financing_mil_components": [
+                  -57029,
+                  292575,
+                  -120438,
+                  -28155,
+                  217818,
+                  -174014,
+                  -23746
+                ],
+                "financing_mil_total": 107011,
+                "issued_on_units": 93170747,
+                "treasury_on_units": 0,
+                "dmpl_issuer_capital_transaction": "JCP67.089MIL; dividendo1.076MIL pertence à não controladora, não emissão de ações da Romi"
+              },
+              "financial_components_not_modified": true
+            }
+          ],
+          "capital_invariance_verified": true,
+          "capital_invariance_reviews": [
+            {
+              "cnpj": "56720428000163",
+              "cvm": "007510",
+              "document_id": "154585",
+              "reference": "2025-12-31",
+              "version": "2",
+              "class_id": "ON",
+              "ticker": "ROMI3",
+              "from_date": "2025-12-30",
+              "to_date": "2025-12-31",
+              "status": "verified",
+              "evidence_kind": "capital_invariance",
+              "quantities": [
+                "issued",
+                "treasury"
+              ],
+              "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+              "source_sha256": "c9e1a042fe55dd918c20819186475ac8edfdcc65c9963e56d688e704a14495f3",
+              "location": "DFP154585v2; PDF físico2 composição,23–25 DFC/DMPL completas,92–93 notas19 e lucro por ação",
+              "reason": "O instrumento anual completo de 2025 reconcilia a composição exata de 93.170.747 ON e nenhuma PN, a DMPL com transações de capital discriminadas exclusivamente em JCP e dividendos de controlada, e a DFC de financiamento com todas as entradas/saídas de empréstimos e proventos. A nota19 identifica a última bonificação em26/03/2024 e sua emissão4.436.702ON, sem transportar esse evento antigo para o intervalo2025. A nota de EPS declara inexistência de contratos ou instrumentos com potencial diluidor. A composição informa tesourariaON0, sem programa/fluxo/plano acionário ou movimento residual em ações próprias no instrumento anual completo. O intervalo30–31/12/2025 é subconjunto da cobertura conciliada do instrumento; não é inferência só por igualdade de saldos ou por ausência de eventos em API.",
+              "supporting_sources": [
+                {
+                  "kind": "selected_annual_complete_dmpl_dfc_capital_and_instruments",
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+                  "file": "docs/evidencias/etapa9/coverage/annual/dfp_56720428000163_154585_v2.zip",
+                  "sha256": "c9e1a042fe55dd918c20819186475ac8edfdcc65c9963e56d688e704a14495f3",
+                  "pdf_file": "docs/evidencias/etapa9/coverage/pdf/56720428000163_154585_v2.pdf",
+                  "pdf_sha256": "27a6a6d13f1b74be201a0495ac080788c5a43d4a540d7bee81aeb73443893001",
+                  "pages": [
+                    2,
+                    23,
+                    24,
+                    25,
+                    92,
+                    93
+                  ],
+                  "source_document": {
+                    "cnpj": "56720428000163",
+                    "cvm": "007510",
+                    "document_id": "154585",
+                    "type": "DFP",
+                    "reference": "2025-12-31",
+                    "version": "2"
+                  },
+                  "scope": [
+                    "2025-01-01",
+                    "2025-12-31"
+                  ]
+                }
+              ],
+              "expected_position": {
+                "issued": "93170747",
+                "treasury": "0",
+                "position_date": "2025-12-31"
+              },
+              "classification": "sufficient_complete_annual_scope_judgment",
+              "documentary_judgment": "Julgamento específico de suficiência do documento anual completo com notas/DFC/DMPL e composição exata; não existe frase literal de inexistência de operação em30–31/12. O informe990248 é de administradores e não é usado como livro de tesouraria da emissora. O registro VLMO com cargo em branco também não recebe semântica automática de ações próprias.",
+              "automatic_zero_or_missing_api_pass": false,
+              "reconciliation_arithmetic": {
+                "financing_mil_components": [
+                  -57029,
+                  292575,
+                  -120438,
+                  -28155,
+                  217818,
+                  -174014,
+                  -23746
+                ],
+                "financing_mil_total": 107011,
+                "issued_on_units": 93170747,
+                "treasury_on_units": 0,
+                "dmpl_issuer_capital_transaction": "JCP67.089MIL; dividendo1.076MIL pertence à não controladora, não emissão de ações da Romi"
+              },
+              "financial_components_not_modified": true
+            }
+          ]
+        }
+      ],
+      "location": "DFP154585v2; PDF físico2 composição,23–25 DFC/DMPL completas,92–93 notas19 e lucro por ação",
+      "reviews": [
+        {
+          "cnpj": "56720428000163",
+          "cvm": "007510",
+          "document_id": "154585",
+          "reference": "2025-12-31",
+          "version": "2",
+          "class_id": "ON",
+          "ticker": "ROMI3",
+          "from_date": "2025-12-30",
+          "to_date": "2025-12-31",
+          "status": "verified",
+          "evidence_kind": "capital_invariance",
+          "quantities": [
+            "issued",
+            "treasury"
+          ],
+          "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+          "source_sha256": "c9e1a042fe55dd918c20819186475ac8edfdcc65c9963e56d688e704a14495f3",
+          "location": "DFP154585v2; PDF físico2 composição,23–25 DFC/DMPL completas,92–93 notas19 e lucro por ação",
+          "reason": "O instrumento anual completo de 2025 reconcilia a composição exata de 93.170.747 ON e nenhuma PN, a DMPL com transações de capital discriminadas exclusivamente em JCP e dividendos de controlada, e a DFC de financiamento com todas as entradas/saídas de empréstimos e proventos. A nota19 identifica a última bonificação em26/03/2024 e sua emissão4.436.702ON, sem transportar esse evento antigo para o intervalo2025. A nota de EPS declara inexistência de contratos ou instrumentos com potencial diluidor. A composição informa tesourariaON0, sem programa/fluxo/plano acionário ou movimento residual em ações próprias no instrumento anual completo. O intervalo30–31/12/2025 é subconjunto da cobertura conciliada do instrumento; não é inferência só por igualdade de saldos ou por ausência de eventos em API.",
+          "supporting_sources": [
+            {
+              "kind": "selected_annual_complete_dmpl_dfc_capital_and_instruments",
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+              "file": "docs/evidencias/etapa9/coverage/annual/dfp_56720428000163_154585_v2.zip",
+              "sha256": "c9e1a042fe55dd918c20819186475ac8edfdcc65c9963e56d688e704a14495f3",
+              "pdf_file": "docs/evidencias/etapa9/coverage/pdf/56720428000163_154585_v2.pdf",
+              "pdf_sha256": "27a6a6d13f1b74be201a0495ac080788c5a43d4a540d7bee81aeb73443893001",
+              "pages": [
+                2,
+                23,
+                24,
+                25,
+                92,
+                93
+              ],
+              "source_document": {
+                "cnpj": "56720428000163",
+                "cvm": "007510",
+                "document_id": "154585",
+                "type": "DFP",
+                "reference": "2025-12-31",
+                "version": "2"
+              },
+              "scope": [
+                "2025-01-01",
+                "2025-12-31"
+              ]
+            }
+          ],
+          "expected_position": {
+            "issued": "93170747",
+            "treasury": "0",
+            "position_date": "2025-12-31"
+          },
+          "classification": "sufficient_complete_annual_scope_judgment",
+          "documentary_judgment": "Julgamento específico de suficiência do documento anual completo com notas/DFC/DMPL e composição exata; não existe frase literal de inexistência de operação em30–31/12. O informe990248 é de administradores e não é usado como livro de tesouraria da emissora. O registro VLMO com cargo em branco também não recebe semântica automática de ações próprias.",
+          "automatic_zero_or_missing_api_pass": false,
+          "reconciliation_arithmetic": {
+            "financing_mil_components": [
+              -57029,
+              292575,
+              -120438,
+              -28155,
+              217818,
+              -174014,
+              -23746
+            ],
+            "financing_mil_total": 107011,
+            "issued_on_units": 93170747,
+            "treasury_on_units": 0,
+            "dmpl_issuer_capital_transaction": "JCP67.089MIL; dividendo1.076MIL pertence à não controladora, não emissão de ações da Romi"
+          },
+          "financial_components_not_modified": true
+        }
+      ]
+    },
+    "missing_evidence": [],
+    "source_research": [],
+    "quote_date_audit": [],
+    "market_cap": 747229433.5901833,
+    "partial_value": 747229433.5901833,
+    "yield_percent": -1.0393059548908574,
+    "supplier_estimates": [],
+    "issues": [],
+    "warnings": [
+      "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+    ]
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false
+}

@@ -1,0 +1,25 @@
+test_blank_optional_dates_use_annual_reference_not_unlimited_validity (test_stage4_market.MarketStage4Tests.test_blank_optional_dates_use_annual_reference_not_unlimited_validity) ... FAIL
+test_different_tickers_of_same_class_remain_unresolved (test_stage4_market.MarketStage4Tests.test_different_tickers_of_same_class_remain_unresolved) ... ok
+test_invalid_imported_price_does_not_mask_valid_same_day_alternative (test_stage4_market.MarketStage4Tests.test_invalid_imported_price_does_not_mask_valid_same_day_alternative) ... ok
+test_irrelevant_review_does_not_mask_applicable_documented_interval (test_stage4_market.MarketStage4Tests.test_irrelevant_review_does_not_mask_applicable_documented_interval) ... ok
+test_mixed_current_position_cannot_be_used_as_annual_position (test_stage4_market.MarketStage4Tests.test_mixed_current_position_cannot_be_used_as_annual_position) ... ok
+test_real_revee_overlapping_records_are_one_class_not_two (test_stage4_market.MarketStage4Tests.test_real_revee_overlapping_records_are_one_class_not_two) ... ok
+test_review_covers_position_to_actual_close_not_requested_calendar_day (test_stage4_market.MarketStage4Tests.test_review_covers_position_to_actual_close_not_requested_calendar_day) ... ok
+test_review_must_also_cover_quantity_position_not_only_quotes (test_stage4_market.MarketStage4Tests.test_review_must_also_cover_quantity_position_not_only_quotes) ... ok
+test_zero_outstanding_class_does_not_create_missing_price_interval (test_stage4_market.MarketStage4Tests.test_zero_outstanding_class_does_not_create_missing_price_interval) ... ok
+
+======================================================================
+FAIL: test_blank_optional_dates_use_annual_reference_not_unlimited_validity (test_stage4_market.MarketStage4Tests.test_blank_optional_dates_use_annual_reference_not_unlimited_validity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage4_market.py", line 97, in test_blank_optional_dates_use_annual_reference_not_unlimited_validity
+    self.assertEqual(e['position_date'],d['DT_REFER'])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: '' != '2025-12-31'
++ 2025-12-31
+
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.003s
+
+FAILED (failures=1)

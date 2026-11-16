@@ -1,0 +1,138 @@
+{
+  "registered_at": "2026-11-15T03:35:54.118306+00:00",
+  "reviews": [
+    {
+      "review_id": "mglu-common-stock-primary-dec30-dec31-2025",
+      "cnpj": "47960950000121",
+      "cvm": "022470",
+      "ticker": "MGLU3",
+      "status": "verified",
+      "document_id": "155314",
+      "reference": "2025-12-31",
+      "version": "1",
+      "original_kind": "PN",
+      "original_class_id": "PNA",
+      "original_source_document_id": "149020",
+      "original_source_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+      "kind": "ON",
+      "class_id": "ON",
+      "scope_from": "2025-12-30",
+      "scope_to": "2025-12-31",
+      "effect_basis": "documented_kind_class",
+      "inferred_from_ticker": false,
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489805&numSequencia=1014511&numVersao=1",
+      "sha256": "31a04340bb07b6537c81d86f77e899df3417f24e37cddb9e1826b8ce931673ed",
+      "location": "Annual IPE1014511v1, fisicas58-59; proprio989975v1fisica1; aviso985391v1fisicas1-3",
+      "reason": "A nota25(a) da anual2025 declara todas as775.945.010acoes comoordinarias e nota25(c) identifica expressamenteMGLU3; o proprio da companhia CNPJ47.960.950/0001-21 declaraON no mesDez2025 e o aviso de bonus confirma apenas ordinarias. Conflito material do cadastroFCA(PN/PNA) e preservado comoorigem bruta, com correcao documental estritamente30-31Dec2025 e DFP155314v1. Nao se deduz especie pelo sufixo3 nem se extrapola a2026.",
+      "supporting_sources": [
+        {
+          "kind": "primary_complete_annual_notes",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489805&numSequencia=1014511&numVersao=1",
+          "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/47960950000121_ipev1.pdf",
+          "sha256": "31a04340bb07b6537c81d86f77e899df3417f24e37cddb9e1826b8ce931673ed",
+          "pages": [
+            58,
+            59
+          ],
+          "source_document": {
+            "cnpj": "47960950000121",
+            "cvm": "022470",
+            "document_id": "1014511",
+            "type": "IPE",
+            "reference": "2025-12-31",
+            "version": "1"
+          },
+          "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/47960950000121_ipev1.txt",
+          "scope": [
+            "2025-01-01",
+            "2025-12-31"
+          ]
+        },
+        {
+          "kind": "own_company_december_securities_report",
+          "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465269&numSequencia=989975&numVersao=1",
+          "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/47960950000121_monthly_989975_v1.pdf",
+          "sha256": "1893614c3cd63bcf87d9446acc21f95b397d66a69303dddc1bca2619ff40aaa7",
+          "pages": [
+            1
+          ],
+          "source_document": {
+            "cnpj": "47960950000121",
+            "cvm": "022470",
+            "document_id": "989975",
+            "type": "IPE",
+            "reference": "2025-12-01",
+            "version": "1"
+          },
+          "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/47960950000121_monthly_989975_v1.txt",
+          "scope": [
+            "2025-12-01",
+            "2025-12-31"
+          ]
+        },
+        {
+          "kind": "official_bonus_notice_cum_ex_credit_and_fraction_treatment",
+          "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1460685&numSequencia=985391&numVersao=1",
+          "file": "docs/evidencias/etapa8/accounting/capital_notes/mglu_bonus/47960950000121_985391_v1.pdf",
+          "sha256": "deff718904db5e9b3d514b615e7b8fa5b7805d72b60c08519e31069fb439435a",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "source_document": {
+            "cnpj": "47960950000121",
+            "cvm": "022470",
+            "type": "IPE",
+            "document_id": "985391",
+            "version": "1",
+            "reference": "2025-12-22"
+          },
+          "scope": [
+            "2025-12-22",
+            "2026-02-04"
+          ],
+          "text_file": "docs/evidencias/etapa8/accounting/capital_notes/mglu_bonus/47960950000121_985391_v1.txt"
+        }
+      ],
+      "raw_identity_preserved": {
+        "cnpj": "47960950000121",
+        "cvm": "022470",
+        "class_id": "PNA",
+        "kind": "PN",
+        "ticker": "MGLU3",
+        "ticker_original": "MGLU3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Preferenciais",
+        "source_document_id": "149020",
+        "source_reference": "2025-01-01",
+        "source_version": "1",
+        "source_trading_from": "2011-05-02",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 149020, referência 2025-01-01, versão 1",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false
+      }
+    }
+  ],
+  "sources_verified": [
+    {
+      "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/47960950000121_ipev1.pdf",
+      "sha256": "31a04340bb07b6537c81d86f77e899df3417f24e37cddb9e1826b8ce931673ed"
+    },
+    {
+      "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/47960950000121_monthly_989975_v1.pdf",
+      "sha256": "1893614c3cd63bcf87d9446acc21f95b397d66a69303dddc1bca2619ff40aaa7"
+    },
+    {
+      "file": "docs/evidencias/etapa8/accounting/capital_notes/mglu_bonus/47960950000121_985391_v1.pdf",
+      "sha256": "deff718904db5e9b3d514b615e7b8fa5b7805d72b60c08519e31069fb439435a"
+    }
+  ]
+}

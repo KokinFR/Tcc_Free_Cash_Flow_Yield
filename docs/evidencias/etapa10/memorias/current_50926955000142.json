@@ -1,0 +1,3248 @@
+{
+  "run_id": "20261115T083709_7327e5f0",
+  "scenario": "current",
+  "company": {
+    "cnpj": "50926955000142",
+    "cvm": "011762",
+    "name": "VULCABRAS S.A.",
+    "sector": "Têxtil e Vestuário",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "50926955000142",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "VULCABRAS S.A.",
+      "CD_CVM": "011762",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155033",
+      "DT_RECEB": "2026-03-03",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155033",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "011762"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 541593000.0,
+      "capex": 241397000.0,
+      "fcf": 300196000.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "541593.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 541593000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-231886.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -231886000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Aquisições de imobilizado",
+          "raw_value": "-233040.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -233040000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 233040000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "Pagamento por aquisição de controlada",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.03",
+          "description": "Efeito líquido do caixa sobre a venda da operação de controlada",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.04",
+          "description": "Recebimentos de dividendos",
+          "raw_value": "4822.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 4822000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.05",
+          "description": "Aquisições de intangível",
+          "raw_value": "-8357.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -8357000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 8357000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.06",
+          "description": "Recursos provenientes da alienação de imobilizado",
+          "raw_value": "625.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 625000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.07",
+          "description": "Resgate (aplicação) de aplicações financeiras",
+          "raw_value": "4064.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 4064000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.08",
+          "description": "Ganhos e perdas na conversao de investimentos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.09",
+          "description": "Fluxo de caixa liquido -  descontinuadas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.10",
+          "description": "Aumento de capital em controladas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.11",
+          "description": "Aquisição de controlada, líquido do caixa adquirido no consolidado",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.03.08",
+          "description": "Pagamento de passivos de arrendamentos financeiros",
+          "raw_value": "-16317.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -16317000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente",
+          "economic_decision": "exclude",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "observations": [
+        {
+          "code": "6.02.02",
+          "description": "Pagamento por aquisição de controlada",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.03",
+          "description": "Efeito líquido do caixa sobre a venda da operação de controlada",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.08",
+          "description": "Ganhos e perdas na conversao de investimentos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.09",
+          "description": "Fluxo de caixa liquido -  descontinuadas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.10",
+          "description": "Aumento de capital em controladas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional"
+        },
+        {
+          "code": "6.02.11",
+          "description": "Aquisição de controlada, líquido do caixa adquirido no consolidado",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        }
+      ],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "50.926.955/0001-42",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "VULCABRAS S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "316502",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "316502",
+        "QT_ACAO_ORDIN_TESOURO": "3869",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "3869"
+      }
+    ],
+    "market": {
+      "market_cap": 6268289927.780006,
+      "partial_value": 6268289927.780006,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "VULC3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 145279, referência 2025-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": "316502170",
+          "treasury": "3869244",
+          "quantity_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+          "quantity_location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+          "precision": "exact_override",
+          "unit_evidence": {
+            "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+            "source_document": {
+              "cnpj": "50926955000142",
+              "cvm": "011762",
+              "document_id": "1009721",
+              "type": "IPE",
+              "reference": "2025-12-31",
+              "version": "1"
+            },
+            "raw_values": {
+              "QT_ACAO_ORDIN_CAP_INTEGR": "316502",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "316502",
+              "QT_ACAO_ORDIN_TESOURO": "3869",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "3869"
+            },
+            "physical_pages": [
+              111,
+              112,
+              116
+            ],
+            "proof": "Nota20(a) declara316.502.170ON; a tabela20(b)(iii) fornece3.107.044+762.200=3.869.244tesouraria. O proprio990489 confirma mesmo inteiro e ausencia de operacoes emDez. As notas fornecem unidades na colunaQuantidade, separada de valoresMIL; nao se aplica1000a todas as celulas.",
+            "supporting_sources": [
+              {
+                "kind": "primary_complete_annual_notes",
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+                "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.pdf",
+                "sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+                "pages": [
+                  111,
+                  112,
+                  116
+                ],
+                "source_document": {
+                  "cnpj": "50926955000142",
+                  "cvm": "011762",
+                  "document_id": "1009721",
+                  "type": "IPE",
+                  "reference": "2025-12-31",
+                  "version": "1"
+                },
+                "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.txt",
+                "scope": [
+                  "2025-01-01",
+                  "2025-12-31"
+                ]
+              },
+              {
+                "kind": "own_company_december_securities_report",
+                "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465783&numSequencia=990489&numVersao=1",
+                "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.pdf",
+                "sha256": "3dd965b3e1cdb0d6a81bc9db50fd870ebf3f54ec210e3a24f9eb9e22b5b0b219",
+                "pages": [
+                  1
+                ],
+                "source_document": {
+                  "cnpj": "50926955000142",
+                  "cvm": "011762",
+                  "document_id": "990489",
+                  "type": "IPE",
+                  "reference": "2025-12-01",
+                  "version": "1"
+                },
+                "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.txt",
+                "scope": [
+                  "2025-12-01",
+                  "2025-12-31"
+                ]
+              }
+            ],
+            "quantity_unit": "unidades",
+            "package_sha256": "53ec51e76dfbff0731b1222b3df70629ae97c57414004ffd6070efaf09322bab",
+            "pdf_sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+            "role": "market_capital_position_only",
+            "numerator_changed": false
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "50926955000142",
+              "cvm": "011762",
+              "document_id": "155033",
+              "reference": "2025-12-31",
+              "version": "1",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": "316502170",
+              "treasury": "3869244",
+              "scale": "1",
+              "precision": "exact_override",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "position_basis": "period_end",
+              "capital_document_id": "1009721",
+              "capital_document_type": "IPE",
+              "capital_document_version": "1",
+              "source_reference": "2025-12-31",
+              "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+              "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+              "reconciliation_reason": "Nota20(a) declara316.502.170ON; a tabela20(b)(iii) fornece3.107.044+762.200=3.869.244tesouraria. O proprio990489 confirma mesmo inteiro e ausencia de operacoes emDez. As notas fornecem unidades na colunaQuantidade, separada de valoresMIL; nao se aplica1000a todas as celulas.",
+              "ingestion_mode": "documented_primary_annual_note",
+              "unit_evidence": {
+                "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+                "source_document": {
+                  "cnpj": "50926955000142",
+                  "cvm": "011762",
+                  "document_id": "1009721",
+                  "type": "IPE",
+                  "reference": "2025-12-31",
+                  "version": "1"
+                },
+                "raw_values": {
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "316502",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "316502",
+                  "QT_ACAO_ORDIN_TESOURO": "3869",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "3869"
+                },
+                "physical_pages": [
+                  111,
+                  112,
+                  116
+                ],
+                "proof": "Nota20(a) declara316.502.170ON; a tabela20(b)(iii) fornece3.107.044+762.200=3.869.244tesouraria. O proprio990489 confirma mesmo inteiro e ausencia de operacoes emDez. As notas fornecem unidades na colunaQuantidade, separada de valoresMIL; nao se aplica1000a todas as celulas.",
+                "supporting_sources": [
+                  {
+                    "kind": "primary_complete_annual_notes",
+                    "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+                    "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.pdf",
+                    "sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+                    "pages": [
+                      111,
+                      112,
+                      116
+                    ],
+                    "source_document": {
+                      "cnpj": "50926955000142",
+                      "cvm": "011762",
+                      "document_id": "1009721",
+                      "type": "IPE",
+                      "reference": "2025-12-31",
+                      "version": "1"
+                    },
+                    "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.txt",
+                    "scope": [
+                      "2025-01-01",
+                      "2025-12-31"
+                    ]
+                  },
+                  {
+                    "kind": "own_company_december_securities_report",
+                    "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465783&numSequencia=990489&numVersao=1",
+                    "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.pdf",
+                    "sha256": "3dd965b3e1cdb0d6a81bc9db50fd870ebf3f54ec210e3a24f9eb9e22b5b0b219",
+                    "pages": [
+                      1
+                    ],
+                    "source_document": {
+                      "cnpj": "50926955000142",
+                      "cvm": "011762",
+                      "document_id": "990489",
+                      "type": "IPE",
+                      "reference": "2025-12-01",
+                      "version": "1"
+                    },
+                    "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.txt",
+                    "scope": [
+                      "2025-12-01",
+                      "2025-12-31"
+                    ]
+                  }
+                ],
+                "quantity_unit": "unidades",
+                "package_sha256": "53ec51e76dfbff0731b1222b3df70629ae97c57414004ffd6070efaf09322bab",
+                "pdf_sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+                "role": "market_capital_position_only",
+                "numerator_changed": false
+              },
+              "capital_record_id": "d3290de143a523150c7934941e0802b788437f512913a1a3af9c6b5eb13d8301"
+            }
+          ],
+          "position_basis": "period_end",
+          "capital_document_id": "1009721",
+          "capital_document_type": "IPE",
+          "capital_document_version": "1",
+          "source_reference": "2025-12-31",
+          "position_sources": [
+            {
+              "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+              "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+              "record_id": "d3290de143a523150c7934941e0802b788437f512913a1a3af9c6b5eb13d8301",
+              "capital_document_id": "1009721",
+              "source_reference": "2025-12-31"
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+              "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+              "record_id": "d3290de143a523150c7934941e0802b788437f512913a1a3af9c6b5eb13d8301",
+              "capital_document_id": "1009721",
+              "source_reference": "2025-12-31"
+            }
+          ],
+          "price": 20.049999237060547,
+          "price_date": "2025-12-30",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/VULC3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "VULC3",
+            "symbol": "VULC3.SA",
+            "date": "2025-12-30",
+            "price": 20.049999237060547,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-15T03:04:11.971419+00:00",
+            "source": "https://finance.yahoo.com/quote/VULC3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "20.049999237060547",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-15",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-16",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "exchange_timezone": "America/Sao_Paulo",
+            "collection_local_date": "2026-11-15",
+            "session_end_at": null,
+            "session_completed": true,
+            "library_version": "1.8.0",
+            "query_id": "d1b6041f5d1a6fd7f9f87c8732b965e792e55bb6bfde33c075abe2cddc31b18f",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\d1b6041f5d1a6fd7f9f87c8732b965e792e55bb6bfde33c075abe2cddc31b18f_1794711852270212600.json.gz",
+            "snapshot_sha256": "048cc41389794e9ddfe56080f6e2a647cba7f31cd61874b20146274438ef946b",
+            "from_cache": true,
+            "requested_date": "2025-12-31",
+            "valuation_mode": "retrospective"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [],
+          "yfinance_status": "ok",
+          "outstanding": 312632926,
+          "issued_exact": "316502170",
+          "treasury_exact": "3869244",
+          "outstanding_exact": "312632926",
+          "value": 6268289927.780006,
+          "value_exact": "6268289927.780006447770522"
+        }
+      ],
+      "issues": [],
+      "warnings": [
+        "quantidades_exatas_substituem_csv_com_perda_de_precisao",
+        "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+      ],
+      "evidence": {
+        "cnpj": "50926955000142",
+        "document_id": "155033",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "VULC3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 145279, referência 2025-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": "316502170",
+            "treasury": "3869244",
+            "quantity_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+            "quantity_location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+            "precision": "exact_override",
+            "unit_evidence": {
+              "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+              "source_document": {
+                "cnpj": "50926955000142",
+                "cvm": "011762",
+                "document_id": "1009721",
+                "type": "IPE",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "316502",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "316502",
+                "QT_ACAO_ORDIN_TESOURO": "3869",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "3869"
+              },
+              "physical_pages": [
+                111,
+                112,
+                116
+              ],
+              "proof": "Nota20(a) declara316.502.170ON; a tabela20(b)(iii) fornece3.107.044+762.200=3.869.244tesouraria. O proprio990489 confirma mesmo inteiro e ausencia de operacoes emDez. As notas fornecem unidades na colunaQuantidade, separada de valoresMIL; nao se aplica1000a todas as celulas.",
+              "supporting_sources": [
+                {
+                  "kind": "primary_complete_annual_notes",
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.pdf",
+                  "sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+                  "pages": [
+                    111,
+                    112,
+                    116
+                  ],
+                  "source_document": {
+                    "cnpj": "50926955000142",
+                    "cvm": "011762",
+                    "document_id": "1009721",
+                    "type": "IPE",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.txt",
+                  "scope": [
+                    "2025-01-01",
+                    "2025-12-31"
+                  ]
+                },
+                {
+                  "kind": "own_company_december_securities_report",
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465783&numSequencia=990489&numVersao=1",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.pdf",
+                  "sha256": "3dd965b3e1cdb0d6a81bc9db50fd870ebf3f54ec210e3a24f9eb9e22b5b0b219",
+                  "pages": [
+                    1
+                  ],
+                  "source_document": {
+                    "cnpj": "50926955000142",
+                    "cvm": "011762",
+                    "document_id": "990489",
+                    "type": "IPE",
+                    "reference": "2025-12-01",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.txt",
+                  "scope": [
+                    "2025-12-01",
+                    "2025-12-31"
+                  ]
+                }
+              ],
+              "quantity_unit": "unidades",
+              "package_sha256": "53ec51e76dfbff0731b1222b3df70629ae97c57414004ffd6070efaf09322bab",
+              "pdf_sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "position_records": [
+              {
+                "cnpj": "50926955000142",
+                "cvm": "011762",
+                "document_id": "155033",
+                "reference": "2025-12-31",
+                "version": "1",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "316502170",
+                "treasury": "3869244",
+                "scale": "1",
+                "precision": "exact_override",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "position_basis": "period_end",
+                "capital_document_id": "1009721",
+                "capital_document_type": "IPE",
+                "capital_document_version": "1",
+                "source_reference": "2025-12-31",
+                "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+                "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+                "reconciliation_reason": "Nota20(a) declara316.502.170ON; a tabela20(b)(iii) fornece3.107.044+762.200=3.869.244tesouraria. O proprio990489 confirma mesmo inteiro e ausencia de operacoes emDez. As notas fornecem unidades na colunaQuantidade, separada de valoresMIL; nao se aplica1000a todas as celulas.",
+                "ingestion_mode": "documented_primary_annual_note",
+                "unit_evidence": {
+                  "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+                  "source_document": {
+                    "cnpj": "50926955000142",
+                    "cvm": "011762",
+                    "document_id": "1009721",
+                    "type": "IPE",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "316502",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "316502",
+                    "QT_ACAO_ORDIN_TESOURO": "3869",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "3869"
+                  },
+                  "physical_pages": [
+                    111,
+                    112,
+                    116
+                  ],
+                  "proof": "Nota20(a) declara316.502.170ON; a tabela20(b)(iii) fornece3.107.044+762.200=3.869.244tesouraria. O proprio990489 confirma mesmo inteiro e ausencia de operacoes emDez. As notas fornecem unidades na colunaQuantidade, separada de valoresMIL; nao se aplica1000a todas as celulas.",
+                  "supporting_sources": [
+                    {
+                      "kind": "primary_complete_annual_notes",
+                      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+                      "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.pdf",
+                      "sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+                      "pages": [
+                        111,
+                        112,
+                        116
+                      ],
+                      "source_document": {
+                        "cnpj": "50926955000142",
+                        "cvm": "011762",
+                        "document_id": "1009721",
+                        "type": "IPE",
+                        "reference": "2025-12-31",
+                        "version": "1"
+                      },
+                      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.txt",
+                      "scope": [
+                        "2025-01-01",
+                        "2025-12-31"
+                      ]
+                    },
+                    {
+                      "kind": "own_company_december_securities_report",
+                      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465783&numSequencia=990489&numVersao=1",
+                      "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.pdf",
+                      "sha256": "3dd965b3e1cdb0d6a81bc9db50fd870ebf3f54ec210e3a24f9eb9e22b5b0b219",
+                      "pages": [
+                        1
+                      ],
+                      "source_document": {
+                        "cnpj": "50926955000142",
+                        "cvm": "011762",
+                        "document_id": "990489",
+                        "type": "IPE",
+                        "reference": "2025-12-01",
+                        "version": "1"
+                      },
+                      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.txt",
+                      "scope": [
+                        "2025-12-01",
+                        "2025-12-31"
+                      ]
+                    }
+                  ],
+                  "quantity_unit": "unidades",
+                  "package_sha256": "53ec51e76dfbff0731b1222b3df70629ae97c57414004ffd6070efaf09322bab",
+                  "pdf_sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "capital_record_id": "d3290de143a523150c7934941e0802b788437f512913a1a3af9c6b5eb13d8301"
+              }
+            ],
+            "position_basis": "period_end",
+            "capital_document_id": "1009721",
+            "capital_document_type": "IPE",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "position_sources": [
+              {
+                "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+                "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+                "record_id": "d3290de143a523150c7934941e0802b788437f512913a1a3af9c6b5eb13d8301",
+                "capital_document_id": "1009721",
+                "source_reference": "2025-12-31"
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+                "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+                "record_id": "d3290de143a523150c7934941e0802b788437f512913a1a3af9c6b5eb13d8301",
+                "capital_document_id": "1009721",
+                "source_reference": "2025-12-31"
+              }
+            ],
+            "price": 20.049999237060547,
+            "price_date": "2025-12-30",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/VULC3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "VULC3",
+              "symbol": "VULC3.SA",
+              "date": "2025-12-30",
+              "price": 20.049999237060547,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-15T03:04:11.971419+00:00",
+              "source": "https://finance.yahoo.com/quote/VULC3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "20.049999237060547",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-15",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-16",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-15",
+              "session_end_at": null,
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "d1b6041f5d1a6fd7f9f87c8732b965e792e55bb6bfde33c075abe2cddc31b18f",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\d1b6041f5d1a6fd7f9f87c8732b965e792e55bb6bfde33c075abe2cddc31b18f_1794711852270212600.json.gz",
+              "snapshot_sha256": "048cc41389794e9ddfe56080f6e2a647cba7f31cd61874b20146274438ef946b",
+              "from_cache": true,
+              "requested_date": "2025-12-31",
+              "valuation_mode": "retrospective"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "50926955000142",
+            "cvm": "011762",
+            "document_id": "155033",
+            "reference": "2025-12-31",
+            "version": "1",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "316502170",
+            "treasury": "3869244",
+            "scale": "1",
+            "precision": "exact_override",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "position_basis": "period_end",
+            "capital_document_id": "1009721",
+            "capital_document_type": "IPE",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+            "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+            "reconciliation_reason": "Nota20(a) declara316.502.170ON; a tabela20(b)(iii) fornece3.107.044+762.200=3.869.244tesouraria. O proprio990489 confirma mesmo inteiro e ausencia de operacoes emDez. As notas fornecem unidades na colunaQuantidade, separada de valoresMIL; nao se aplica1000a todas as celulas.",
+            "ingestion_mode": "documented_primary_annual_note",
+            "unit_evidence": {
+              "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+              "source_document": {
+                "cnpj": "50926955000142",
+                "cvm": "011762",
+                "document_id": "1009721",
+                "type": "IPE",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "316502",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "316502",
+                "QT_ACAO_ORDIN_TESOURO": "3869",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "3869"
+              },
+              "physical_pages": [
+                111,
+                112,
+                116
+              ],
+              "proof": "Nota20(a) declara316.502.170ON; a tabela20(b)(iii) fornece3.107.044+762.200=3.869.244tesouraria. O proprio990489 confirma mesmo inteiro e ausencia de operacoes emDez. As notas fornecem unidades na colunaQuantidade, separada de valoresMIL; nao se aplica1000a todas as celulas.",
+              "supporting_sources": [
+                {
+                  "kind": "primary_complete_annual_notes",
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.pdf",
+                  "sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+                  "pages": [
+                    111,
+                    112,
+                    116
+                  ],
+                  "source_document": {
+                    "cnpj": "50926955000142",
+                    "cvm": "011762",
+                    "document_id": "1009721",
+                    "type": "IPE",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.txt",
+                  "scope": [
+                    "2025-01-01",
+                    "2025-12-31"
+                  ]
+                },
+                {
+                  "kind": "own_company_december_securities_report",
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465783&numSequencia=990489&numVersao=1",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.pdf",
+                  "sha256": "3dd965b3e1cdb0d6a81bc9db50fd870ebf3f54ec210e3a24f9eb9e22b5b0b219",
+                  "pages": [
+                    1
+                  ],
+                  "source_document": {
+                    "cnpj": "50926955000142",
+                    "cvm": "011762",
+                    "document_id": "990489",
+                    "type": "IPE",
+                    "reference": "2025-12-01",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.txt",
+                  "scope": [
+                    "2025-12-01",
+                    "2025-12-31"
+                  ]
+                }
+              ],
+              "quantity_unit": "unidades",
+              "package_sha256": "53ec51e76dfbff0731b1222b3df70629ae97c57414004ffd6070efaf09322bab",
+              "pdf_sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "capital_record_id": "d3290de143a523150c7934941e0802b788437f512913a1a3af9c6b5eb13d8301"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ],
+            "records": [
+              {
+                "cnpj": "50926955000142",
+                "cvm": "011762",
+                "document_id": "155033",
+                "reference": "2025-12-31",
+                "version": "1",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "316502170",
+                "treasury": "3869244",
+                "scale": "1",
+                "precision": "exact_override",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "position_basis": "period_end",
+                "capital_document_id": "1009721",
+                "capital_document_type": "IPE",
+                "capital_document_version": "1",
+                "source_reference": "2025-12-31",
+                "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+                "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+                "reconciliation_reason": "Nota20(a) declara316.502.170ON; a tabela20(b)(iii) fornece3.107.044+762.200=3.869.244tesouraria. O proprio990489 confirma mesmo inteiro e ausencia de operacoes emDez. As notas fornecem unidades na colunaQuantidade, separada de valoresMIL; nao se aplica1000a todas as celulas.",
+                "ingestion_mode": "documented_primary_annual_note",
+                "unit_evidence": {
+                  "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+                  "source_document": {
+                    "cnpj": "50926955000142",
+                    "cvm": "011762",
+                    "document_id": "1009721",
+                    "type": "IPE",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "316502",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "316502",
+                    "QT_ACAO_ORDIN_TESOURO": "3869",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "3869"
+                  },
+                  "physical_pages": [
+                    111,
+                    112,
+                    116
+                  ],
+                  "proof": "Nota20(a) declara316.502.170ON; a tabela20(b)(iii) fornece3.107.044+762.200=3.869.244tesouraria. O proprio990489 confirma mesmo inteiro e ausencia de operacoes emDez. As notas fornecem unidades na colunaQuantidade, separada de valoresMIL; nao se aplica1000a todas as celulas.",
+                  "supporting_sources": [
+                    {
+                      "kind": "primary_complete_annual_notes",
+                      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+                      "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.pdf",
+                      "sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+                      "pages": [
+                        111,
+                        112,
+                        116
+                      ],
+                      "source_document": {
+                        "cnpj": "50926955000142",
+                        "cvm": "011762",
+                        "document_id": "1009721",
+                        "type": "IPE",
+                        "reference": "2025-12-31",
+                        "version": "1"
+                      },
+                      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.txt",
+                      "scope": [
+                        "2025-01-01",
+                        "2025-12-31"
+                      ]
+                    },
+                    {
+                      "kind": "own_company_december_securities_report",
+                      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465783&numSequencia=990489&numVersao=1",
+                      "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.pdf",
+                      "sha256": "3dd965b3e1cdb0d6a81bc9db50fd870ebf3f54ec210e3a24f9eb9e22b5b0b219",
+                      "pages": [
+                        1
+                      ],
+                      "source_document": {
+                        "cnpj": "50926955000142",
+                        "cvm": "011762",
+                        "document_id": "990489",
+                        "type": "IPE",
+                        "reference": "2025-12-01",
+                        "version": "1"
+                      },
+                      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.txt",
+                      "scope": [
+                        "2025-12-01",
+                        "2025-12-31"
+                      ]
+                    }
+                  ],
+                  "quantity_unit": "unidades",
+                  "package_sha256": "53ec51e76dfbff0731b1222b3df70629ae97c57414004ffd6070efaf09322bab",
+                  "pdf_sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "capital_record_id": "d3290de143a523150c7934941e0802b788437f512913a1a3af9c6b5eb13d8301"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "d3290de143a523150c7934941e0802b788437f512913a1a3af9c6b5eb13d8301"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "retrospective",
+        "valuation_date": "2025-12-31",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+        "capital_scale_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+            "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+            "record_id": "d3290de143a523150c7934941e0802b788437f512913a1a3af9c6b5eb13d8301"
+          }
+        ],
+        "capital_scale_basis": "documented_sources_agree_on_units",
+        "exact_capital_override": {
+          "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+          "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+          "reason": "Nota20(a) declara316.502.170ON; a tabela20(b)(iii) fornece3.107.044+762.200=3.869.244tesouraria. O proprio990489 confirma mesmo inteiro e ausencia de operacoes emDez. As notas fornecem unidades na colunaQuantidade, separada de valoresMIL; nao se aplica1000a todas as celulas.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "316502",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "316502",
+            "QT_ACAO_ORDIN_TESOURO": "3869",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "3869"
+          }
+        },
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "VULC3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "VULC3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "class_price",
+            "verified": true,
+            "mode": "documented_review",
+            "reviews": [
+              {
+                "cnpj": "50926955000142",
+                "cvm": "011762",
+                "document_id": "155033",
+                "reference": "2025-12-31",
+                "version": "1",
+                "class_id": "ON",
+                "ticker": "VULC3",
+                "from_date": "2025-12-30",
+                "to_date": "2025-12-31",
+                "status": "verified",
+                "evidence_kind": "capital_invariance",
+                "quantities": [
+                  "issued",
+                  "treasury"
+                ],
+                "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+                "source_sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+                "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+                "reason": "Nota20(a) reconcilia274.656.244+880.000+40.965.926=316.502.170ON e narra que a emissao privada foi homologada17Dec2025; capitalizacao adicional da reserva legal nao emitiu acoes. Nao se atribui data de credito ausente: a sufiencia para30-31Dec decorre da execucao/homologacao narrada e de toda a mutacao anual reconciliada, complementada pelo proprio990489 sem operacoesDez e mesmo tesouro. Revalidar se surgir aviso divergente sobre emissao efetiva posterior ao corte.",
+                "supporting_sources": [
+                  {
+                    "kind": "primary_complete_annual_notes",
+                    "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+                    "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.pdf",
+                    "sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+                    "pages": [
+                      111,
+                      112,
+                      116
+                    ],
+                    "source_document": {
+                      "cnpj": "50926955000142",
+                      "cvm": "011762",
+                      "document_id": "1009721",
+                      "type": "IPE",
+                      "reference": "2025-12-31",
+                      "version": "1"
+                    },
+                    "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.txt",
+                    "scope": [
+                      "2025-01-01",
+                      "2025-12-31"
+                    ]
+                  },
+                  {
+                    "kind": "own_company_december_securities_report",
+                    "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465783&numSequencia=990489&numVersao=1",
+                    "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.pdf",
+                    "sha256": "3dd965b3e1cdb0d6a81bc9db50fd870ebf3f54ec210e3a24f9eb9e22b5b0b219",
+                    "pages": [
+                      1
+                    ],
+                    "source_document": {
+                      "cnpj": "50926955000142",
+                      "cvm": "011762",
+                      "document_id": "990489",
+                      "type": "IPE",
+                      "reference": "2025-12-01",
+                      "version": "1"
+                    },
+                    "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.txt",
+                    "scope": [
+                      "2025-12-01",
+                      "2025-12-31"
+                    ]
+                  }
+                ],
+                "expected_position": {
+                  "issued": "316502170",
+                  "treasury": "3869244",
+                  "position_date": "2025-12-31"
+                },
+                "documentary_judgment": "Revisao especifica do instrumento anual completo conciliado com informe mensal proprio identificado.",
+                "classification": "sufficient_annual_scope_and_own_report",
+                "reconciliation_arithmetic": {
+                  "issued_opening": 274656244,
+                  "option_shares": 880000,
+                  "private_issue": 40965926,
+                  "issued_closing": 316502170,
+                  "treasury_opening": 3107044,
+                  "treasury_purchases": 762200,
+                  "treasury_closing": 3869244
+                },
+                "financial_components_not_modified": true,
+                "automatic_zero_or_missing_api_pass": false
+              }
+            ],
+            "capital_invariance_verified": true,
+            "capital_invariance_reviews": [
+              {
+                "cnpj": "50926955000142",
+                "cvm": "011762",
+                "document_id": "155033",
+                "reference": "2025-12-31",
+                "version": "1",
+                "class_id": "ON",
+                "ticker": "VULC3",
+                "from_date": "2025-12-30",
+                "to_date": "2025-12-31",
+                "status": "verified",
+                "evidence_kind": "capital_invariance",
+                "quantities": [
+                  "issued",
+                  "treasury"
+                ],
+                "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+                "source_sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+                "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+                "reason": "Nota20(a) reconcilia274.656.244+880.000+40.965.926=316.502.170ON e narra que a emissao privada foi homologada17Dec2025; capitalizacao adicional da reserva legal nao emitiu acoes. Nao se atribui data de credito ausente: a sufiencia para30-31Dec decorre da execucao/homologacao narrada e de toda a mutacao anual reconciliada, complementada pelo proprio990489 sem operacoesDez e mesmo tesouro. Revalidar se surgir aviso divergente sobre emissao efetiva posterior ao corte.",
+                "supporting_sources": [
+                  {
+                    "kind": "primary_complete_annual_notes",
+                    "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+                    "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.pdf",
+                    "sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+                    "pages": [
+                      111,
+                      112,
+                      116
+                    ],
+                    "source_document": {
+                      "cnpj": "50926955000142",
+                      "cvm": "011762",
+                      "document_id": "1009721",
+                      "type": "IPE",
+                      "reference": "2025-12-31",
+                      "version": "1"
+                    },
+                    "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.txt",
+                    "scope": [
+                      "2025-01-01",
+                      "2025-12-31"
+                    ]
+                  },
+                  {
+                    "kind": "own_company_december_securities_report",
+                    "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465783&numSequencia=990489&numVersao=1",
+                    "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.pdf",
+                    "sha256": "3dd965b3e1cdb0d6a81bc9db50fd870ebf3f54ec210e3a24f9eb9e22b5b0b219",
+                    "pages": [
+                      1
+                    ],
+                    "source_document": {
+                      "cnpj": "50926955000142",
+                      "cvm": "011762",
+                      "document_id": "990489",
+                      "type": "IPE",
+                      "reference": "2025-12-01",
+                      "version": "1"
+                    },
+                    "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.txt",
+                    "scope": [
+                      "2025-12-01",
+                      "2025-12-31"
+                    ]
+                  }
+                ],
+                "expected_position": {
+                  "issued": "316502170",
+                  "treasury": "3869244",
+                  "position_date": "2025-12-31"
+                },
+                "documentary_judgment": "Revisao especifica do instrumento anual completo conciliado com informe mensal proprio identificado.",
+                "classification": "sufficient_annual_scope_and_own_report",
+                "reconciliation_arithmetic": {
+                  "issued_opening": 274656244,
+                  "option_shares": 880000,
+                  "private_issue": 40965926,
+                  "issued_closing": 316502170,
+                  "treasury_opening": 3107044,
+                  "treasury_purchases": 762200,
+                  "treasury_closing": 3869244
+                },
+                "financial_components_not_modified": true,
+                "automatic_zero_or_missing_api_pass": false
+              }
+            ]
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-30",
+          "2025-12-31"
+        ],
+        "events_review": "Cobertura documental completa dos intervalos efetivos por classe.",
+        "events_review_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+        "events_location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+        "events_interval": [
+          "2025-12-30",
+          "2025-12-31"
+        ],
+        "events_reviews_applicable": [
+          {
+            "cnpj": "50926955000142",
+            "cvm": "011762",
+            "document_id": "155033",
+            "reference": "2025-12-31",
+            "version": "1",
+            "class_id": "ON",
+            "ticker": "VULC3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "status": "verified",
+            "evidence_kind": "capital_invariance",
+            "quantities": [
+              "issued",
+              "treasury"
+            ],
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+            "source_sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+            "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+            "reason": "Nota20(a) reconcilia274.656.244+880.000+40.965.926=316.502.170ON e narra que a emissao privada foi homologada17Dec2025; capitalizacao adicional da reserva legal nao emitiu acoes. Nao se atribui data de credito ausente: a sufiencia para30-31Dec decorre da execucao/homologacao narrada e de toda a mutacao anual reconciliada, complementada pelo proprio990489 sem operacoesDez e mesmo tesouro. Revalidar se surgir aviso divergente sobre emissao efetiva posterior ao corte.",
+            "supporting_sources": [
+              {
+                "kind": "primary_complete_annual_notes",
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+                "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.pdf",
+                "sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+                "pages": [
+                  111,
+                  112,
+                  116
+                ],
+                "source_document": {
+                  "cnpj": "50926955000142",
+                  "cvm": "011762",
+                  "document_id": "1009721",
+                  "type": "IPE",
+                  "reference": "2025-12-31",
+                  "version": "1"
+                },
+                "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.txt",
+                "scope": [
+                  "2025-01-01",
+                  "2025-12-31"
+                ]
+              },
+              {
+                "kind": "own_company_december_securities_report",
+                "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465783&numSequencia=990489&numVersao=1",
+                "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.pdf",
+                "sha256": "3dd965b3e1cdb0d6a81bc9db50fd870ebf3f54ec210e3a24f9eb9e22b5b0b219",
+                "pages": [
+                  1
+                ],
+                "source_document": {
+                  "cnpj": "50926955000142",
+                  "cvm": "011762",
+                  "document_id": "990489",
+                  "type": "IPE",
+                  "reference": "2025-12-01",
+                  "version": "1"
+                },
+                "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.txt",
+                "scope": [
+                  "2025-12-01",
+                  "2025-12-31"
+                ]
+              }
+            ],
+            "expected_position": {
+              "issued": "316502170",
+              "treasury": "3869244",
+              "position_date": "2025-12-31"
+            },
+            "documentary_judgment": "Revisao especifica do instrumento anual completo conciliado com informe mensal proprio identificado.",
+            "classification": "sufficient_annual_scope_and_own_report",
+            "reconciliation_arithmetic": {
+              "issued_opening": 274656244,
+              "option_shares": 880000,
+              "private_issue": 40965926,
+              "issued_closing": 316502170,
+              "treasury_opening": 3107044,
+              "treasury_purchases": 762200,
+              "treasury_closing": 3869244
+            },
+            "financial_components_not_modified": true,
+            "automatic_zero_or_missing_api_pass": false
+          }
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": true,
+        "capital_date": true
+      },
+      "valuation_state": "complete",
+      "reconstruction_state": "complete",
+      "component_coverage": {
+        "expected_classes": 1,
+        "valued_classes": 1,
+        "invalid_component": false
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "capital_reconciliation": {
+        "raw": [
+          {
+            "CNPJ_CIA": "50.926.955/0001-42",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "VULCABRAS S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "316502",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "316502",
+            "QT_ACAO_ORDIN_TESOURO": "3869",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "3869"
+          }
+        ],
+        "exact_totals": {
+          "ON": [
+            316502170,
+            3869244
+          ],
+          "PN": [
+            0,
+            0
+          ]
+        },
+        "review": {
+          "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+          "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+          "reason": "Nota20(a) declara316.502.170ON; a tabela20(b)(iii) fornece3.107.044+762.200=3.869.244tesouraria. O proprio990489 confirma mesmo inteiro e ausencia de operacoes emDez. As notas fornecem unidades na colunaQuantidade, separada de valoresMIL; nao se aplica1000a todas as celulas.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "316502",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "316502",
+            "QT_ACAO_ORDIN_TESOURO": "3869",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "3869"
+          }
+        }
+      },
+      "partial_value_exact": "6268289927.780006447770522",
+      "market_cap_exact": "6268289927.780006447770522",
+      "valuation_date": "2025-12-31",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2025-12-30"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "source_research": []
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "current",
+      "requested_date": "2025-12-31",
+      "assessment_date": "2025-12-31",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2025-12-31",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "source_reference": "2025-01-01",
+            "valid_from": "2025-01-01",
+            "valid_to": "2025-12-31",
+            "ticker": "VULC3",
+            "ticker_original": "VULC3",
+            "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+            "location": "valor_mobiliario + geral; FCA ID 145279, referência 2025-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2025-12-31",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "1977-07-20",
+            "DT_CANCEL": "",
+            "DT_REG": "1977-07-20",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": 4.7891211711440125,
+    "valuation_mode": "retrospective",
+    "scenario": "current",
+    "yield_percent": 4.7891211711440125,
+    "status": "calculado",
+    "issues": [],
+    "warnings": [
+      "quantidades_exatas_substituem_csv_com_perda_de_precisao",
+      "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+    ],
+    "tickers": [
+      "VULC3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "complete",
+        "label": "Indicador completo",
+        "codes": []
+      },
+      "causes": [],
+      "consequences": [],
+      "all_issues": [],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": 54
+  },
+  "requirements": {
+    "cnpj": "50926955000142",
+    "cvm": "011762",
+    "name": "VULCABRAS S.A.",
+    "scenario": "current",
+    "valuation_date": "2025-12-31",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "50926955000142",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "VULCABRAS S.A.",
+      "CD_CVM": "011762",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155033",
+      "DT_RECEB": "2026-03-03",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155033",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "011762"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": 541593000.0,
+    "capex": 241397000.0,
+    "fcf": 300196000.0,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": true,
+    "accounting_status": "validated",
+    "accounting_issues": [],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "541593.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 541593000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "-231886.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -231886000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Aquisições de imobilizado",
+        "raw_value": "-233040.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -233040000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 233040000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.02",
+        "description": "Pagamento por aquisição de controlada",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.03",
+        "description": "Efeito líquido do caixa sobre a venda da operação de controlada",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.04",
+        "description": "Recebimentos de dividendos",
+        "raw_value": "4822.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 4822000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.05",
+        "description": "Aquisições de intangível",
+        "raw_value": "-8357.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -8357000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 8357000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.06",
+        "description": "Recursos provenientes da alienação de imobilizado",
+        "raw_value": "625.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 625000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Receita de alienação não é desembolso de aquisição",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.07",
+        "description": "Resgate (aplicação) de aplicações financeiras",
+        "raw_value": "4064.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 4064000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.08",
+        "description": "Ganhos e perdas na conversao de investimentos",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.09",
+        "description": "Fluxo de caixa liquido -  descontinuadas",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.10",
+        "description": "Aumento de capital em controladas",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.11",
+        "description": "Aquisição de controlada, líquido do caixa adquirido no consolidado",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.03.08",
+        "description": "Pagamento de passivos de arrendamentos financeiros",
+        "raw_value": "-16317.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -16317000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Arrendamento não incorporado automaticamente",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "current",
+      "requested_date": "2025-12-31",
+      "assessment_date": "2025-12-31",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2025-12-31",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "source_reference": "2025-01-01",
+            "valid_from": "2025-01-01",
+            "valid_to": "2025-12-31",
+            "ticker": "VULC3",
+            "ticker_original": "VULC3",
+            "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+            "location": "valor_mobiliario + geral; FCA ID 145279, referência 2025-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2025-12-31",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "1977-07-20",
+            "DT_CANCEL": "",
+            "DT_REG": "1977-07-20",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "complete",
+        "label": "Indicador completo",
+        "codes": []
+      },
+      "causes": [],
+      "consequences": [],
+      "all_issues": [],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "complete",
+    "valuation_state": "complete",
+    "reconstruction_state": "complete",
+    "component_coverage": {
+      "expected_classes": 1,
+      "valued_classes": 1,
+      "invalid_component": false
+    },
+    "accounting_observations": [
+      {
+        "code": "6.02.02",
+        "description": "Pagamento por aquisição de controlada",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.03",
+        "description": "Efeito líquido do caixa sobre a venda da operação de controlada",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.08",
+        "description": "Ganhos e perdas na conversao de investimentos",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      },
+      {
+        "code": "6.02.09",
+        "description": "Fluxo de caixa liquido -  descontinuadas",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      },
+      {
+        "code": "6.02.10",
+        "description": "Aumento de capital em controladas",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional"
+      },
+      {
+        "code": "6.02.11",
+        "description": "Aquisição de controlada, líquido do caixa adquirido no consolidado",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      }
+    ],
+    "accounting_observation_count": 6,
+    "accounting_blocking_item_count": 0,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": true,
+      "identity": true,
+      "quantities": true,
+      "prices": true,
+      "events": true,
+      "capital_date": true
+    },
+    "scale_valid": true,
+    "capital_scale": 1.0,
+    "capital_position_date": "2025-12-31",
+    "capital_valid_to": "2025-12-31",
+    "capital_scale_sources": [
+      {
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+        "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+        "record_id": "d3290de143a523150c7934941e0802b788437f512913a1a3af9c6b5eb13d8301"
+      }
+    ],
+    "capital_scale_basis": "documented_sources_agree_on_units",
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "50.926.955/0001-42",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "VULCABRAS S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "316502",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "316502",
+        "QT_ACAO_ORDIN_TESOURO": "3869",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "3869"
+      }
+    ],
+    "capital_reconciliation": {
+      "raw": [
+        {
+          "CNPJ_CIA": "50.926.955/0001-42",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "VULCABRAS S.A.",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "316502",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "316502",
+          "QT_ACAO_ORDIN_TESOURO": "3869",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "3869"
+        }
+      ],
+      "exact_totals": {
+        "ON": [
+          316502170,
+          3869244
+        ],
+        "PN": [
+          0,
+          0
+        ]
+      },
+      "review": {
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+        "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+        "reason": "Nota20(a) declara316.502.170ON; a tabela20(b)(iii) fornece3.107.044+762.200=3.869.244tesouraria. O proprio990489 confirma mesmo inteiro e ausencia de operacoes emDez. As notas fornecem unidades na colunaQuantidade, separada de valoresMIL; nao se aplica1000a todas as celulas.",
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "316502",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "316502",
+          "QT_ACAO_ORDIN_TESOURO": "3869",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "3869"
+        }
+      }
+    },
+    "assets": [
+      {
+        "cnpj": "50926955000142",
+        "cvm": "011762",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "VULC3",
+        "ticker_original": "VULC3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "145279",
+        "source_reference": "2025-01-01",
+        "source_version": "1",
+        "source_trading_from": "2017-10-26",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 145279, referência 2025-01-01, versão 1",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "50926955000142",
+        "cvm": "011762",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "VULC3",
+        "ticker_original": "VULC3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "155006",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2017-10-26",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 155006, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "50926955000142",
+        "cvm": "011762",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "VULC3",
+        "ticker_original": "VULC3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "145279",
+        "source_reference": "2025-01-01",
+        "source_version": "1",
+        "source_trading_from": "2017-10-26",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 145279, referência 2025-01-01, versão 1",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "VULC3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "identity_conflict": false,
+        "issued": "316502170",
+        "issued_exact": "316502170",
+        "treasury": "3869244",
+        "treasury_exact": "3869244",
+        "outstanding": 312632926,
+        "outstanding_exact": "312632926",
+        "precision": "exact_override",
+        "quantity_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+        "quantity_location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "position_basis": "period_end",
+        "position_time": null,
+        "position_timezone": null,
+        "price": 20.049999237060547,
+        "price_date": "2025-12-30",
+        "price_provider": "yfinance",
+        "price_source": "https://finance.yahoo.com/quote/VULC3.SA/history/",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": "6268289927.780006447770522",
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": "2025-12-31",
+        "quote_collected_at": "2026-11-15T03:04:11.971419+00:00",
+        "adjustment_basis": "reconstructed_trade_date",
+        "unit_evidence": {
+          "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+          "source_document": {
+            "cnpj": "50926955000142",
+            "cvm": "011762",
+            "document_id": "1009721",
+            "type": "IPE",
+            "reference": "2025-12-31",
+            "version": "1"
+          },
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "316502",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "316502",
+            "QT_ACAO_ORDIN_TESOURO": "3869",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "3869"
+          },
+          "physical_pages": [
+            111,
+            112,
+            116
+          ],
+          "proof": "Nota20(a) declara316.502.170ON; a tabela20(b)(iii) fornece3.107.044+762.200=3.869.244tesouraria. O proprio990489 confirma mesmo inteiro e ausencia de operacoes emDez. As notas fornecem unidades na colunaQuantidade, separada de valoresMIL; nao se aplica1000a todas as celulas.",
+          "supporting_sources": [
+            {
+              "kind": "primary_complete_annual_notes",
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+              "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.pdf",
+              "sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+              "pages": [
+                111,
+                112,
+                116
+              ],
+              "source_document": {
+                "cnpj": "50926955000142",
+                "cvm": "011762",
+                "document_id": "1009721",
+                "type": "IPE",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.txt",
+              "scope": [
+                "2025-01-01",
+                "2025-12-31"
+              ]
+            },
+            {
+              "kind": "own_company_december_securities_report",
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465783&numSequencia=990489&numVersao=1",
+              "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.pdf",
+              "sha256": "3dd965b3e1cdb0d6a81bc9db50fd870ebf3f54ec210e3a24f9eb9e22b5b0b219",
+              "pages": [
+                1
+              ],
+              "source_document": {
+                "cnpj": "50926955000142",
+                "cvm": "011762",
+                "document_id": "990489",
+                "type": "IPE",
+                "reference": "2025-12-01",
+                "version": "1"
+              },
+              "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.txt",
+              "scope": [
+                "2025-12-01",
+                "2025-12-31"
+              ]
+            }
+          ],
+          "quantity_unit": "unidades",
+          "package_sha256": "53ec51e76dfbff0731b1222b3df70629ae97c57414004ffd6070efaf09322bab",
+          "pdf_sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+          "role": "market_capital_position_only",
+          "numerator_changed": false
+        },
+        "position_records": [
+          {
+            "cnpj": "50926955000142",
+            "cvm": "011762",
+            "document_id": "155033",
+            "reference": "2025-12-31",
+            "version": "1",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "316502170",
+            "treasury": "3869244",
+            "scale": "1",
+            "precision": "exact_override",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "position_basis": "period_end",
+            "capital_document_id": "1009721",
+            "capital_document_type": "IPE",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+            "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+            "reconciliation_reason": "Nota20(a) declara316.502.170ON; a tabela20(b)(iii) fornece3.107.044+762.200=3.869.244tesouraria. O proprio990489 confirma mesmo inteiro e ausencia de operacoes emDez. As notas fornecem unidades na colunaQuantidade, separada de valoresMIL; nao se aplica1000a todas as celulas.",
+            "ingestion_mode": "documented_primary_annual_note",
+            "unit_evidence": {
+              "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+              "source_document": {
+                "cnpj": "50926955000142",
+                "cvm": "011762",
+                "document_id": "1009721",
+                "type": "IPE",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "316502",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "316502",
+                "QT_ACAO_ORDIN_TESOURO": "3869",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "3869"
+              },
+              "physical_pages": [
+                111,
+                112,
+                116
+              ],
+              "proof": "Nota20(a) declara316.502.170ON; a tabela20(b)(iii) fornece3.107.044+762.200=3.869.244tesouraria. O proprio990489 confirma mesmo inteiro e ausencia de operacoes emDez. As notas fornecem unidades na colunaQuantidade, separada de valoresMIL; nao se aplica1000a todas as celulas.",
+              "supporting_sources": [
+                {
+                  "kind": "primary_complete_annual_notes",
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.pdf",
+                  "sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+                  "pages": [
+                    111,
+                    112,
+                    116
+                  ],
+                  "source_document": {
+                    "cnpj": "50926955000142",
+                    "cvm": "011762",
+                    "document_id": "1009721",
+                    "type": "IPE",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.txt",
+                  "scope": [
+                    "2025-01-01",
+                    "2025-12-31"
+                  ]
+                },
+                {
+                  "kind": "own_company_december_securities_report",
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465783&numSequencia=990489&numVersao=1",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.pdf",
+                  "sha256": "3dd965b3e1cdb0d6a81bc9db50fd870ebf3f54ec210e3a24f9eb9e22b5b0b219",
+                  "pages": [
+                    1
+                  ],
+                  "source_document": {
+                    "cnpj": "50926955000142",
+                    "cvm": "011762",
+                    "document_id": "990489",
+                    "type": "IPE",
+                    "reference": "2025-12-01",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.txt",
+                  "scope": [
+                    "2025-12-01",
+                    "2025-12-31"
+                  ]
+                }
+              ],
+              "quantity_unit": "unidades",
+              "package_sha256": "53ec51e76dfbff0731b1222b3df70629ae97c57414004ffd6070efaf09322bab",
+              "pdf_sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "capital_record_id": "d3290de143a523150c7934941e0802b788437f512913a1a3af9c6b5eb13d8301"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": "2025-12-31",
+        "capital_document_id": "1009721",
+        "capital_document_type": "IPE",
+        "capital_document_version": "1",
+        "position_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+            "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+            "record_id": "d3290de143a523150c7934941e0802b788437f512913a1a3af9c6b5eb13d8301",
+            "capital_document_id": "1009721",
+            "source_reference": "2025-12-31"
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+            "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+            "record_id": "d3290de143a523150c7934941e0802b788437f512913a1a3af9c6b5eb13d8301",
+            "capital_document_id": "1009721",
+            "source_reference": "2025-12-31"
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": "ok"
+      }
+    ],
+    "quote_dates": [
+      "2025-12-30"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [],
+    "events": {
+      "verified": true,
+      "reason": "Cobertura documental completa dos intervalos efetivos por classe.",
+      "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+      "interval": [
+        "2025-12-30",
+        "2025-12-31"
+      ],
+      "required_interval": [
+        "2025-12-30",
+        "2025-12-31"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "VULC3",
+          "position_date": "2025-12-31",
+          "quote_date": "2025-12-30",
+          "required_interval": [
+            "2025-12-30",
+            "2025-12-31"
+          ],
+          "direction": "backward",
+          "needs_reconciliation": true
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "VULC3",
+          "from_date": "2025-12-30",
+          "to_date": "2025-12-31",
+          "quote_date_basis": "class_price",
+          "verified": true,
+          "mode": "documented_review",
+          "reviews": [
+            {
+              "cnpj": "50926955000142",
+              "cvm": "011762",
+              "document_id": "155033",
+              "reference": "2025-12-31",
+              "version": "1",
+              "class_id": "ON",
+              "ticker": "VULC3",
+              "from_date": "2025-12-30",
+              "to_date": "2025-12-31",
+              "status": "verified",
+              "evidence_kind": "capital_invariance",
+              "quantities": [
+                "issued",
+                "treasury"
+              ],
+              "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+              "source_sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+              "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+              "reason": "Nota20(a) reconcilia274.656.244+880.000+40.965.926=316.502.170ON e narra que a emissao privada foi homologada17Dec2025; capitalizacao adicional da reserva legal nao emitiu acoes. Nao se atribui data de credito ausente: a sufiencia para30-31Dec decorre da execucao/homologacao narrada e de toda a mutacao anual reconciliada, complementada pelo proprio990489 sem operacoesDez e mesmo tesouro. Revalidar se surgir aviso divergente sobre emissao efetiva posterior ao corte.",
+              "supporting_sources": [
+                {
+                  "kind": "primary_complete_annual_notes",
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.pdf",
+                  "sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+                  "pages": [
+                    111,
+                    112,
+                    116
+                  ],
+                  "source_document": {
+                    "cnpj": "50926955000142",
+                    "cvm": "011762",
+                    "document_id": "1009721",
+                    "type": "IPE",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.txt",
+                  "scope": [
+                    "2025-01-01",
+                    "2025-12-31"
+                  ]
+                },
+                {
+                  "kind": "own_company_december_securities_report",
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465783&numSequencia=990489&numVersao=1",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.pdf",
+                  "sha256": "3dd965b3e1cdb0d6a81bc9db50fd870ebf3f54ec210e3a24f9eb9e22b5b0b219",
+                  "pages": [
+                    1
+                  ],
+                  "source_document": {
+                    "cnpj": "50926955000142",
+                    "cvm": "011762",
+                    "document_id": "990489",
+                    "type": "IPE",
+                    "reference": "2025-12-01",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.txt",
+                  "scope": [
+                    "2025-12-01",
+                    "2025-12-31"
+                  ]
+                }
+              ],
+              "expected_position": {
+                "issued": "316502170",
+                "treasury": "3869244",
+                "position_date": "2025-12-31"
+              },
+              "documentary_judgment": "Revisao especifica do instrumento anual completo conciliado com informe mensal proprio identificado.",
+              "classification": "sufficient_annual_scope_and_own_report",
+              "reconciliation_arithmetic": {
+                "issued_opening": 274656244,
+                "option_shares": 880000,
+                "private_issue": 40965926,
+                "issued_closing": 316502170,
+                "treasury_opening": 3107044,
+                "treasury_purchases": 762200,
+                "treasury_closing": 3869244
+              },
+              "financial_components_not_modified": true,
+              "automatic_zero_or_missing_api_pass": false
+            }
+          ],
+          "capital_invariance_verified": true,
+          "capital_invariance_reviews": [
+            {
+              "cnpj": "50926955000142",
+              "cvm": "011762",
+              "document_id": "155033",
+              "reference": "2025-12-31",
+              "version": "1",
+              "class_id": "ON",
+              "ticker": "VULC3",
+              "from_date": "2025-12-30",
+              "to_date": "2025-12-31",
+              "status": "verified",
+              "evidence_kind": "capital_invariance",
+              "quantities": [
+                "issued",
+                "treasury"
+              ],
+              "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+              "source_sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+              "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+              "reason": "Nota20(a) reconcilia274.656.244+880.000+40.965.926=316.502.170ON e narra que a emissao privada foi homologada17Dec2025; capitalizacao adicional da reserva legal nao emitiu acoes. Nao se atribui data de credito ausente: a sufiencia para30-31Dec decorre da execucao/homologacao narrada e de toda a mutacao anual reconciliada, complementada pelo proprio990489 sem operacoesDez e mesmo tesouro. Revalidar se surgir aviso divergente sobre emissao efetiva posterior ao corte.",
+              "supporting_sources": [
+                {
+                  "kind": "primary_complete_annual_notes",
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.pdf",
+                  "sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+                  "pages": [
+                    111,
+                    112,
+                    116
+                  ],
+                  "source_document": {
+                    "cnpj": "50926955000142",
+                    "cvm": "011762",
+                    "document_id": "1009721",
+                    "type": "IPE",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.txt",
+                  "scope": [
+                    "2025-01-01",
+                    "2025-12-31"
+                  ]
+                },
+                {
+                  "kind": "own_company_december_securities_report",
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465783&numSequencia=990489&numVersao=1",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.pdf",
+                  "sha256": "3dd965b3e1cdb0d6a81bc9db50fd870ebf3f54ec210e3a24f9eb9e22b5b0b219",
+                  "pages": [
+                    1
+                  ],
+                  "source_document": {
+                    "cnpj": "50926955000142",
+                    "cvm": "011762",
+                    "document_id": "990489",
+                    "type": "IPE",
+                    "reference": "2025-12-01",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.txt",
+                  "scope": [
+                    "2025-12-01",
+                    "2025-12-31"
+                  ]
+                }
+              ],
+              "expected_position": {
+                "issued": "316502170",
+                "treasury": "3869244",
+                "position_date": "2025-12-31"
+              },
+              "documentary_judgment": "Revisao especifica do instrumento anual completo conciliado com informe mensal proprio identificado.",
+              "classification": "sufficient_annual_scope_and_own_report",
+              "reconciliation_arithmetic": {
+                "issued_opening": 274656244,
+                "option_shares": 880000,
+                "private_issue": 40965926,
+                "issued_closing": 316502170,
+                "treasury_opening": 3107044,
+                "treasury_purchases": 762200,
+                "treasury_closing": 3869244
+              },
+              "financial_components_not_modified": true,
+              "automatic_zero_or_missing_api_pass": false
+            }
+          ]
+        }
+      ],
+      "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+      "reviews": [
+        {
+          "cnpj": "50926955000142",
+          "cvm": "011762",
+          "document_id": "155033",
+          "reference": "2025-12-31",
+          "version": "1",
+          "class_id": "ON",
+          "ticker": "VULC3",
+          "from_date": "2025-12-30",
+          "to_date": "2025-12-31",
+          "status": "verified",
+          "evidence_kind": "capital_invariance",
+          "quantities": [
+            "issued",
+            "treasury"
+          ],
+          "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+          "source_sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+          "location": "PDF fisico[111, 112, 116];nota anual e fontes complementares preservadas",
+          "reason": "Nota20(a) reconcilia274.656.244+880.000+40.965.926=316.502.170ON e narra que a emissao privada foi homologada17Dec2025; capitalizacao adicional da reserva legal nao emitiu acoes. Nao se atribui data de credito ausente: a sufiencia para30-31Dec decorre da execucao/homologacao narrada e de toda a mutacao anual reconciliada, complementada pelo proprio990489 sem operacoesDez e mesmo tesouro. Revalidar se surgir aviso divergente sobre emissao efetiva posterior ao corte.",
+          "supporting_sources": [
+            {
+              "kind": "primary_complete_annual_notes",
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485015&numSequencia=1009721&numVersao=1",
+              "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.pdf",
+              "sha256": "ff043811c2fb76f1ae8dd129f29d5f4f37978639da3965dca75b77333ba5319a",
+              "pages": [
+                111,
+                112,
+                116
+              ],
+              "source_document": {
+                "cnpj": "50926955000142",
+                "cvm": "011762",
+                "document_id": "1009721",
+                "type": "IPE",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/50926955000142_ipev1.txt",
+              "scope": [
+                "2025-01-01",
+                "2025-12-31"
+              ]
+            },
+            {
+              "kind": "own_company_december_securities_report",
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465783&numSequencia=990489&numVersao=1",
+              "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.pdf",
+              "sha256": "3dd965b3e1cdb0d6a81bc9db50fd870ebf3f54ec210e3a24f9eb9e22b5b0b219",
+              "pages": [
+                1
+              ],
+              "source_document": {
+                "cnpj": "50926955000142",
+                "cvm": "011762",
+                "document_id": "990489",
+                "type": "IPE",
+                "reference": "2025-12-01",
+                "version": "1"
+              },
+              "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/50926955000142_monthly_990489_v1.txt",
+              "scope": [
+                "2025-12-01",
+                "2025-12-31"
+              ]
+            }
+          ],
+          "expected_position": {
+            "issued": "316502170",
+            "treasury": "3869244",
+            "position_date": "2025-12-31"
+          },
+          "documentary_judgment": "Revisao especifica do instrumento anual completo conciliado com informe mensal proprio identificado.",
+          "classification": "sufficient_annual_scope_and_own_report",
+          "reconciliation_arithmetic": {
+            "issued_opening": 274656244,
+            "option_shares": 880000,
+            "private_issue": 40965926,
+            "issued_closing": 316502170,
+            "treasury_opening": 3107044,
+            "treasury_purchases": 762200,
+            "treasury_closing": 3869244
+          },
+          "financial_components_not_modified": true,
+          "automatic_zero_or_missing_api_pass": false
+        }
+      ]
+    },
+    "missing_evidence": [],
+    "source_research": [],
+    "quote_date_audit": [],
+    "market_cap": 6268289927.780006,
+    "partial_value": 6268289927.780006,
+    "yield_percent": 4.7891211711440125,
+    "supplier_estimates": [],
+    "issues": [],
+    "warnings": [
+      "quantidades_exatas_substituem_csv_com_perda_de_precisao",
+      "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+    ]
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false,
+  "stage10_supplementary_research": [],
+  "active_information_missing": []
+}

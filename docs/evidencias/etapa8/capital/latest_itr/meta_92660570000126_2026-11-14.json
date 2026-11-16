@@ -1,0 +1,76 @@
+{
+  "cnpj": "92660570000126",
+  "name": "TREVISA INVESTIMENTOS S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "92660570000126",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "TREVISA INVESTIMENTOS S.A.",
+    "CD_CVM": "008192",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155804",
+    "DT_RECEB": "2026-03-27",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155804",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "008192"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "requested_date": "2026-11-14",
+  "collected_at": "2026-11-15T03:10:30.290219+00:00",
+  "role": "market_capital_position_only",
+  "numerator_changed": false,
+  "temporal_transport_proven": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiODE5MiIsImxhbmd1YWdlIjoicHQtYnIiLCJzdGF0dXMiOnRydWUsInllYXIiOiIyMDI2IiwidHlwZVJlcG9ydCI6IjMifQ==",
+    "file": "docs/evidencias/etapa8/capital/latest_itr/index_92660570000126_2026-11-14.json",
+    "sha256": "36314bb68bc9af1460a2f2210da5720cb6c9b101a41ece456406474ecd1e449e"
+  },
+  "expected": {
+    "cnpj": "92660570000126",
+    "cvm": "008192",
+    "document_id": "160773",
+    "type": "ITR",
+    "reference": "2026-06-30",
+    "version": "1"
+  },
+  "filing": {
+    "company": {
+      "codeCVM": "008192",
+      "companyName": "TREVISA INVESTIMENTOS S.A.",
+      "tradingName": "TREVISA"
+    },
+    "dateReference": "30/06/2026",
+    "delivery": "Apresentação",
+    "deliveryDate": "14/08/2026 14:59:39",
+    "status": "Ativo",
+    "category": "ITR-Informações Trimestrais",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=160773",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=160773&numVersao=1&numProtocolo=008192ITR300620260100160773-71&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-08-14T14:59:39",
+    "dateTimeReference": "2026-06-30T00:00:00",
+    "tradingName": "TREVISA INVESTIMENTOS S.A."
+  },
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=160773&numVersao=1&numProtocolo=008192ITR300620260100160773-71&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+  "path": "docs/evidencias/etapa8/capital/latest_itr/itr_92660570000126_160773_v1_acc115526ad0.zip",
+  "sha256": "acc115526ad015ef650b5167d6d6dcadfe6a22e297cfe9395c14006922db0f8b",
+  "bytes": 5716433,
+  "http_status": 200,
+  "members": [
+    "008192ITR30-06-2026v1.xml",
+    "160773_008192_15112026001045.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraITR.xml"
+  ],
+  "status": "package_obtained"
+}

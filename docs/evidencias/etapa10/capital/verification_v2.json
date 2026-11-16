@@ -1,0 +1,89 @@
+{
+  "assertions": [
+    {
+      "check": "own_monthly_identity_month_exact_quantities",
+      "sequence": "990444",
+      "passed": true
+    },
+    {
+      "check": "own_monthly_identity_month_exact_quantities",
+      "sequence": "989342",
+      "passed": true
+    },
+    {
+      "check": "own_monthly_identity_month_exact_quantities",
+      "sequence": "989966",
+      "passed": true
+    },
+    {
+      "check": "own_monthly_identity_month_exact_quantities",
+      "sequence": "990545",
+      "passed": true
+    },
+    {
+      "check": "oceanpact_intelbras_dasa_gross_quantity_reconciliation",
+      "passed": true
+    }
+  ],
+  "physical_refs_verified": 10,
+  "market_simulation": [
+    {
+      "cnpj": "09114805000130",
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": true,
+        "capital_date": true
+      },
+      "market_cap": 1684485094.8275099,
+      "issues": []
+    },
+    {
+      "cnpj": "61486650000183",
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": true,
+        "capital_date": true
+      },
+      "market_cap": 5673976373.004885,
+      "issues": []
+    },
+    {
+      "cnpj": "82901000000127",
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": true,
+        "capital_date": true
+      },
+      "market_cap": 3799739379.7367764,
+      "issues": []
+    }
+  ],
+  "conflict_simulation": {
+    "cnpj": "42278473000103",
+    "checks": {
+      "identity": true,
+      "quantities": false,
+      "scale": true,
+      "prices": true,
+      "events": false,
+      "capital_date": false
+    },
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "quantidade:ON:fontes_conflitantes",
+      "valor_mercado_incompleto_quantidades"
+    ],
+    "expected_conflict_retained": true
+  },
+  "scope": "source_binding_market_arithmetic_and_conflict_retention_only",
+  "active_files_modified": false
+}

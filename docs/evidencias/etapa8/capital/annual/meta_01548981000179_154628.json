@@ -1,0 +1,83 @@
+{
+  "cnpj": "01548981000179",
+  "name": "INVESTIMENTOS BEMGE S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "01548981000179",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "INVESTIMENTOS BEMGE S.A.",
+    "CD_CVM": "006041",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "154628",
+    "DT_RECEB": "2026-02-06",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154628",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "006041"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:10:08.522987+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154628&numVersao=1&numProtocolo=006041DFP311220250100154628-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:10:10.191594+00:00",
+      "status": 200,
+      "bytes": 3423314,
+      "sha256": "4b1b5056d10d8f3ef09f65b534287e138b2c13601048bf8245b42ce8b899d7b6",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_01548981000179_154628_attempt1_4b1b5056d10d.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "01548981000179",
+    "cvm": "006041",
+    "document_id": "154628",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiNjA0MSIsImxhbmd1YWdlIjoicHQtYnIiLCJzdGF0dXMiOnRydWUsInllYXIiOiIyMDI2IiwidHlwZVJlcG9ydCI6IjQifQ==",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_01548981000179_2026.json",
+    "sha256": "063bb0399221cdd6c2dfe1065d3acd27e362b5e44536890fab8fcee8611c26c8"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "006041",
+      "companyName": "INVESTIMENTOS BEMGE S.A.",
+      "tradingName": "INVEST BEMGE"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "06/02/2026 18:06:40",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=154628",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154628&numVersao=1&numProtocolo=006041DFP311220250100154628-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-02-06T18:06:40",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "INVESTIMENTOS BEMGE S.A."
+  },
+  "members": [
+    "006041DFP31-12-2025v1.xml",
+    "154628_006041_14112026231024.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_01548981000179_154628_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154628&numVersao=1&numProtocolo=006041DFP311220250100154628-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "4b1b5056d10d8f3ef09f65b534287e138b2c13601048bf8245b42ce8b899d7b6",
+  "bytes": 3423314
+}

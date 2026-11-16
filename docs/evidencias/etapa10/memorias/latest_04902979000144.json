@@ -1,0 +1,3020 @@
+{
+  "run_id": "20261115T083740_ebceb69b",
+  "scenario": "latest",
+  "company": {
+    "cnpj": "04902979000144",
+    "cvm": "000922",
+    "name": "BCO AMAZONIA S.A.",
+    "sector": "Bancos",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "04902979000144",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "BCO AMAZONIA S.A.",
+      "CD_CVM": "000922",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "156293",
+      "DT_RECEB": "2026-04-17",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=156293",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "000922"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_ind",
+    "statement_assessment": {
+      "chosen": "DFC_MI_ind",
+      "issues": [],
+      "warnings": [
+        "individual_sem_quadro_consolidado_no_documento"
+      ],
+      "states": {
+        "DFC_MI_con": "absent",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "absent"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 991730000.0,
+      "capex": 148708000.0,
+      "fcf": 843022000.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido das Atividades Operacionais",
+          "raw_value": "991730.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 991730000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "508032.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 508032000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "(Aumento) em Títulos e Valores Mobiliários a VJORA",
+          "raw_value": "690628.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 690628000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "(Aumento) em Títulos e Valores Mobiliários ao CA",
+          "raw_value": "-60342.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -60342000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.03",
+          "description": "(Aumento) em TVM mantidos até o vencimento",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.04",
+          "description": "Redução em TVM mantidos até o vencimento",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.05",
+          "description": "Adição de Bens não de Uso",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.06",
+          "description": "Adição em Imobilizado de Uso",
+          "raw_value": "-87505.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -87505000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 87505000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.07",
+          "description": "Alienação do Imobilizado de Uso",
+          "raw_value": "15918.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 15918000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.08",
+          "description": "Aquisição do Intangível",
+          "raw_value": "-61203.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -61203000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 61203000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.09",
+          "description": "Baixa do Intangível",
+          "raw_value": "10536.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 10536000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.10",
+          "description": "Outros Movimentos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "observations": [
+        {
+          "code": "6.02.03",
+          "description": "(Aumento) em TVM mantidos até o vencimento",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.04",
+          "description": "Redução em TVM mantidos até o vencimento",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.05",
+          "description": "Adição de Bens não de Uso",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.10",
+          "description": "Outros Movimentos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        }
+      ],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "04.902.979/0001-44",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "BCO AMAZONIA S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "56058315",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "56058315",
+        "QT_ACAO_ORDIN_TESOURO": "0",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "0"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "partial_value": 3663971502.61528,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "BAZA3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 154117, referência 2026-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": "56058315",
+          "treasury": "0",
+          "quantity_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "quantity_location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+          "precision": "exact_override",
+          "unit_evidence": {
+            "method": "native_cvm_xml_pdf_units",
+            "source_document": {
+              "cnpj": "04902979000144",
+              "cvm": "000922",
+              "document_id": "156293",
+              "type": "DFP",
+              "reference": "2025-12-31",
+              "version": "1"
+            },
+            "raw_values": {
+              "QT_ACAO_ORDIN_CAP_INTEGR": "56058315",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "56058315",
+              "QT_ACAO_ORDIN_TESOURO": "0",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "0"
+            },
+            "provenance": {
+              "package_sha256": "cf397f5de62ef95044b4f5e34341131bab239b0b037279101cf8108aca5a670e",
+              "xml_member": "000922DFP31-12-2025v1.xml",
+              "xml_sha256": "1235a4f8fd28b5e3660b77fe3c6a340e4d10161651997f65a6111fcb02408117",
+              "pdf_member": "156293_000922_14112026224109.pdf",
+              "pdf_sha256": "0cc41822590ffa814ec6fbadc2860e91894dc07152ddf5f57b2ff5a1a43d4adc",
+              "pdf_text_sha256": "8c14b563517d8ba78b22492ff55808fa857e7e073490f0216b120af29281db8c",
+              "quantity_unit": "unidades",
+              "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>56058315</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>56058315</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+            },
+            "role": "market_capital_position_only",
+            "numerator_changed": false
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "04902979000144",
+              "document_id": "156293",
+              "reference": "2025-12-31",
+              "version": "1",
+              "cvm": "000922",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": "56058315",
+              "treasury": "0",
+              "scale": "1",
+              "precision": "exact_override",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "position_basis": "period_end",
+              "capital_document_id": "156293",
+              "capital_document_type": "DFP",
+              "capital_document_version": "1",
+              "source_reference": "2025-12-31",
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+              "location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+              "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+              "unit_evidence": {
+                "method": "native_cvm_xml_pdf_units",
+                "source_document": {
+                  "cnpj": "04902979000144",
+                  "cvm": "000922",
+                  "document_id": "156293",
+                  "type": "DFP",
+                  "reference": "2025-12-31",
+                  "version": "1"
+                },
+                "raw_values": {
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "56058315",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "56058315",
+                  "QT_ACAO_ORDIN_TESOURO": "0",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "0"
+                },
+                "provenance": {
+                  "package_sha256": "cf397f5de62ef95044b4f5e34341131bab239b0b037279101cf8108aca5a670e",
+                  "xml_member": "000922DFP31-12-2025v1.xml",
+                  "xml_sha256": "1235a4f8fd28b5e3660b77fe3c6a340e4d10161651997f65a6111fcb02408117",
+                  "pdf_member": "156293_000922_14112026224109.pdf",
+                  "pdf_sha256": "0cc41822590ffa814ec6fbadc2860e91894dc07152ddf5f57b2ff5a1a43d4adc",
+                  "pdf_text_sha256": "8c14b563517d8ba78b22492ff55808fa857e7e073490f0216b120af29281db8c",
+                  "quantity_unit": "unidades",
+                  "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>56058315</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>56058315</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+                },
+                "role": "market_capital_position_only",
+                "numerator_changed": false
+              },
+              "ingestion_mode": "automatic_native_cvm_capital",
+              "capital_record_id": "7e9b466b81fcb4bd356ef18548d44be79539b763385b775338ba92daf8de9461"
+            }
+          ],
+          "position_basis": "period_end",
+          "capital_document_id": "156293",
+          "capital_document_type": "DFP",
+          "capital_document_version": "1",
+          "source_reference": "2025-12-31",
+          "position_sources": [
+            {
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+              "location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+              "record_id": "7e9b466b81fcb4bd356ef18548d44be79539b763385b775338ba92daf8de9461",
+              "capital_document_id": "156293",
+              "source_reference": "2025-12-31"
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+              "location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+              "record_id": "7e9b466b81fcb4bd356ef18548d44be79539b763385b775338ba92daf8de9461",
+              "capital_document_id": "156293",
+              "source_reference": "2025-12-31"
+            }
+          ],
+          "price": 65.36000061035156,
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/BAZA3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "BAZA3",
+            "symbol": "BAZA3.SA",
+            "date": "2026-11-13",
+            "price": 65.36000061035156,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-15T03:02:02.068534+00:00",
+            "source": "https://finance.yahoo.com/quote/BAZA3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "65.36000061035156",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-15",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-16",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "exchange_timezone": "America/Sao_Paulo",
+            "collection_local_date": "2026-11-15",
+            "session_end_at": "2026-11-13T17:00:00-03:00",
+            "session_completed": true,
+            "library_version": "1.8.0",
+            "query_id": "ee25e1fd03c4bbef54d1d00d62268b89561a2ebf743f1dc2523ebe485329c92a",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\ee25e1fd03c4bbef54d1d00d62268b89561a2ebf743f1dc2523ebe485329c92a_1794711722331524900.json.gz",
+            "snapshot_sha256": "1f86fe2870fafedb19c02718743e439d096b45ff6116d2727c87f668fc3b4cd8",
+            "from_cache": true,
+            "requested_date": "2026-11-15",
+            "valuation_mode": "latest"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [
+            {
+              "ticker": "BAZA3",
+              "symbol": "BAZA3.SA",
+              "date": "2026-11-12",
+              "price": 65.69999694824219,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:02:53.751243+00:00",
+              "source": "https://finance.yahoo.com/quote/BAZA3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "65.69999694824219",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "4209dc1a2b5a3d48aff03610ef3447231fc5083a8566156c8b549be70f1c45fa",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\4209dc1a2b5a3d48aff03610ef3447231fc5083a8566156c8b549be70f1c45fa_1794589374225541600.json.gz",
+              "snapshot_sha256": "fc40d6a0e226cf22679e18e451f33c1566afb2846054a92c5f1c16977d5bcc5d",
+              "requested_date": "2026-11-13",
+              "valuation_mode": "latest"
+            }
+          ],
+          "yfinance_status": "ok",
+          "outstanding": 56058315,
+          "issued_exact": "56058315",
+          "treasury_exact": "0",
+          "outstanding_exact": "56058315",
+          "value": 3663971502.61528,
+          "value_exact": "3663971502.61528001122140"
+        }
+      ],
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "warnings": [
+        "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+      ],
+      "evidence": {
+        "cnpj": "04902979000144",
+        "document_id": "156293",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "BAZA3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 154117, referência 2026-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": "56058315",
+            "treasury": "0",
+            "quantity_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "quantity_location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+            "precision": "exact_override",
+            "unit_evidence": {
+              "method": "native_cvm_xml_pdf_units",
+              "source_document": {
+                "cnpj": "04902979000144",
+                "cvm": "000922",
+                "document_id": "156293",
+                "type": "DFP",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "56058315",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "56058315",
+                "QT_ACAO_ORDIN_TESOURO": "0",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "0"
+              },
+              "provenance": {
+                "package_sha256": "cf397f5de62ef95044b4f5e34341131bab239b0b037279101cf8108aca5a670e",
+                "xml_member": "000922DFP31-12-2025v1.xml",
+                "xml_sha256": "1235a4f8fd28b5e3660b77fe3c6a340e4d10161651997f65a6111fcb02408117",
+                "pdf_member": "156293_000922_14112026224109.pdf",
+                "pdf_sha256": "0cc41822590ffa814ec6fbadc2860e91894dc07152ddf5f57b2ff5a1a43d4adc",
+                "pdf_text_sha256": "8c14b563517d8ba78b22492ff55808fa857e7e073490f0216b120af29281db8c",
+                "quantity_unit": "unidades",
+                "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>56058315</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>56058315</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+              },
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "position_records": [
+              {
+                "cnpj": "04902979000144",
+                "document_id": "156293",
+                "reference": "2025-12-31",
+                "version": "1",
+                "cvm": "000922",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "56058315",
+                "treasury": "0",
+                "scale": "1",
+                "precision": "exact_override",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "position_basis": "period_end",
+                "capital_document_id": "156293",
+                "capital_document_type": "DFP",
+                "capital_document_version": "1",
+                "source_reference": "2025-12-31",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+                "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+                "unit_evidence": {
+                  "method": "native_cvm_xml_pdf_units",
+                  "source_document": {
+                    "cnpj": "04902979000144",
+                    "cvm": "000922",
+                    "document_id": "156293",
+                    "type": "DFP",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "56058315",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "56058315",
+                    "QT_ACAO_ORDIN_TESOURO": "0",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "0"
+                  },
+                  "provenance": {
+                    "package_sha256": "cf397f5de62ef95044b4f5e34341131bab239b0b037279101cf8108aca5a670e",
+                    "xml_member": "000922DFP31-12-2025v1.xml",
+                    "xml_sha256": "1235a4f8fd28b5e3660b77fe3c6a340e4d10161651997f65a6111fcb02408117",
+                    "pdf_member": "156293_000922_14112026224109.pdf",
+                    "pdf_sha256": "0cc41822590ffa814ec6fbadc2860e91894dc07152ddf5f57b2ff5a1a43d4adc",
+                    "pdf_text_sha256": "8c14b563517d8ba78b22492ff55808fa857e7e073490f0216b120af29281db8c",
+                    "quantity_unit": "unidades",
+                    "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>56058315</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>56058315</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+                  },
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "ingestion_mode": "automatic_native_cvm_capital",
+                "capital_record_id": "7e9b466b81fcb4bd356ef18548d44be79539b763385b775338ba92daf8de9461"
+              }
+            ],
+            "position_basis": "period_end",
+            "capital_document_id": "156293",
+            "capital_document_type": "DFP",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "position_sources": [
+              {
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+                "record_id": "7e9b466b81fcb4bd356ef18548d44be79539b763385b775338ba92daf8de9461",
+                "capital_document_id": "156293",
+                "source_reference": "2025-12-31"
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+                "record_id": "7e9b466b81fcb4bd356ef18548d44be79539b763385b775338ba92daf8de9461",
+                "capital_document_id": "156293",
+                "source_reference": "2025-12-31"
+              }
+            ],
+            "price": 65.36000061035156,
+            "price_date": "2026-11-13",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/BAZA3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "BAZA3",
+              "symbol": "BAZA3.SA",
+              "date": "2026-11-13",
+              "price": 65.36000061035156,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-15T03:02:02.068534+00:00",
+              "source": "https://finance.yahoo.com/quote/BAZA3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "65.36000061035156",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-15",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-16",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-15",
+              "session_end_at": "2026-11-13T17:00:00-03:00",
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "ee25e1fd03c4bbef54d1d00d62268b89561a2ebf743f1dc2523ebe485329c92a",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\ee25e1fd03c4bbef54d1d00d62268b89561a2ebf743f1dc2523ebe485329c92a_1794711722331524900.json.gz",
+              "snapshot_sha256": "1f86fe2870fafedb19c02718743e439d096b45ff6116d2727c87f668fc3b4cd8",
+              "from_cache": true,
+              "requested_date": "2026-11-15",
+              "valuation_mode": "latest"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [
+              {
+                "ticker": "BAZA3",
+                "symbol": "BAZA3.SA",
+                "date": "2026-11-12",
+                "price": 65.69999694824219,
+                "currency": "BRL",
+                "adjusted": "false",
+                "provider": "yfinance",
+                "collected_at": "2026-11-13T17:02:53.751243+00:00",
+                "source": "https://finance.yahoo.com/quote/BAZA3.SA/history/",
+                "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+                "yahoo_close": "65.69999694824219",
+                "split_factor_after_quote": "1",
+                "split_reconciliation_complete": true,
+                "adjustment_basis": "reconstructed_trade_date",
+                "events_observed_through": "2026-11-13",
+                "params": {
+                  "start": "2025-12-17",
+                  "end": "2026-11-14",
+                  "interval": "1d",
+                  "auto_adjust": false,
+                  "back_adjust": false,
+                  "actions": true,
+                  "repair": false,
+                  "keepna": true,
+                  "rounding": false,
+                  "prepost": false,
+                  "timeout": 15
+                },
+                "ingestion_mode": "provider",
+                "library_version": "1.8.0",
+                "query_id": "4209dc1a2b5a3d48aff03610ef3447231fc5083a8566156c8b549be70f1c45fa",
+                "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\4209dc1a2b5a3d48aff03610ef3447231fc5083a8566156c8b549be70f1c45fa_1794589374225541600.json.gz",
+                "snapshot_sha256": "fc40d6a0e226cf22679e18e451f33c1566afb2846054a92c5f1c16977d5bcc5d",
+                "requested_date": "2026-11-13",
+                "valuation_mode": "latest"
+              }
+            ],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "04902979000144",
+            "document_id": "156293",
+            "reference": "2025-12-31",
+            "version": "1",
+            "cvm": "000922",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "56058315",
+            "treasury": "0",
+            "scale": "1",
+            "precision": "exact_override",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "position_basis": "period_end",
+            "capital_document_id": "156293",
+            "capital_document_type": "DFP",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+            "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+            "unit_evidence": {
+              "method": "native_cvm_xml_pdf_units",
+              "source_document": {
+                "cnpj": "04902979000144",
+                "cvm": "000922",
+                "document_id": "156293",
+                "type": "DFP",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "56058315",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "56058315",
+                "QT_ACAO_ORDIN_TESOURO": "0",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "0"
+              },
+              "provenance": {
+                "package_sha256": "cf397f5de62ef95044b4f5e34341131bab239b0b037279101cf8108aca5a670e",
+                "xml_member": "000922DFP31-12-2025v1.xml",
+                "xml_sha256": "1235a4f8fd28b5e3660b77fe3c6a340e4d10161651997f65a6111fcb02408117",
+                "pdf_member": "156293_000922_14112026224109.pdf",
+                "pdf_sha256": "0cc41822590ffa814ec6fbadc2860e91894dc07152ddf5f57b2ff5a1a43d4adc",
+                "pdf_text_sha256": "8c14b563517d8ba78b22492ff55808fa857e7e073490f0216b120af29281db8c",
+                "quantity_unit": "unidades",
+                "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>56058315</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>56058315</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+              },
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "ingestion_mode": "automatic_native_cvm_capital",
+            "capital_record_id": "7e9b466b81fcb4bd356ef18548d44be79539b763385b775338ba92daf8de9461"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ],
+            "records": [
+              {
+                "cnpj": "04902979000144",
+                "document_id": "156293",
+                "reference": "2025-12-31",
+                "version": "1",
+                "cvm": "000922",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "56058315",
+                "treasury": "0",
+                "scale": "1",
+                "precision": "exact_override",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "position_basis": "period_end",
+                "capital_document_id": "156293",
+                "capital_document_type": "DFP",
+                "capital_document_version": "1",
+                "source_reference": "2025-12-31",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+                "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+                "unit_evidence": {
+                  "method": "native_cvm_xml_pdf_units",
+                  "source_document": {
+                    "cnpj": "04902979000144",
+                    "cvm": "000922",
+                    "document_id": "156293",
+                    "type": "DFP",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "56058315",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "56058315",
+                    "QT_ACAO_ORDIN_TESOURO": "0",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "0"
+                  },
+                  "provenance": {
+                    "package_sha256": "cf397f5de62ef95044b4f5e34341131bab239b0b037279101cf8108aca5a670e",
+                    "xml_member": "000922DFP31-12-2025v1.xml",
+                    "xml_sha256": "1235a4f8fd28b5e3660b77fe3c6a340e4d10161651997f65a6111fcb02408117",
+                    "pdf_member": "156293_000922_14112026224109.pdf",
+                    "pdf_sha256": "0cc41822590ffa814ec6fbadc2860e91894dc07152ddf5f57b2ff5a1a43d4adc",
+                    "pdf_text_sha256": "8c14b563517d8ba78b22492ff55808fa857e7e073490f0216b120af29281db8c",
+                    "quantity_unit": "unidades",
+                    "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>56058315</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>56058315</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+                  },
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "ingestion_mode": "automatic_native_cvm_capital",
+                "capital_record_id": "7e9b466b81fcb4bd356ef18548d44be79539b763385b775338ba92daf8de9461"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "7e9b466b81fcb4bd356ef18548d44be79539b763385b775338ba92daf8de9461"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "latest",
+        "valuation_date": "2026-11-15",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "capital_scale_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+            "record_id": "7e9b466b81fcb4bd356ef18548d44be79539b763385b775338ba92daf8de9461"
+          }
+        ],
+        "capital_scale_basis": "documented_sources_agree_on_units",
+        "exact_capital_override": {
+          "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+          "reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "56058315",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "56058315",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          }
+        },
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "BAZA3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "BAZA3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price",
+            "verified": false,
+            "mode": "missing",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-31",
+          "2026-11-13"
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "valuation_state": "partial",
+      "reconstruction_state": "complete",
+      "component_coverage": {
+        "expected_classes": 1,
+        "valued_classes": 1,
+        "invalid_component": false
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "capital_reconciliation": {
+        "raw": [
+          {
+            "CNPJ_CIA": "04.902.979/0001-44",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "BCO AMAZONIA S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "56058315",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "56058315",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          }
+        ],
+        "exact_totals": {
+          "ON": [
+            56058315,
+            0
+          ],
+          "PN": [
+            0,
+            0
+          ]
+        },
+        "review": {
+          "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+          "reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "56058315",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "56058315",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          }
+        }
+      },
+      "partial_value_exact": "3663971502.61528001122140",
+      "valuation_date": "2026-11-15",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2026-11-13"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "date_audit": [
+        {
+          "cnpj": "04902979000144",
+          "class_id": "ON",
+          "ticker": "BAZA3",
+          "requested_date": "2026-11-15",
+          "quote_requested_date": "2026-11-15",
+          "effective_quote_date": "2026-11-13",
+          "collected_at": "2026-11-15T03:02:02.068534+00:00",
+          "collected_at_local": "2026-11-15T00:02:02.068534-03:00",
+          "collected_after_run_started": false,
+          "provider": "yfinance",
+          "quote_from_cache": true,
+          "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\ee25e1fd03c4bbef54d1d00d62268b89561a2ebf743f1dc2523ebe485329c92a_1794711722331524900.json.gz",
+          "snapshot_sha256": "1f86fe2870fafedb19c02718743e439d096b45ff6116d2727c87f668fc3b4cd8",
+          "requested_in_collection": true,
+          "same_collection": true,
+          "latest_attempt_status": "ok",
+          "latest_attempt_collected_at": "2026-11-15T03:02:02.068534+00:00",
+          "freshness_status": "prior_close_after_refresh",
+          "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+        }
+      ],
+      "source_research": [
+        {
+          "cnpj": "04902979000144",
+          "scenario": "latest",
+          "document_id": "156293",
+          "reference": "2025-12-31",
+          "version": "1",
+          "status": "partial",
+          "checked_at": "2026-11-15T11:28:09.042002+00:00",
+          "findings": "Revisão mensal individual: 0 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+          "missing_information": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Formulário/livro da própria emissora e quantidades exatas ON entre 2025-12-31 e 2026-11-13; os titulares diferentes e consolidado sem escopo próprio não são tesouraria da emissora."
+            }
+          ],
+          "supporting_sources": [
+            {
+              "cnpj": "04902979000144",
+              "ipe": {
+                "CNPJ_Companhia": "04.902.979/0001-44",
+                "Nome_Companhia": "BANCO DA AMAZÔNIA S.A.",
+                "Codigo_CVM": "922",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Consolidada",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-03",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "000922IPE011020260185883797-46",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583031&numSequencia=1107737&numVersao=1",
+                "cnpj": "04902979000144"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583031&numSequencia=1107737&numVersao=1",
+              "started_at": "2026-11-15T11:07:30.269917+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583031&numSequencia=1107737&numVersao=1",
+                  "status": 200,
+                  "bytes": 73445,
+                  "file": "docs/evidencias/etapa10/latest/sources/04902979000144_1107737_v1_82d4fee8939b.pdf",
+                  "sha256": "82d4fee8939bc4950bec1ad2eed4e9ed4080b01479d57b9502a10e31181e714f",
+                  "collected_at": "2026-11-15T11:07:30.795350+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/04902979000144_1107737_v1_82d4fee8939b.pdf",
+              "sha256": "82d4fee8939bc4950bec1ad2eed4e9ed4080b01479d57b9502a10e31181e714f",
+              "status": "retrieved",
+              "pages": 3,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/04902979000144_1107737_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:30.828586+00:00"
+            }
+          ],
+          "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+          "active_market_records_modified": false
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "BAZA3",
+            "ticker_original": "BAZA3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 154117, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "1977-07-20",
+            "DT_CANCEL": "",
+            "DT_REG": "1977-07-20",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": null,
+    "valuation_mode": "latest",
+    "scenario": "latest",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [
+      "individual_sem_quadro_consolidado_no_documento",
+      "quantidades_exatas_substituem_csv_com_perda_de_precisao",
+      "setor_com_limitacoes_de_comparabilidade_do_fcf"
+    ],
+    "tickers": [
+      "BAZA3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": null
+  },
+  "requirements": {
+    "cnpj": "04902979000144",
+    "cvm": "000922",
+    "name": "BCO AMAZONIA S.A.",
+    "scenario": "latest",
+    "valuation_date": "2026-11-15",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "04902979000144",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "BCO AMAZONIA S.A.",
+      "CD_CVM": "000922",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "156293",
+      "DT_RECEB": "2026-04-17",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=156293",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "000922"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_ind",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": 991730000.0,
+    "capex": 148708000.0,
+    "fcf": 843022000.0,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": true,
+    "accounting_status": "validated",
+    "accounting_issues": [],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido das Atividades Operacionais",
+        "raw_value": "991730.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 991730000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "508032.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 508032000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "(Aumento) em Títulos e Valores Mobiliários a VJORA",
+        "raw_value": "690628.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 690628000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.02",
+        "description": "(Aumento) em Títulos e Valores Mobiliários ao CA",
+        "raw_value": "-60342.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -60342000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.03",
+        "description": "(Aumento) em TVM mantidos até o vencimento",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.04",
+        "description": "Redução em TVM mantidos até o vencimento",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.05",
+        "description": "Adição de Bens não de Uso",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.06",
+        "description": "Adição em Imobilizado de Uso",
+        "raw_value": "-87505.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -87505000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 87505000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.07",
+        "description": "Alienação do Imobilizado de Uso",
+        "raw_value": "15918.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 15918000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Receita de alienação não é desembolso de aquisição",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.08",
+        "description": "Aquisição do Intangível",
+        "raw_value": "-61203.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -61203000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 61203000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.09",
+        "description": "Baixa do Intangível",
+        "raw_value": "10536.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 10536000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Receita de alienação não é desembolso de aquisição",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.10",
+        "description": "Outros Movimentos",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "BAZA3",
+            "ticker_original": "BAZA3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 154117, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "1977-07-20",
+            "DT_CANCEL": "",
+            "DT_REG": "1977-07-20",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "events",
+    "valuation_state": "partial",
+    "reconstruction_state": "complete",
+    "component_coverage": {
+      "expected_classes": 1,
+      "valued_classes": 1,
+      "invalid_component": false
+    },
+    "accounting_observations": [
+      {
+        "code": "6.02.03",
+        "description": "(Aumento) em TVM mantidos até o vencimento",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      },
+      {
+        "code": "6.02.04",
+        "description": "Redução em TVM mantidos até o vencimento",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      },
+      {
+        "code": "6.02.05",
+        "description": "Adição de Bens não de Uso",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      },
+      {
+        "code": "6.02.10",
+        "description": "Outros Movimentos",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      }
+    ],
+    "accounting_observation_count": 4,
+    "accounting_blocking_item_count": 0,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": true,
+      "identity": true,
+      "quantities": true,
+      "prices": true,
+      "events": false,
+      "capital_date": false
+    },
+    "scale_valid": true,
+    "capital_scale": 1.0,
+    "capital_position_date": "2025-12-31",
+    "capital_valid_to": "2025-12-31",
+    "capital_scale_sources": [
+      {
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+        "record_id": "7e9b466b81fcb4bd356ef18548d44be79539b763385b775338ba92daf8de9461"
+      }
+    ],
+    "capital_scale_basis": "documented_sources_agree_on_units",
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "04.902.979/0001-44",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "BCO AMAZONIA S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "56058315",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "56058315",
+        "QT_ACAO_ORDIN_TESOURO": "0",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "0"
+      }
+    ],
+    "capital_reconciliation": {
+      "raw": [
+        {
+          "CNPJ_CIA": "04.902.979/0001-44",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "BCO AMAZONIA S.A.",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "56058315",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "56058315",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        }
+      ],
+      "exact_totals": {
+        "ON": [
+          56058315,
+          0
+        ],
+        "PN": [
+          0,
+          0
+        ]
+      },
+      "review": {
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+        "reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "56058315",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "56058315",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        }
+      }
+    },
+    "assets": [
+      {
+        "cnpj": "04902979000144",
+        "cvm": "000922",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "BAZA3",
+        "ticker_original": "BAZA3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "144088",
+        "source_reference": "2025-01-01",
+        "source_version": "1",
+        "source_trading_from": "1977-07-20",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 144088, referência 2025-01-01, versão 1",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "04902979000144",
+        "cvm": "000922",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "BAZA3",
+        "ticker_original": "BAZA3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "154117",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "1977-07-20",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 154117, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "04902979000144",
+        "cvm": "000922",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "BAZA3",
+        "ticker_original": "BAZA3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "154117",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "1977-07-20",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 154117, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "BAZA3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "identity_conflict": false,
+        "issued": "56058315",
+        "issued_exact": "56058315",
+        "treasury": "0",
+        "treasury_exact": "0",
+        "outstanding": 56058315,
+        "outstanding_exact": "56058315",
+        "precision": "exact_override",
+        "quantity_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "quantity_location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "position_basis": "period_end",
+        "position_time": null,
+        "position_timezone": null,
+        "price": 65.36000061035156,
+        "price_date": "2026-11-13",
+        "price_provider": "yfinance",
+        "price_source": "https://finance.yahoo.com/quote/BAZA3.SA/history/",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": "3663971502.61528001122140",
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": "2026-11-15",
+        "quote_collected_at": "2026-11-15T03:02:02.068534+00:00",
+        "adjustment_basis": "reconstructed_trade_date",
+        "unit_evidence": {
+          "method": "native_cvm_xml_pdf_units",
+          "source_document": {
+            "cnpj": "04902979000144",
+            "cvm": "000922",
+            "document_id": "156293",
+            "type": "DFP",
+            "reference": "2025-12-31",
+            "version": "1"
+          },
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "56058315",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "56058315",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          },
+          "provenance": {
+            "package_sha256": "cf397f5de62ef95044b4f5e34341131bab239b0b037279101cf8108aca5a670e",
+            "xml_member": "000922DFP31-12-2025v1.xml",
+            "xml_sha256": "1235a4f8fd28b5e3660b77fe3c6a340e4d10161651997f65a6111fcb02408117",
+            "pdf_member": "156293_000922_14112026224109.pdf",
+            "pdf_sha256": "0cc41822590ffa814ec6fbadc2860e91894dc07152ddf5f57b2ff5a1a43d4adc",
+            "pdf_text_sha256": "8c14b563517d8ba78b22492ff55808fa857e7e073490f0216b120af29281db8c",
+            "quantity_unit": "unidades",
+            "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>56058315</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>56058315</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+          },
+          "role": "market_capital_position_only",
+          "numerator_changed": false
+        },
+        "position_records": [
+          {
+            "cnpj": "04902979000144",
+            "document_id": "156293",
+            "reference": "2025-12-31",
+            "version": "1",
+            "cvm": "000922",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "56058315",
+            "treasury": "0",
+            "scale": "1",
+            "precision": "exact_override",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "position_basis": "period_end",
+            "capital_document_id": "156293",
+            "capital_document_type": "DFP",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+            "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+            "unit_evidence": {
+              "method": "native_cvm_xml_pdf_units",
+              "source_document": {
+                "cnpj": "04902979000144",
+                "cvm": "000922",
+                "document_id": "156293",
+                "type": "DFP",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "56058315",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "56058315",
+                "QT_ACAO_ORDIN_TESOURO": "0",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "0"
+              },
+              "provenance": {
+                "package_sha256": "cf397f5de62ef95044b4f5e34341131bab239b0b037279101cf8108aca5a670e",
+                "xml_member": "000922DFP31-12-2025v1.xml",
+                "xml_sha256": "1235a4f8fd28b5e3660b77fe3c6a340e4d10161651997f65a6111fcb02408117",
+                "pdf_member": "156293_000922_14112026224109.pdf",
+                "pdf_sha256": "0cc41822590ffa814ec6fbadc2860e91894dc07152ddf5f57b2ff5a1a43d4adc",
+                "pdf_text_sha256": "8c14b563517d8ba78b22492ff55808fa857e7e073490f0216b120af29281db8c",
+                "quantity_unit": "unidades",
+                "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>56058315</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>56058315</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+              },
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "ingestion_mode": "automatic_native_cvm_capital",
+            "capital_record_id": "7e9b466b81fcb4bd356ef18548d44be79539b763385b775338ba92daf8de9461"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": "2025-12-31",
+        "capital_document_id": "156293",
+        "capital_document_type": "DFP",
+        "capital_document_version": "1",
+        "position_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+            "record_id": "7e9b466b81fcb4bd356ef18548d44be79539b763385b775338ba92daf8de9461",
+            "capital_document_id": "156293",
+            "source_reference": "2025-12-31"
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+            "record_id": "7e9b466b81fcb4bd356ef18548d44be79539b763385b775338ba92daf8de9461",
+            "capital_document_id": "156293",
+            "source_reference": "2025-12-31"
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": "ok"
+      }
+    ],
+    "quote_dates": [
+      "2026-11-13"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [],
+    "events": {
+      "verified": false,
+      "reason": null,
+      "source": null,
+      "interval": null,
+      "required_interval": [
+        "2025-12-31",
+        "2026-11-13"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "BAZA3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "BAZA3",
+          "from_date": "2025-12-31",
+          "to_date": "2026-11-13",
+          "quote_date_basis": "class_price",
+          "verified": false,
+          "mode": "missing",
+          "reviews": [],
+          "capital_invariance_verified": false,
+          "capital_invariance_reviews": []
+        }
+      ],
+      "location": null,
+      "reviews": []
+    },
+    "missing_evidence": [
+      {
+        "requirement": "events",
+        "code": "eventos_societarios_nao_verificados",
+        "class_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "BAZA3",
+            "position_date": "2025-12-31",
+            "quote_date": "2026-11-13",
+            "required_interval": [
+              "2025-12-31",
+              "2026-11-13"
+            ],
+            "direction": "forward",
+            "needs_reconciliation": true
+          }
+        ],
+        "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+      },
+      {
+        "requirement": "capital_date",
+        "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+        "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+      },
+      {
+        "requirement": "capital_date",
+        "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+        "origin": "source_research"
+      },
+      {
+        "requirement": "events",
+        "needed": "Formulário/livro da própria emissora e quantidades exatas ON entre 2025-12-31 e 2026-11-13; os titulares diferentes e consolidado sem escopo próprio não são tesouraria da emissora.",
+        "origin": "source_research"
+      }
+    ],
+    "source_research": [
+      {
+        "cnpj": "04902979000144",
+        "scenario": "latest",
+        "document_id": "156293",
+        "reference": "2025-12-31",
+        "version": "1",
+        "status": "partial",
+        "checked_at": "2026-11-15T11:28:09.042002+00:00",
+        "findings": "Revisão mensal individual: 0 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+        "missing_information": [
+          {
+            "requirement": "capital_date",
+            "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+          },
+          {
+            "requirement": "events",
+            "needed": "Formulário/livro da própria emissora e quantidades exatas ON entre 2025-12-31 e 2026-11-13; os titulares diferentes e consolidado sem escopo próprio não são tesouraria da emissora."
+          }
+        ],
+        "supporting_sources": [
+          {
+            "cnpj": "04902979000144",
+            "ipe": {
+              "CNPJ_Companhia": "04.902.979/0001-44",
+              "Nome_Companhia": "BANCO DA AMAZÔNIA S.A.",
+              "Codigo_CVM": "922",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Consolidada",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-03",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "000922IPE011020260185883797-46",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583031&numSequencia=1107737&numVersao=1",
+              "cnpj": "04902979000144"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583031&numSequencia=1107737&numVersao=1",
+            "started_at": "2026-11-15T11:07:30.269917+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583031&numSequencia=1107737&numVersao=1",
+                "status": 200,
+                "bytes": 73445,
+                "file": "docs/evidencias/etapa10/latest/sources/04902979000144_1107737_v1_82d4fee8939b.pdf",
+                "sha256": "82d4fee8939bc4950bec1ad2eed4e9ed4080b01479d57b9502a10e31181e714f",
+                "collected_at": "2026-11-15T11:07:30.795350+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/04902979000144_1107737_v1_82d4fee8939b.pdf",
+            "sha256": "82d4fee8939bc4950bec1ad2eed4e9ed4080b01479d57b9502a10e31181e714f",
+            "status": "retrieved",
+            "pages": 3,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/04902979000144_1107737_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:30.828586+00:00"
+          }
+        ],
+        "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+        "active_market_records_modified": false
+      }
+    ],
+    "quote_date_audit": [
+      {
+        "cnpj": "04902979000144",
+        "class_id": "ON",
+        "ticker": "BAZA3",
+        "requested_date": "2026-11-15",
+        "quote_requested_date": "2026-11-15",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-15T03:02:02.068534+00:00",
+        "collected_at_local": "2026-11-15T00:02:02.068534-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": true,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\ee25e1fd03c4bbef54d1d00d62268b89561a2ebf743f1dc2523ebe485329c92a_1794711722331524900.json.gz",
+        "snapshot_sha256": "1f86fe2870fafedb19c02718743e439d096b45ff6116d2727c87f668fc3b4cd8",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-15T03:02:02.068534+00:00",
+        "freshness_status": "prior_close_after_refresh",
+        "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+      }
+    ],
+    "market_cap": null,
+    "partial_value": 3663971502.61528,
+    "yield_percent": null,
+    "supplier_estimates": [],
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [
+      "individual_sem_quadro_consolidado_no_documento",
+      "quantidades_exatas_substituem_csv_com_perda_de_precisao",
+      "setor_com_limitacoes_de_comparabilidade_do_fcf"
+    ]
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false,
+  "stage10_supplementary_research": [
+    {
+      "cnpj": "04902979000144",
+      "name": "BCO AMAZONIA S.A.",
+      "run_id": "20261115T034006_58923370",
+      "annual_document": {
+        "CNPJ_CIA": "04902979000144",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "BCO AMAZONIA S.A.",
+        "CD_CVM": "000922",
+        "CATEG_DOC": "DFP",
+        "ID_DOC": "156293",
+        "DT_RECEB": "2026-04-17",
+        "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=156293",
+        "archive": "dfp_cia_aberta_2025.zip",
+        "selection_issues": [],
+        "cvm_codes_observed": [
+          "000922"
+        ],
+        "exercise": "2025",
+        "older_reference_restatement": false
+      },
+      "fcf": 843022000.0,
+      "requested_date": "2026-11-15",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "BAZA3",
+          "issued": "56058315",
+          "treasury": "0",
+          "position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false
+        }
+      ],
+      "position_earliest": "2025-12-31",
+      "price_latest": "2026-11-13",
+      "monthly_reference_latest": "2026-10",
+      "monthly_documents": [
+        {
+          "CNPJ_Companhia": "04.902.979/0001-44",
+          "Nome_Companhia": "BANCO DA AMAZÔNIA S.A.",
+          "Codigo_CVM": "922",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Consolidada",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-03",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "000922IPE011020260185883797-46",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583031&numSequencia=1107737&numVersao=1",
+          "cnpj": "04902979000144"
+        }
+      ],
+      "event_documents": [
+        {
+          "CNPJ_Companhia": "04.902.979/0001-44",
+          "Nome_Companhia": "BANCO DA AMAZÔNIA S.A.",
+          "Codigo_CVM": "922",
+          "Data_Referencia": "2026-06-09",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO",
+          "Especie": "Ata",
+          "Assunto": "Destinação dos Resultados||Distribuição de Dividendos/Juros sobre Capital Próprio||Eleição de Membros dos Conselhos de Administração e Fiscal||Remuneração dos Administradores e Conselheiros",
+          "Data_Entrega": "2026-06-09",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "000922IPE090620260148982150-87",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1532419&numSequencia=1057125&numVersao=1",
+          "cnpj": "04902979000144"
+        },
+        {
+          "CNPJ_Companhia": "04.902.979/0001-44",
+          "Nome_Companhia": "BANCO DA AMAZÔNIA S.A.",
+          "Codigo_CVM": "922",
+          "Data_Referencia": "2026-06-09",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO",
+          "Especie": "Ata",
+          "Assunto": "Destinação dos Resultados||Distribuição de Dividendos/Juros sobre Capital Próprio||Eleição de Membros dos Conselhos de Administração e Fiscal||Remuneração dos Administradores e Conselheiros",
+          "Data_Entrega": "2026-06-09",
+          "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+          "Protocolo_Entrega": "000922IPE090620260220833495-37",
+          "Versao": "2",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1532631&numSequencia=1057337&numVersao=2",
+          "cnpj": "04902979000144"
+        },
+        {
+          "CNPJ_Companhia": "04.902.979/0001-44",
+          "Nome_Companhia": "BANCO DA AMAZÔNIA S.A.",
+          "Codigo_CVM": "922",
+          "Data_Referencia": "2026-06-09",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO",
+          "Especie": "Edital de Convocação",
+          "Assunto": "Destinação dos Resultados||Distribuição de Dividendos/Juros sobre Capital Próprio||Eleição de Membros dos Conselhos de Administração e Fiscal||Remuneração dos Administradores e Conselheiros||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-05-08",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "000922IPE090620260153788960-15",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1519298&numSequencia=1044004&numVersao=1",
+          "cnpj": "04902979000144"
+        },
+        {
+          "CNPJ_Companhia": "04.902.979/0001-44",
+          "Nome_Companhia": "BANCO DA AMAZÔNIA S.A.",
+          "Codigo_CVM": "922",
+          "Data_Referencia": "2026-06-09",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO",
+          "Especie": "Proposta da Administração",
+          "Assunto": "Comentário dos administradores sobre a situação financeira da companhia||Destinação dos Resultados||Distribuição de Dividendos/Juros sobre Capital Próprio||Eleição de Membros dos Conselhos de Administração e Fiscal||Remuneração dos Administradores e Conselheiros||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-05-08",
+          "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+          "Protocolo_Entrega": "000922IPE090620260269733055-20",
+          "Versao": "2",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1519319&numSequencia=1044025&numVersao=2",
+          "cnpj": "04902979000144"
+        },
+        {
+          "CNPJ_Companhia": "04.902.979/0001-44",
+          "Nome_Companhia": "BANCO DA AMAZÔNIA S.A.",
+          "Codigo_CVM": "922",
+          "Data_Referencia": "2026-06-09",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-06-09",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "000922IPE090620260168053897-92",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1532241&numSequencia=1056947&numVersao=1",
+          "cnpj": "04902979000144"
+        },
+        {
+          "CNPJ_Companhia": "04.902.979/0001-44",
+          "Nome_Companhia": "BANCO DA AMAZÔNIA S.A.",
+          "Codigo_CVM": "922",
+          "Data_Referencia": "2026-06-16",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-06-16",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "000922IPE160620260136354793-35",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1535043&numSequencia=1059749&numVersao=1",
+          "cnpj": "04902979000144"
+        },
+        {
+          "CNPJ_Companhia": "04.902.979/0001-44",
+          "Nome_Companhia": "BANCO DA AMAZÔNIA S.A.",
+          "Codigo_CVM": "922",
+          "Data_Referencia": "2026-06-30",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Especie": "",
+          "Assunto": "Demonstrações financeiras 1S26",
+          "Data_Entrega": "2026-08-28",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "000922IPE300620260189419310-52",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1562839&numSequencia=1087545&numVersao=1",
+          "cnpj": "04902979000144"
+        },
+        {
+          "CNPJ_Companhia": "04.902.979/0001-44",
+          "Nome_Companhia": "BANCO DA AMAZÔNIA S.A.",
+          "Codigo_CVM": "922",
+          "Data_Referencia": "2026-01-09",
+          "Categoria": "Fato Relevante",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "Transferência das Ações do FI Caixa FGEDUC à União Federal",
+          "Data_Entrega": "2026-01-09",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "000922IPE090120260162420470-24",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465903&numSequencia=990609&numVersao=1",
+          "cnpj": "04902979000144"
+        },
+        {
+          "CNPJ_Companhia": "04.902.979/0001-44",
+          "Nome_Companhia": "BANCO DA AMAZÔNIA S.A.",
+          "Codigo_CVM": "922",
+          "Data_Referencia": "2026-01-09",
+          "Categoria": "Fato Relevante",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "Transferência das Ações do FI Caixa FGEDUC à União Federal",
+          "Data_Entrega": "2026-01-15",
+          "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+          "Protocolo_Entrega": "000922IPE090120260272828783-21",
+          "Versao": "2",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1467492&numSequencia=992198&numVersao=2",
+          "cnpj": "04902979000144"
+        },
+        {
+          "CNPJ_Companhia": "04.902.979/0001-44",
+          "Nome_Companhia": "BANCO DA AMAZÔNIA S.A.",
+          "Codigo_CVM": "922",
+          "Data_Referencia": "2026-06-26",
+          "Categoria": "Fato Relevante",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "Aumento de capital da Financiadora de Estudos e Projetos (FINEP) com ações do Banco da Amazônia S/A.",
+          "Data_Entrega": "2026-06-26",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "000922IPE260620260106930876-31",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1539083&numSequencia=1063789&numVersao=1",
+          "cnpj": "04902979000144"
+        }
+      ],
+      "source_limitation": "Mês do formulário, entrega e aprovação não são data da quantidade. Não se afirma invariância por índice vazio; documentos ainda exigem associação, escopo e vigência.",
+      "active_records_modified": false,
+      "class_audit": [
+        {
+          "class_id": "ON",
+          "ticker": "BAZA3",
+          "annual_selected": {
+            "CNPJ_CIA": "04902979000144",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "BCO AMAZONIA S.A.",
+            "CD_CVM": "000922",
+            "CATEG_DOC": "DFP",
+            "ID_DOC": "156293",
+            "DT_RECEB": "2026-04-17",
+            "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=156293",
+            "archive": "dfp_cia_aberta_2025.zip",
+            "selection_issues": [],
+            "cvm_codes_observed": [
+              "000922"
+            ],
+            "exercise": "2025",
+            "older_reference_restatement": false
+          },
+          "baseline_issued": "56058315",
+          "baseline_treasury": "0",
+          "baseline_position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "price": 65.36000061035156,
+          "currency": "BRL",
+          "adjusted": false,
+          "monthly_treasury": null,
+          "monthly_position_date": null,
+          "monthly_source": null,
+          "issued_supported_by_monthly": false,
+          "monthly_covers_original_interval": false,
+          "active_market_records_modified": false,
+          "needed": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Formulário/livro da própria emissora e quantidades exatas ON entre 2025-12-31 e 2026-11-13; os titulares diferentes e consolidado sem escopo próprio não são tesouraria da emissora."
+            }
+          ]
+        }
+      ],
+      "monthly_issuer_forms": 0,
+      "sources": [
+        {
+          "cnpj": "04902979000144",
+          "ipe": {
+            "CNPJ_Companhia": "04.902.979/0001-44",
+            "Nome_Companhia": "BANCO DA AMAZÔNIA S.A.",
+            "Codigo_CVM": "922",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-03",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "000922IPE011020260185883797-46",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583031&numSequencia=1107737&numVersao=1",
+            "cnpj": "04902979000144"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583031&numSequencia=1107737&numVersao=1",
+          "started_at": "2026-11-15T11:07:30.269917+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583031&numSequencia=1107737&numVersao=1",
+              "status": 200,
+              "bytes": 73445,
+              "file": "docs/evidencias/etapa10/latest/sources/04902979000144_1107737_v1_82d4fee8939b.pdf",
+              "sha256": "82d4fee8939bc4950bec1ad2eed4e9ed4080b01479d57b9502a10e31181e714f",
+              "collected_at": "2026-11-15T11:07:30.795350+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/04902979000144_1107737_v1_82d4fee8939b.pdf",
+          "sha256": "82d4fee8939bc4950bec1ad2eed4e9ed4080b01479d57b9502a10e31181e714f",
+          "status": "retrieved",
+          "pages": 3,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/04902979000144_1107737_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:30.828586+00:00"
+        }
+      ],
+      "recent_acts": [],
+      "specific_missing": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Formulário/livro da própria emissora e quantidades exatas ON entre 2025-12-31 e 2026-11-13; os titulares diferentes e consolidado sem escopo próprio não são tesouraria da emissora."
+        }
+      ],
+      "status": "holder_scope_or_position_not_proven",
+      "findings_limit": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "source_attempts_recorded": 1,
+      "scenario": "latest",
+      "binding": {
+        "cnpj": "04902979000144",
+        "document_id": "156293",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Formulário/livro da própria emissora e quantidades exatas ON entre 2025-12-31 e 2026-11-13; os titulares diferentes e consolidado sem escopo próprio não são tesouraria da emissora."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "04902979000144",
+          "ipe": {
+            "CNPJ_Companhia": "04.902.979/0001-44",
+            "Nome_Companhia": "BANCO DA AMAZÔNIA S.A.",
+            "Codigo_CVM": "922",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-03",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "000922IPE011020260185883797-46",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583031&numSequencia=1107737&numVersao=1",
+            "cnpj": "04902979000144"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583031&numSequencia=1107737&numVersao=1",
+          "started_at": "2026-11-15T11:07:30.269917+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583031&numSequencia=1107737&numVersao=1",
+              "status": 200,
+              "bytes": 73445,
+              "file": "docs/evidencias/etapa10/latest/sources/04902979000144_1107737_v1_82d4fee8939b.pdf",
+              "sha256": "82d4fee8939bc4950bec1ad2eed4e9ed4080b01479d57b9502a10e31181e714f",
+              "collected_at": "2026-11-15T11:07:30.795350+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/04902979000144_1107737_v1_82d4fee8939b.pdf",
+          "sha256": "82d4fee8939bc4950bec1ad2eed4e9ed4080b01479d57b9502a10e31181e714f",
+          "status": "retrieved",
+          "pages": 3,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/04902979000144_1107737_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:30.828586+00:00"
+        }
+      ],
+      "finding": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "report_source_sha256": "ef905ae9c57b2695ab3f63c47c1b4cb8ed09b746983fea391cc7b7302e9f6646",
+      "report_supplementary_context_only": true
+    },
+    {
+      "cnpj": "04902979000144",
+      "scenario": "latest",
+      "document_id": "156293",
+      "reference": "2025-12-31",
+      "version": "1",
+      "status": "partial",
+      "checked_at": "2026-11-15T11:28:09.042002+00:00",
+      "findings": "Revisão mensal individual: 0 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Formulário/livro da própria emissora e quantidades exatas ON entre 2025-12-31 e 2026-11-13; os titulares diferentes e consolidado sem escopo próprio não são tesouraria da emissora."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "04902979000144",
+          "ipe": {
+            "CNPJ_Companhia": "04.902.979/0001-44",
+            "Nome_Companhia": "BANCO DA AMAZÔNIA S.A.",
+            "Codigo_CVM": "922",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-03",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "000922IPE011020260185883797-46",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583031&numSequencia=1107737&numVersao=1",
+            "cnpj": "04902979000144"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583031&numSequencia=1107737&numVersao=1",
+          "started_at": "2026-11-15T11:07:30.269917+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583031&numSequencia=1107737&numVersao=1",
+              "status": 200,
+              "bytes": 73445,
+              "file": "docs/evidencias/etapa10/latest/sources/04902979000144_1107737_v1_82d4fee8939b.pdf",
+              "sha256": "82d4fee8939bc4950bec1ad2eed4e9ed4080b01479d57b9502a10e31181e714f",
+              "collected_at": "2026-11-15T11:07:30.795350+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/04902979000144_1107737_v1_82d4fee8939b.pdf",
+          "sha256": "82d4fee8939bc4950bec1ad2eed4e9ed4080b01479d57b9502a10e31181e714f",
+          "status": "retrieved",
+          "pages": 3,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/04902979000144_1107737_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:30.828586+00:00"
+        }
+      ],
+      "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "active_market_records_modified": false,
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json",
+      "report_source_sha256": "a02e177affbd3d402a79134dc9b955b54bb9b43d417d3d97cdad775aa981f35b",
+      "report_supplementary_context_only": true
+    }
+  ],
+  "active_information_missing": [
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Formulário/livro da própria emissora e quantidades exatas ON entre 2025-12-31 e 2026-11-13; os titulares diferentes e consolidado sem escopo próprio não são tesouraria da emissora.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Formulário/livro da própria emissora e quantidades exatas ON entre 2025-12-31 e 2026-11-13; os titulares diferentes e consolidado sem escopo próprio não são tesouraria da emissora.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "code": "eventos_societarios_nao_verificados",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "BAZA3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+    },
+    {
+      "requirement": "capital_date",
+      "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+      "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    },
+    {
+      "requirement": "events",
+      "needed": "Formulário/livro da própria emissora e quantidades exatas ON entre 2025-12-31 e 2026-11-13; os titulares diferentes e consolidado sem escopo próprio não são tesouraria da emissora.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    }
+  ]
+}

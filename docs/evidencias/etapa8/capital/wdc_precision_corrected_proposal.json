@@ -1,0 +1,134 @@
+{
+  "capital": [
+    {
+      "cnpj": "05917486000140",
+      "cvm": "025895",
+      "document_id": "155859",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "kind": "ON",
+      "issued": "63461463",
+      "treasury": "0",
+      "scale": "1",
+      "precision": "exact_override",
+      "position_date": "2025-12-17",
+      "valid_from": "2025-12-17",
+      "valid_to": "2025-12-17",
+      "position_basis": "intraday",
+      "capital_document_id": "983485",
+      "capital_document_type": "IPE",
+      "capital_document_version": "1",
+      "source_reference": "2025-12-17",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1458773&numSequencia=983485&numVersao=1",
+      "location": "Ata CVM 983485 v1, páginas físicas 1, 4 e 8; estatuto CVM 983802 v1, página física 2; informe próprio 989611 v1, página física 1.",
+      "reconciliation_reason": "O artigo 5º do estatuto consolidado integrante da ata de 17/12/2025 declara 63.461.463 ações ordinárias subscritas e integralizadas. A DFP em MIL apresenta 63.461, que perde 463 ações; seu texto por extenso também omite essa fração. Não se trata 63.461.000 como exato. O ponto documental é contemporâneo à assembleia, às 16h; não se inventa uma posição no fechamento de 31/12. Tesouraria zero nessa data decorre do informe próprio de dezembro com saldo inicial/final zero e nenhuma operação. A ponte até o pregão e o balanço é uma revisão documental separada.",
+      "unit_evidence": {
+        "method": "primary_statutory_current_state_exact_units",
+        "source_document": {
+          "cnpj": "05917486000140",
+          "cvm": "025895",
+          "document_id": "983485",
+          "type": "IPE",
+          "reference": "2025-12-17",
+          "version": "1"
+        },
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "63461",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "63461",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        },
+        "provenance": {
+          "pdf_sha256": "f1ad8c1e57a160d66110f5eba628e641fb15cce7f119ad9e4d08b709455fb8d7",
+          "secondary_statute_pdf_sha256": "f61cf821ba132f908f544c568e40bbad0b18ae345cee38b414e46d6cb504058d"
+        },
+        "physical_pages": [
+          1,
+          4,
+          8
+        ],
+        "class_proof": "A nota 19.1 declara todo o capital em ordinárias nominativas, sem valor nominal.",
+        "treasury_proof": "Informe próprio, CNPJ 05.917.486/0001-40, mês 12/2025: saldo final ON 0 em quantidade, sem escala monetária.",
+        "historical_ticker_identity_inferred": false,
+        "role": "market_capital_position_only",
+        "numerator_changed": false,
+        "supporting_sources": [
+          {
+            "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/05917486000140_monthly_989611_v1.pdf",
+            "sha256": "837b24c30784e6775174fef12a19e3394f3ea6c64ddc4c080a55807f58a4f10e",
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464905&numSequencia=989611&numVersao=1",
+            "document_id": "989611",
+            "physical_page": 1
+          },
+          {
+            "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/05917486000140_monthly_989611_v1.txt",
+            "sha256": "4a729c7c377ee0599234fbe2fdd579c30b0e890aa5db76cd8452d45e939304a7"
+          },
+          {
+            "file": "docs/evidencias/etapa8/capital/wdc_bridge/wdc_Ata_attempt1_f1ad8c1e57a1.pdf",
+            "sha256": "f1ad8c1e57a160d66110f5eba628e641fb15cce7f119ad9e4d08b709455fb8d7",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1458773&numSequencia=983485&numVersao=1"
+          },
+          {
+            "file": "docs/evidencias/etapa8/capital/wdc_bridge/wdc_estatuto_attempt1_f61cf821ba13.pdf",
+            "sha256": "f61cf821ba132f908f544c568e40bbad0b18ae345cee38b414e46d6cb504058d",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1459090&numSequencia=983802&numVersao=1"
+          }
+        ],
+        "source_approval_date": "2025-12-17",
+        "source_disclosure_date": "2025-12-17",
+        "issued_proof": "Artigo 5º: 63.461.463 ON em algarismos e por extenso. O estatuto separado 983802 repete o mesmo total.",
+        "position_date_basis": "Estado do capital já subscrito e integralizado declarado na ata e no estatuto contemporâneos à assembleia. A data não é usada como eficácia presumida de uma emissão; a operação declara não emitir ações.",
+        "monetary_event_effective_date": null,
+        "quantity_effect_of_capitalization": "0",
+        "source_priority_reason": "A contagem estatutária é em unidades e explicita os 463 omitidos na apresentação financeira em milhares."
+      },
+      "ingestion_mode": "documented_statutory_precision_reconstruction",
+      "position_time": "16:00:00",
+      "position_timezone": "America/Sao_Paulo"
+    }
+  ],
+  "source_files": [
+    {
+      "file": "docs/evidencias/etapa8/capital/wdc_bridge/wdc_Ata_attempt1_f1ad8c1e57a1.pdf",
+      "sha256": "f1ad8c1e57a160d66110f5eba628e641fb15cce7f119ad9e4d08b709455fb8d7",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1458773&numSequencia=983485&numVersao=1"
+    },
+    {
+      "file": "docs/evidencias/etapa8/capital/wdc_bridge/wdc_estatuto_attempt1_f61cf821ba13.pdf",
+      "sha256": "f61cf821ba132f908f544c568e40bbad0b18ae345cee38b414e46d6cb504058d",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1459090&numSequencia=983802&numVersao=1"
+    },
+    {
+      "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/05917486000140_monthly_989611_v1.pdf",
+      "sha256": "837b24c30784e6775174fef12a19e3394f3ea6c64ddc4c080a55807f58a4f10e",
+      "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464905&numSequencia=989611&numVersao=1",
+      "document_id": "989611",
+      "physical_page": 1
+    },
+    {
+      "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/05917486000140_monthly_989611_v1.txt",
+      "sha256": "4a729c7c377ee0599234fbe2fdd579c30b0e890aa5db76cd8452d45e939304a7"
+    },
+    {
+      "file": "docs/evidencias/etapa8/capital/annual/dfp_05917486000140_155859_v1.zip",
+      "sha256": "9e262e2620fcb26d696b1efd13d17f810609b15d16705205f90d5e5dc5ce6216",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155859&numVersao=1&numProtocolo=025895DFP311220250100155859-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1"
+    },
+    {
+      "file": "docs/evidencias/etapa8/capital/new_identity_notes/05917486000140_DFP_155859.json",
+      "sha256": "9f8902a8f9d8bc107d8e522fb54ba057a84cf90a66851ede8e2c8c1ba72d2778"
+    },
+    {
+      "file": "docs/evidencias/etapa8/capital/wdc_bridge/annual_rollforward_extract.json",
+      "sha256": "16615a31ad919771fa6421729b638c5d83501e2120a0d4150a576ab4361d5732"
+    }
+  ],
+  "supersedes_proposal_file": "new_identity_points_proposals_v1.json",
+  "excluded_note_only_quantity": "63461000",
+  "historical_ticker_identity_inferred": false,
+  "numerator_changed": false
+}

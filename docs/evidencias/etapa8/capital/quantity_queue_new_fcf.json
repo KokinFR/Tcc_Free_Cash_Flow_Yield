@@ -1,0 +1,246 @@
+[
+  {
+    "cnpj": "07594978000178",
+    "name": "SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.",
+    "document": {
+      "CNPJ_CIA": "07594978000178",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.",
+      "CD_CVM": "024260",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155246",
+      "DT_RECEB": "2026-03-11",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155246",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "024260"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "before_fco": 2092680000.0,
+    "before_capex": 16208000.0,
+    "before_fcf": null,
+    "after_fco": 2092680000.0,
+    "after_capex": 16208000.0,
+    "after_fcf": 2076472000.0,
+    "before_issues": [
+      "capex_ambiguo:6.02.10"
+    ],
+    "after_issues": [],
+    "residual_documentary_issues": [],
+    "account_changes": [
+      {
+        "code": "6.02.10",
+        "description": "Mútuos de Terceiros",
+        "raw_value": "15851.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 15851000.0,
+        "decision_before": "ambiguous",
+        "decision_after": "exclude",
+        "reason_after": "Fluxo financeiro ou societário não é CAPEX operacional"
+      }
+    ],
+    "market_checks": {
+      "identity": true,
+      "quantities": false,
+      "scale": false,
+      "prices": true,
+      "events": false,
+      "capital_date": false
+    },
+    "market_cap": null,
+    "market_issues": [
+      "classes_capital_nao_reconciliadas",
+      "escala_quantidade_nao_verificada",
+      "eventos_societarios_nao_verificados",
+      "quantidade:ON:quantidade_ausente_ou_invalida",
+      "valor_mercado_incompleto_quantidades"
+    ],
+    "eligibility": {
+      "eligible": true
+    },
+    "source": {
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2025.zip",
+      "sha256": "a0aaf1ed8be9f7a644d1ec7eb6c17f2d0860f40416c0e3151c2c690329eeb343",
+      "snapshot": "data/raw/snapshots/a0aaf1ed8be9f7a644d1ec7eb6c17f2d0860f40416c0e3151c2c690329eeb343.zip",
+      "member": "dfp_cia_aberta_DFC_MI_con_2025.csv"
+    },
+    "requirements": {
+      "prices": true
+    }
+  },
+  {
+    "cnpj": "33611500000119",
+    "name": "GERDAU S.A.",
+    "document": {
+      "CNPJ_CIA": "33611500000119",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "GERDAU S.A.",
+      "CD_CVM": "003980",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "154830",
+      "DT_RECEB": "2026-02-23",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154830",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "003980"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "before_fco": 7987454000.0,
+    "before_capex": 6852841000.0,
+    "before_fcf": null,
+    "after_fco": 7987454000.0,
+    "after_capex": 6852841000.0,
+    "after_fcf": 1134613000.0,
+    "before_issues": [
+      "capex_ambiguo:6.02.06"
+    ],
+    "after_issues": [],
+    "residual_documentary_issues": [],
+    "account_changes": [
+      {
+        "code": "6.02.06",
+        "description": "Pagamento na aquisição de controle de empresa",
+        "raw_value": "-699118.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -699118000.0,
+        "decision_before": "ambiguous",
+        "decision_after": "exclude",
+        "reason_after": "Fluxo financeiro ou societário não é CAPEX operacional"
+      }
+    ],
+    "market_checks": {
+      "identity": true,
+      "quantities": false,
+      "scale": false,
+      "prices": true,
+      "events": false,
+      "capital_date": false
+    },
+    "market_cap": null,
+    "market_issues": [
+      "classes_capital_nao_reconciliadas",
+      "escala_quantidade_nao_verificada",
+      "eventos_societarios_nao_verificados",
+      "quantidade:ON:quantidade_ausente_ou_invalida",
+      "quantidade:PN:quantidade_ausente_ou_invalida",
+      "valor_mercado_incompleto_quantidades"
+    ],
+    "eligibility": {
+      "eligible": true
+    },
+    "source": {
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2025.zip",
+      "sha256": "a0aaf1ed8be9f7a644d1ec7eb6c17f2d0860f40416c0e3151c2c690329eeb343",
+      "snapshot": "data/raw/snapshots/a0aaf1ed8be9f7a644d1ec7eb6c17f2d0860f40416c0e3151c2c690329eeb343.zip",
+      "member": "dfp_cia_aberta_DFC_MI_con_2025.csv"
+    },
+    "requirements": {
+      "prices": true
+    }
+  },
+  {
+    "cnpj": "76627504000106",
+    "name": "INEPAR S.A. INDUSTRIA E CONSTRUCOES EM RECUPERACAO JUDICIAL",
+    "document": {
+      "CNPJ_CIA": "76627504000106",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "INEPAR S.A. INDUSTRIA E CONSTRUCOES EM RECUPERACAO JUDICIAL",
+      "CD_CVM": "007595",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "156100",
+      "DT_RECEB": "2026-04-09",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=156100",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "007595"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "before_fco": 46912000.0,
+    "before_capex": 2506000.0,
+    "before_fcf": null,
+    "after_fco": 46912000.0,
+    "after_capex": 2506000.0,
+    "after_fcf": 44406000.0,
+    "before_issues": [
+      "capex_ambiguo:6.02.08"
+    ],
+    "after_issues": [],
+    "residual_documentary_issues": [],
+    "account_changes": [
+      {
+        "code": "6.02.08",
+        "description": "Operações de Mútuos c/Empresas Ligadas",
+        "raw_value": "60845.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 60845000.0,
+        "decision_before": "ambiguous",
+        "decision_after": "exclude",
+        "reason_after": "Fluxo financeiro ou societário não é CAPEX operacional"
+      }
+    ],
+    "market_checks": {
+      "identity": true,
+      "quantities": false,
+      "scale": false,
+      "prices": true,
+      "events": false,
+      "capital_date": false
+    },
+    "market_cap": null,
+    "market_issues": [
+      "classes_capital_nao_reconciliadas",
+      "escala_quantidade_nao_verificada",
+      "eventos_societarios_nao_verificados",
+      "quantidade:ON:quantidade_ausente_ou_invalida",
+      "valor_mercado_incompleto_quantidades"
+    ],
+    "eligibility": {
+      "eligible": true
+    },
+    "source": {
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2025.zip",
+      "sha256": "a0aaf1ed8be9f7a644d1ec7eb6c17f2d0860f40416c0e3151c2c690329eeb343",
+      "snapshot": "data/raw/snapshots/a0aaf1ed8be9f7a644d1ec7eb6c17f2d0860f40416c0e3151c2c690329eeb343.zip",
+      "member": "dfp_cia_aberta_DFC_MI_con_2025.csv"
+    },
+    "requirements": {
+      "prices": true
+    }
+  }
+]

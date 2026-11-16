@@ -1,0 +1,95 @@
+[
+  {
+    "cnpj": "07594978000178",
+    "cvm": "024260",
+    "document_id": "155246",
+    "reference": "2025-12-31",
+    "version": "1",
+    "class_id": "ON",
+    "ticker": "SMFT3",
+    "from_date": "2025-12-30",
+    "to_date": "2025-12-31",
+    "status": "verified",
+    "evidence_kind": "capital_invariance",
+    "quantities": [
+      "issued",
+      "treasury"
+    ],
+    "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155246",
+    "source_sha256": "5f8d71af91ebbceaeb835bbaca10e88794525e07d54106c679634b58b99b0e39",
+    "location": "DFP155246v1, PDF físico84 e111, DMPL12/25, quadrocapital3; informe próprioIPE990563v1,p1",
+    "reason": "A anual informa subscrição e integralização de11007764ON e a homologação concluída, anunciada em10/03/2025, após encerramento das sobras26/02; o capital passou de586242289 para597250053ON. Não se usa a aprovação10/12/2024 como execução. Nota21 e DMPL completam a composição anual, sem outra emissão/cancelamento residual. Informe próprioSmartFit(CNPJ07594978000178) de12/2025 marca nenhuma operação com2788ON em tesouraria de abertura/fechamento; PN0 não cria classe necessária no capital final, que tem somenteON. As doações entre controladores de30/12 não alteram emitidas nem tesouraria da Companhia. O conjunto resolve o intervalo30–31/12 sem utilizar posições atuais.",
+    "supporting_sources": [
+      {
+        "kind": "selected_annual_paid_capital_rollforward",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155246",
+        "file": "docs/evidencias/etapa8/capital/annual/dfp_07594978000178_155246_v1.zip",
+        "sha256": "5f8d71af91ebbceaeb835bbaca10e88794525e07d54106c679634b58b99b0e39",
+        "pdf_file": "docs/evidencias/etapa8/accounting/extra_events/semantic2/07594978000178_native_155246_v1.pdf",
+        "pdf_sha256": "bbd2341e4a4e1e1ca9569a727922eeea56390d842c8d4366c2ff194d86cbacea",
+        "pages": [
+          3,
+          12,
+          25,
+          84,
+          111
+        ],
+        "component": "issued",
+        "scope": [
+          "2025-01-01",
+          "2025-12-31"
+        ]
+      },
+      {
+        "kind": "individual_own_monthly_treasury_invariance",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465857&numSequencia=990563&numVersao=1",
+        "file": "docs/evidencias/etapa8/accounting/extra_events/semantic2/07594978000178_monthly_990563_v1.pdf",
+        "sha256": "70d21bb462cc7ed13ba520fe0d50c67e0b5566439771d134c8ab4464d64571b7",
+        "pages": [
+          1
+        ],
+        "component": "treasury",
+        "opening": "2788",
+        "closing": "2788",
+        "explicit_no_movements": true,
+        "scope": [
+          "2025-12-01",
+          "2025-12-31"
+        ],
+        "ipe": {
+          "CNPJ_Companhia": "07.594.978/0001-78",
+          "Nome_Companhia": "SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.",
+          "Codigo_CVM": "24260",
+          "Data_Referencia": "2025-12-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-01-09",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024260IPE011220250140959337-78",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465857&numSequencia=990563&numVersao=1"
+        }
+      }
+    ],
+    "expected_position": {
+      "issued": "597250053",
+      "treasury": "2788",
+      "position_date": "2025-12-31"
+    },
+    "events": [
+      {
+        "type": "paid_and_ratified_issued_increase",
+        "shares": 11007764,
+        "approval_date": "2024-12-10",
+        "subscription_closed": "2025-02-26",
+        "effective_date": null,
+        "known_completed_by": "2025-03-10",
+        "basis": "Nota anual declara subscritas/integralizadas e capital passou após homologação, comunicada em10/03; não inventa dia exato do crédito."
+      }
+    ],
+    "classification": "sufficient_primary_documents",
+    "financial_components_not_modified": true
+  }
+]

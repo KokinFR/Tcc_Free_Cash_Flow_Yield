@@ -1,0 +1,179 @@
+{
+  "created_at": "2026-11-15T06:18:50.705577+00:00",
+  "symptom_before_fix": "membro_xml_outro_documento",
+  "cause": "Legacy public XML envelope plus nested DFP package was not supported; no changes to financial rules or temporal validity.",
+  "regression_before_fix": {
+    "command": ".venv/Scripts/python.exe -m unittest discover -s tests -p test_capital9_xml.py -v",
+    "tests_run": 7,
+    "errors": 3,
+    "status": "failed_as_expected_before_implementation"
+  },
+  "regression_after_fix": [
+    {
+      "command": ".venv/Scripts/python.exe -m unittest discover -s tests -p test_capital9_xml.py -v",
+      "tests_run": 9,
+      "errors": 0,
+      "failures": 0,
+      "status": "passed"
+    },
+    {
+      "command": ".venv/Scripts/python.exe -m unittest discover -s tests -p test_stage6_capital.py -v",
+      "tests_run": 12,
+      "errors": 0,
+      "failures": 0,
+      "status": "passed"
+    }
+  ],
+  "modified_modules": [
+    {
+      "file": "src/fcf/cvm_capital.py",
+      "sha256": "9af45a78de75e6981e1e3a2597ed692a90d6007e6efea3adf953ce087f177c30"
+    },
+    {
+      "file": "tests/test_capital9_xml.py",
+      "sha256": "1b49417856a1047d360118d98059e65109da1e5b5795fc86228123d3ea58f3d6"
+    }
+  ],
+  "replayed_sources": [
+    {
+      "source_document": {
+        "cnpj": "17346997000139",
+        "cvm": "023485",
+        "document_id": "91019",
+        "type": "DFP",
+        "reference": "2019-12-31",
+        "version": "1"
+      },
+      "position_date": "2019-12-31",
+      "valid_to": "2019-12-31",
+      "issued": {
+        "ON": "463224241",
+        "PN": "0",
+        "total": "463224241"
+      },
+      "treasury": {
+        "ON": "172343",
+        "PN": "0",
+        "total": "172343"
+      },
+      "raw_values": {
+        "QT_ACAO_ORDIN_CAP_INTEGR": "463224241",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "463224241",
+        "QT_ACAO_ORDIN_TESOURO": "172343",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "172343"
+      },
+      "latest_validity_proven": false,
+      "provenance": {
+        "package_sha256": "8bb4a491a8ba4e8ad326ec6652ce686a9b464589bd4d8d1424985e96605a0e7b",
+        "xml_member": "FormularioDemonstracaoFinanceiraDFP.xml",
+        "xml_sha256": "f6eb35265e8143dd230ca1ae771038f84eebb03659d2ecc472682290a280fd93",
+        "pdf_member": "91019_023485_15112026030643.pdf",
+        "pdf_sha256": "22d4b4d3e8945aeca6ddca6f7b2c974398bdfc6939f23873327360938d56a8ec",
+        "pdf_text_sha256": "f7d011ad70e38b855f8b9b7ab90bad9bf81912d0248122968fdaaca0d4c8723b",
+        "legacy_document_member": "023485201912310401.dfp",
+        "legacy_document_sha256": "80d8144ad365da38f55a73e67356bd7831c17e41cc437df1a24d17655d319ebd",
+        "legacy_local_document_id": "1227",
+        "capital_xml_member": "ComposicaoCapitalSocialDemonstracaoFinanceiraNegocios.xml",
+        "legacy_form_company_fields_absent": [
+          "cnpj",
+          "name"
+        ],
+        "capital_xml_sha256": "2028f3c270c3f62950edc663c1f64b7b6b34be5d44f6c4fe6a39c65a4dc2d7bd",
+        "legacy_identity_members": {
+          "Documento.xml": "0eeee9443760032ec1237e7e83ba3495910c81b018b079221b87e18ce758261f",
+          "FormularioDemonstracaoFinanceiraDFP.xml": "b5133daf2ff378b63fde9dcdfcd304aa4376d53e359a319a7ff70cd4657a2628"
+        },
+        "quantity_unit": "unidades",
+        "identity_basis": "legacy_public_envelope_nested_document_and_same_package_pdf"
+      },
+      "supporting_sources": [
+        {
+          "file": "docs/evidencias/etapa9/coverage/cosan_historical/annual/raw_17346997000139_91019_attempt1_8bb4a491a8ba.bin",
+          "sha256": "8bb4a491a8ba4e8ad326ec6652ce686a9b464589bd4d8d1424985e96605a0e7b",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=91019&numVersao=1&numProtocolo=023485DFP311220190100091019-86&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1"
+        },
+        {
+          "file": "docs/evidencias/etapa9/coverage/cosan_historical/17346997000139_91019_22d4b4d3e894.pdf",
+          "sha256": "22d4b4d3e8945aeca6ddca6f7b2c974398bdfc6939f23873327360938d56a8ec",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=91019&numVersao=1&numProtocolo=023485DFP311220190100091019-86&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "source_document": {
+        "cnpj": "08887330000152",
+        "cvm": "080071",
+        "document_id": "71923",
+        "type": "DFP",
+        "reference": "2017-12-31",
+        "version": "1"
+      },
+      "position_date": "2017-12-31",
+      "valid_to": "2017-12-31",
+      "issued": {
+        "ON": "270687385",
+        "PN": "0",
+        "total": "270687385"
+      },
+      "treasury": {
+        "ON": "27488204",
+        "PN": "0",
+        "total": "27488204"
+      },
+      "raw_values": {
+        "QT_ACAO_ORDIN_CAP_INTEGR": "270687385",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "270687385",
+        "QT_ACAO_ORDIN_TESOURO": "27488204",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "27488204"
+      },
+      "latest_validity_proven": false,
+      "provenance": {
+        "package_sha256": "c3baa18adf06911a2be6419eb074843cf11aa2fed8e2d05c8177105f19e153e2",
+        "xml_member": "FormularioDemonstracaoFinanceiraDFP.xml",
+        "xml_sha256": "e47b2afa23b5e2953d4ffe8198581cb8b1203043aca296cb8ae35055a7f9c5d8",
+        "pdf_member": "71923_080071_15112026030628.pdf",
+        "pdf_sha256": "936bbc1624eb4279fe7b7a6247eeb7f1cc7f974e8733c8d11e7d3e23acb36018",
+        "pdf_text_sha256": "bc35699f5e659940774b83103ce60b123b7048fe9ad46c27ccde85f7f98bfcec",
+        "legacy_document_member": "080071201712310401.dfp",
+        "legacy_document_sha256": "f57c4dd257ef4847ac370b923115d66318e89288477da02b129e26ff9bf6d05e",
+        "legacy_local_document_id": "1234",
+        "capital_xml_member": "ComposicaoCapitalSocialDemonstracaoFinanceiraNegocios.xml",
+        "legacy_form_company_fields_absent": [
+          "cnpj",
+          "name"
+        ],
+        "capital_xml_sha256": "4e96da0908853c3da14e11183ac16a6e99d681918a3d745149142c84c4273466",
+        "legacy_identity_members": {
+          "Documento.xml": "1139c8b169f7727ac5a2820855225c17ed2ffe1abbe06b1483b4909b7b02a007",
+          "FormularioDemonstracaoFinanceiraDFP.xml": "8258b37ed9c2420fc81d89cfe145e29d23f3d2d9a92e9d8de1b1b8a825babf27"
+        },
+        "quantity_unit": "unidades",
+        "identity_basis": "legacy_public_envelope_nested_document_and_same_package_pdf"
+      },
+      "supporting_sources": [
+        {
+          "file": "docs/evidencias/etapa9/coverage/cosan_historical/annual/raw_08887330000152_71923_attempt1_c3baa18adf06.bin",
+          "sha256": "c3baa18adf06911a2be6419eb074843cf11aa2fed8e2d05c8177105f19e153e2",
+          "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=71923"
+        },
+        {
+          "file": "docs/evidencias/etapa9/coverage/cosan_historical/08887330000152_71923_936bbc1624eb.pdf",
+          "sha256": "936bbc1624eb4279fe7b7a6247eeb7f1cc7f974e8733c8d11e7d3e23acb36018",
+          "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=71923",
+          "pages": [
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "active_files_modified": false,
+  "production_scenarios_run": false
+}

@@ -1,0 +1,896 @@
+{
+  "registered_at": "2026-11-13T22:59:07.957458+00:00",
+  "reviews": [
+    {
+      "cnpj": "02193750000152",
+      "document_id": "155652",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "ticker": "DEXP3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1494745&numSequencia=1019451&numVersao=1",
+      "location": "annual_02193750000152_202512.pdf: páginas [59], IPE 016632IPE311220250147506717-78; individual_02193750000152_202512.pdf: páginas [1], IPE 016632IPE011220250162613905-75",
+      "reason": "Nota 2.4(a)/(c) concilia integralmente a emissão de bonificação do exercício e o capital final por espécie; o informe individual completo de dezembro registra a bonificação em 23/12, não em 31/12, e a última compra em 02/12. Os saldos finais de tesouraria ON/PN coincidem exatamente com a DFP. Não houve outra operação no mês fora das enumeradas. Prova limitada à invariância do número de ações entre fechamento de 30/12 e posição de 31/12; não transporta capital para 2026.",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "supporting_sources": [
+        {
+          "kind": "annual_capital_note",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1494745&numSequencia=1019451&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1494745&numSequencia=1019451&numVersao=1",
+          "file": "annual_02193750000152_202512.pdf",
+          "sha256": "46de939a237f20ffb3dadb2e016fab4795737554613d22f2365b60493e71a077",
+          "pages": [
+            59
+          ],
+          "reference": "2025-12-31",
+          "disclosed_at": "2026-03-24",
+          "ipe_protocol": "016632IPE311220250147506717-78",
+          "version": "1"
+        },
+        {
+          "kind": "individual_own_and_subsidiaries_monthly",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463417&numSequencia=988123&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463417&numSequencia=988123&numVersao=1",
+          "file": "individual_02193750000152_202512.pdf",
+          "sha256": "3a7acdadf9228c27183fc158173dbfe9816fc60cffcbc89113708b3f794e22da",
+          "pages": [
+            1
+          ],
+          "reference": "2025-12-01",
+          "disclosed_at": "2026-01-05",
+          "ipe_protocol": "016632IPE011220250162613905-75",
+          "version": "1"
+        }
+      ],
+      "observed_events": [
+        {
+          "kind": "bonus",
+          "approval_date": "2025-12-10",
+          "credit_date": "2025-12-23",
+          "effective_date": null,
+          "effective_date_basis": "Dia 23 é o movimento/crédito de tesouraria no informe individual; não é automaticamente data ex ou eficácia global. O crédito já ocorreu antes de 30/12."
+        }
+      ],
+      "expected_issued": "116481187",
+      "expected_treasury": "1868940",
+      "review_group": "stage5"
+    },
+    {
+      "cnpj": "02193750000152",
+      "document_id": "155652",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "PNA",
+      "ticker": "DEXP4",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1494745&numSequencia=1019451&numVersao=1",
+      "location": "annual_02193750000152_202512.pdf: páginas [59], IPE 016632IPE311220250147506717-78; individual_02193750000152_202512.pdf: páginas [1], IPE 016632IPE011220250162613905-75",
+      "reason": "Nota 2.4(a)/(c) concilia integralmente a emissão de bonificação do exercício e o capital final por espécie; o informe individual completo de dezembro registra a bonificação em 23/12, não em 31/12, e a última compra em 02/12. Os saldos finais de tesouraria ON/PN coincidem exatamente com a DFP. Não houve outra operação no mês fora das enumeradas. Prova limitada à invariância do número de ações entre fechamento de 30/12 e posição de 31/12; não transporta capital para 2026.",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "supporting_sources": [
+        {
+          "kind": "annual_capital_note",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1494745&numSequencia=1019451&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1494745&numSequencia=1019451&numVersao=1",
+          "file": "annual_02193750000152_202512.pdf",
+          "sha256": "46de939a237f20ffb3dadb2e016fab4795737554613d22f2365b60493e71a077",
+          "pages": [
+            59
+          ],
+          "reference": "2025-12-31",
+          "disclosed_at": "2026-03-24",
+          "ipe_protocol": "016632IPE311220250147506717-78",
+          "version": "1"
+        },
+        {
+          "kind": "individual_own_and_subsidiaries_monthly",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463417&numSequencia=988123&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1463417&numSequencia=988123&numVersao=1",
+          "file": "individual_02193750000152_202512.pdf",
+          "sha256": "3a7acdadf9228c27183fc158173dbfe9816fc60cffcbc89113708b3f794e22da",
+          "pages": [
+            1
+          ],
+          "reference": "2025-12-01",
+          "disclosed_at": "2026-01-05",
+          "ipe_protocol": "016632IPE011220250162613905-75",
+          "version": "1"
+        }
+      ],
+      "observed_events": [
+        {
+          "kind": "bonus",
+          "approval_date": "2025-12-10",
+          "credit_date": "2025-12-23",
+          "effective_date": null,
+          "effective_date_basis": "Dia 23 é o movimento/crédito de tesouraria no informe individual; não é automaticamente data ex ou eficácia global. O crédito já ocorreu antes de 30/12."
+        }
+      ],
+      "expected_issued": "6493280",
+      "expected_treasury": "406438",
+      "review_group": "stage5"
+    },
+    {
+      "cnpj": "07206816000115",
+      "document_id": "154936",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "ticker": "MDIA3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482621&numSequencia=1007327&numVersao=1",
+      "location": "annual_07206816000115_202512.pdf: páginas [105, 106], IPE 020338IPE311220250124917184-12; individual_07206816000115_202512.pdf: páginas [1], IPE 020338IPE011220250186791233-49",
+      "reason": "Nota 25(a) documenta capital de 339.000.000 ON em 2025 e 2024, sem alteração da quantidade no quadro anual; a nota de tesouraria e o informe individual de dezembro coincidem em 3.616.747 ON. O informe afirma expressamente que não houve operações no mês inteiro, com saldo inicial igual ao final. Não se usa mera ausência de registros de API.",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "supporting_sources": [
+        {
+          "kind": "annual_capital_note",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482621&numSequencia=1007327&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482621&numSequencia=1007327&numVersao=1",
+          "file": "annual_07206816000115_202512.pdf",
+          "sha256": "c13af9f039b7ae3e410bc0a320ff1d2cef4c73a06e271d4825e5906ba2b31d3f",
+          "pages": [
+            105,
+            106
+          ],
+          "reference": "2025-12-31",
+          "disclosed_at": "2026-02-26",
+          "ipe_protocol": "020338IPE311220250124917184-12",
+          "version": "1"
+        },
+        {
+          "kind": "individual_own_and_subsidiaries_monthly",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465418&numSequencia=990124&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465418&numSequencia=990124&numVersao=1",
+          "file": "individual_07206816000115_202512.pdf",
+          "sha256": "36ce5d126d31354a049d3b1038343bcac3cb562ba1cbc651e7c13756d435da47",
+          "pages": [
+            1
+          ],
+          "reference": "2025-12-01",
+          "disclosed_at": "2026-01-09",
+          "ipe_protocol": "020338IPE011220250186791233-49",
+          "version": "1"
+        }
+      ],
+      "observed_events": [],
+      "expected_issued": "339000000",
+      "expected_treasury": "3616747",
+      "review_group": "stage5"
+    },
+    {
+      "cnpj": "08312229000173",
+      "document_id": "155329",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "ticker": "EZTC3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489852&numSequencia=1014558&numVersao=1",
+      "location": "annual_08312229000173_202512.pdf: páginas [35, 36], IPE 020770IPE311220250193244813-54; individual_08312229000173_202512.pdf: páginas [1], IPE 020770IPE011220250183009056-97",
+      "reason": "Nota 17(a) abre a única alteração anual do capital: bonificação que leva o total a 281.000.000 ON. A aprovação em 04/12 não é usada como eficácia: o informe individual mostra a bonificação efetivamente registrada em 09/12, com saldo de tesouraria 2.863.400 + 777.573 = 3.640.973. A nota 17(g), o informe e a DFP concordam; não há outra operação no mês fora das enumeradas.",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "supporting_sources": [
+        {
+          "kind": "annual_capital_note",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489852&numSequencia=1014558&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489852&numSequencia=1014558&numVersao=1",
+          "file": "annual_08312229000173_202512.pdf",
+          "sha256": "fc734977a3e2d5acdea3fda81a8110d0149d2d9f317176ed237582fd33ece1ea",
+          "pages": [
+            35,
+            36
+          ],
+          "reference": "2025-12-31",
+          "disclosed_at": "2026-03-12",
+          "ipe_protocol": "020770IPE311220250193244813-54",
+          "version": "1"
+        },
+        {
+          "kind": "individual_own_and_subsidiaries_monthly",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465452&numSequencia=990158&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465452&numSequencia=990158&numVersao=1",
+          "file": "individual_08312229000173_202512.pdf",
+          "sha256": "74e1c86dd260510831a3ff5ce3078b7dd29a2a3e0418cc28933b65e2adf6da9b",
+          "pages": [
+            1
+          ],
+          "reference": "2025-12-01",
+          "disclosed_at": "2026-01-09",
+          "ipe_protocol": "020770IPE011220250183009056-97",
+          "version": "1"
+        }
+      ],
+      "observed_events": [
+        {
+          "kind": "bonus",
+          "approval_date": "2025-12-04",
+          "credit_date": "2025-12-09",
+          "effective_date": null,
+          "effective_date_basis": "Dia 09 é movimento/crédito de tesouraria no informe individual, não prova automática de data ex ou eficácia global. O crédito já ocorreu antes de 30/12."
+        }
+      ],
+      "expected_issued": "281000000",
+      "expected_treasury": "3640973",
+      "review_group": "stage5"
+    },
+    {
+      "cnpj": "10807374000177",
+      "document_id": "155657",
+      "reference": "2025-12-31",
+      "version": "2",
+      "class_id": "ON",
+      "ticker": "SOJA3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1494777&numSequencia=1019483&numVersao=2",
+      "location": "annual_10807374000177_202512.pdf: páginas [186, 187], IPE 025704IPE311220250242910708-07; individual_10807374000177_202512.pdf: páginas [1], IPE 025704IPE011220250104873631-87; boasafra_notice_20251215.pdf: páginas [3, 4], IPE 025704IPE151220250100719262-48; boasafra_bonus_notice_20251215.pdf: páginas [1], IPE 025704IPE151220250192035676-16",
+      "reason": "O Aviso aos Acionistas de 15/12, Anexo II páginas 3 e 4, prova a emissão de 6.580.544 ON, que leva o total de 135.322.144 a 141.902.688 ON; data-com 18/12, ex-bonificação 19/12 e crédito 23/12. O informe individual de dezembro, entregue em fevereiro, registra somente o crédito de 38.990 ON em 23/12: 801.800 + 38.990 = 840.790 ON em tesouraria. DFP V2 mantém exatamente 141.902.688/840.790. A nota anual atribui o mesmo aumento de R$65.279 MIL a 31/12 e contém frase genérica sem emissões; não é usada para datar a eficácia nem como declaração geral de ausência de bonificação. Os R$784.699 MIL líquidos de custos + R$49.414 MIL de custos conciliam aproximadamente o capital formal de R$834.113.452,40. Prevalece para as datas e a quantidade do evento a comunicação formal específica, preservando integralmente os dados anuais originais.",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "supporting_sources": [
+        {
+          "kind": "annual_capital_note",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1494777&numSequencia=1019483&numVersao=2",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1494777&numSequencia=1019483&numVersao=2",
+          "file": "annual_10807374000177_202512.pdf",
+          "sha256": "fbc5bc04c669ca5b41d073b104895fc653ab1e94a10884a41a7d07b7eee2f961",
+          "pages": [
+            186,
+            187
+          ],
+          "reference": "2025-12-31",
+          "disclosed_at": "2026-03-25",
+          "ipe_protocol": "025704IPE311220250242910708-07",
+          "version": "2"
+        },
+        {
+          "kind": "individual_own_and_subsidiaries_monthly",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1476153&numSequencia=1000859&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1476153&numSequencia=1000859&numVersao=1",
+          "file": "individual_10807374000177_202512.pdf",
+          "sha256": "4e41bf15ade3a108ff0386705b2767ce87404f0ae7ceeffc70c21022ae5690f6",
+          "pages": [
+            1
+          ],
+          "reference": "2025-12-01",
+          "disclosed_at": "2026-02-10",
+          "ipe_protocol": "025704IPE011220250104873631-87",
+          "version": "1"
+        },
+        {
+          "kind": "bonus_issuance_effective_notice",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1457661&numSequencia=982373&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1457661&numSequencia=982373&numVersao=1",
+          "file": "boasafra_notice_20251215.pdf",
+          "sha256": "d3fc5ae0187b0e469ace658789d01924c8289490f58453e43b5d8ff5e9b4d6c3",
+          "pages": [
+            3,
+            4
+          ],
+          "reference": "2025-12-15",
+          "disclosed_at": "2025-12-15",
+          "ipe_protocol": "025704IPE151220250100719262-48",
+          "version": "1"
+        },
+        {
+          "kind": "bonus_issuance_effective_notice",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1457659&numSequencia=982371&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1457659&numSequencia=982371&numVersao=1",
+          "file": "boasafra_bonus_notice_20251215.pdf",
+          "sha256": "48a75ba5a32f659b1a94525046ac9d5fcfd1f4846a33296a5944fec338af4754",
+          "pages": [
+            1
+          ],
+          "reference": "2025-12-15",
+          "disclosed_at": "2025-12-15",
+          "ipe_protocol": "025704IPE151220250192035676-16",
+          "version": "1"
+        }
+      ],
+      "observed_events": [
+        {
+          "kind": "bonus",
+          "approval_date": "2025-12-15",
+          "record_date": "2025-12-18",
+          "credit_date": "2025-12-23",
+          "effective_date": "2025-12-19",
+          "new_issued": "6580544",
+          "effective_date_basis": "Aviso aos Acionistas, Anexo II, páginas 3/4; data anual 31/12 não substitui ato de 15/12, ex de 19/12 ou crédito de 23/12."
+        }
+      ],
+      "expected_issued": "141902688",
+      "expected_treasury": "840790",
+      "review_group": "stage5"
+    },
+    {
+      "cnpj": "12528708000107",
+      "document_id": "155464",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "ticker": "AERI3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492118&numSequencia=1016824&numVersao=1",
+      "location": "annual_12528708000107_202512.pdf: páginas [93, 96], IPE 025283IPE311220250156501913-88; individual_12528708000107_202512.pdf: páginas [1], IPE 025283IPE011220250101904112-98",
+      "reason": "Nota 18 (PDF original em imagem, páginas renderizadas e conferidas) mostra 62.120.196 ON tanto em 2025 como em 2024; identifica o grupamento 20:1 anterior, negociado ex em 14/05/2024. Tesouraria final 732.772 ON em nota anual e DFP. O informe individual de dezembro declara expressamente ausência de operações no mês e saldos inicial/final de 732.772. A transferência anual de 25.000 aos colaboradores não ocorreu no mês de dezembro, conforme a declaração mensal.",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "supporting_sources": [
+        {
+          "kind": "annual_capital_note",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492118&numSequencia=1016824&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492118&numSequencia=1016824&numVersao=1",
+          "file": "annual_12528708000107_202512.pdf",
+          "sha256": "834e5475edc750293643203a68be5c31f9371a60c6ec4985a7f0d55734f09a18",
+          "pages": [
+            93,
+            96
+          ],
+          "reference": "2025-12-31",
+          "disclosed_at": "2026-03-18",
+          "ipe_protocol": "025283IPE311220250156501913-88",
+          "version": "1"
+        },
+        {
+          "kind": "individual_own_and_subsidiaries_monthly",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464673&numSequencia=989379&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464673&numSequencia=989379&numVersao=1",
+          "file": "individual_12528708000107_202512.pdf",
+          "sha256": "bece9d57dc056262c48f67b0bc8e72f6c269098d6a2409cc78a976d0ca43bc9d",
+          "pages": [
+            1
+          ],
+          "reference": "2025-12-01",
+          "disclosed_at": "2026-01-07",
+          "ipe_protocol": "025283IPE011220250101904112-98",
+          "version": "1"
+        }
+      ],
+      "observed_events": [
+        {
+          "kind": "reverse_split",
+          "approval_date": "2024-04-11",
+          "effective_date": "2024-05-14",
+          "effective_date_basis": "Nota 18: ações negociadas ex-grupamento a partir de 14/05/2024. Fora do intervalo atual."
+        }
+      ],
+      "expected_issued": "62120196",
+      "expected_treasury": "732772",
+      "review_group": "stage5"
+    },
+    {
+      "cnpj": "20512706000140",
+      "document_id": "156065",
+      "reference": "2025-12-31",
+      "version": "3",
+      "class_id": "ON",
+      "ticker": "VTRU3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1497893&numSequencia=1022599&numVersao=1",
+      "location": "annual_20512706000140_202512.pdf: páginas [20, 61, 62, 63], IPE 027057IPE311220250106882848-98",
+      "reason": "A demonstração anual completa fornece outra forma suficiente de prova, sem exigir formulário mensal: DMPL (p20) não tem movimentos de capital ou de tesouraria em 2025; nota 19 (p61/62) fornece quantidades exatas de 134.172.428 ON emitidas e 519.900 ON em tesouraria e afirma explicitamente nenhuma recompra no exercício. O quadro completo de opções (p63) fecha 4.008.396 + 679.608 outorgadas - 1.063.020 canceladas = 3.624.984, sem exercícios. Opções outorgadas/canceladas não são ações emitidas. O conjunto das demonstrações e reconciliações cobre o exercício inteiro e, portanto, o intervalo de 30-31/12, sem extrair invariância apenas da igualdade dos dois saldos.",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "supporting_sources": [
+        {
+          "kind": "annual_capital_note",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1497893&numSequencia=1022599&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1497893&numSequencia=1022599&numVersao=1",
+          "file": "annual_20512706000140_202512.pdf",
+          "sha256": "e95335f01f174212d15ad66d788bdb3799d36142ad9e40dafd9d3bb035ca0148",
+          "pages": [
+            20,
+            61,
+            62,
+            63
+          ],
+          "reference": "2025-12-31",
+          "disclosed_at": "2026-03-30",
+          "ipe_protocol": "027057IPE311220250106882848-98",
+          "version": "1"
+        }
+      ],
+      "observed_events": [],
+      "expected_issued": "134172428",
+      "expected_treasury": "519900",
+      "review_group": "stage5"
+    },
+    {
+      "cnpj": "26659061000159",
+      "document_id": "155269",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "ticker": "ESPA3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489337&numSequencia=1014043&numVersao=1",
+      "location": "annual_26659061000159_202512.pdf: páginas [72], IPE 025445IPE311220250146659922-46; individual_26659061000159_202512.pdf: páginas [1], IPE 025445IPE011220250194805463-84",
+      "reason": "Nota 17(a) declara expressamente que não ocorreram movimentações do capital social e da quantidade de ON no exercício; total 361.423.066. O informe individual lista todas as compras de dezembro, a última em 19/12, e concilia 290.681 + 2.053.000 = 2.343.681 ON em tesouraria, coincidindo com o fechamento anual. Não há operação posterior à última listada no mês.",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "supporting_sources": [
+        {
+          "kind": "annual_capital_note",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489337&numSequencia=1014043&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489337&numSequencia=1014043&numVersao=1",
+          "file": "annual_26659061000159_202512.pdf",
+          "sha256": "bf0c4b47463718b25113ea54208550925d474d3492b92ffd9950630c83d5f7a9",
+          "pages": [
+            72
+          ],
+          "reference": "2025-12-31",
+          "disclosed_at": "2026-03-12",
+          "ipe_protocol": "025445IPE311220250146659922-46",
+          "version": "1"
+        },
+        {
+          "kind": "individual_own_and_subsidiaries_monthly",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465367&numSequencia=990073&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465367&numSequencia=990073&numVersao=1",
+          "file": "individual_26659061000159_202512.pdf",
+          "sha256": "4d4a6bae3d07e75aa5e78c7d6b6a3d594de632cf82e3e740b2946e97b6b88519",
+          "pages": [
+            1
+          ],
+          "reference": "2025-12-01",
+          "disclosed_at": "2026-01-08",
+          "ipe_protocol": "025445IPE011220250194805463-84",
+          "version": "1"
+        }
+      ],
+      "observed_events": [
+        {
+          "kind": "treasury_purchase",
+          "approval_date": null,
+          "trade_date": "2025-12-19",
+          "effective_date": null,
+          "effective_date_basis": "Dia da última negociação explicitamente enumerada no informe mensal, sem inferir liquidação a partir da negociação; compras anteriores em 1,12,15,16,17,18/12."
+        }
+      ],
+      "expected_issued": "361423066",
+      "expected_treasury": "2343681",
+      "review_group": "stage5"
+    },
+    {
+      "cnpj": "35654688000108",
+      "document_id": "155654",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "ticker": "AMOB3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1495097&numSequencia=1019803&numVersao=1",
+      "location": "annual_35654688000108_202512.pdf: páginas [115], IPE 027707IPE311220250178786736-23; individual_35654688000108_202512.pdf: páginas [1], IPE 027707IPE011220250174928879-13; automob_grouping_notice_20250425.pdf: páginas [1], IPE 027707IPE250420250146057065-71",
+      "reason": "Nota 26.1 concilia a única alteração anual da quantidade: grupamento 50:1 que reduz 1.894.302.852 para 37.886.057 ON. Aviso aos acionistas de 25/04 diferencia a aprovação de 25/04 da consumação em 29/05, quando a negociação passou a ser exclusivamente grupada. O informe individual de dezembro declara expressamente nenhuma operação, saldo inicial e final de tesouraria zero. As contagens exatas coincidem com a DFP. Não são usadas quantidades anteriores ao grupamento nem atuais no histórico.",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "supporting_sources": [
+        {
+          "kind": "annual_capital_note",
+          "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1495097&numSequencia=1019803&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1495097&numSequencia=1019803&numVersao=1",
+          "file": "annual_35654688000108_202512.pdf",
+          "sha256": "27c74b2a522909d577bbd997bdcd9a6d74f6db92693804b46b8e70361d521ed1",
+          "pages": [
+            115
+          ],
+          "reference": "2025-12-31",
+          "disclosed_at": "2026-03-25",
+          "ipe_protocol": "027707IPE311220250178786736-23",
+          "version": "1"
+        },
+        {
+          "kind": "individual_own_and_subsidiaries_monthly",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466371&numSequencia=991077&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466371&numSequencia=991077&numVersao=1",
+          "file": "individual_35654688000108_202512.pdf",
+          "sha256": "9e8aee0c606494ceb5bd9006d82344efa30a870c5dfca09dc4a8376f16f92178",
+          "pages": [
+            1
+          ],
+          "reference": "2025-12-01",
+          "disclosed_at": "2026-01-12",
+          "ipe_protocol": "027707IPE011220250174928879-13",
+          "version": "1"
+        },
+        {
+          "kind": "reverse_split_effective_notice",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1365869&numSequencia=890595&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1365869&numSequencia=890595&numVersao=1",
+          "file": "automob_grouping_notice_20250425.pdf",
+          "sha256": "5f471909fe8393c88d193d3c9d9d7536782cd9aa3ce4a3e7526f3618237d316f",
+          "pages": [
+            1
+          ],
+          "reference": "2025-04-25",
+          "disclosed_at": "2025-04-25",
+          "ipe_protocol": "027707IPE250420250146057065-71",
+          "version": "1"
+        }
+      ],
+      "observed_events": [
+        {
+          "kind": "reverse_split",
+          "approval_date": "2025-04-25",
+          "effective_date": "2025-05-29",
+          "effective_date_basis": "Aviso aos Acionistas, item ii: consumação e negociação exclusivamente grupada em 29/05/2025."
+        }
+      ],
+      "expected_issued": "37886057",
+      "expected_treasury": "0",
+      "review_group": "stage5"
+    },
+    {
+      "cnpj": "42278291000124",
+      "document_id": "155261",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "ticker": "LOGN3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489080&numSequencia=1013786&numVersao=1",
+      "location": "annual_42278291000124_202512.pdf: páginas [40], IPE 020710IPE311220250124256291-80; individual_42278291000124_202512.pdf: páginas [1], IPE 020710IPE011220250100587654-55",
+      "reason": "Nota de capital social mostra 107.306.486 ON em 2025 e 2024 e 1.218.772 ON de tesouraria, adquiridas em 2008. O informe individual de dezembro declara expressamente ausência de operações no mês, com saldos inicial e final de 1.218.772. Os totais e a natureza ON coincidem com a DFP; a autorização estatutária de emitir até 135 milhões não é tratada como emissão efetiva.",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "supporting_sources": [
+        {
+          "kind": "annual_capital_note",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489080&numSequencia=1013786&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489080&numSequencia=1013786&numVersao=1",
+          "file": "annual_42278291000124_202512.pdf",
+          "sha256": "9f0da502043faa01e709489b6d21e4845a879955fc5c7452ef86aab7095652ff",
+          "pages": [
+            40
+          ],
+          "reference": "2025-12-31",
+          "disclosed_at": "2026-03-11",
+          "ipe_protocol": "020710IPE311220250124256291-80",
+          "version": "1"
+        },
+        {
+          "kind": "individual_own_and_subsidiaries_monthly",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464163&numSequencia=988869&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464163&numSequencia=988869&numVersao=1",
+          "file": "individual_42278291000124_202512.pdf",
+          "sha256": "e6c3cc27050157f4593e107e5df2768a88412ccf28bf14e03281ba6cc9f9f0fe",
+          "pages": [
+            1
+          ],
+          "reference": "2025-12-01",
+          "disclosed_at": "2026-01-06",
+          "ipe_protocol": "020710IPE011220250100587654-55",
+          "version": "1"
+        }
+      ],
+      "observed_events": [],
+      "expected_issued": "107306486",
+      "expected_treasury": "1218772",
+      "review_group": "stage5"
+    },
+    {
+      "cnpj": "61079117000105",
+      "document_id": "155116",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "ticker": "ALPA3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1",
+      "location": "annual_61079117000105_202512.pdf: páginas [72, 73], IPE 010456IPE311220250163751964-28; individual_61079117000105_202512.pdf: páginas [1], IPE 010456IPE011220250121526175-85",
+      "reason": "Nota 25.1 mostra a mesma quantidade ON 339.510.689 e PN 343.551.533 em 2025/2024. A redução de capital aprovada em setembro é expressamente sem cancelamento de ações, mantendo quantidades e participações. A nota 25.2 concilia o saldo de tesouraria por transferências, e o informe individual de dezembro declara nenhuma operação no mês para as duas classes: ON 32, PN 5.209.466. Não se atribui data efetiva desconhecida à aprovação de setembro.",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "supporting_sources": [
+        {
+          "kind": "annual_capital_note",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1",
+          "file": "annual_61079117000105_202512.pdf",
+          "sha256": "2ab259623e7970ddd592f5c839bcb1f685a819d697b52d0f22c0c481fc8e83fb",
+          "pages": [
+            72,
+            73
+          ],
+          "reference": "2025-12-31",
+          "disclosed_at": "2026-03-05",
+          "ipe_protocol": "010456IPE311220250163751964-28",
+          "version": "1"
+        },
+        {
+          "kind": "individual_own_and_subsidiaries_monthly",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465802&numSequencia=990508&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465802&numSequencia=990508&numVersao=1",
+          "file": "individual_61079117000105_202512.pdf",
+          "sha256": "49eda193f07027eefebbd6b4e09613eeaa70c5ae127bffff062221476a38ece5",
+          "pages": [
+            1
+          ],
+          "reference": "2025-12-01",
+          "disclosed_at": "2026-01-09",
+          "ipe_protocol": "010456IPE011220250121526175-85",
+          "version": "1"
+        }
+      ],
+      "observed_events": [
+        {
+          "kind": "capital_reduction_without_quantity_change",
+          "approval_date": "2025-09-10",
+          "effective_date": null,
+          "quantity_effect": false,
+          "effective_date_basis": "Data efetiva não necessária para a conclusão de invariância, pois a nota afirma que não há cancelamento nem alteração do número de ações."
+        }
+      ],
+      "expected_issued": "339510689",
+      "expected_treasury": "32",
+      "review_group": "stage5"
+    },
+    {
+      "cnpj": "61079117000105",
+      "document_id": "155116",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "PN",
+      "ticker": "ALPA4",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1",
+      "location": "annual_61079117000105_202512.pdf: páginas [72, 73], IPE 010456IPE311220250163751964-28; individual_61079117000105_202512.pdf: páginas [1], IPE 010456IPE011220250121526175-85",
+      "reason": "Nota 25.1 mostra a mesma quantidade ON 339.510.689 e PN 343.551.533 em 2025/2024. A redução de capital aprovada em setembro é expressamente sem cancelamento de ações, mantendo quantidades e participações. A nota 25.2 concilia o saldo de tesouraria por transferências, e o informe individual de dezembro declara nenhuma operação no mês para as duas classes: ON 32, PN 5.209.466. Não se atribui data efetiva desconhecida à aprovação de setembro.",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "supporting_sources": [
+        {
+          "kind": "annual_capital_note",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486274&numSequencia=1010980&numVersao=1",
+          "file": "annual_61079117000105_202512.pdf",
+          "sha256": "2ab259623e7970ddd592f5c839bcb1f685a819d697b52d0f22c0c481fc8e83fb",
+          "pages": [
+            72,
+            73
+          ],
+          "reference": "2025-12-31",
+          "disclosed_at": "2026-03-05",
+          "ipe_protocol": "010456IPE311220250163751964-28",
+          "version": "1"
+        },
+        {
+          "kind": "individual_own_and_subsidiaries_monthly",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465802&numSequencia=990508&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465802&numSequencia=990508&numVersao=1",
+          "file": "individual_61079117000105_202512.pdf",
+          "sha256": "49eda193f07027eefebbd6b4e09613eeaa70c5ae127bffff062221476a38ece5",
+          "pages": [
+            1
+          ],
+          "reference": "2025-12-01",
+          "disclosed_at": "2026-01-09",
+          "ipe_protocol": "010456IPE011220250121526175-85",
+          "version": "1"
+        }
+      ],
+      "observed_events": [
+        {
+          "kind": "capital_reduction_without_quantity_change",
+          "approval_date": "2025-09-10",
+          "effective_date": null,
+          "quantity_effect": false,
+          "effective_date_basis": "Data efetiva não necessária para a conclusão de invariância, pois a nota afirma que não há cancelamento nem alteração do número de ações."
+        }
+      ],
+      "expected_issued": "343551533",
+      "expected_treasury": "5209466",
+      "review_group": "stage5"
+    },
+    {
+      "cnpj": "61585865000151",
+      "document_id": "155035",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "ticker": "RADL3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1",
+      "location": "annual_61585865000151_202512.pdf: páginas [86, 87], IPE 005258IPE311220250104606462-78; individual_61585865000151_202512.pdf: páginas [1], IPE 005258IPE011220250149292107-22; raia_bonus_notice_20251222.pdf: páginas [1], IPE 005258IPE221220250102551093-90",
+      "reason": "Nota 21(a)/(c) e o Fato Relevante de 22/12 conciliam a quantidade anual de 1.718.007.200 para 1.752.367.344 ON: emissão de 34.360.144 ON, uma nova por cinquenta, com data ex em 23/12 e crédito na depositária em 26/12 (visualização em 29/12). A tesouraria final é 5.103.450 ON; o informe individual de dezembro registra somente a operação de 100.067 ON no dia 22 sobre 5.003.383 iniciais, fechando em 5.103.450. O dia da operação mensal não substitui as datas próprias do aviso. Todas as etapas relevantes ocorreram antes de 30/12 e os valores finais coincidem com a DFP.",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "supporting_sources": [
+        {
+          "kind": "annual_capital_note",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1485119&numSequencia=1009825&numVersao=1",
+          "file": "annual_61585865000151_202512.pdf",
+          "sha256": "5d8bce6645d04c5e5271985b25e5a6b0669199b0f1b1e997b088963b6445b06c",
+          "pages": [
+            86,
+            87
+          ],
+          "reference": "2025-12-31",
+          "disclosed_at": "2026-03-03",
+          "ipe_protocol": "005258IPE311220250104606462-78",
+          "version": "1"
+        },
+        {
+          "kind": "individual_own_and_subsidiaries_monthly",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466489&numSequencia=991195&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1466489&numSequencia=991195&numVersao=1",
+          "file": "individual_61585865000151_202512.pdf",
+          "sha256": "b522beadb6f83858b3b4f3442a25b50b204bb0cecaa8348217a5036dd408c6d0",
+          "pages": [
+            1
+          ],
+          "reference": "2025-12-01",
+          "disclosed_at": "2026-01-12",
+          "ipe_protocol": "005258IPE011220250149292107-22",
+          "version": "1"
+        },
+        {
+          "kind": "bonus_issuance_effective_notice",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1460400&numSequencia=985106&numVersao=1",
+          "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1460400&numSequencia=985106&numVersao=1",
+          "file": "raia_bonus_notice_20251222.pdf",
+          "sha256": "086c5ab0439b9619dc1751af6adf0e5cc0173f36c4994de2a0f118c6f589e4cd",
+          "pages": [
+            1
+          ],
+          "reference": "2025-12-22",
+          "disclosed_at": "2025-12-22",
+          "ipe_protocol": "005258IPE221220250102551093-90",
+          "version": "1"
+        }
+      ],
+      "observed_events": [
+        {
+          "kind": "bonus",
+          "approval_date": "2025-12-22",
+          "record_date": "2025-12-22",
+          "monthly_recorded_date": "2025-12-22",
+          "credit_date": "2025-12-26",
+          "effective_date": "2025-12-23",
+          "custody_visible_date": "2025-12-29",
+          "new_issued": "34360144",
+          "effective_date_basis": "Fato Relevante de 22/12, página 1: data ex, crédito e visualização separados; o dia 22 no informe mensal não é tratado como eficácia global."
+        }
+      ],
+      "expected_issued": "1752367344",
+      "expected_treasury": "5103450",
+      "review_group": "stage5"
+    }
+  ],
+  "bundle_sha256": "6455670e13402184acfe8a59f280e3673cda908c19b965a5eac3b9c32f13f148",
+  "manifest": {
+    "imported_at": "2026-11-13T22:59:07.680967+00:00",
+    "mode": "structured_file_import",
+    "files": {
+      "capital": {
+        "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+        "rows": 4,
+        "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+      },
+      "quotes": {
+        "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+        "rows": 3,
+        "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+      },
+      "events": {
+        "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+        "rows": 16,
+        "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+      }
+    },
+    "identity_collection": {
+      "year": 2026,
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+      "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+      "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+      "mode": "automatic_cvm_fca",
+      "coverage_policy": 2,
+      "assets": 423,
+      "companies": 316
+    },
+    "identity_collections": {
+      "2025": {
+        "year": 2025,
+        "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+        "mode": "automatic_cvm_fca",
+        "coverage_policy": 2,
+        "assets": 445,
+        "companies": 337
+      },
+      "2026": {
+        "year": 2026,
+        "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+        "mode": "automatic_cvm_fca",
+        "coverage_policy": 2,
+        "assets": 423,
+        "companies": 316
+      }
+    },
+    "stage5": {
+      "registered_at": "2026-11-13T19:53:27.210755+00:00",
+      "companies": 11,
+      "class_reviews": 13,
+      "research_company_scenarios": 69,
+      "research_files": {
+        "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+        "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+        "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+      }
+    }
+  }
+}

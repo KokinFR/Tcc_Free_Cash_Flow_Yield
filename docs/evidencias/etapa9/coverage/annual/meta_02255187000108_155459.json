@@ -1,0 +1,83 @@
+{
+  "cnpj": "02255187000108",
+  "name": "UNIFIQUE TELECOMUNICAÇÕES S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "02255187000108",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "UNIFIQUE TELECOMUNICAÇÕES S.A.",
+    "CD_CVM": "026050",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155459",
+    "DT_RECEB": "2026-03-18",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155459",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "026050"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T05:21:03.669801+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155459&numVersao=1&numProtocolo=026050DFP311220250100155459-78&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T05:21:04.488013+00:00",
+      "status": 200,
+      "bytes": 7695718,
+      "sha256": "4d47bdc1bbf844fb50b5434fa86cb2c61da2825c16f318ed489c94d3ce577b06",
+      "file": "docs/evidencias/etapa9/coverage/annual/raw_02255187000108_155459_attempt1_4d47bdc1bbf8.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "02255187000108",
+    "cvm": "026050",
+    "document_id": "155459",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjYwNTAiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa9/coverage/annual/index_02255187000108_2026.json",
+    "sha256": "3996b4833f73641cc614850f742f0820788d80369620fd95a29d462e3285f5b2"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "026050",
+      "companyName": "Unifique Telecomunicações S.A.",
+      "tradingName": "UNIFIQUE"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "18/03/2026 18:08:08",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155459",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155459&numVersao=1&numProtocolo=026050DFP311220250100155459-78&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-18T18:08:08",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "Unifique Telecomunicações S.A."
+  },
+  "members": [
+    "026050DFP31-12-2025v1.xml",
+    "155459_026050_15112026022123.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa9/coverage/annual/dfp_02255187000108_155459_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155459&numVersao=1&numProtocolo=026050DFP311220250100155459-78&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "4d47bdc1bbf844fb50b5434fa86cb2c61da2825c16f318ed489c94d3ce577b06",
+  "bytes": 7695718
+}

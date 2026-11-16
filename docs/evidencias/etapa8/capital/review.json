@@ -1,0 +1,281 @@
+{
+  "reviewed_at": "2026-11-15T03:10:52.553286+00:00",
+  "scope": "capital.py/cvm_capital.py/official_identity.py e registro/retirada etapa8",
+  "state": {
+    "reviewed_at": "2026-11-15T03:08:59.500139+00:00",
+    "tests_run": 50,
+    "tests_successful": true,
+    "tests_log": "review_tests.txt",
+    "baseline_capital_count": 260,
+    "baseline_records_missing": [],
+    "active_capital_count": 328,
+    "rejected_evidence_count": 4,
+    "rejected_economic_facts_active": [],
+    "incomplete_existing_points_preserved": [
+      {
+        "cnpj": "33592510000154",
+        "class_id": "ON",
+        "scale": "",
+        "position_date": null
+      },
+      {
+        "cnpj": "33592510000154",
+        "class_id": "PNE_GOLDEN",
+        "scale": "",
+        "position_date": null
+      }
+    ],
+    "observed_bundle_sha256": "26e3cde0057feffa3854d1a503289b356bef0986de3ff16e02aa83f93774620f"
+  },
+  "previous_runs_hash_checks": [
+    {
+      "file": "data/runs/20261114T013733_4f361a0d/accounting_reviews.json",
+      "expected_sha256": "7eb926b2af097ee69a75d1cd585b1a3fc09731b4305432f13446c17454ed2b9e",
+      "actual_sha256": "7eb926b2af097ee69a75d1cd585b1a3fc09731b4305432f13446c17454ed2b9e",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013733_4f361a0d/capital_events_audit.json",
+      "expected_sha256": "b627c6eeb309dcddb3a4b4c9b689c43c713b40982c042ae16f7f71be94ffe133",
+      "actual_sha256": "b627c6eeb309dcddb3a4b4c9b689c43c713b40982c042ae16f7f71be94ffe133",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013733_4f361a0d/document_index.csv",
+      "expected_sha256": "2a6af00158a6c8497c5ef2e6bd48d6748810870955408a9bf93808518f0a5d86",
+      "actual_sha256": "2a6af00158a6c8497c5ef2e6bd48d6748810870955408a9bf93808518f0a5d86",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013733_4f361a0d/implementation_manifest.json",
+      "expected_sha256": "35f035c6590b3bd9cf2d3ff89e0128aeb4705f8b70eb606a62a1085a888418e0",
+      "actual_sha256": "35f035c6590b3bd9cf2d3ff89e0128aeb4705f8b70eb606a62a1085a888418e0",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013733_4f361a0d/market_bundle.json",
+      "expected_sha256": "b739ac362a98a725529f5402054ae912ea515c56d497990706b2107d3f675e6f",
+      "actual_sha256": "b739ac362a98a725529f5402054ae912ea515c56d497990706b2107d3f675e6f",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013733_4f361a0d/market_evidence.json",
+      "expected_sha256": "fda2612f91c3fca553be36c1b99b0323053f04ee79c8dd08a3b76f15dbcec3b1",
+      "actual_sha256": "fda2612f91c3fca553be36c1b99b0323053f04ee79c8dd08a3b76f15dbcec3b1",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013733_4f361a0d/requirements_matrix.csv",
+      "expected_sha256": "28758a538ed743c0e105dac194209f8a512ba0ceb9e8deeba14c5f7233ee660f",
+      "actual_sha256": "28758a538ed743c0e105dac194209f8a512ba0ceb9e8deeba14c5f7233ee660f",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013733_4f361a0d/requirements_matrix.json",
+      "expected_sha256": "db451907da9ff32d7358753bed520b70133ae31ed74d9691ca4ade74ccba648e",
+      "actual_sha256": "db451907da9ff32d7358753bed520b70133ae31ed74d9691ca4ade74ccba648e",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013733_4f361a0d/results.json",
+      "expected_sha256": "6a45e80e6c5fcd9cc41746d4144891c105a2249c54ebd8ae0872832a2246734d",
+      "actual_sha256": "6a45e80e6c5fcd9cc41746d4144891c105a2249c54ebd8ae0872832a2246734d",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013733_4f361a0d/selected_documents.csv",
+      "expected_sha256": "cdd60b4f8f92c39b17946a0e8d63611335286cd045ca0e61fbbdc86bc4f0534c",
+      "actual_sha256": "cdd60b4f8f92c39b17946a0e8d63611335286cd045ca0e61fbbdc86bc4f0534c",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013733_4f361a0d/settings.json",
+      "expected_sha256": "8302df13d422c4aff50076fa14ba3d9f504ec3f05826b0b1e7b981e417e23ee2",
+      "actual_sha256": "8302df13d422c4aff50076fa14ba3d9f504ec3f05826b0b1e7b981e417e23ee2",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013733_4f361a0d/statement_reviews.json",
+      "expected_sha256": "e91cc77358053347d8a34161d53f4ee6d79caf2fec6c1e9591e1cc6c413746a6",
+      "actual_sha256": "e91cc77358053347d8a34161d53f4ee6d79caf2fec6c1e9591e1cc6c413746a6",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013800_17da6c6b/accounting_reviews.json",
+      "expected_sha256": "7eb926b2af097ee69a75d1cd585b1a3fc09731b4305432f13446c17454ed2b9e",
+      "actual_sha256": "7eb926b2af097ee69a75d1cd585b1a3fc09731b4305432f13446c17454ed2b9e",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013800_17da6c6b/capital_events_audit.json",
+      "expected_sha256": "1e36002e9d3db393b466ec79a43b216e761c2e8c0c0386e07dcde1329c22642a",
+      "actual_sha256": "1e36002e9d3db393b466ec79a43b216e761c2e8c0c0386e07dcde1329c22642a",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013800_17da6c6b/document_index.csv",
+      "expected_sha256": "2a6af00158a6c8497c5ef2e6bd48d6748810870955408a9bf93808518f0a5d86",
+      "actual_sha256": "2a6af00158a6c8497c5ef2e6bd48d6748810870955408a9bf93808518f0a5d86",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013800_17da6c6b/implementation_manifest.json",
+      "expected_sha256": "1afb323d939ba2afa486b185f160b8470033bd000083c18fba126ce57af450fe",
+      "actual_sha256": "1afb323d939ba2afa486b185f160b8470033bd000083c18fba126ce57af450fe",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013800_17da6c6b/market_bundle.json",
+      "expected_sha256": "b739ac362a98a725529f5402054ae912ea515c56d497990706b2107d3f675e6f",
+      "actual_sha256": "b739ac362a98a725529f5402054ae912ea515c56d497990706b2107d3f675e6f",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013800_17da6c6b/market_date_audit.json",
+      "expected_sha256": "7c0565b6623710d1b5dbabb6df63e311b6509fd3cc17b013f7760c2bd5002eb9",
+      "actual_sha256": "7c0565b6623710d1b5dbabb6df63e311b6509fd3cc17b013f7760c2bd5002eb9",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013800_17da6c6b/market_evidence.json",
+      "expected_sha256": "fda2612f91c3fca553be36c1b99b0323053f04ee79c8dd08a3b76f15dbcec3b1",
+      "actual_sha256": "fda2612f91c3fca553be36c1b99b0323053f04ee79c8dd08a3b76f15dbcec3b1",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013800_17da6c6b/requirements_matrix.csv",
+      "expected_sha256": "500bc93a516f110b5b61ae8122407d600d2e0189ef151e7d7cf0d7489b9858c2",
+      "actual_sha256": "500bc93a516f110b5b61ae8122407d600d2e0189ef151e7d7cf0d7489b9858c2",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013800_17da6c6b/requirements_matrix.json",
+      "expected_sha256": "355926b1626a60707a4a0d10a2c0698bea9a945aa36eee09c61510e7e7fed1db",
+      "actual_sha256": "355926b1626a60707a4a0d10a2c0698bea9a945aa36eee09c61510e7e7fed1db",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013800_17da6c6b/results.json",
+      "expected_sha256": "8b9cc9a6dac8c9401c5c3008227045b52d4f2bd0195ac42ac9270e909bd10bd0",
+      "actual_sha256": "8b9cc9a6dac8c9401c5c3008227045b52d4f2bd0195ac42ac9270e909bd10bd0",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013800_17da6c6b/selected_documents.csv",
+      "expected_sha256": "cdd60b4f8f92c39b17946a0e8d63611335286cd045ca0e61fbbdc86bc4f0534c",
+      "actual_sha256": "cdd60b4f8f92c39b17946a0e8d63611335286cd045ca0e61fbbdc86bc4f0534c",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013800_17da6c6b/settings.json",
+      "expected_sha256": "8302df13d422c4aff50076fa14ba3d9f504ec3f05826b0b1e7b981e417e23ee2",
+      "actual_sha256": "8302df13d422c4aff50076fa14ba3d9f504ec3f05826b0b1e7b981e417e23ee2",
+      "unchanged": true
+    },
+    {
+      "file": "data/runs/20261114T013800_17da6c6b/statement_reviews.json",
+      "expected_sha256": "e91cc77358053347d8a34161d53f4ee6d79caf2fec6c1e9591e1cc6c413746a6",
+      "actual_sha256": "e91cc77358053347d8a34161d53f4ee6d79caf2fec6c1e9591e1cc6c413746a6",
+      "unchanged": true
+    }
+  ],
+  "previous_run_files_unchanged": true,
+  "findings": [
+    {
+      "id": "CR1",
+      "severity": "P1",
+      "status": "fixed",
+      "title": "Reimportacao de fatos economicos rejeitados",
+      "change": "Um guard compartilhado em capital.py atende registrador, coleta documental e coleta DFP/FRE; representacoes filtradas ficam preservadas no historico.",
+      "tests": [
+        "CapitalRegistrationTests.test_all_four_withdrawals_stay_rejected_under_new_file_hash_and_ids",
+        "RejectedCollectorTests.test_document_collector_filters_rejected_fact_and_preserves_every_source",
+        "RejectedCollectorTests.test_legacy_capital_cli_cannot_reintroduce_a_rejected_fact"
+      ]
+    },
+    {
+      "id": "CR2",
+      "severity": "P1",
+      "status": "fixed",
+      "title": "Importacao parcial antes da validacao contabil",
+      "change": "Todos os itens sao validados em memoria antes da primeira gravacao ativa.",
+      "tests": [
+        "CapitalRegistrationTests.test_accounting_conflict_leaves_active_bundle_and_config_unchanged"
+      ]
+    },
+    {
+      "id": "CR3",
+      "severity": "P1",
+      "status": "fixed",
+      "title": "Texto livre liberava conflito documental de eventos",
+      "change": "Exige arquivo de revisao com hash, escopo exato, fingerprints dos conflitos e fontes fisicas verificadas.",
+      "tests": [
+        "CapitalRegistrationTests.test_event_conflict_is_not_released_by_truthy_freeform_text",
+        "CapitalRegistrationTests.test_event_conflict_accepts_only_a_bound_physical_documentary_review"
+      ]
+    },
+    {
+      "id": "CR4",
+      "severity": "P2",
+      "status": "fixed",
+      "title": "Contexto Decimal de28digitos podia arredondar identificadores e conflitos",
+      "change": "Serializacao decimal sem normalize e multiplicacao inteira da escala; nenhuma quantidade real baseline foi alterada.",
+      "tests": [
+        "RejectedCollectorTests.test_long_integer_facts_and_conflicts_do_not_round_at_28_digits"
+      ]
+    },
+    {
+      "id": "CR5",
+      "severity": "P2",
+      "status": "fixed_by_root",
+      "title": "Classificacao ISIN exige segmento de instrumento de acao",
+      "reproduction": {
+        "isin": "BRABCDCTFOR1",
+        "classified_assets": []
+      },
+      "impact": "Nao observado nos sete CNPJs reais; contrato reproduzivel poderia classificar instrumento naoACN comoON pelo sufixoOR."
+    }
+  ],
+  "source_files": [
+    {
+      "file": "src/fcf/capital.py",
+      "sha256": "1676dda3e6f30ca855f3f02610654fc4c8bc6a363f4c535d11e4bb384fe4304f"
+    },
+    {
+      "file": "src/fcf/cvm_capital.py",
+      "sha256": "3d138bfc16e6a9f4139c2f6474e36895734406d6db72e87cf3c6506182d51630"
+    },
+    {
+      "file": "src/fcf/official_identity.py",
+      "sha256": "676b4bf069eeff7507608ba5b7b8091a48e9979766c2969bf43ba0c86472c322"
+    },
+    {
+      "file": "scripts/register_stage8_evidence.py",
+      "sha256": "502e8ce6f372bc41c3427a401cc26fb7356293a899ecd95019a2dd5f3bc37dec"
+    },
+    {
+      "file": "scripts/withdraw_stage8_proposals.py",
+      "sha256": "071a881693026f1fcec54589ec91e16ee71cc12face80ec3503ad99bc45b35a2"
+    },
+    {
+      "file": "tests/test_registration8.py",
+      "sha256": "af7c73a697c4386e6fd12fcb232d416e4f8641964edad6b34722f8019343c47f"
+    },
+    {
+      "file": "tests/test_rejected_collectors8.py",
+      "sha256": "9ec15d6f8594727fd88d46fd222f46dab02aeac7a0f3f4f04b21ed311bde0fcc"
+    }
+  ],
+  "bundle_written_by_this_agent": false,
+  "authorized_followup_changes": [
+    "src/fcf/capital.py",
+    "scripts/register_stage8_evidence.py",
+    "tests/test_registration8.py",
+    "tests/test_rejected_collectors8.py"
+  ],
+  "limitations": [
+    "Estado do bundle identificado pelo SHA; o registrador da raiz pode adicionar lotes posteriores.",
+    "Concordancia XML/PDF verifica representacao; nao resolve divergencia com notas nem vigencia ate o pregao.",
+    "Dois registros Vale de escala vazia foram preservados como incompletos; null/escala ausente nao foi convertido emzero."
+  ]
+}

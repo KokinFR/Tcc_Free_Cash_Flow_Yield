@@ -1,0 +1,61 @@
+{
+  "finished_at": "2026-11-14T04:23:23.424818+00:00",
+  "parser_policy": "native_xml_pdf_units_v1",
+  "sources_received": 3,
+  "class_positions_generated": 3,
+  "positions_before": 257,
+  "positions_after": 260,
+  "processed": [
+    {
+      "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\docs\\evidencias\\etapa7\\research\\quarter_09346601000125_162472_v2.zip",
+      "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162472",
+      "expected": {
+        "cnpj": "09346601000125",
+        "cvm": "021610",
+        "document_id": "162472",
+        "type": "ITR",
+        "reference": "2026-09-30",
+        "version": "2"
+      },
+      "status": "parsed",
+      "sha256": "ec3132f0070c8593b349fbb3330af4e38556b92f9787ee7b024827aafb8c1267",
+      "page": 2,
+      "class_positions": 1
+    },
+    {
+      "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\docs\\evidencias\\etapa7\\research\\quarter_02351144000118_161967_v1.zip",
+      "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=161967",
+      "expected": {
+        "cnpj": "02351144000118",
+        "cvm": "020800",
+        "document_id": "161967",
+        "type": "ITR",
+        "reference": "2026-09-30",
+        "version": "1"
+      },
+      "status": "parsed",
+      "sha256": "a1a7a26d02b0951f32298ece830af8fd478488a7276925c110d7b200fb4a20db",
+      "page": 2,
+      "class_positions": 1
+    },
+    {
+      "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\docs\\evidencias\\etapa7\\research\\quarter_52270350000171_162575_v1.zip",
+      "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162575",
+      "expected": {
+        "cnpj": "52270350000171",
+        "cvm": "027634",
+        "document_id": "162575",
+        "type": "ITR",
+        "reference": "2026-09-30",
+        "version": "1"
+      },
+      "status": "parsed",
+      "sha256": "535fe9ba05dc2ea28e1601909904ef844784e94ee93e91d9b7c67d5da722179a",
+      "page": 2,
+      "class_positions": 1
+    }
+  ],
+  "diagnostics": [],
+  "numerator_role": "annual_dfp_only",
+  "temporal_transport_proven": false
+}

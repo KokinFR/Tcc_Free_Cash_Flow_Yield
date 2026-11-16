@@ -1,0 +1,103 @@
+{
+  "reviewed_at": "2026-11-13T19:32:59.154817+00:00",
+  "proposal_sha256": "2a342d000559eb244ca0b175c254b36b35c250d1c4af0c9fd5fcc483d221248a",
+  "source_edits": false,
+  "visual_pages": [
+    "review_pages/07206816000115_annual_105.png",
+    "review_pages/08312229000173_annual_35.png",
+    "review_pages/02193750000152_annual_59.png",
+    "aeris_page_93.png",
+    "aeris_page_96.png"
+  ],
+  "findings": [
+    {
+      "cnpj": "07206816000115",
+      "status": "joint_documents_support_narrow_invariance",
+      "interval": [
+        "2025-12-30",
+        "2025-12-31"
+      ],
+      "issued": {
+        "ON": "339000000"
+      },
+      "treasury": {
+        "ON": "3616747"
+      },
+      "note": "Capital anual descrito e posicao mensal propria sem operacoes em dezembro; valores em acoes, nao milhares de reais.",
+      "limitations": [
+        "Nota anual de quantidade em duas datas isoladamente nao e regra geral de invariancia; considerar descricao completa das variacoes e livro mensal da propria companhia em conjunto.",
+        "Aprovacao, credito no livro do titular, data-com e eficacia global sao campos distintos.",
+        "Nao transporta a posicao ate novembro2026; nao usa quantidades atuais."
+      ]
+    },
+    {
+      "cnpj": "08312229000173",
+      "status": "joint_documents_support_narrow_invariance",
+      "interval": [
+        "2025-12-30",
+        "2025-12-31"
+      ],
+      "issued": {
+        "ON": "281000000"
+      },
+      "treasury": {
+        "ON": "3640973"
+      },
+      "note": "Nota anual detalha bonificacao e mensal proprio mostra credito em 09/12; esse dia nao e automaticamente data ex global. Todos movimentos ja registrados antes de 30/12.",
+      "limitations": [
+        "Nota anual de quantidade em duas datas isoladamente nao e regra geral de invariancia; considerar descricao completa das variacoes e livro mensal da propria companhia em conjunto.",
+        "Aprovacao, credito no livro do titular, data-com e eficacia global sao campos distintos.",
+        "Nao transporta a posicao ate novembro2026; nao usa quantidades atuais."
+      ]
+    },
+    {
+      "cnpj": "02193750000152",
+      "status": "joint_documents_support_narrow_invariance",
+      "interval": [
+        "2025-12-30",
+        "2025-12-31"
+      ],
+      "issued": {
+        "ON": "116481187",
+        "PN": "6493280"
+      },
+      "treasury": {
+        "ON": "1868940",
+        "PN": "406438"
+      },
+      "note": "Notas anuais por especie e mensal proprio com compra em 02/12 e creditos ON/PN em 23/12; dia23 e data observada no livro do titular, nao automaticamente eficacia global. Classes ON/PNA da matriz conciliam ON/PN documental.",
+      "limitations": [
+        "Nota anual de quantidade em duas datas isoladamente nao e regra geral de invariancia; considerar descricao completa das variacoes e livro mensal da propria companhia em conjunto.",
+        "Aprovacao, credito no livro do titular, data-com e eficacia global sao campos distintos.",
+        "Nao transporta a posicao ate novembro2026; nao usa quantidades atuais."
+      ]
+    },
+    {
+      "cnpj": "12528708000107",
+      "status": "joint_documents_support_narrow_invariance",
+      "interval": [
+        "2025-12-30",
+        "2025-12-31"
+      ],
+      "issued": {
+        "ON": "62120196"
+      },
+      "treasury": {
+        "ON": "732772"
+      },
+      "note": "Nota anual em imagem explicita unidades; grupamento20:1 negociado ex14/05/2024, fora do intervalo. Mensal sem operacoes dezembro; transferencia anual25000nao deve ser atribuida a31/12.",
+      "limitations": [
+        "Nota anual de quantidade em duas datas isoladamente nao e regra geral de invariancia; considerar descricao completa das variacoes e livro mensal da propria companhia em conjunto.",
+        "Aprovacao, credito no livro do titular, data-com e eficacia global sao campos distintos.",
+        "Nao transporta a posicao ate novembro2026; nao usa quantidades atuais."
+      ]
+    },
+    {
+      "cnpj": "92665611000177",
+      "status": "conflicting_exclude_until_reconciled",
+      "monthly_treasury": "2854734",
+      "proposed_expected_treasury": "1692866",
+      "issue": "Razao diz que as quantidades coincidem mas elas divergem; resolver versao/conteudo/posicao antes de aprovar."
+    }
+  ]
+}

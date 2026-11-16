@@ -1,0 +1,40 @@
+{
+  "cnpj": "03342704000130",
+  "ipe": {
+    "CNPJ_Companhia": "03.342.704/0001-30",
+    "Nome_Companhia": "PETRORECÔNCAVO S.A.",
+    "Codigo_CVM": "25780",
+    "Data_Referencia": "2025-10-01",
+    "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+    "Tipo": "Posição Consolidada",
+    "Especie": "",
+    "Assunto": "",
+    "Data_Entrega": "2025-11-10",
+    "Tipo_Apresentacao": "AP - Apresentação",
+    "Protocolo_Entrega": "025780IPE011020250185717532-92",
+    "Versao": "1",
+    "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1443034&numSequencia=967746&numVersao=1",
+    "cnpj": "03342704000130",
+    "index_archive": "docs/evidencias/etapa5/historical/ipe2025.zip",
+    "index_archive_sha256": "fdde2726b0986783f4a55fb7943a66d6b00a623ca443931447481c0be766d05d"
+  },
+  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1443034&numSequencia=967746&numVersao=1",
+  "started_at": "2026-11-15T11:07:06.407742+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1443034&numSequencia=967746&numVersao=1",
+      "status": 200,
+      "bytes": 85436,
+      "sha256": "6ab4c98daa55168e7306642b398ca258bcf75c5c3fc6d9e286ce5adb0c04832c",
+      "file": "docs/evidencias/etapa10/capital/sources/03342704000130_967746_v1_6ab4c98daa55.pdf",
+      "collected_at": "2026-11-15T11:07:07.100422+00:00"
+    }
+  ],
+  "status": "retrieved",
+  "file": "docs/evidencias/etapa10/capital/sources/03342704000130_967746_v1_6ab4c98daa55.pdf",
+  "sha256": "6ab4c98daa55168e7306642b398ca258bcf75c5c3fc6d9e286ce5adb0c04832c",
+  "bytes": 85436,
+  "pages": 2,
+  "extracted_pages": "docs/evidencias/etapa10/capital/sources/03342704000130_967746_v1_pages.json",
+  "finished_at": "2026-11-15T11:07:07.155440+00:00"
+}

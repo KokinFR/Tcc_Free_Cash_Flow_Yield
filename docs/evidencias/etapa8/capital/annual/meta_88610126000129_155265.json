@@ -1,0 +1,83 @@
+{
+  "cnpj": "88610126000129",
+  "name": "FRASLE MOBILITY S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "88610126000129",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "FRASLE MOBILITY S.A.",
+    "CD_CVM": "006211",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155265",
+    "DT_RECEB": "2026-03-11",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155265",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "006211"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:08:16.203761+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155265&numVersao=1&numProtocolo=006211DFP311220250100155265-69&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:08:18.216541+00:00",
+      "status": 200,
+      "bytes": 18149724,
+      "sha256": "697f65e1ade28b0367baab651d42b6ab14c4f3eeb20e6070812d82a149cae87e",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_88610126000129_155265_attempt1_697f65e1ade2.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "88610126000129",
+    "cvm": "006211",
+    "document_id": "155265",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiNjIxMSIsImxhbmd1YWdlIjoicHQtYnIiLCJzdGF0dXMiOnRydWUsInllYXIiOiIyMDI2IiwidHlwZVJlcG9ydCI6IjQifQ==",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_88610126000129_2026.json",
+    "sha256": "5ab3a7817ea58c21cb584d519da96a36f6129e4595e1179e59307c0f74caa315"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "006211",
+      "companyName": "FRASLE MOBILITY S.A.",
+      "tradingName": "FRAS-LE"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "11/03/2026 18:15:42",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155265",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155265&numVersao=1&numProtocolo=006211DFP311220250100155265-69&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-11T18:15:42",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "FRASLE MOBILITY S.A."
+  },
+  "members": [
+    "006211DFP31-12-2025v1.xml",
+    "155265_006211_14112026230842.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_88610126000129_155265_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155265&numVersao=1&numProtocolo=006211DFP311220250100155265-69&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "697f65e1ade28b0367baab651d42b6ab14c4f3eeb20e6070812d82a149cae87e",
+  "bytes": 18149724
+}

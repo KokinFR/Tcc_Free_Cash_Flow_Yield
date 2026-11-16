@@ -1,0 +1,82 @@
+{
+  "cnpj": "23373000000132",
+  "name": "VAMOS LOCAÇÃO DE CAMINHÕES, MÁQUINAS E EQUIPAMENTOS S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "23373000000132",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "VAMOS LOCAÇÃO DE CAMINHÕES, MÁQUINAS E EQUIPAMENTOS S.A.",
+    "CD_CVM": "024716",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155702",
+    "DT_RECEB": "2026-03-25",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155702",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "024716"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:04:33.811051+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155702&numVersao=1&numProtocolo=024716DFP311220250100155702-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:04:34.203573+00:00",
+      "status": 200,
+      "bytes": 4261,
+      "sha256": "6efa5012f7388945749c97acabc09ff23f7f0442ca654c9de07a3cfbc13d5ba4",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_23373000000132_155702_attempt1_6efa5012f738.bin",
+      "issue": "resposta_nao_e_pacote_nativo_zip"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155702",
+      "collected_at": "2026-11-15T02:04:34.530934+00:00",
+      "status": 200,
+      "bytes": 297,
+      "sha256": "a3c50413490bac3046ecc1fb5d45a7c1b6c3ea164cc9ce59cd59acd92b75848e",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_23373000000132_155702_attempt2_a3c50413490b.bin",
+      "issue": "resposta_nao_e_pacote_nativo_zip"
+    }
+  ],
+  "expected": {
+    "cnpj": "23373000000132",
+    "cvm": "024716",
+    "document_id": "155702",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjQ3MTYiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_23373000000132_2026.json",
+    "sha256": "ecaca4672478eaf619148f0f1eb61976a6f252eadfbd9817a90826db4f9905d6"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "024716",
+      "companyName": "VAMOS LOCAÇÃO DE CAMINHÕES, MÁQUINAS E EQUIPAMENTOS S.A.",
+      "tradingName": "VAMOS"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "25/03/2026 20:57:10",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155702",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155702&numVersao=1&numProtocolo=024716DFP311220250100155702-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-25T20:57:10",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "VAMOS LOCAÇÃO DE CAMINHÕES, MÁQUINAS E EQUIPAMENTOS S.A."
+  },
+  "status": "source_unavailable"
+}

@@ -1,0 +1,76 @@
+{
+  "cnpj": "42331462000131",
+  "name": "EMBPAR PARTICIPAÇÕES S/A",
+  "annual_document": {
+    "CNPJ_CIA": "42331462000131",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "EMBPAR PARTICIPAÇÕES S/A",
+    "CD_CVM": "015458",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155521",
+    "DT_RECEB": "2026-03-20",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155521",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "015458"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "requested_date": "2026-11-14",
+  "collected_at": "2026-11-15T03:10:09.968307+00:00",
+  "role": "market_capital_position_only",
+  "numerator_changed": false,
+  "temporal_transport_proven": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMTU0NTgiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiIzIn0=",
+    "file": "docs/evidencias/etapa8/capital/latest_itr/index_42331462000131_2026-11-14.json",
+    "sha256": "c8327d06188a8f5eff1840c3f606501f00516a102ae8397d2068481df53e4e6e"
+  },
+  "expected": {
+    "cnpj": "42331462000131",
+    "cvm": "015458",
+    "document_id": "162212",
+    "type": "ITR",
+    "reference": "2026-09-30",
+    "version": "1"
+  },
+  "filing": {
+    "company": {
+      "codeCVM": "015458",
+      "companyName": "EMBPAR PARTICIPAÇÕES S/A",
+      "tradingName": "EMBPAR S/A"
+    },
+    "dateReference": "30/09/2026",
+    "delivery": "Apresentação",
+    "deliveryDate": "10/11/2026 16:46:14",
+    "status": "Ativo",
+    "category": "ITR-Informações Trimestrais",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=162212",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162212&numVersao=1&numProtocolo=015458ITR300920260100162212-74&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-11-10T16:46:14",
+    "dateTimeReference": "2026-09-30T00:00:00",
+    "tradingName": "EMBPAR PARTICIPAÇÕES S/A"
+  },
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162212&numVersao=1&numProtocolo=015458ITR300920260100162212-74&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+  "path": "docs/evidencias/etapa8/capital/latest_itr/itr_42331462000131_162212_v1_2944c4e190b9.zip",
+  "sha256": "2944c4e190b9a611c59ddb01eb5721e6253767a6a2f6cb253e62ab6cf3fae2dc",
+  "bytes": 7367420,
+  "http_status": 200,
+  "members": [
+    "015458ITR30-09-2026v1.xml",
+    "162212_015458_15112026001024.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraITR.xml"
+  ],
+  "status": "package_obtained"
+}

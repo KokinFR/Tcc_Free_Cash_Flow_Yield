@@ -1,0 +1,81 @@
+{
+  "policy": "operating_cash_assets_v1",
+  "original_brl_exact": "-175966000",
+  "component_sum_brl_exact": "-175966000",
+  "components": [
+    {
+      "id": "nova_egito_cane_crop",
+      "description": "Cana em pé adquirida da Nova Egito, produto agrícola para colheita",
+      "raw_value": "-67864",
+      "scale": "MIL",
+      "currency": "REAL",
+      "decision": "exclude",
+      "nature": "inventory_or_consumable_biological_asset",
+      "cash_effect": "cash_outflow",
+      "reason": "Ativo biológico circulante, distinto da planta portadora; fora do CAPEX operacional de longo prazo. O desembolso continua explícito na memória.",
+      "location": "PDF RI físicos 9 (balanço circulante), 28 (nota 7: produto agrícola/cana em pé) e 30 (nota 7: 67.864 Nova Egito)",
+      "value_brl": -67864000.0,
+      "value_brl_exact": "-67864000",
+      "capex_contribution": 0.0,
+      "capex_contribution_exact": "0"
+    },
+    {
+      "id": "nova_egito_bearer_plants",
+      "description": "Lavoura de cana-de-açúcar / plantas portadoras adquiridas da Nova Egito",
+      "raw_value": "-94655",
+      "scale": "MIL",
+      "currency": "REAL",
+      "decision": "include",
+      "nature": "property_plant_equipment",
+      "cash_effect": "cash_outflow",
+      "reason": "Parcela da contraprestação atribuída à lavoura imobilizada; valor expresso da nota 11, sem rateio ou resíduo.",
+      "location": "PDF RI físico 40, nota 11, coluna lavoura e nota (i) de 94.655 Nova Egito; total de caixa no físico 13",
+      "value_brl": -94655000.0,
+      "value_brl_exact": "-94655000",
+      "capex_contribution": 94655000.0,
+      "capex_contribution_exact": "94655000"
+    },
+    {
+      "id": "nova_egito_contract_rights",
+      "description": "Direitos sobre contratos de parceria agrícola e fornecimento de cana",
+      "raw_value": "-13447",
+      "scale": "MIL",
+      "currency": "REAL",
+      "decision": "include",
+      "nature": "intangible",
+      "cash_effect": "cash_outflow",
+      "reason": "Direitos contratuais de vida útil definida; valor expresso da aquisição Nova Egito, somando ao preço de caixa sem adicionar o direito de uso não caixa.",
+      "location": "PDF RI físico 42, nota 12 (ii), valor 13.447 Nova Egito; total de caixa no físico 13",
+      "value_brl": -13447000.0,
+      "value_brl_exact": "-13447000",
+      "capex_contribution": 13447000.0,
+      "capex_contribution_exact": "13447000"
+    }
+  ],
+  "capex_contribution": 108102000.0,
+  "capex_contribution_exact": "108102000",
+  "reconciled": true,
+  "source": "https://ri.saomartinho.com.br/Download.aspx?Arquivo=paPTq6vp7Lk6GQe4qrmPbA==",
+  "source_file": "docs/evidencias/etapa7/research/saomartinho_financial_4t26.pdf",
+  "source_sha256": "4d8e471fc077b387fb8cea7e75df5a74f34089d44675d3703575a4895b7dbc93",
+  "binding": {
+    "cnpj": "51466860000156",
+    "cvm": "020516",
+    "document_id": "157941",
+    "reference": "2026-03-31",
+    "version": "1",
+    "statement": "DFC_MI_con",
+    "period_start": "2025-04-01",
+    "period_end": "2026-03-31"
+  },
+  "source_document": {
+    "annual": true,
+    "scope": "consolidated",
+    "cnpj": "51466860000156",
+    "cvm": "020516",
+    "period_start": "2025-04-01",
+    "period_end": "2026-03-31",
+    "scale": "MIL",
+    "currency": "REAL"
+  }
+}

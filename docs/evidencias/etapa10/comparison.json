@@ -1,0 +1,1112 @@
+{
+  "stage": "10",
+  "checked_at": "2026-11-15T11:48:10.323146+00:00",
+  "before": {
+    "current": "20261115T033937_36481ffc",
+    "latest": "20261115T034006_58923370"
+  },
+  "after": {
+    "current": "20261115T083709_7327e5f0",
+    "latest": "20261115T083740_ebceb69b"
+  },
+  "before_metrics": {
+    "current": {
+      "run_id": "20261115T033937_36481ffc",
+      "requested_date": "2026-11-15",
+      "fcf": 517,
+      "capitalizations": 83,
+      "yields": 81,
+      "cvm_companies": 1219,
+      "eligible_companies": 309,
+      "quartet": 88,
+      "coverage": {
+        "cvm": {
+          "denominator": 1219,
+          "yield_complete": 81,
+          "yield_coverage_percent": 6.6447908121411,
+          "quartet_count": 88,
+          "fcf": 517,
+          "capitalizations": 83
+        },
+        "b3": {
+          "denominator": 316,
+          "yield_complete": 81,
+          "yield_coverage_percent": 25.632911392405063,
+          "quartet_count": 88,
+          "fcf": 148,
+          "capitalizations": 83
+        },
+        "eligible": {
+          "denominator": 309,
+          "yield_complete": 81,
+          "yield_coverage_percent": 26.21359223300971,
+          "quartet_count": 88,
+          "fcf": 144,
+          "capitalizations": 83
+        }
+      }
+    },
+    "latest": {
+      "run_id": "20261115T034006_58923370",
+      "requested_date": "2026-11-15",
+      "fcf": 517,
+      "capitalizations": 0,
+      "yields": 0,
+      "cvm_companies": 1219,
+      "eligible_companies": 319,
+      "quartet": 92,
+      "coverage": {
+        "cvm": {
+          "denominator": 1219,
+          "yield_complete": 0,
+          "yield_coverage_percent": 0.0,
+          "quartet_count": 92,
+          "fcf": 517,
+          "capitalizations": 0
+        },
+        "b3": {
+          "denominator": 323,
+          "yield_complete": 0,
+          "yield_coverage_percent": 0.0,
+          "quartet_count": 92,
+          "fcf": 156,
+          "capitalizations": 0
+        },
+        "eligible": {
+          "denominator": 319,
+          "yield_complete": 0,
+          "yield_coverage_percent": 0.0,
+          "quartet_count": 92,
+          "fcf": 154,
+          "capitalizations": 0
+        }
+      }
+    }
+  },
+  "after_metrics": {
+    "current": {
+      "run_id": "20261115T083709_7327e5f0",
+      "requested_date": "2026-11-15",
+      "fcf": 526,
+      "capitalizations": 90,
+      "yields": 88,
+      "cvm_companies": 1219,
+      "eligible_companies": 309,
+      "quartet": 96,
+      "coverage": {
+        "cvm": {
+          "denominator": 1219,
+          "yield_complete": 88,
+          "yield_coverage_percent": 7.219031993437244,
+          "quartet_count": 96,
+          "fcf": 526,
+          "capitalizations": 90
+        },
+        "b3": {
+          "denominator": 316,
+          "yield_complete": 88,
+          "yield_coverage_percent": 27.848101265822784,
+          "quartet_count": 96,
+          "fcf": 157,
+          "capitalizations": 90
+        },
+        "eligible": {
+          "denominator": 309,
+          "yield_complete": 88,
+          "yield_coverage_percent": 28.478964401294498,
+          "quartet_count": 96,
+          "fcf": 153,
+          "capitalizations": 90
+        }
+      }
+    },
+    "latest": {
+      "run_id": "20261115T083740_ebceb69b",
+      "requested_date": "2026-11-15",
+      "fcf": 526,
+      "capitalizations": 0,
+      "yields": 0,
+      "cvm_companies": 1219,
+      "eligible_companies": 319,
+      "quartet": 100,
+      "coverage": {
+        "cvm": {
+          "denominator": 1219,
+          "yield_complete": 0,
+          "yield_coverage_percent": 0.0,
+          "quartet_count": 100,
+          "fcf": 526,
+          "capitalizations": 0
+        },
+        "b3": {
+          "denominator": 323,
+          "yield_complete": 0,
+          "yield_coverage_percent": 0.0,
+          "quartet_count": 100,
+          "fcf": 165,
+          "capitalizations": 0
+        },
+        "eligible": {
+          "denominator": 319,
+          "yield_complete": 0,
+          "yield_coverage_percent": 0.0,
+          "quartet_count": 100,
+          "fcf": 163,
+          "capitalizations": 0
+        }
+      }
+    }
+  },
+  "metrics": [
+    {
+      "scenario": "current",
+      "scope": "cvm",
+      "measure": "fcf",
+      "before": 517,
+      "after": 526,
+      "delta": 9,
+      "before_percent_of_scope": 42.41181296144381,
+      "after_percent_of_scope": 43.1501230516817
+    },
+    {
+      "scenario": "current",
+      "scope": "cvm",
+      "measure": "identity",
+      "before": 316,
+      "after": 316,
+      "delta": 0,
+      "before_percent_of_scope": 25.922887612797375,
+      "after_percent_of_scope": 25.922887612797375
+    },
+    {
+      "scenario": "current",
+      "scope": "cvm",
+      "measure": "quantities",
+      "before": 167,
+      "after": 166,
+      "delta": -1,
+      "before_percent_of_scope": 13.699753896636587,
+      "after_percent_of_scope": 13.61771944216571
+    },
+    {
+      "scenario": "current",
+      "scope": "cvm",
+      "measure": "prices",
+      "before": 259,
+      "after": 259,
+      "delta": 0,
+      "before_percent_of_scope": 21.246923707957343,
+      "after_percent_of_scope": 21.246923707957343
+    },
+    {
+      "scenario": "current",
+      "scope": "cvm",
+      "measure": "events",
+      "before": 84,
+      "after": 91,
+      "delta": 7,
+      "before_percent_of_scope": 6.890894175553733,
+      "after_percent_of_scope": 7.465135356849877
+    },
+    {
+      "scenario": "current",
+      "scope": "cvm",
+      "measure": "capital_date",
+      "before": 167,
+      "after": 166,
+      "delta": -1,
+      "before_percent_of_scope": 13.699753896636587,
+      "after_percent_of_scope": 13.61771944216571
+    },
+    {
+      "scenario": "current",
+      "scope": "cvm",
+      "measure": "denominator",
+      "before": 1219,
+      "after": 1219,
+      "delta": 0,
+      "before_percent_of_scope": null,
+      "after_percent_of_scope": null
+    },
+    {
+      "scenario": "current",
+      "scope": "cvm",
+      "measure": "quartet_count",
+      "before": 88,
+      "after": 96,
+      "delta": 8,
+      "before_percent_of_scope": 7.219031993437244,
+      "after_percent_of_scope": 7.875307629204266
+    },
+    {
+      "scenario": "current",
+      "scope": "cvm",
+      "measure": "yield_complete",
+      "before": 81,
+      "after": 88,
+      "delta": 7,
+      "before_percent_of_scope": 6.6447908121411,
+      "after_percent_of_scope": 7.219031993437244
+    },
+    {
+      "scenario": "current",
+      "scope": "cvm",
+      "measure": "market_cap",
+      "before": 83,
+      "after": 90,
+      "delta": 7,
+      "before_percent_of_scope": 6.808859721082855,
+      "after_percent_of_scope": 7.383100902378999
+    },
+    {
+      "scenario": "current",
+      "scope": "b3",
+      "measure": "fcf",
+      "before": 148,
+      "after": 157,
+      "delta": 9,
+      "before_percent_of_scope": 46.835443037974684,
+      "after_percent_of_scope": 49.68354430379747
+    },
+    {
+      "scenario": "current",
+      "scope": "b3",
+      "measure": "identity",
+      "before": 316,
+      "after": 316,
+      "delta": 0,
+      "before_percent_of_scope": 100.0,
+      "after_percent_of_scope": 100.0
+    },
+    {
+      "scenario": "current",
+      "scope": "b3",
+      "measure": "quantities",
+      "before": 167,
+      "after": 166,
+      "delta": -1,
+      "before_percent_of_scope": 52.848101265822784,
+      "after_percent_of_scope": 52.53164556962025
+    },
+    {
+      "scenario": "current",
+      "scope": "b3",
+      "measure": "prices",
+      "before": 259,
+      "after": 259,
+      "delta": 0,
+      "before_percent_of_scope": 81.9620253164557,
+      "after_percent_of_scope": 81.9620253164557
+    },
+    {
+      "scenario": "current",
+      "scope": "b3",
+      "measure": "events",
+      "before": 84,
+      "after": 91,
+      "delta": 7,
+      "before_percent_of_scope": 26.582278481012658,
+      "after_percent_of_scope": 28.79746835443038
+    },
+    {
+      "scenario": "current",
+      "scope": "b3",
+      "measure": "capital_date",
+      "before": 167,
+      "after": 166,
+      "delta": -1,
+      "before_percent_of_scope": 52.848101265822784,
+      "after_percent_of_scope": 52.53164556962025
+    },
+    {
+      "scenario": "current",
+      "scope": "b3",
+      "measure": "denominator",
+      "before": 316,
+      "after": 316,
+      "delta": 0,
+      "before_percent_of_scope": null,
+      "after_percent_of_scope": null
+    },
+    {
+      "scenario": "current",
+      "scope": "b3",
+      "measure": "quartet_count",
+      "before": 88,
+      "after": 96,
+      "delta": 8,
+      "before_percent_of_scope": 27.848101265822784,
+      "after_percent_of_scope": 30.379746835443036
+    },
+    {
+      "scenario": "current",
+      "scope": "b3",
+      "measure": "yield_complete",
+      "before": 81,
+      "after": 88,
+      "delta": 7,
+      "before_percent_of_scope": 25.632911392405063,
+      "after_percent_of_scope": 27.848101265822784
+    },
+    {
+      "scenario": "current",
+      "scope": "b3",
+      "measure": "market_cap",
+      "before": 83,
+      "after": 90,
+      "delta": 7,
+      "before_percent_of_scope": 26.265822784810126,
+      "after_percent_of_scope": 28.481012658227847
+    },
+    {
+      "scenario": "current",
+      "scope": "eligible",
+      "measure": "fcf",
+      "before": 144,
+      "after": 153,
+      "delta": 9,
+      "before_percent_of_scope": 46.601941747572816,
+      "after_percent_of_scope": 49.51456310679612
+    },
+    {
+      "scenario": "current",
+      "scope": "eligible",
+      "measure": "identity",
+      "before": 309,
+      "after": 309,
+      "delta": 0,
+      "before_percent_of_scope": 100.0,
+      "after_percent_of_scope": 100.0
+    },
+    {
+      "scenario": "current",
+      "scope": "eligible",
+      "measure": "quantities",
+      "before": 164,
+      "after": 163,
+      "delta": -1,
+      "before_percent_of_scope": 53.07443365695793,
+      "after_percent_of_scope": 52.750809061488674
+    },
+    {
+      "scenario": "current",
+      "scope": "eligible",
+      "measure": "prices",
+      "before": 259,
+      "after": 259,
+      "delta": 0,
+      "before_percent_of_scope": 83.81877022653721,
+      "after_percent_of_scope": 83.81877022653721
+    },
+    {
+      "scenario": "current",
+      "scope": "eligible",
+      "measure": "events",
+      "before": 84,
+      "after": 91,
+      "delta": 7,
+      "before_percent_of_scope": 27.184466019417474,
+      "after_percent_of_scope": 29.449838187702266
+    },
+    {
+      "scenario": "current",
+      "scope": "eligible",
+      "measure": "capital_date",
+      "before": 164,
+      "after": 163,
+      "delta": -1,
+      "before_percent_of_scope": 53.07443365695793,
+      "after_percent_of_scope": 52.750809061488674
+    },
+    {
+      "scenario": "current",
+      "scope": "eligible",
+      "measure": "denominator",
+      "before": 309,
+      "after": 309,
+      "delta": 0,
+      "before_percent_of_scope": null,
+      "after_percent_of_scope": null
+    },
+    {
+      "scenario": "current",
+      "scope": "eligible",
+      "measure": "quartet_count",
+      "before": 88,
+      "after": 96,
+      "delta": 8,
+      "before_percent_of_scope": 28.478964401294498,
+      "after_percent_of_scope": 31.067961165048544
+    },
+    {
+      "scenario": "current",
+      "scope": "eligible",
+      "measure": "yield_complete",
+      "before": 81,
+      "after": 88,
+      "delta": 7,
+      "before_percent_of_scope": 26.21359223300971,
+      "after_percent_of_scope": 28.478964401294498
+    },
+    {
+      "scenario": "current",
+      "scope": "eligible",
+      "measure": "market_cap",
+      "before": 83,
+      "after": 90,
+      "delta": 7,
+      "before_percent_of_scope": 26.86084142394822,
+      "after_percent_of_scope": 29.12621359223301
+    },
+    {
+      "scenario": "latest",
+      "scope": "cvm",
+      "measure": "fcf",
+      "before": 517,
+      "after": 526,
+      "delta": 9,
+      "before_percent_of_scope": 42.41181296144381,
+      "after_percent_of_scope": 43.1501230516817
+    },
+    {
+      "scenario": "latest",
+      "scope": "cvm",
+      "measure": "identity",
+      "before": 323,
+      "after": 323,
+      "delta": 0,
+      "before_percent_of_scope": 26.49712879409352,
+      "after_percent_of_scope": 26.49712879409352
+    },
+    {
+      "scenario": "latest",
+      "scope": "cvm",
+      "measure": "quantities",
+      "before": 169,
+      "after": 168,
+      "delta": -1,
+      "before_percent_of_scope": 13.863822805578343,
+      "after_percent_of_scope": 13.781788351107465
+    },
+    {
+      "scenario": "latest",
+      "scope": "cvm",
+      "measure": "prices",
+      "before": 277,
+      "after": 277,
+      "delta": 0,
+      "before_percent_of_scope": 22.72354388843314,
+      "after_percent_of_scope": 22.72354388843314
+    },
+    {
+      "scenario": "latest",
+      "scope": "cvm",
+      "measure": "events",
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "before_percent_of_scope": 0.0,
+      "after_percent_of_scope": 0.0
+    },
+    {
+      "scenario": "latest",
+      "scope": "cvm",
+      "measure": "capital_date",
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "before_percent_of_scope": 0.0,
+      "after_percent_of_scope": 0.0
+    },
+    {
+      "scenario": "latest",
+      "scope": "cvm",
+      "measure": "denominator",
+      "before": 1219,
+      "after": 1219,
+      "delta": 0,
+      "before_percent_of_scope": null,
+      "after_percent_of_scope": null
+    },
+    {
+      "scenario": "latest",
+      "scope": "cvm",
+      "measure": "quartet_count",
+      "before": 92,
+      "after": 100,
+      "delta": 8,
+      "before_percent_of_scope": 7.547169811320755,
+      "after_percent_of_scope": 8.203445447087777
+    },
+    {
+      "scenario": "latest",
+      "scope": "cvm",
+      "measure": "yield_complete",
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "before_percent_of_scope": 0.0,
+      "after_percent_of_scope": 0.0
+    },
+    {
+      "scenario": "latest",
+      "scope": "cvm",
+      "measure": "market_cap",
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "before_percent_of_scope": 0.0,
+      "after_percent_of_scope": 0.0
+    },
+    {
+      "scenario": "latest",
+      "scope": "b3",
+      "measure": "fcf",
+      "before": 156,
+      "after": 165,
+      "delta": 9,
+      "before_percent_of_scope": 48.297213622291025,
+      "after_percent_of_scope": 51.083591331269346
+    },
+    {
+      "scenario": "latest",
+      "scope": "b3",
+      "measure": "identity",
+      "before": 323,
+      "after": 323,
+      "delta": 0,
+      "before_percent_of_scope": 100.0,
+      "after_percent_of_scope": 100.0
+    },
+    {
+      "scenario": "latest",
+      "scope": "b3",
+      "measure": "quantities",
+      "before": 169,
+      "after": 168,
+      "delta": -1,
+      "before_percent_of_scope": 52.3219814241486,
+      "after_percent_of_scope": 52.01238390092879
+    },
+    {
+      "scenario": "latest",
+      "scope": "b3",
+      "measure": "prices",
+      "before": 277,
+      "after": 277,
+      "delta": 0,
+      "before_percent_of_scope": 85.75851393188854,
+      "after_percent_of_scope": 85.75851393188854
+    },
+    {
+      "scenario": "latest",
+      "scope": "b3",
+      "measure": "events",
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "before_percent_of_scope": 0.0,
+      "after_percent_of_scope": 0.0
+    },
+    {
+      "scenario": "latest",
+      "scope": "b3",
+      "measure": "capital_date",
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "before_percent_of_scope": 0.0,
+      "after_percent_of_scope": 0.0
+    },
+    {
+      "scenario": "latest",
+      "scope": "b3",
+      "measure": "denominator",
+      "before": 323,
+      "after": 323,
+      "delta": 0,
+      "before_percent_of_scope": null,
+      "after_percent_of_scope": null
+    },
+    {
+      "scenario": "latest",
+      "scope": "b3",
+      "measure": "quartet_count",
+      "before": 92,
+      "after": 100,
+      "delta": 8,
+      "before_percent_of_scope": 28.48297213622291,
+      "after_percent_of_scope": 30.959752321981423
+    },
+    {
+      "scenario": "latest",
+      "scope": "b3",
+      "measure": "yield_complete",
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "before_percent_of_scope": 0.0,
+      "after_percent_of_scope": 0.0
+    },
+    {
+      "scenario": "latest",
+      "scope": "b3",
+      "measure": "market_cap",
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "before_percent_of_scope": 0.0,
+      "after_percent_of_scope": 0.0
+    },
+    {
+      "scenario": "latest",
+      "scope": "eligible",
+      "measure": "fcf",
+      "before": 154,
+      "after": 163,
+      "delta": 9,
+      "before_percent_of_scope": 48.275862068965516,
+      "after_percent_of_scope": 51.09717868338558
+    },
+    {
+      "scenario": "latest",
+      "scope": "eligible",
+      "measure": "identity",
+      "before": 319,
+      "after": 319,
+      "delta": 0,
+      "before_percent_of_scope": 100.0,
+      "after_percent_of_scope": 100.0
+    },
+    {
+      "scenario": "latest",
+      "scope": "eligible",
+      "measure": "quantities",
+      "before": 167,
+      "after": 166,
+      "delta": -1,
+      "before_percent_of_scope": 52.35109717868338,
+      "after_percent_of_scope": 52.03761755485893
+    },
+    {
+      "scenario": "latest",
+      "scope": "eligible",
+      "measure": "prices",
+      "before": 277,
+      "after": 277,
+      "delta": 0,
+      "before_percent_of_scope": 86.83385579937304,
+      "after_percent_of_scope": 86.83385579937304
+    },
+    {
+      "scenario": "latest",
+      "scope": "eligible",
+      "measure": "events",
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "before_percent_of_scope": 0.0,
+      "after_percent_of_scope": 0.0
+    },
+    {
+      "scenario": "latest",
+      "scope": "eligible",
+      "measure": "capital_date",
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "before_percent_of_scope": 0.0,
+      "after_percent_of_scope": 0.0
+    },
+    {
+      "scenario": "latest",
+      "scope": "eligible",
+      "measure": "denominator",
+      "before": 319,
+      "after": 319,
+      "delta": 0,
+      "before_percent_of_scope": null,
+      "after_percent_of_scope": null
+    },
+    {
+      "scenario": "latest",
+      "scope": "eligible",
+      "measure": "quartet_count",
+      "before": 92,
+      "after": 100,
+      "delta": 8,
+      "before_percent_of_scope": 28.84012539184953,
+      "after_percent_of_scope": 31.34796238244514
+    },
+    {
+      "scenario": "latest",
+      "scope": "eligible",
+      "measure": "yield_complete",
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "before_percent_of_scope": 0.0,
+      "after_percent_of_scope": 0.0
+    },
+    {
+      "scenario": "latest",
+      "scope": "eligible",
+      "measure": "market_cap",
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "before_percent_of_scope": 0.0,
+      "after_percent_of_scope": 0.0
+    }
+  ],
+  "batches": [
+    {
+      "label": "fechamento_financeiro",
+      "runs": {
+        "current": "20261115T083709_7327e5f0",
+        "latest": "20261115T083740_ebceb69b"
+      }
+    },
+    {
+      "label": "lote1",
+      "runs": {
+        "current": "20261115T081201_258ef875",
+        "latest": "20261115T081413_56cb7c8f"
+      }
+    },
+    {
+      "label": "lote2",
+      "runs": {
+        "current": "20261115T081845_3d183865",
+        "latest": "20261115T081920_877f98b5"
+      }
+    }
+  ],
+  "new_complete_yields": 7,
+  "new_complete_yields_by_scenario": {
+    "current": 7
+  },
+  "new_fcfs": 18,
+  "new_fcf_unique_companies": 9,
+  "new_fcfs_by_scenario": {
+    "current": 9,
+    "latest": 9
+  },
+  "withdrawn_fcfs": 0,
+  "withdrawn_fcfs_by_scenario": {},
+  "old81_status_counts": {
+    "preserved": 81
+  },
+  "original17_status_counts": {
+    "preserved": 17
+  },
+  "previous_yields": 81,
+  "previous_yields_unchanged": 81,
+  "complete_memories": 88,
+  "all_memories": 248,
+  "baseline_quartet_pending": {
+    "current": 7,
+    "latest": 92
+  },
+  "baseline_quartet_resolved": {
+    "current": 1,
+    "latest": 0
+  },
+  "final_quartet_pending": {
+    "current": 8,
+    "latest": 100
+  },
+  "new_quartet_pending_outside_baseline": {
+    "current": 2,
+    "latest": 8
+  },
+  "latest_individual_audit_dataset": {
+    "created_at": "2026-11-15T11:28:09.050144+00:00",
+    "baseline_run": "20261115T034006_58923370",
+    "requested_date": "2026-11-15",
+    "companies": 92,
+    "monthly_sources": 154,
+    "monthly_pdf_retrieved": 154,
+    "own_issuer_forms_recognized": 60,
+    "companies_with_own_monthly_point": 60,
+    "recent_documents": 25,
+    "recent_retrieved": 22,
+    "new_complete_yields_asserted": 0,
+    "active_market_records_modified": false,
+    "source_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+    "source_sha256": "ef905ae9c57b2695ab3f63c47c1b4cb8ed09b746983fea391cc7b7302e9f6646",
+    "final_candidates_outside_dataset": 8,
+    "dataset_not_automatically_extended_to_new_fcf_companies": true
+  },
+  "capital_preservation": {
+    "before_records": 369,
+    "after_records": 370,
+    "before_ids": 369,
+    "active_ids_preserved": true,
+    "missing_active_ids": [],
+    "rejected_capital_evidence": 5,
+    "baseline_run_files_unchanged": true,
+    "interpretation": "Retiradas explícitas podem ser justificadas por contraprova; o histórico permanece preservado."
+  },
+  "queue": {
+    "runs": {
+      "current": "20261115T083709_7327e5f0",
+      "latest": "20261115T083740_ebceb69b"
+    },
+    "companies": 687,
+    "quartet_unique_companies": 100
+  },
+  "validation": {
+    "tests": {
+      "passed": true,
+      "available": true,
+      "compatible": true,
+      "binding": "engine_hashes_match_both_run_manifests_and_tested_web_hashes_preserved",
+      "reported_passed": true,
+      "reported_runs": null,
+      "label": "Aprovado para as execuções usadas"
+    },
+    "browser": {
+      "passed": true,
+      "available": true,
+      "compatible": true,
+      "binding": "exact_run_ids",
+      "reported_passed": true,
+      "reported_runs": {
+        "current": "20261115T083709_7327e5f0",
+        "latest": "20261115T083740_ebceb69b"
+      },
+      "label": "Aprovado para as execuções usadas"
+    },
+    "financial": {
+      "passed": true,
+      "available": true,
+      "compatible": true,
+      "binding": "exact_run_ids",
+      "reported_passed": true,
+      "reported_runs": {
+        "current": "20261115T083709_7327e5f0",
+        "latest": "20261115T083740_ebceb69b"
+      },
+      "label": "Aprovado para as execuções usadas"
+    }
+  },
+  "smart_fit": [
+    {
+      "scenario": "current",
+      "cnpj": "07594978000178",
+      "name": "SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.",
+      "before_run": "20261115T033937_36481ffc",
+      "after_run": "20261115T083709_7327e5f0",
+      "status": "preserved",
+      "unchanged": true,
+      "accounting_decisions_changed": false,
+      "before": {
+        "document": {
+          "ID_DOC": "155246",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1"
+        },
+        "statement": "DFC_MI_con",
+        "period": {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "days": 365,
+          "annualized": false
+        },
+        "fco": 2092680000.0,
+        "capex": 2339120000.0,
+        "fcf": -246440000.0,
+        "capital": 13915860818.836498,
+        "yield": -1.7709288933561265,
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "SMFT3",
+            "issued": "597250053",
+            "treasury": "2788",
+            "outstanding_exact": "597247265",
+            "position_date": "2025-12-31",
+            "position_basis": "period_end",
+            "price": 23.299999237060547,
+            "price_date": "2025-12-30",
+            "currency": "BRL",
+            "adjusted": false,
+            "value_exact": "13915860818.836498335153955"
+          }
+        ]
+      },
+      "after": {
+        "document": {
+          "ID_DOC": "155246",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1"
+        },
+        "statement": "DFC_MI_con",
+        "period": {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "days": 365,
+          "annualized": false
+        },
+        "fco": 2092680000.0,
+        "capex": 2339120000.0,
+        "fcf": -246440000.0,
+        "capital": 13915860818.836498,
+        "yield": -1.7709288933561265,
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "SMFT3",
+            "issued": "597250053",
+            "treasury": "2788",
+            "outstanding_exact": "597247265",
+            "position_date": "2025-12-31",
+            "position_basis": "period_end",
+            "price": 23.299999237060547,
+            "price_date": "2025-12-30",
+            "currency": "BRL",
+            "adjusted": false,
+            "value_exact": "13915860818.836498335153955"
+          }
+        ]
+      },
+      "after_issues": [],
+      "economic_certification_of_all_accounts": false,
+      "before_fco": 2092680000.0,
+      "before_capex": 2339120000.0,
+      "before_fcf": -246440000.0,
+      "before_capital": 13915860818.836498,
+      "before_yield": -1.7709288933561265,
+      "after_fco": 2092680000.0,
+      "after_capex": 2339120000.0,
+      "after_fcf": -246440000.0,
+      "after_capital": 13915860818.836498,
+      "after_yield": -1.7709288933561265
+    },
+    {
+      "scenario": "latest",
+      "cnpj": "07594978000178",
+      "name": "SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.",
+      "before_run": "20261115T034006_58923370",
+      "after_run": "20261115T083740_ebceb69b",
+      "status": "preserved",
+      "unchanged": true,
+      "accounting_decisions_changed": false,
+      "before": {
+        "document": {
+          "ID_DOC": "155246",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1"
+        },
+        "statement": "DFC_MI_con",
+        "period": {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "days": 365,
+          "annualized": false
+        },
+        "fco": 2092680000.0,
+        "capex": 2339120000.0,
+        "fcf": -246440000.0,
+        "capital": null,
+        "yield": null,
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "SMFT3",
+            "issued": "597250053",
+            "treasury": "2788",
+            "outstanding_exact": "597247265",
+            "position_date": "2025-12-31",
+            "position_basis": "period_end",
+            "price": 17.709999084472656,
+            "price_date": "2026-11-13",
+            "currency": "BRL",
+            "adjusted": false,
+            "value_exact": "10577248516.353797763285840"
+          }
+        ]
+      },
+      "after": {
+        "document": {
+          "ID_DOC": "155246",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1"
+        },
+        "statement": "DFC_MI_con",
+        "period": {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "days": 365,
+          "annualized": false
+        },
+        "fco": 2092680000.0,
+        "capex": 2339120000.0,
+        "fcf": -246440000.0,
+        "capital": null,
+        "yield": null,
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "SMFT3",
+            "issued": "597250053",
+            "treasury": "2788",
+            "outstanding_exact": "597247265",
+            "position_date": "2025-12-31",
+            "position_basis": "period_end",
+            "price": 17.709999084472656,
+            "price_date": "2026-11-13",
+            "currency": "BRL",
+            "adjusted": false,
+            "value_exact": "10577248516.353797763285840"
+          }
+        ]
+      },
+      "after_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "economic_certification_of_all_accounts": false,
+      "before_fco": 2092680000.0,
+      "before_capex": 2339120000.0,
+      "before_fcf": -246440000.0,
+      "before_capital": null,
+      "before_yield": null,
+      "after_fco": 2092680000.0,
+      "after_capex": 2339120000.0,
+      "after_fcf": -246440000.0,
+      "after_capital": null,
+      "after_yield": null
+    }
+  ],
+  "primary_causes": {
+    "current": {
+      "quantities": 44,
+      "fcf": 154,
+      "prices": 13,
+      "complete": 88,
+      "events": 8,
+      "annual_document": 2
+    },
+    "latest": {
+      "quantities": 49,
+      "fcf": 154,
+      "prices": 14,
+      "events": 100,
+      "annual_document": 2
+    }
+  },
+  "sources": {
+    "capital": "capital/RESEARCH.md",
+    "coverage": "coverage/RESEARCH.md",
+    "accounting": "accounting/RESEARCH.md",
+    "latest": "latest/RESEARCH.md"
+  },
+  "report_does_not_process_or_collect": true,
+  "economic_certification_of_all_accounts": false
+}

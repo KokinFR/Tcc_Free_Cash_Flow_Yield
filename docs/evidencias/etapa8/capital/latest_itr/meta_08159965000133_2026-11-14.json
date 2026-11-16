@@ -1,0 +1,76 @@
+{
+  "cnpj": "08159965000133",
+  "name": "IGUA SANEAMENTO S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "08159965000133",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "IGUA SANEAMENTO S.A.",
+    "CD_CVM": "023175",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155708",
+    "DT_RECEB": "2026-03-25",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155708",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "023175"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "requested_date": "2026-11-14",
+  "collected_at": "2026-11-15T03:09:50.425293+00:00",
+  "role": "market_capital_position_only",
+  "numerator_changed": false,
+  "temporal_transport_proven": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjMxNzUiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiIzIn0=",
+    "file": "docs/evidencias/etapa8/capital/latest_itr/index_08159965000133_2026-11-14.json",
+    "sha256": "b5f0bdb29602a36c4a1bdd54e4f94faccef70b79a18b866d55dce70abd39fe36"
+  },
+  "expected": {
+    "cnpj": "08159965000133",
+    "cvm": "023175",
+    "document_id": "162319",
+    "type": "ITR",
+    "reference": "2026-09-30",
+    "version": "1"
+  },
+  "filing": {
+    "company": {
+      "codeCVM": "023175",
+      "companyName": "IGUA SANEAMENTO S.A.",
+      "tradingName": "IGUA SA"
+    },
+    "dateReference": "30/09/2026",
+    "delivery": "Apresentação",
+    "deliveryDate": "11/11/2026 18:49:24",
+    "status": "Ativo",
+    "category": "ITR-Informações Trimestrais",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=162319",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162319&numVersao=1&numProtocolo=023175ITR300920260100162319-70&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-11-11T18:49:24",
+    "dateTimeReference": "2026-09-30T00:00:00",
+    "tradingName": "IGUA SANEAMENTO S.A."
+  },
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162319&numVersao=1&numProtocolo=023175ITR300920260100162319-70&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+  "path": "docs/evidencias/etapa8/capital/latest_itr/itr_08159965000133_162319_v1_aea0444fd90b.zip",
+  "sha256": "aea0444fd90b48d3e6e8119c2e88300cad48336ebc52086847d277efbfbba3fe",
+  "bytes": 6039414,
+  "http_status": 200,
+  "members": [
+    "023175ITR30-09-2026v1.xml",
+    "162319_023175_15112026001006.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraITR.xml"
+  ],
+  "status": "package_obtained"
+}

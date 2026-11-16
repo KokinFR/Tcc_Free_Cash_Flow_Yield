@@ -1,0 +1,511 @@
+{
+  "cnpj": "76484013000145",
+  "document": {
+    "CNPJ_CIA": "76484013000145",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "CIA SANEAMENTO DO PARANA - SANEPAR",
+    "CD_CVM": "018627",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "154938",
+    "DT_RECEB": "2026-02-26",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154938",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "018627"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "classes": [
+    {
+      "class_id": "ON",
+      "kind": "ON",
+      "ticker": "SAPR3",
+      "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+      "identity_location": "valor_mobiliario + geral; FCA ID 144538, referência 2025-01-01, versão 1",
+      "identity_conflict": false,
+      "issued": 503735259,
+      "treasury": 0,
+      "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+      "quantity_location": "DFP composição de capital ID154938 e FRE ID157864 / capital ID351653",
+      "precision": "exact_cross_source",
+      "unit_evidence": {
+        "method": "exact_cross_source_counts",
+        "dfp_raw": {
+          "CNPJ_CIA": "76.484.013/0001-45",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "CIA SANEAMENTO DO PARANA - SANEPAR",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "503735259",
+          "QT_ACAO_PREF_CAP_INTEGR": "1007470260",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "1511205519",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        },
+        "fre_records": [
+          {
+            "CNPJ_Companhia": "76.484.013/0001-45",
+            "Data_Referencia": "2025-12-31",
+            "Versao": "13",
+            "ID_Documento": "157864",
+            "Nome_Companhia": "CIA SANEAMENTO DO PARANA - SANEPAR",
+            "ID_Capital_Social": "351653",
+            "Tipo_Capital": "Capital Integralizado",
+            "Data_Autorizacao_Aprovacao": "2023-04-28",
+            "Valor_Capital": "6000000000.00",
+            "Prazo_Integralizacao": "",
+            "Quantidade_Acoes_Ordinarias": "503735259",
+            "Quantidade_Acoes_Preferenciais": "1007470260",
+            "Quantidade_Total_Acoes": "1511205519"
+          }
+        ],
+        "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+        "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+      },
+      "position_date": "2025-12-31",
+      "position_valid_to": "2025-12-31",
+      "position_records": [
+        {
+          "cnpj": "76484013000145",
+          "document_id": "154938",
+          "reference": "2025-12-31",
+          "version": "1",
+          "position_date": "2025-12-31",
+          "valid_from": "2025-12-31",
+          "valid_to": "2025-12-31",
+          "class_id": "ON",
+          "kind": "ON",
+          "issued": 503735259,
+          "treasury": 0,
+          "scale": "1",
+          "precision": "exact_cross_source",
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID154938 e FRE ID157864 / capital ID351653",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "76.484.013/0001-45",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "CIA SANEAMENTO DO PARANA - SANEPAR",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "503735259",
+              "QT_ACAO_PREF_CAP_INTEGR": "1007470260",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "1511205519",
+              "QT_ACAO_ORDIN_TESOURO": "0",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "0"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "76.484.013/0001-45",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "13",
+                "ID_Documento": "157864",
+                "Nome_Companhia": "CIA SANEAMENTO DO PARANA - SANEPAR",
+                "ID_Capital_Social": "351653",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2023-04-28",
+                "Valor_Capital": "6000000000.00",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "503735259",
+                "Quantidade_Acoes_Preferenciais": "1007470260",
+                "Quantidade_Total_Acoes": "1511205519"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "ingestion_mode": "automatic_cvm_reconciliation",
+          "capital_record_id": "95871ed478f935e6862093e4b7fb470c4ade1e5c00626910cade6802cbc69849"
+        }
+      ],
+      "position_sources": [
+        {
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID154938 e FRE ID157864 / capital ID351653",
+          "record_id": "95871ed478f935e6862093e4b7fb470c4ade1e5c00626910cade6802cbc69849",
+          "capital_document_id": null,
+          "source_reference": null
+        }
+      ],
+      "quantity_sources": [
+        {
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID154938 e FRE ID157864 / capital ID351653",
+          "record_id": "95871ed478f935e6862093e4b7fb470c4ade1e5c00626910cade6802cbc69849",
+          "capital_document_id": null,
+          "source_reference": null
+        }
+      ],
+      "price": 9.0,
+      "price_date": "2025-12-30",
+      "currency": "BRL",
+      "adjusted": false,
+      "price_source": "https://finance.yahoo.com/quote/SAPR3.SA/history/",
+      "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+      "price_evidence": {
+        "ticker": "SAPR3",
+        "symbol": "SAPR3.SA",
+        "date": "2025-12-30",
+        "price": 9.0,
+        "currency": "BRL",
+        "adjusted": "false",
+        "provider": "yfinance",
+        "collected_at": "2026-11-15T03:03:43.745824+00:00",
+        "source": "https://finance.yahoo.com/quote/SAPR3.SA/history/",
+        "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+        "yahoo_close": "9.0",
+        "split_factor_after_quote": "1",
+        "split_reconciliation_complete": true,
+        "adjustment_basis": "reconstructed_trade_date",
+        "events_observed_through": "2026-11-15",
+        "params": {
+          "start": "2025-12-17",
+          "end": "2026-11-16",
+          "interval": "1d",
+          "auto_adjust": false,
+          "back_adjust": false,
+          "actions": true,
+          "repair": false,
+          "keepna": true,
+          "rounding": false,
+          "prepost": false,
+          "timeout": 15
+        },
+        "ingestion_mode": "provider",
+        "exchange_timezone": "America/Sao_Paulo",
+        "collection_local_date": "2026-11-15",
+        "session_end_at": null,
+        "session_completed": true,
+        "library_version": "1.8.0",
+        "query_id": "3a003cd38e09d5b0b60e9ed7d883a482c9f6421d4c6344656f98721073ccae77",
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\3a003cd38e09d5b0b60e9ed7d883a482c9f6421d4c6344656f98721073ccae77_1794711824102163600.json.gz",
+        "snapshot_sha256": "443b387de5e978144f9f0885e4729d276f709f79d7530ce23478abee0b349d9f",
+        "from_cache": false,
+        "requested_date": "2025-12-31",
+        "valuation_mode": "retrospective"
+      },
+      "price_provider": "yfinance",
+      "alternative_quotes": [],
+      "yfinance_status": "ok",
+      "outstanding": 503735259,
+      "issued_exact": "503735259",
+      "treasury_exact": "0",
+      "outstanding_exact": "503735259",
+      "value": 4533617331.0,
+      "value_exact": "4533617331.0"
+    },
+    {
+      "class_id": "PN",
+      "kind": "PN",
+      "ticker": "SAPR4",
+      "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+      "identity_location": "valor_mobiliario + geral; FCA ID 144538, referência 2025-01-01, versão 1",
+      "identity_conflict": false,
+      "issued": 1007470260,
+      "treasury": 0,
+      "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+      "quantity_location": "DFP composição de capital ID154938 e FRE ID157864 / capital ID351653",
+      "precision": "exact_cross_source",
+      "unit_evidence": {
+        "method": "exact_cross_source_counts",
+        "dfp_raw": {
+          "CNPJ_CIA": "76.484.013/0001-45",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "CIA SANEAMENTO DO PARANA - SANEPAR",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "503735259",
+          "QT_ACAO_PREF_CAP_INTEGR": "1007470260",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "1511205519",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        },
+        "fre_records": [
+          {
+            "CNPJ_Companhia": "76.484.013/0001-45",
+            "Data_Referencia": "2025-12-31",
+            "Versao": "13",
+            "ID_Documento": "157864",
+            "Nome_Companhia": "CIA SANEAMENTO DO PARANA - SANEPAR",
+            "ID_Capital_Social": "351653",
+            "Tipo_Capital": "Capital Integralizado",
+            "Data_Autorizacao_Aprovacao": "2023-04-28",
+            "Valor_Capital": "6000000000.00",
+            "Prazo_Integralizacao": "",
+            "Quantidade_Acoes_Ordinarias": "503735259",
+            "Quantidade_Acoes_Preferenciais": "1007470260",
+            "Quantidade_Total_Acoes": "1511205519"
+          }
+        ],
+        "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+        "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+      },
+      "position_date": "2025-12-31",
+      "position_valid_to": "2025-12-31",
+      "position_records": [
+        {
+          "cnpj": "76484013000145",
+          "document_id": "154938",
+          "reference": "2025-12-31",
+          "version": "1",
+          "position_date": "2025-12-31",
+          "valid_from": "2025-12-31",
+          "valid_to": "2025-12-31",
+          "class_id": "PN",
+          "kind": "PN",
+          "issued": 1007470260,
+          "treasury": 0,
+          "scale": "1",
+          "precision": "exact_cross_source",
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID154938 e FRE ID157864 / capital ID351653",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "76.484.013/0001-45",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "CIA SANEAMENTO DO PARANA - SANEPAR",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "503735259",
+              "QT_ACAO_PREF_CAP_INTEGR": "1007470260",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "1511205519",
+              "QT_ACAO_ORDIN_TESOURO": "0",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "0"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "76.484.013/0001-45",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "13",
+                "ID_Documento": "157864",
+                "Nome_Companhia": "CIA SANEAMENTO DO PARANA - SANEPAR",
+                "ID_Capital_Social": "351653",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2023-04-28",
+                "Valor_Capital": "6000000000.00",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "503735259",
+                "Quantidade_Acoes_Preferenciais": "1007470260",
+                "Quantidade_Total_Acoes": "1511205519"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "ingestion_mode": "automatic_cvm_reconciliation",
+          "capital_record_id": "a458d7367c17aa220774666802506d44862cfb69be4f92c24ee887b5a3a759ec"
+        }
+      ],
+      "position_sources": [
+        {
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID154938 e FRE ID157864 / capital ID351653",
+          "record_id": "a458d7367c17aa220774666802506d44862cfb69be4f92c24ee887b5a3a759ec",
+          "capital_document_id": null,
+          "source_reference": null
+        }
+      ],
+      "quantity_sources": [
+        {
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID154938 e FRE ID157864 / capital ID351653",
+          "record_id": "a458d7367c17aa220774666802506d44862cfb69be4f92c24ee887b5a3a759ec",
+          "capital_document_id": null,
+          "source_reference": null
+        }
+      ],
+      "price": 7.829999923706055,
+      "price_date": "2025-12-30",
+      "currency": "BRL",
+      "adjusted": false,
+      "price_source": "https://finance.yahoo.com/quote/SAPR4.SA/history/",
+      "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+      "price_evidence": {
+        "ticker": "SAPR4",
+        "symbol": "SAPR4.SA",
+        "date": "2025-12-30",
+        "price": 7.829999923706055,
+        "currency": "BRL",
+        "adjusted": "false",
+        "provider": "yfinance",
+        "collected_at": "2026-11-15T03:03:44.385917+00:00",
+        "source": "https://finance.yahoo.com/quote/SAPR4.SA/history/",
+        "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+        "yahoo_close": "7.829999923706055",
+        "split_factor_after_quote": "1",
+        "split_reconciliation_complete": true,
+        "adjustment_basis": "reconstructed_trade_date",
+        "events_observed_through": "2026-11-15",
+        "params": {
+          "start": "2025-12-17",
+          "end": "2026-11-16",
+          "interval": "1d",
+          "auto_adjust": false,
+          "back_adjust": false,
+          "actions": true,
+          "repair": false,
+          "keepna": true,
+          "rounding": false,
+          "prepost": false,
+          "timeout": 15
+        },
+        "ingestion_mode": "provider",
+        "exchange_timezone": "America/Sao_Paulo",
+        "collection_local_date": "2026-11-15",
+        "session_end_at": null,
+        "session_completed": true,
+        "library_version": "1.8.0",
+        "query_id": "149eb9ff125472bbdedaf8b9fdca282cc526d80ccfa49247bdfd9c06b62af90a",
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\149eb9ff125472bbdedaf8b9fdca282cc526d80ccfa49247bdfd9c06b62af90a_1794711824645944700.json.gz",
+        "snapshot_sha256": "2765182da1a8c4ca2a576c13f05f485a05abdebbda0bf5021f395931cfffe473",
+        "from_cache": false,
+        "requested_date": "2025-12-31",
+        "valuation_mode": "retrospective"
+      },
+      "price_provider": "yfinance",
+      "alternative_quotes": [],
+      "yfinance_status": "ok",
+      "outstanding": 1007470260,
+      "issued_exact": "1007470260",
+      "treasury_exact": "0",
+      "outstanding_exact": "1007470260",
+      "value": 7888492058.936119,
+      "value_exact": "7888492058.936119394424300"
+    }
+  ],
+  "groups": {
+    "dmpl": [
+      {
+        "page": 66,
+        "snippets": [
+          "................................................................. 70 ♦ Demonstrações das Mutações do Patrimônio Líquido.................................................................... 71 ♦ Demonstrações dos Fluxos de Caixa - Método Indireto ......................"
+        ]
+      },
+      {
+        "page": 71,
+        "snippets": [
+          "........ 71 Companhia de Saneamento do Paraná - SANEPAR DEMONSTRAÇÕES DAS MUTAÇÕES DO PATRIMÔNIO LÍQUIDO Exercícios findos em 31 de dezembro de 2025 e 2024 (Em milhares de reais) Capital Social Plano de Investimentos Legal Incentivos Fiscais Di"
+        ]
+      },
+      {
+        "page": 138,
+        "snippets": [
+          "zembro de 2025 e as respectivas demonstrações do resultado, do resultado abrangente, das mutações do patrimônio líquido e dos fluxos de caixa para o exercício findo nessa data, bem como as correspondentes notas explicativas, incluindo as políticas contábeis materiais"
+        ]
+      }
+    ],
+    "dfc": [
+      {
+        "page": 66,
+        "snippets": [
+          "................................................................. 71 ♦ Demonstrações dos Fluxos de Caixa - Método Indireto .............................................................................................. 72 ♦ Demonstrações do Valor Adicion"
+        ]
+      },
+      {
+        "page": 72,
+        "snippets": [
+          "........ 72 Companhia de Saneamento do Paraná - SANEPAR DEMONSTRAÇÕES DOS FLUXOS DE CAIXA Exercícios findos em 31 de dezembro de 2025 e 2024 (Em milhares de reais) 2025 2024 FLUXO DE CAIXA DAS ATIVIDADES OPERACIONAIS Lucro Líquido",
+          "Exercícios findos em 31 de dezembro de 2025 e 2024 (Em milhares de reais) 2025 2024 FLUXO DE CAIXA DAS ATIVIDADES OPERACIONAIS Lucro Líquido do Exercício 2.079.568 1.545.347 Ajustes para Conciliar o Resultado ao Caixa Líquido Gerado pelas Ativida",
+          "3.308.683 27.858 Caixa Líquido Gerado pelas Atividades Operacionais 7.060.384 2.775.021 FLUXO DE CAIXA DAS ATIVIDADES DE INVESTIMENTOS Aplicação no Imobilizado e Intangível (2.615.418) (1.908.908) Caixa Líquido Aplicado nas Atividades de Investiment"
+        ]
+      },
+      {
+        "page": 77,
+        "snippets": [
+          "hia não celebrou novos contratos após a edição da Lei nº 14.026. w) Demonstrações dos Fluxos de Caixa (Método indireto) e do Valor Adicionado: As demonstrações dos fluxos de caixa foram preparadas e estão apresentadas de acordo com o Pronunciament",
+          "ações dos Fluxos de Caixa (Método indireto) e do Valor Adicionado: As demonstrações dos fluxos de caixa foram preparadas e estão apresentadas de acordo com o Pronunciamento Técnico CPC 03 (R2) – Demonstrações dos Fluxos de Caixa. As demonstrações do",
+          "tão apresentadas de acordo com o Pronunciamento Técnico CPC 03 (R2) – Demonstrações dos Fluxos de Caixa. As demonstrações dos valores adicionados foram preparadas e estão apresentadas de acordo com o Pronunciamento Técnico CPC 09 – Demonstração do V"
+        ]
+      },
+      {
+        "page": 78,
+        "snippets": [
+          "icial do ativo (“um evento de perda” incorrido) e este evento de perda tenha impacto no fluxo de caixa futuro estimado do ativo financeiro, ou do grupo de ativos financeiros, que possa ser razoavelmente estimado. Perda por redução ao valor recuperá",
+          "tos adicionais para descartar o ativo. O cálculo do valor em uso é baseado no modelo de fluxo de caixa descontado. Os fluxos de caixa derivam do orçamento para os próximos cinco anos e não incluem atividades de reorganização com as quais a Companhia",
+          "o ativo. O cálculo do valor em uso é baseado no modelo de fluxo de caixa descontado. Os fluxos de caixa derivam do orçamento para os próximos cinco anos e não incluem atividades de reorganização com as quais a Companhia ainda não tenha se comprometi"
+        ]
+      },
+      {
+        "page": 98,
+        "snippets": [
+          "o de seus ativos. O estudo técnico baseou-se no método do Valor em Uso, fundamentado em Fluxos de Caixa Descontados (FCD), identificando como unidades geradoras de caixa (UGCs) os segmentos de negócio de saneamento (unificando água e esgoto), água i",
+          "o valor recuperável, foi adotado o método do valor em uso, fundamentado em projeções de fluxos de caixa operacionais projetados para um horizonte de cinco anos;  Vida útil baseada na expectativa de utilização do conjunto de ativos que compõem a UGC,",
+          "a UGC, considerando ainda a política de manutenção da Companhia;  As estimativas de fluxos de caixa foram projetadas ao longo de cinco anos, como sugere o CPC 01 (R1) no seu item 33b, em moeda corrente, ou seja, foram considerados os efeitos da"
+        ]
+      },
+      {
+        "page": 100,
+        "snippets": [
+          "r contábil dos ativos não é suportado pelo seu valor em uso. A revisão das projeções de fluxo de caixa reflete uma redução estrutural de aproximadamente 60% na receita histórica, decorrente do novo perfil de demanda da UEGA, cujo retorno em 2025 oc"
+        ]
+      },
+      {
+        "page": 138,
+        "snippets": [
+          "strações do resultado, do resultado abrangente, das mutações do patrimônio líquido e dos fluxos de caixa para o exercício findo nessa data, bem como as correspondentes notas explicativas, incluindo as políticas contábeis materiais e outras informações",
+          "do Paraná - SANEPAR em 31 de dezembro de 2025, o desempenho de suas operações e os seus fluxos de caixa para o exercício findo nessa data, de acordo com as práticas contábeis adotadas no Brasil e com as normas contábeis internacionais (IFRS Accountin"
+        ]
+      }
+    ],
+    "own": [
+      {
+        "page": 13,
+        "snippets": [
+          "acidade, de Segurança da Informação, de Continuidade do Negócio, de Gestão de Riscos, Tesouraria e Mercado, de Indicação e Elegibilidade, de Partes Relacionadas e Conflito de Interesses, bem como, instituiu a Política de Inteligência Arti"
+        ]
+      },
+      {
+        "page": 83,
+        "snippets": [
+          "icionalmente a Companhia possui Política de Dividendos e Política de Gestão de Risco de Tesouraria e Mercado. Instrumentos Financeiros Derivativos: Em conformidade com a Política de Gestão de Risco, Tesouraria e Mercado da Companhia, visando mi",
+          "nstrumentos Financeiros Derivativos: Em conformidade com a Política de Gestão de Risco, Tesouraria e Mercado da Companhia, visando mitigar os riscos relativos à exposição cambial, foram contratadas 3 instituições financeiras para realização de op"
+        ]
+      }
+    ],
+    "incentive": [],
+    "issue": [
+      {
+        "page": 29,
+        "snippets": [
+          "96,9 1.624,0 2.086,2 9.320,0 Resíduos sólidos/água industrial 3,9 0,2 0,2 0,0 0,0 4,3 Capitalizações ** 186,5 191,4 202,1 216,5 232,0 1.028,5 Doações de redes 39,9 43,2 42,8 43,2 43,7 212,8 Parcerias ** 258,9 307,6 323,8 1.089,6 531,5 2.511,4 Tota"
+        ]
+      },
+      {
+        "page": 54,
+        "snippets": [
+          "ios e garantindo resultados sólidos para a Companhia. Um marco importante do ano foi a homologação, em abril, do resultado do Concurso Público iniciado em 2024. O certame, que atraiu 56.392 inscritos para 102 vagas iniciais e cadastro de res",
+          "os. Clima organizacional Em 2025, a Sanepar avançou significativamente na gestão de seu Capital Humano ao funda￾mentar suas ações em um diagnóstico abrangente de cultura organizacional e no fortaleci￾mento do engajamento interno, compreendendo o clima como um facilitador essenci"
+        ]
+      },
+      {
+        "page": 84,
+        "snippets": [
+          "os negócios e maximizar o valor aos acionistas. A Companhia administra sua estrutura de capital fazendo ajustes e adequando às condições econômicas. Com esse objetivo, a Companhia pode efetuar pagamentos de dividendos, captação de novos empréstimos e financ"
+        ]
+      },
+      {
+        "page": 93,
+        "snippets": [
+          "resultado, garantindo a aderência aos pronunciamentos CPC 27, CPC 04, CPC 01 e CPC 23. Não houve alteração das estimativas de vida útil dos bens no exercício de 2025. a) Imobilizado Apresenta a seguinte composição: 2025 2024 Descrição Custo Depreciação"
+        ]
+      },
+      {
+        "page": 123,
+        "snippets": [
+          "nado para constituição da Reserva de Incentivos Fiscais, até atingir o limite de 20% do capital social integralizado. A reserva legal somente poderá ser utilizada para aumento de capital ou absorver prejuízos acumulados. Ainda em conformidade com a Lei das Sociedades p"
+        ]
+      },
+      {
+        "page": 155,
+        "snippets": [
+          ",2 1.596,9 1.624,0 2.086,2 9.320,0 Resíduos Sólidos / Água Industrial 3,9 0,2 0,2 - - 4,3 Capitalizações 186,5 191,4 202,1 216,5 232,0 1.028,5 Doações de Redes 39,9 43,2 42,8 43,2 43,7 212,8 Parcerias 258,9 307,6 323,8 1.089,6 531,5 2.511,4 Total 2.623,9"
+        ]
+      }
+    ]
+  }
+}

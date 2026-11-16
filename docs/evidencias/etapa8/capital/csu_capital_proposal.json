@@ -1,0 +1,112 @@
+{
+  "cnpj": "01896779000138",
+  "name": "CSU DIGITAL S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "01896779000138",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "CSU DIGITAL S.A.",
+    "CD_CVM": "020044",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155277",
+    "DT_RECEB": "2026-03-11",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155277",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "020044"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "status": "quantity_point_sufficient",
+  "capital": [
+    {
+      "cnpj": "01896779000138",
+      "cvm": "020044",
+      "document_id": "155277",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "kind": "ON",
+      "issued": "41800000",
+      "treasury": "451325",
+      "scale": "1",
+      "precision": "exact_override",
+      "position_date": "2025-12-31",
+      "valid_from": "2025-12-31",
+      "valid_to": "2025-12-31",
+      "position_basis": "period_end",
+      "capital_document_id": "155277",
+      "capital_document_type": "DFP",
+      "capital_document_version": "1",
+      "source_reference": "2025-12-31",
+      "source": "https://d169uzu5o4xu1k.cloudfront.net/cda8bfad-7383-4b57-bede-6ce1af8a28ba/2025/1ac89ac8-b1c4-4935-b53e-59c44c44f7e9.pdf",
+      "location": "PDF fisico106, pagina impressa104, notas20.1 e20.2; identidade DFP2025v1 no cabecalho",
+      "reconciliation_reason": "O quadro inicial reporta quantidades em Mil (41800 emitidas e451 tesouraria), com perda de precisao. As notas20.1/20.2 declaram41.800.000 acoes ordinarias, ausencia de alteracao da quantidade e451.325acoes em tesouraria em31/12/2025, explicitamente contagens e nao valores monetarios. Nao se usa free float nem fator por magnitude.",
+      "unit_evidence": {
+        "method": "primary_annual_note_exact_quantities",
+        "pdf_path": "docs/evidencias/etapa8/capital/csu_dfp2025_official.pdf",
+        "pdf_sha256": "a242ffbc353cc6a2a852e4015ce817d204712397bc2833ada6ac9be75393c878",
+        "source_document": {
+          "cnpj": "01896779000138",
+          "cvm": "020044",
+          "document_id": "155277",
+          "type": "DFP",
+          "reference": "2025-12-31",
+          "version": "1"
+        },
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "41800",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "41800",
+          "QT_ACAO_ORDIN_TESOURO": "451",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "451"
+        },
+        "physical_pages": [
+          1,
+          3,
+          106,
+          112
+        ],
+        "identity_basis": "PDF com cabecalho DFP31/12/2025 CSU DigitalS.A.versao1, publicado na central oficialRI e vinculado ao indiceB3/CVMdocumento155277v1",
+        "issued_proof": "Nota20.1composto por41.800.000 acoes ordinarias em2024 e ausencia de alteracao na quantidade em2025; quantidade emitida tambemreconciliada com41800MILnoquadro inicial",
+        "treasury_proof": "Nota20.2colunaQuantidade de acoes: Saldo em31de dezembro2025=451.325;519.136menos67.811entregues=451.325;nota23tambemrepete451.325",
+        "class_proof": "Nota20.1capitalcomposto poracoesordinarias;quadrocapitalPNzero.",
+        "role": "market_capital_position_only",
+        "numerator_changed": false
+      },
+      "ingestion_mode": "documented_primary_annual_note"
+    }
+  ],
+  "source_manifest": {
+    "source": "https://d169uzu5o4xu1k.cloudfront.net/cda8bfad-7383-4b57-bede-6ce1af8a28ba/2025/1ac89ac8-b1c4-4935-b53e-59c44c44f7e9.pdf",
+    "parent_official_page": "https://ri.csu.com.br/pt/resultados-e-arquivos-cvm/resultados-trimestrais/",
+    "file": "docs/evidencias/etapa8/capital/csu_dfp2025_official.pdf",
+    "sha256": "a242ffbc353cc6a2a852e4015ce817d204712397bc2833ada6ac9be75393c878",
+    "physical_pages": [
+      106,
+      112
+    ]
+  },
+  "outstanding": "41348675",
+  "events_needed": [
+    "treasury_transport_2025-12-30_to_2025-12-31"
+  ],
+  "issued_invariance_note": "Nao houve alteracao na quantidade de acoes; contexto nota20.1de2025 com capitalizacao de reservas em16dezembro sem novas acoes.",
+  "raw_capital": [
+    {
+      "CNPJ_CIA": "01.896.779/0001-38",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "CSU DIGITAL S.A.",
+      "QT_ACAO_ORDIN_CAP_INTEGR": "41800",
+      "QT_ACAO_PREF_CAP_INTEGR": "0",
+      "QT_ACAO_TOTAL_CAP_INTEGR": "41800",
+      "QT_ACAO_ORDIN_TESOURO": "451",
+      "QT_ACAO_PREF_TESOURO": "0",
+      "QT_ACAO_TOTAL_TESOURO": "451"
+    }
+  ]
+}

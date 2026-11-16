@@ -1,0 +1,76 @@
+{
+  "cnpj": "08534605000174",
+  "name": "RENOVA ENERGIA S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "08534605000174",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "RENOVA ENERGIA S.A.",
+    "CD_CVM": "021636",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155951",
+    "DT_RECEB": "2026-03-31",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155951",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "021636"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "requested_date": "2026-11-14",
+  "collected_at": "2026-11-15T02:19:50.448667+00:00",
+  "role": "market_capital_position_only",
+  "numerator_changed": false,
+  "temporal_transport_proven": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjE2MzYiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiIzIn0=",
+    "file": "docs/evidencias/etapa8/capital/latest_itr/index_08534605000174_2026-11-14.json",
+    "sha256": "0224186f15d74677e4925bd364ae658cc3364dfa6b634197bbcd5034718302ff"
+  },
+  "expected": {
+    "cnpj": "08534605000174",
+    "cvm": "021636",
+    "document_id": "162486",
+    "type": "ITR",
+    "reference": "2026-09-30",
+    "version": "1"
+  },
+  "filing": {
+    "company": {
+      "codeCVM": "021636",
+      "companyName": "RENOVA ENERGIA S.A.",
+      "tradingName": "RENOVA"
+    },
+    "dateReference": "30/09/2026",
+    "delivery": "Apresentação",
+    "deliveryDate": "12/11/2026 20:17:53",
+    "status": "Ativo",
+    "category": "ITR-Informações Trimestrais",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=162486",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162486&numVersao=1&numProtocolo=021636ITR300920260100162486-75&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-11-12T20:17:53",
+    "dateTimeReference": "2026-09-30T00:00:00",
+    "tradingName": "RENOVA ENERGIA S.A."
+  },
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162486&numVersao=1&numProtocolo=021636ITR300920260100162486-75&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+  "path": "docs/evidencias/etapa8/capital/latest_itr/itr_08534605000174_162486_v1_0d77292f1978.zip",
+  "sha256": "0d77292f19788c4f7f13af1a746afee8093d1ce3aec0759fdeafc147cc87fe69",
+  "bytes": 27745495,
+  "http_status": 200,
+  "members": [
+    "021636ITR30-09-2026v1.xml",
+    "162486_021636_14112026232016.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraITR.xml"
+  ],
+  "status": "package_obtained"
+}

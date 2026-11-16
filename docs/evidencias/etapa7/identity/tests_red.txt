@@ -1,0 +1,63 @@
+test_real_collection_admits_documented_alphanumeric_and_lowercase_tickers (test_identity7.IdentityParserTests.test_real_collection_admits_documented_alphanumeric_and_lowercase_tickers) ... FAIL
+test_reprocessing_only_replaces_managed_fca_records_and_keeps_external_evidence (test_identity7.IdentityParserTests.test_reprocessing_only_replaces_managed_fca_records_and_keeps_external_evidence) ... FAIL
+test_current_policy_reuses_fresh_registry_without_network (test_identity7.RegistryCacheTests.test_current_policy_reuses_fresh_registry_without_network) ... ERROR
+test_explicit_stale_refresh_observes_same_year_changes_and_keeps_old_snapshot (test_identity7.RegistryCacheTests.test_explicit_stale_refresh_observes_same_year_changes_and_keeps_old_snapshot) ... ERROR
+test_failed_refresh_preserves_registry_and_reports_failure_without_false_success (test_identity7.RegistryCacheTests.test_failed_refresh_preserves_registry_and_reports_failure_without_false_success) ... ERROR
+test_policy2_migrates_preserved_snapshot_without_network_and_keeps_collection_unknown (test_identity7.RegistryCacheTests.test_policy2_migrates_preserved_snapshot_without_network_and_keeps_collection_unknown) ... ERROR
+
+======================================================================
+ERROR: test_current_policy_reuses_fresh_registry_without_network (test_identity7.RegistryCacheTests.test_current_policy_reuses_fresh_registry_without_network)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_identity7.py", line 115, in test_current_policy_reuses_fresh_registry_without_network
+    from fcf.market_service import ensure_identity_registry
+ImportError: cannot import name 'ensure_identity_registry' from 'fcf.market_service' (C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\src\fcf\market_service.py)
+
+======================================================================
+ERROR: test_explicit_stale_refresh_observes_same_year_changes_and_keeps_old_snapshot (test_identity7.RegistryCacheTests.test_explicit_stale_refresh_observes_same_year_changes_and_keeps_old_snapshot)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_identity7.py", line 124, in test_explicit_stale_refresh_observes_same_year_changes_and_keeps_old_snapshot
+    from fcf.market_service import ensure_identity_registry
+ImportError: cannot import name 'ensure_identity_registry' from 'fcf.market_service' (C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\src\fcf\market_service.py)
+
+======================================================================
+ERROR: test_failed_refresh_preserves_registry_and_reports_failure_without_false_success (test_identity7.RegistryCacheTests.test_failed_refresh_preserves_registry_and_reports_failure_without_false_success)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_identity7.py", line 143, in test_failed_refresh_preserves_registry_and_reports_failure_without_false_success
+    from fcf.market_service import ensure_identity_registry
+ImportError: cannot import name 'ensure_identity_registry' from 'fcf.market_service' (C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\src\fcf\market_service.py)
+
+======================================================================
+ERROR: test_policy2_migrates_preserved_snapshot_without_network_and_keeps_collection_unknown (test_identity7.RegistryCacheTests.test_policy2_migrates_preserved_snapshot_without_network_and_keeps_collection_unknown)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_identity7.py", line 98, in test_policy2_migrates_preserved_snapshot_without_network_and_keeps_collection_unknown
+    from fcf.market_service import ensure_identity_registry
+ImportError: cannot import name 'ensure_identity_registry' from 'fcf.market_service' (C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\src\fcf\market_service.py)
+
+======================================================================
+FAIL: test_real_collection_admits_documented_alphanumeric_and_lowercase_tickers (test_identity7.IdentityParserTests.test_real_collection_admits_documented_alphanumeric_and_lowercase_tickers)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_identity7.py", line 54, in test_real_collection_admits_documented_alphanumeric_and_lowercase_tickers
+    self.assertEqual(set(by_ticker), {'B3SA3', 'TGMA3', 'CTRL4'})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the second set but not the first:
+'TGMA3'
+'B3SA3'
+
+======================================================================
+FAIL: test_reprocessing_only_replaces_managed_fca_records_and_keeps_external_evidence (test_identity7.IdentityParserTests.test_reprocessing_only_replaces_managed_fca_records_and_keeps_external_evidence)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_identity7.py", line 80, in test_reprocessing_only_replaces_managed_fca_records_and_keeps_external_evidence
+    self.assertIn(external, twice['assets'])
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'cnpj': '99999999000199', 'cvm': '999999', 'ticker': 'DOCU3', 'class_id': 'ON', 'kind': 'ON', 'valid_from': '2026-01-01', 'valid_to': '2026-12-31', 'source': 'https://issuer.test/report', 'location': 'official note'} not found in [{'cnpj': '12345678000003', 'cvm': '000003', 'class_id': 'ON', 'kind': 'ON', 'ticker': 'CTRL4', 'valid_from': '2026-01-01', 'valid_to': '2026-12-31', 'source': 'https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip', 'location': 'valor_mobiliario + geral; FCA ID 1003, referência 2026-01-01, versão 2', 'identity_sha256': 'c56578cd8cf05d8ead758f1bdf00593f08878587294c959a7645d585f7cfecaf', 'identity_conflict': False}]
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.359s
+
+FAILED (failures=2, errors=4)

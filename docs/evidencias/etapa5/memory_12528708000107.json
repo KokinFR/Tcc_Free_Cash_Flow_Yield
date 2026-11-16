@@ -1,0 +1,1535 @@
+{
+  "current": {
+    "cnpj": "12528708000107",
+    "cvm": "025283",
+    "name": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+    "sector": "Máquinas, Equipamentos, Veículos e Peças",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "12528708000107",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+      "CD_CVM": "025283",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155464",
+      "DT_RECEB": "2026-03-18",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155464",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "025283"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": -255062000.0,
+      "capex": 24172000.0,
+      "fcf": -279234000.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "-255062.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -255062000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01"
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-22543.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -22543000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma"
+        },
+        {
+          "code": "6.02.01",
+          "description": "Aquisição de imobilizado",
+          "raw_value": "-18872.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -18872000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "capex_contribution": 18872000.0
+        },
+        {
+          "code": "6.02.02",
+          "description": "Recebimento pela venda de ativo imobilizado",
+          "raw_value": "1813.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 1813000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.03",
+          "description": "Aquisição de intangível",
+          "raw_value": "-5300.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -5300000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "capex_contribution": 5300000.0
+        },
+        {
+          "code": "6.02.04",
+          "description": "Ativos financeiros",
+          "raw_value": "-184.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -184000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.03.14",
+          "description": "Pagamentos de Arrendamento",
+          "raw_value": "-12898.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -12898000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente"
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "12.528.708/0001-07",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "62120196",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "62120196",
+        "QT_ACAO_ORDIN_TESOURO": "732772",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "732772"
+      }
+    ],
+    "market": {
+      "market_cap": 203192369.92738342,
+      "partial_value": 203192369.92738342,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "AERI3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 150053, referência 2025-01-01, versão 2",
+          "identity_conflict": false,
+          "issued": 62120196,
+          "treasury": 732772,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "quantity_location": "DFP composição de capital ID155464 e FRE ID157125 / capital ID350705",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "12.528.708/0001-07",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "62120196",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "62120196",
+              "QT_ACAO_ORDIN_TESOURO": "732772",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "732772"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "12.528.708/0001-07",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "9",
+                "ID_Documento": "157125",
+                "Nome_Companhia": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+                "ID_Capital_Social": "350705",
+                "Tipo_Capital": "Capital Emitido",
+                "Data_Autorizacao_Aprovacao": "2025-04-30",
+                "Valor_Capital": "911975004.90",
+                "Prazo_Integralizacao": "Já subscrito e integralizado",
+                "Quantidade_Acoes_Ordinarias": "62120196",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "62120196"
+              },
+              {
+                "CNPJ_Companhia": "12.528.708/0001-07",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "9",
+                "ID_Documento": "157125",
+                "Nome_Companhia": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+                "ID_Capital_Social": "350707",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2025-04-30",
+                "Valor_Capital": "911975004.90",
+                "Prazo_Integralizacao": "Já subscrito e integralizado",
+                "Quantidade_Acoes_Ordinarias": "62120196",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "62120196"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "price": 3.309999942779541,
+          "price_date": "2025-12-30",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/AERI3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "AERI3",
+            "symbol": "AERI3.SA",
+            "date": "2025-12-30",
+            "price": 3.309999942779541,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-13T17:02:15.117703+00:00",
+            "source": "https://finance.yahoo.com/quote/AERI3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "3.309999942779541",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-13",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-14",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "library_version": "1.8.0",
+            "query_id": "18beac29f6160deb2edecf55c714ed62bbbd3c2e2f785726bc0404d5fbad5e67",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\18beac29f6160deb2edecf55c714ed62bbbd3c2e2f785726bc0404d5fbad5e67_1794589335583351200.json.gz",
+            "snapshot_sha256": "46b31c43993194a9870862781df5f3535d05fa8bf5d1c88105911c4054e58c5d",
+            "requested_date": "2025-12-31",
+            "valuation_mode": "retrospective"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [],
+          "yfinance_status": "ok",
+          "outstanding": 61387424,
+          "issued_exact": "62120196",
+          "treasury_exact": "732772",
+          "outstanding_exact": "61387424",
+          "value": 203192369.92738342,
+          "value_exact": "203192369.927383421892384"
+        }
+      ],
+      "issues": [],
+      "warnings": [
+        "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+      ],
+      "evidence": {
+        "cnpj": "12528708000107",
+        "document_id": "155464",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "AERI3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 150053, referência 2025-01-01, versão 2",
+            "identity_conflict": false,
+            "issued": 62120196,
+            "treasury": 732772,
+            "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "quantity_location": "DFP composição de capital ID155464 e FRE ID157125 / capital ID350705",
+            "precision": "exact_cross_source",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "12.528.708/0001-07",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "62120196",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "62120196",
+                "QT_ACAO_ORDIN_TESOURO": "732772",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "732772"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "12.528.708/0001-07",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "9",
+                  "ID_Documento": "157125",
+                  "Nome_Companhia": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+                  "ID_Capital_Social": "350705",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-04-30",
+                  "Valor_Capital": "911975004.90",
+                  "Prazo_Integralizacao": "Já subscrito e integralizado",
+                  "Quantidade_Acoes_Ordinarias": "62120196",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "62120196"
+                },
+                {
+                  "CNPJ_Companhia": "12.528.708/0001-07",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "9",
+                  "ID_Documento": "157125",
+                  "Nome_Companhia": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+                  "ID_Capital_Social": "350707",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-04-30",
+                  "Valor_Capital": "911975004.90",
+                  "Prazo_Integralizacao": "Já subscrito e integralizado",
+                  "Quantidade_Acoes_Ordinarias": "62120196",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "62120196"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "price": 3.309999942779541,
+            "price_date": "2025-12-30",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/AERI3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "AERI3",
+              "symbol": "AERI3.SA",
+              "date": "2025-12-30",
+              "price": 3.309999942779541,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:02:15.117703+00:00",
+              "source": "https://finance.yahoo.com/quote/AERI3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "3.309999942779541",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "18beac29f6160deb2edecf55c714ed62bbbd3c2e2f785726bc0404d5fbad5e67",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\18beac29f6160deb2edecf55c714ed62bbbd3c2e2f785726bc0404d5fbad5e67_1794589335583351200.json.gz",
+              "snapshot_sha256": "46b31c43993194a9870862781df5f3535d05fa8bf5d1c88105911c4054e58c5d",
+              "requested_date": "2025-12-31",
+              "valuation_mode": "retrospective"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "mode": "automatic_cvm_fca",
+            "coverage_policy": 2,
+            "assets": 423,
+            "companies": 316
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "12528708000107",
+            "document_id": "155464",
+            "reference": "2025-12-31",
+            "version": "1",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 62120196,
+            "treasury": 732772,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155464 e FRE ID157125 / capital ID350705",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "12.528.708/0001-07",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "62120196",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "62120196",
+                "QT_ACAO_ORDIN_TESOURO": "732772",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "732772"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "12.528.708/0001-07",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "9",
+                  "ID_Documento": "157125",
+                  "Nome_Companhia": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+                  "ID_Capital_Social": "350705",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-04-30",
+                  "Valor_Capital": "911975004.90",
+                  "Prazo_Integralizacao": "Já subscrito e integralizado",
+                  "Quantidade_Acoes_Ordinarias": "62120196",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "62120196"
+                },
+                {
+                  "CNPJ_Companhia": "12.528.708/0001-07",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "9",
+                  "ID_Documento": "157125",
+                  "Nome_Companhia": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+                  "ID_Capital_Social": "350707",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-04-30",
+                  "Valor_Capital": "911975004.90",
+                  "Prazo_Integralizacao": "Já subscrito e integralizado",
+                  "Quantidade_Acoes_Ordinarias": "62120196",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "62120196"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation"
+          }
+        ],
+        "valuation_mode": "retrospective",
+        "valuation_date": "2025-12-31",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "AERI3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "AERI3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "class_price",
+            "verified": true,
+            "mode": "documented_review",
+            "reviews": [
+              {
+                "cnpj": "12528708000107",
+                "document_id": "155464",
+                "reference": "2025-12-31",
+                "from_date": "2025-12-30",
+                "to_date": "2025-12-31",
+                "status": "verified",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492118&numSequencia=1016824&numVersao=1",
+                "location": "annual_12528708000107_202512.pdf: páginas [93, 96], IPE 025283IPE311220250156501913-88; individual_12528708000107_202512.pdf: páginas [1], IPE 025283IPE011220250101904112-98",
+                "reason": "Nota 18 (PDF original em imagem, páginas renderizadas e conferidas) mostra 62.120.196 ON tanto em 2025 como em 2024; identifica o grupamento 20:1 anterior, negociado ex em 14/05/2024. Tesouraria final 732.772 ON em nota anual e DFP. O informe individual de dezembro declara expressamente ausência de operações no mês e saldos inicial/final de 732.772. A transferência anual de 25.000 aos colaboradores não ocorreu no mês de dezembro, conforme a declaração mensal.",
+                "ingestion_mode": "file_import",
+                "version": "1",
+                "class_id": "ON",
+                "ticker": "AERI3",
+                "evidence_kind": "capital_invariance",
+                "quantities": "[\"issued\", \"treasury\"]",
+                "supporting_sources": "[{\"kind\": \"annual_capital_note\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492118&numSequencia=1016824&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492118&numSequencia=1016824&numVersao=1\", \"file\": \"annual_12528708000107_202512.pdf\", \"sha256\": \"834e5475edc750293643203a68be5c31f9371a60c6ec4985a7f0d55734f09a18\", \"pages\": [93, 96], \"reference\": \"2025-12-31\", \"disclosed_at\": \"2026-03-18\", \"ipe_protocol\": \"025283IPE311220250156501913-88\", \"version\": \"1\"}, {\"kind\": \"individual_own_and_subsidiaries_monthly\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464673&numSequencia=989379&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464673&numSequencia=989379&numVersao=1\", \"file\": \"individual_12528708000107_202512.pdf\", \"sha256\": \"bece9d57dc056262c48f67b0bc8e72f6c269098d6a2409cc78a976d0ca43bc9d\", \"pages\": [1], \"reference\": \"2025-12-01\", \"disclosed_at\": \"2026-01-07\", \"ipe_protocol\": \"025283IPE011220250101904112-98\", \"version\": \"1\"}]",
+                "observed_events": "[{\"kind\": \"reverse_split\", \"approval_date\": \"2024-04-11\", \"effective_date\": \"2024-05-14\", \"effective_date_basis\": \"Nota 18: ações negociadas ex-grupamento a partir de 14/05/2024. Fora do intervalo atual.\"}]",
+                "expected_issued": "62120196",
+                "expected_treasury": "732772",
+                "review_group": "stage5"
+              }
+            ],
+            "capital_invariance_verified": true,
+            "capital_invariance_reviews": [
+              {
+                "cnpj": "12528708000107",
+                "document_id": "155464",
+                "reference": "2025-12-31",
+                "from_date": "2025-12-30",
+                "to_date": "2025-12-31",
+                "status": "verified",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492118&numSequencia=1016824&numVersao=1",
+                "location": "annual_12528708000107_202512.pdf: páginas [93, 96], IPE 025283IPE311220250156501913-88; individual_12528708000107_202512.pdf: páginas [1], IPE 025283IPE011220250101904112-98",
+                "reason": "Nota 18 (PDF original em imagem, páginas renderizadas e conferidas) mostra 62.120.196 ON tanto em 2025 como em 2024; identifica o grupamento 20:1 anterior, negociado ex em 14/05/2024. Tesouraria final 732.772 ON em nota anual e DFP. O informe individual de dezembro declara expressamente ausência de operações no mês e saldos inicial/final de 732.772. A transferência anual de 25.000 aos colaboradores não ocorreu no mês de dezembro, conforme a declaração mensal.",
+                "ingestion_mode": "file_import",
+                "version": "1",
+                "class_id": "ON",
+                "ticker": "AERI3",
+                "evidence_kind": "capital_invariance",
+                "quantities": "[\"issued\", \"treasury\"]",
+                "supporting_sources": "[{\"kind\": \"annual_capital_note\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492118&numSequencia=1016824&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492118&numSequencia=1016824&numVersao=1\", \"file\": \"annual_12528708000107_202512.pdf\", \"sha256\": \"834e5475edc750293643203a68be5c31f9371a60c6ec4985a7f0d55734f09a18\", \"pages\": [93, 96], \"reference\": \"2025-12-31\", \"disclosed_at\": \"2026-03-18\", \"ipe_protocol\": \"025283IPE311220250156501913-88\", \"version\": \"1\"}, {\"kind\": \"individual_own_and_subsidiaries_monthly\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464673&numSequencia=989379&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464673&numSequencia=989379&numVersao=1\", \"file\": \"individual_12528708000107_202512.pdf\", \"sha256\": \"bece9d57dc056262c48f67b0bc8e72f6c269098d6a2409cc78a976d0ca43bc9d\", \"pages\": [1], \"reference\": \"2025-12-01\", \"disclosed_at\": \"2026-01-07\", \"ipe_protocol\": \"025283IPE011220250101904112-98\", \"version\": \"1\"}]",
+                "observed_events": "[{\"kind\": \"reverse_split\", \"approval_date\": \"2024-04-11\", \"effective_date\": \"2024-05-14\", \"effective_date_basis\": \"Nota 18: ações negociadas ex-grupamento a partir de 14/05/2024. Fora do intervalo atual.\"}]",
+                "expected_issued": "62120196",
+                "expected_treasury": "732772",
+                "review_group": "stage5"
+              }
+            ]
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-30",
+          "2025-12-31"
+        ],
+        "events_review": "Cobertura documental completa dos intervalos efetivos por classe.",
+        "events_review_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492118&numSequencia=1016824&numVersao=1",
+        "events_location": "annual_12528708000107_202512.pdf: páginas [93, 96], IPE 025283IPE311220250156501913-88; individual_12528708000107_202512.pdf: páginas [1], IPE 025283IPE011220250101904112-98",
+        "events_interval": [
+          "2025-12-30",
+          "2025-12-31"
+        ],
+        "events_reviews_applicable": [
+          {
+            "cnpj": "12528708000107",
+            "document_id": "155464",
+            "reference": "2025-12-31",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "status": "verified",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492118&numSequencia=1016824&numVersao=1",
+            "location": "annual_12528708000107_202512.pdf: páginas [93, 96], IPE 025283IPE311220250156501913-88; individual_12528708000107_202512.pdf: páginas [1], IPE 025283IPE011220250101904112-98",
+            "reason": "Nota 18 (PDF original em imagem, páginas renderizadas e conferidas) mostra 62.120.196 ON tanto em 2025 como em 2024; identifica o grupamento 20:1 anterior, negociado ex em 14/05/2024. Tesouraria final 732.772 ON em nota anual e DFP. O informe individual de dezembro declara expressamente ausência de operações no mês e saldos inicial/final de 732.772. A transferência anual de 25.000 aos colaboradores não ocorreu no mês de dezembro, conforme a declaração mensal.",
+            "ingestion_mode": "file_import",
+            "version": "1",
+            "class_id": "ON",
+            "ticker": "AERI3",
+            "evidence_kind": "capital_invariance",
+            "quantities": "[\"issued\", \"treasury\"]",
+            "supporting_sources": "[{\"kind\": \"annual_capital_note\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492118&numSequencia=1016824&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492118&numSequencia=1016824&numVersao=1\", \"file\": \"annual_12528708000107_202512.pdf\", \"sha256\": \"834e5475edc750293643203a68be5c31f9371a60c6ec4985a7f0d55734f09a18\", \"pages\": [93, 96], \"reference\": \"2025-12-31\", \"disclosed_at\": \"2026-03-18\", \"ipe_protocol\": \"025283IPE311220250156501913-88\", \"version\": \"1\"}, {\"kind\": \"individual_own_and_subsidiaries_monthly\", \"url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464673&numSequencia=989379&numVersao=1\", \"requested_url\": \"https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464673&numSequencia=989379&numVersao=1\", \"file\": \"individual_12528708000107_202512.pdf\", \"sha256\": \"bece9d57dc056262c48f67b0bc8e72f6c269098d6a2409cc78a976d0ca43bc9d\", \"pages\": [1], \"reference\": \"2025-12-01\", \"disclosed_at\": \"2026-01-07\", \"ipe_protocol\": \"025283IPE011220250101904112-98\", \"version\": \"1\"}]",
+            "observed_events": "[{\"kind\": \"reverse_split\", \"approval_date\": \"2024-04-11\", \"effective_date\": \"2024-05-14\", \"effective_date_basis\": \"Nota 18: ações negociadas ex-grupamento a partir de 14/05/2024. Fora do intervalo atual.\"}]",
+            "expected_issued": "62120196",
+            "expected_treasury": "732772",
+            "review_group": "stage5"
+          }
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": true,
+        "capital_date": true
+      },
+      "partial_value_exact": "203192369.927383421892384",
+      "market_cap_exact": "203192369.927383421892384",
+      "valuation_date": "2025-12-31",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2025-12-30"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "source_research": [
+        {
+          "cnpj": "12528708000107",
+          "name": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+          "scenario": "current",
+          "document_id": "155464",
+          "reference": "2025-12-31",
+          "version": "1",
+          "required_interval": [
+            "2025-12-30",
+            "2025-12-31"
+          ],
+          "classification": "documented_interval_invariance",
+          "status": "sufficient",
+          "supporting_sources": [
+            {
+              "kind": "annual_capital_note",
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492118&numSequencia=1016824&numVersao=1",
+              "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492118&numSequencia=1016824&numVersao=1",
+              "file": "annual_12528708000107_202512.pdf",
+              "sha256": "834e5475edc750293643203a68be5c31f9371a60c6ec4985a7f0d55734f09a18",
+              "pages": [
+                93,
+                96
+              ],
+              "reference": "2025-12-31",
+              "disclosed_at": "2026-03-18",
+              "ipe_protocol": "025283IPE311220250156501913-88",
+              "version": "1"
+            },
+            {
+              "kind": "individual_own_and_subsidiaries_monthly",
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464673&numSequencia=989379&numVersao=1",
+              "requested_url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464673&numSequencia=989379&numVersao=1",
+              "file": "individual_12528708000107_202512.pdf",
+              "sha256": "bece9d57dc056262c48f67b0bc8e72f6c269098d6a2409cc78a976d0ca43bc9d",
+              "pages": [
+                1
+              ],
+              "reference": "2025-12-01",
+              "disclosed_at": "2026-01-07",
+              "ipe_protocol": "025283IPE011220250101904112-98",
+              "version": "1"
+            }
+          ],
+          "missing_information": [],
+          "reason": "Nota 18 (PDF original em imagem, páginas renderizadas e conferidas) mostra 62.120.196 ON tanto em 2025 como em 2024; identifica o grupamento 20:1 anterior, negociado ex em 14/05/2024. Tesouraria final 732.772 ON em nota anual e DFP. O informe individual de dezembro declara expressamente ausência de operações no mês e saldos inicial/final de 732.772. A transferência anual de 25.000 aos colaboradores não ocorreu no mês de dezembro, conforme a declaração mensal.",
+          "observed_events": [
+            {
+              "kind": "reverse_split",
+              "approval_date": "2024-04-11",
+              "effective_date": "2024-05-14",
+              "effective_date_basis": "Nota 18: ações negociadas ex-grupamento a partir de 14/05/2024. Fora do intervalo atual."
+            }
+          ]
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "valuation_mode": "retrospective",
+    "scenario": "current",
+    "yield_percent": -137.4234672787134,
+    "status": "calculado",
+    "issues": [],
+    "warnings": [
+      "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+    ],
+    "tickers": [
+      "AERI3"
+    ],
+    "rank": 15
+  },
+  "latest": {
+    "cnpj": "12528708000107",
+    "cvm": "025283",
+    "name": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+    "sector": "Máquinas, Equipamentos, Veículos e Peças",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "12528708000107",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+      "CD_CVM": "025283",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155464",
+      "DT_RECEB": "2026-03-18",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155464",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "025283"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": -255062000.0,
+      "capex": 24172000.0,
+      "fcf": -279234000.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "-255062.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -255062000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01"
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-22543.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -22543000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma"
+        },
+        {
+          "code": "6.02.01",
+          "description": "Aquisição de imobilizado",
+          "raw_value": "-18872.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -18872000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "capex_contribution": 18872000.0
+        },
+        {
+          "code": "6.02.02",
+          "description": "Recebimento pela venda de ativo imobilizado",
+          "raw_value": "1813.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 1813000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.02.03",
+          "description": "Aquisição de intangível",
+          "raw_value": "-5300.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -5300000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "capex_contribution": 5300000.0
+        },
+        {
+          "code": "6.02.04",
+          "description": "Ativos financeiros",
+          "raw_value": "-184.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -184000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "capex_contribution": 0
+        },
+        {
+          "code": "6.03.14",
+          "description": "Pagamentos de Arrendamento",
+          "raw_value": "-12898.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -12898000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente"
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "12.528.708/0001-07",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "62120196",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "62120196",
+        "QT_ACAO_ORDIN_TESOURO": "732772",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "732772"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "partial_value": 112338988.55446243,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "AERI3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 155883, referência 2026-01-01, versão 2",
+          "identity_conflict": false,
+          "issued": 62120196,
+          "treasury": 732772,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "quantity_location": "DFP composição de capital ID155464 e FRE ID157125 / capital ID350705",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "12.528.708/0001-07",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "62120196",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "62120196",
+              "QT_ACAO_ORDIN_TESOURO": "732772",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "732772"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "12.528.708/0001-07",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "9",
+                "ID_Documento": "157125",
+                "Nome_Companhia": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+                "ID_Capital_Social": "350705",
+                "Tipo_Capital": "Capital Emitido",
+                "Data_Autorizacao_Aprovacao": "2025-04-30",
+                "Valor_Capital": "911975004.90",
+                "Prazo_Integralizacao": "Já subscrito e integralizado",
+                "Quantidade_Acoes_Ordinarias": "62120196",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "62120196"
+              },
+              {
+                "CNPJ_Companhia": "12.528.708/0001-07",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "9",
+                "ID_Documento": "157125",
+                "Nome_Companhia": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+                "ID_Capital_Social": "350707",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2025-04-30",
+                "Valor_Capital": "911975004.90",
+                "Prazo_Integralizacao": "Já subscrito e integralizado",
+                "Quantidade_Acoes_Ordinarias": "62120196",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "62120196"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "price": 1.8300000429153442,
+          "price_date": "2026-11-12",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/AERI3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "AERI3",
+            "symbol": "AERI3.SA",
+            "date": "2026-11-12",
+            "price": 1.8300000429153442,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-13T17:02:15.117703+00:00",
+            "source": "https://finance.yahoo.com/quote/AERI3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "1.8300000429153442",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-13",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-14",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "library_version": "1.8.0",
+            "query_id": "18beac29f6160deb2edecf55c714ed62bbbd3c2e2f785726bc0404d5fbad5e67",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\18beac29f6160deb2edecf55c714ed62bbbd3c2e2f785726bc0404d5fbad5e67_1794589335583351200.json.gz",
+            "snapshot_sha256": "46b31c43993194a9870862781df5f3535d05fa8bf5d1c88105911c4054e58c5d",
+            "requested_date": "2026-11-13",
+            "valuation_mode": "latest"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [],
+          "yfinance_status": "ok",
+          "outstanding": 61387424,
+          "issued_exact": "62120196",
+          "treasury_exact": "732772",
+          "outstanding_exact": "61387424",
+          "value": 112338988.55446243,
+          "value_exact": "112338988.5544624305113408"
+        }
+      ],
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "warnings": [],
+      "evidence": {
+        "cnpj": "12528708000107",
+        "document_id": "155464",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "AERI3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 155883, referência 2026-01-01, versão 2",
+            "identity_conflict": false,
+            "issued": 62120196,
+            "treasury": 732772,
+            "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "quantity_location": "DFP composição de capital ID155464 e FRE ID157125 / capital ID350705",
+            "precision": "exact_cross_source",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "12.528.708/0001-07",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "62120196",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "62120196",
+                "QT_ACAO_ORDIN_TESOURO": "732772",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "732772"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "12.528.708/0001-07",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "9",
+                  "ID_Documento": "157125",
+                  "Nome_Companhia": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+                  "ID_Capital_Social": "350705",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-04-30",
+                  "Valor_Capital": "911975004.90",
+                  "Prazo_Integralizacao": "Já subscrito e integralizado",
+                  "Quantidade_Acoes_Ordinarias": "62120196",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "62120196"
+                },
+                {
+                  "CNPJ_Companhia": "12.528.708/0001-07",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "9",
+                  "ID_Documento": "157125",
+                  "Nome_Companhia": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+                  "ID_Capital_Social": "350707",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-04-30",
+                  "Valor_Capital": "911975004.90",
+                  "Prazo_Integralizacao": "Já subscrito e integralizado",
+                  "Quantidade_Acoes_Ordinarias": "62120196",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "62120196"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "price": 1.8300000429153442,
+            "price_date": "2026-11-12",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/AERI3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "AERI3",
+              "symbol": "AERI3.SA",
+              "date": "2026-11-12",
+              "price": 1.8300000429153442,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:02:15.117703+00:00",
+              "source": "https://finance.yahoo.com/quote/AERI3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "1.8300000429153442",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "18beac29f6160deb2edecf55c714ed62bbbd3c2e2f785726bc0404d5fbad5e67",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\18beac29f6160deb2edecf55c714ed62bbbd3c2e2f785726bc0404d5fbad5e67_1794589335583351200.json.gz",
+              "snapshot_sha256": "46b31c43993194a9870862781df5f3535d05fa8bf5d1c88105911c4054e58c5d",
+              "requested_date": "2026-11-13",
+              "valuation_mode": "latest"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "mode": "automatic_cvm_fca",
+            "coverage_policy": 2,
+            "assets": 423,
+            "companies": 316
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "12528708000107",
+            "document_id": "155464",
+            "reference": "2025-12-31",
+            "version": "1",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 62120196,
+            "treasury": 732772,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155464 e FRE ID157125 / capital ID350705",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "12.528.708/0001-07",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "62120196",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "62120196",
+                "QT_ACAO_ORDIN_TESOURO": "732772",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "732772"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "12.528.708/0001-07",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "9",
+                  "ID_Documento": "157125",
+                  "Nome_Companhia": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+                  "ID_Capital_Social": "350705",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2025-04-30",
+                  "Valor_Capital": "911975004.90",
+                  "Prazo_Integralizacao": "Já subscrito e integralizado",
+                  "Quantidade_Acoes_Ordinarias": "62120196",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "62120196"
+                },
+                {
+                  "CNPJ_Companhia": "12.528.708/0001-07",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "9",
+                  "ID_Documento": "157125",
+                  "Nome_Companhia": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+                  "ID_Capital_Social": "350707",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2025-04-30",
+                  "Valor_Capital": "911975004.90",
+                  "Prazo_Integralizacao": "Já subscrito e integralizado",
+                  "Quantidade_Acoes_Ordinarias": "62120196",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "62120196"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation"
+          }
+        ],
+        "valuation_mode": "latest",
+        "valuation_date": "2026-11-13",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "AERI3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-12",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "AERI3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-12",
+            "quote_date_basis": "class_price",
+            "verified": false,
+            "mode": "missing",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-31",
+          "2026-11-12"
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "partial_value_exact": "112338988.5544624305113408",
+      "valuation_date": "2026-11-13",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2026-11-12"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "source_research": [
+        {
+          "cnpj": "12528708000107",
+          "name": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+          "cvm": "025283",
+          "sources": [
+            {
+              "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMjUyODMiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+              "payload": {
+                "codeCVM": "25283",
+                "language": "pt-br"
+              },
+              "collected_at": "2026-11-13T19:20:53.676640+00:00",
+              "file": "b3_12528708000107_detail.json",
+              "status": 200,
+              "bytes": 833,
+              "sha256": "545d26233f2d05a42bc77eccfc336be0c55f0e4ff02e7092602b506d8038b7c4"
+            },
+            {
+              "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkFFUkkiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+              "payload": {
+                "issuingCompany": "AERI",
+                "language": "pt-br"
+              },
+              "collected_at": "2026-11-13T19:20:53.898063+00:00",
+              "file": "b3_12528708000107_supplement.json",
+              "status": 200,
+              "bytes": 616,
+              "sha256": "0b4737575bd9a256a33141b17994761bd4254dfa97d78c4f5649bdcda66156bc"
+            },
+            {
+              "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMjUyODMiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+              "payload": {
+                "codeCVM": "25283",
+                "language": "pt-br"
+              },
+              "collected_at": "2026-11-13T19:20:54.137392+00:00",
+              "file": "b3_12528708000107_financial.json",
+              "status": 200,
+              "bytes": 5403,
+              "sha256": "7af1acd5f4131df163e3a48b571a0e9a79fcb24a4a96aa3917f5deaf5ae1525b"
+            }
+          ],
+          "b3_issuer": "AERI",
+          "status": "partial",
+          "issued_counts_b3": {
+            "numberCommonShares": "62.120.196",
+            "numberPreferredShares": "0",
+            "totalNumberShares": "62.120.196"
+          },
+          "capital_events": {
+            "stockDividends": [
+              {
+                "assetIssued": "BRAERIACNOR4",
+                "factor": "0,05000000000",
+                "approvedOn": "11/04/2024",
+                "isinCode": "BRAERIACNOR4",
+                "label": "GRUPAMENTO",
+                "lastDatePrior": "13/05/2024",
+                "remarks": ""
+              }
+            ],
+            "subscriptions": []
+          },
+          "capital_effective_date": null,
+          "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+          "capital_stock_composition": {
+            "title": "11/04/2024",
+            "results": [
+              {
+                "describle": "Ordinárias",
+                "value": "62.120.196"
+              },
+              {
+                "describle": "Preferenciais",
+                "value": "0"
+              },
+              {
+                "describle": "Total",
+                "value": "62.120.196"
+              }
+            ]
+          },
+          "shareholder_information_received": "28/10/2026",
+          "treasury_percentages": [
+            {
+              "describle": "AÇÕES TESOURARIA",
+              "on": "1,06",
+              "pn": "0,00",
+              "total": "1,06"
+            }
+          ],
+          "treasury_exact_count": null,
+          "outstandingShares": null,
+          "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base.",
+          "document": {
+            "id": "155464",
+            "reference": "2025-12-31",
+            "version": "1"
+          },
+          "quote_dates": [
+            "2026-11-12"
+          ],
+          "old_position_date": "2025-12-31",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-12"
+          ],
+          "class_ids": [
+            "ON"
+          ],
+          "issued_comparison": {
+            "ON": {
+              "annual_issued": "62120196",
+              "b3_undated_issued": "62120196",
+              "same_value": true
+            }
+          },
+          "official_position_status": "partial",
+          "used_for_valuation": false,
+          "b3_detail_lastDate": "12/11/2026 23:07:42",
+          "b3_detail_lastDate_semantics": "Timestamp do detalhe cadastral sem vínculo documentado às quantidades; não utilizado como data-base de emitidas ou tesouraria.",
+          "cash_events_use": "Dividendos/JCP em dinheiro, inclusive pagamentos posteriores ao corte, não mudam por si as quantidades acionárias e não impõem reconciliação de capital.",
+          "events_after_cutoff_not_applied": [],
+          "events_known_in_interval": [],
+          "buyback_authorizations_in_window": [],
+          "buyback_limitation": "Autorização, prazo e limite de operação não comprovam compras executadas nem saldo final de tesouraria; data de deliberação não foi usada como data de posição.",
+          "ipe_documents_count": 74,
+          "ipe_max_delivery": "2026-11-05",
+          "ipe_limitation": "Índice semanal baixado alcança entregas até 06/11/2026; não prova inexistência de alterações até o pregão de 12/11/2026. Referência futura pode descrever calendário, sem provar ocorrência.",
+          "shared_sources": [
+            {
+              "file": "buyback.zip",
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/EVENTOS/RECOMPRA_ACOES/DADOS/cia_aberta_recompra_acoes.zip",
+              "status": 200,
+              "bytes": 89578,
+              "sha256": "69d83d554d5d6f15f98fcd09d44cfc9756f0519da221dc65e592830e7aeca9dc"
+            },
+            {
+              "file": "buyback_meta.zip",
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/EVENTOS/RECOMPRA_ACOES/META/meta_cia_aberta_recompra_acoes.zip",
+              "status": 200,
+              "bytes": 1259,
+              "sha256": "a8e29a639ffc02d2273fb7b792bfee0617ef61e2a5740ce9e53d1767d12af754"
+            },
+            {
+              "file": "ipe_2026.zip",
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2026.zip",
+              "status": 200,
+              "bytes": 1830877,
+              "sha256": "498337a805a0efb1f5856a79fa74c9507141b0b932ddf81f19a627dc46e5279e"
+            },
+            {
+              "file": "ipe_meta.txt",
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/META/meta_ipe_cia_aberta.txt",
+              "status": 200,
+              "bytes": 2333,
+              "sha256": "e3457feb72333581d1b7bd6888cdf8a253967ab6e7fb9d4f603b1a19393cd412"
+            }
+          ],
+          "missing_information": [
+            {
+              "requirement": "capital_date",
+              "classes": [
+                "ON"
+              ],
+              "missing": "Emitidas e tesouraria exatas, com data-base no pregão 12/11/2026, ou posição anterior com ponte documental pertinente até o fechamento."
+            },
+            {
+              "requirement": "events",
+              "classes": [
+                "ON"
+              ],
+              "missing": "Eficácia e efeito quantitativo dos eventos/recompras/conversões no intervalo 2025-12-31 a 2026-11-12, ou posição integral no mesmo fechamento que elimine o transporte."
+            }
+          ],
+          "scenario": "latest",
+          "document_id": "155464",
+          "reference": "2025-12-31",
+          "version": "1"
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "valuation_mode": "latest",
+    "scenario": "latest",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [],
+    "tickers": [
+      "AERI3"
+    ],
+    "rank": null
+  }
+}

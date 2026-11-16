@@ -1,0 +1,3381 @@
+{
+  "run_id": "20261115T083740_ebceb69b",
+  "scenario": "latest",
+  "company": {
+    "cnpj": "35654688000108",
+    "cvm": "027707",
+    "name": "AUTOMOB PARTICIPAÇÕES S.A.",
+    "sector": "Serviços Transporte e Logística",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "35654688000108",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "AUTOMOB PARTICIPAÇÕES S.A.",
+      "CD_CVM": "027707",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155654",
+      "DT_RECEB": "2026-03-24",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155654",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "027707"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 1089712000.0,
+      "capex": 357443000.0,
+      "fcf": 732269000.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "1089712.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 1089712000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-377136.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -377136000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Aporte de capital em controladas",
+          "raw_value": "-19693.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -19693000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "Adições ao ativo imobilizado",
+          "raw_value": "-357443.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -357443000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 357443000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.03",
+          "description": "Dividendos e juros sobre capital próprio recebidos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.04",
+          "description": "Aquisição de empresas, líquido de caixa",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.05",
+          "description": "Investimento em títulos, valores mobiliários e aplicações financeiras",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.06",
+          "description": "Adições ao ativo intangível",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.07",
+          "description": "Reorganização societária",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.03.13",
+          "description": "Amortização de empréstimos e financiamentos, arrendamentos, debêntures e floor plan",
+          "raw_value": "-445685.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -445685000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente",
+          "economic_decision": "exclude",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "observations": [
+        {
+          "code": "6.02.03",
+          "description": "Dividendos e juros sobre capital próprio recebidos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.04",
+          "description": "Aquisição de empresas, líquido de caixa",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.05",
+          "description": "Investimento em títulos, valores mobiliários e aplicações financeiras",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.06",
+          "description": "Adições ao ativo intangível",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "include",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC"
+        },
+        {
+          "code": "6.02.07",
+          "description": "Reorganização societária",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        }
+      ],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "35.654.688/0001-08",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "AUTOMOB PARTICIPAÇÕES S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "37886057",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "37886057",
+        "QT_ACAO_ORDIN_TESOURO": "0",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "0"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "partial_value": 399697908.5761919,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "AMOB3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 161022, referência 2026-01-01, versão 2",
+          "identity_conflict": false,
+          "issued": "37886057",
+          "treasury": "0",
+          "quantity_source": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+          "quantity_location": "issuer/automob_capital.html, quadro COMPOSIÇÃO ACIONÁRIA / ON; linhas TOTAL DE AÇÕES e AÇÕES EM TESOURARIA; Data-base:30/10/2026",
+          "precision": "exact_override",
+          "unit_evidence": {
+            "method": "official_html_position",
+            "source_document": {
+              "cnpj": "35654688000108",
+              "cvm": "027707",
+              "document_id": "RI-AUTOMOB-CAPITAL-20261030",
+              "type": "RI_HTML",
+              "reference": "2026-10-30",
+              "version": "snapshot_20261114T022428Z"
+            },
+            "raw_values": {
+              "QT_ACAO_ORDIN_CAP_INTEGR": "37886057",
+              "QT_ACAO_ORDIN_TESOURO": "0"
+            },
+            "provenance": {
+              "html_sha256": "fc670bd1c39017cb7bf83744af002604e54497eada607ed729f84af6a1a43a5c",
+              "quantity_unit": "número de ações",
+              "table_rows": [
+                [
+                  "COMPOSIÇÃO ACIONÁRIA",
+                  "ON",
+                  "%"
+                ],
+                [
+                  "SIMPAR S.A*",
+                  "27.182.925",
+                  "71,7%"
+                ],
+                [
+                  "JSP HOLDING S.A",
+                  "272.619",
+                  "0,7%"
+                ],
+                [
+                  "DIRETORES E C.A",
+                  "96.833",
+                  "0,3%"
+                ],
+                [
+                  "AÇÕES EM CIRCULAÇÃO",
+                  "10.333.680",
+                  "27,3%"
+                ],
+                [
+                  "EQUINOX PARTNERS INVESTMENT MANAGEMENT, LLC",
+                  "3.478.784",
+                  "9,2%"
+                ],
+                [
+                  "FOURTH SAIL CAPITAL US LP",
+                  "1.983.848",
+                  "5,2%"
+                ],
+                [
+                  "AÇÕES EM TESOURARIA",
+                  "0",
+                  "0,0%"
+                ],
+                [
+                  "TOTAL DE AÇÕES",
+                  "37.886.057",
+                  "100,0%"
+                ]
+              ],
+              "date_label": "30/10/2026",
+              "source_identity": "RI oficial AUTOMOB, composição acionária",
+              "related_itr_document_id": "161955",
+              "html_text_sha256": "cb3f8cd28f048135a16e17702e53fd2636a7a25c591a3b39718aae18b2a3bcc7"
+            },
+            "html_text_file": "proofs/capital_html_35654688000108.txt",
+            "source_file": "issuer/automob_capital.html",
+            "role": "market_capital_position_only",
+            "numerator_changed": false
+          },
+          "position_date": "2026-10-30",
+          "position_valid_to": "2026-10-30",
+          "position_records": [
+            {
+              "cnpj": "35654688000108",
+              "document_id": "155654",
+              "reference": "2025-12-31",
+              "version": "1",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": "37886057",
+              "treasury": "0",
+              "scale": "1",
+              "precision": "exact_override",
+              "scenario": "latest",
+              "position_date": "2026-10-30",
+              "valid_from": "2026-10-30",
+              "valid_to": "2026-10-30",
+              "position_basis": "period_end",
+              "capital_document_id": "RI-AUTOMOB-CAPITAL-20261030",
+              "capital_document_type": "RI_HTML",
+              "capital_document_version": "snapshot_20261114T022428Z",
+              "source_reference": "2026-10-30",
+              "source": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+              "location": "issuer/automob_capital.html, quadro COMPOSIÇÃO ACIONÁRIA / ON; linhas TOTAL DE AÇÕES e AÇÕES EM TESOURARIA; Data-base:30/10/2026",
+              "reconciliation_reason": "Quadro oficial do RI apresenta explicitamente total ON e tesouraria ON em30/10/2026; possui identidade própria de snapshot. O ITR161955 refere-se a30/09 e não é usado como identificador desta posição de outubro. A data de coleta não prolonga a data-base. Posição independente para o denominador; FCO/CAPEX anuais e raw anual permanecem inalterados; nenhuma vigência posterior é inferida.",
+              "unit_evidence": {
+                "method": "official_html_position",
+                "source_document": {
+                  "cnpj": "35654688000108",
+                  "cvm": "027707",
+                  "document_id": "RI-AUTOMOB-CAPITAL-20261030",
+                  "type": "RI_HTML",
+                  "reference": "2026-10-30",
+                  "version": "snapshot_20261114T022428Z"
+                },
+                "raw_values": {
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "37886057",
+                  "QT_ACAO_ORDIN_TESOURO": "0"
+                },
+                "provenance": {
+                  "html_sha256": "fc670bd1c39017cb7bf83744af002604e54497eada607ed729f84af6a1a43a5c",
+                  "quantity_unit": "número de ações",
+                  "table_rows": [
+                    [
+                      "COMPOSIÇÃO ACIONÁRIA",
+                      "ON",
+                      "%"
+                    ],
+                    [
+                      "SIMPAR S.A*",
+                      "27.182.925",
+                      "71,7%"
+                    ],
+                    [
+                      "JSP HOLDING S.A",
+                      "272.619",
+                      "0,7%"
+                    ],
+                    [
+                      "DIRETORES E C.A",
+                      "96.833",
+                      "0,3%"
+                    ],
+                    [
+                      "AÇÕES EM CIRCULAÇÃO",
+                      "10.333.680",
+                      "27,3%"
+                    ],
+                    [
+                      "EQUINOX PARTNERS INVESTMENT MANAGEMENT, LLC",
+                      "3.478.784",
+                      "9,2%"
+                    ],
+                    [
+                      "FOURTH SAIL CAPITAL US LP",
+                      "1.983.848",
+                      "5,2%"
+                    ],
+                    [
+                      "AÇÕES EM TESOURARIA",
+                      "0",
+                      "0,0%"
+                    ],
+                    [
+                      "TOTAL DE AÇÕES",
+                      "37.886.057",
+                      "100,0%"
+                    ]
+                  ],
+                  "date_label": "30/10/2026",
+                  "source_identity": "RI oficial AUTOMOB, composição acionária",
+                  "related_itr_document_id": "161955",
+                  "html_text_sha256": "cb3f8cd28f048135a16e17702e53fd2636a7a25c591a3b39718aae18b2a3bcc7"
+                },
+                "html_text_file": "proofs/capital_html_35654688000108.txt",
+                "source_file": "issuer/automob_capital.html",
+                "role": "market_capital_position_only",
+                "numerator_changed": false
+              },
+              "review_group": "stage6",
+              "capital_record_id": "d8a49e232425af2df74c40d0b099c7c2c579b1b569caedae2ceee96384f0959a"
+            }
+          ],
+          "position_basis": "period_end",
+          "capital_document_id": "RI-AUTOMOB-CAPITAL-20261030",
+          "capital_document_type": "RI_HTML",
+          "capital_document_version": "snapshot_20261114T022428Z",
+          "source_reference": "2026-10-30",
+          "position_sources": [
+            {
+              "source": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+              "location": "issuer/automob_capital.html, quadro COMPOSIÇÃO ACIONÁRIA / ON; linhas TOTAL DE AÇÕES e AÇÕES EM TESOURARIA; Data-base:30/10/2026",
+              "record_id": "d8a49e232425af2df74c40d0b099c7c2c579b1b569caedae2ceee96384f0959a",
+              "capital_document_id": "RI-AUTOMOB-CAPITAL-20261030",
+              "source_reference": "2026-10-30"
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+              "location": "issuer/automob_capital.html, quadro COMPOSIÇÃO ACIONÁRIA / ON; linhas TOTAL DE AÇÕES e AÇÕES EM TESOURARIA; Data-base:30/10/2026",
+              "record_id": "d8a49e232425af2df74c40d0b099c7c2c579b1b569caedae2ceee96384f0959a",
+              "capital_document_id": "RI-AUTOMOB-CAPITAL-20261030",
+              "source_reference": "2026-10-30"
+            }
+          ],
+          "price": 10.550000190734863,
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/AMOB3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "AMOB3",
+            "symbol": "AMOB3.SA",
+            "date": "2026-11-13",
+            "price": 10.550000190734863,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-15T03:01:49.096627+00:00",
+            "source": "https://finance.yahoo.com/quote/AMOB3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "10.550000190734863",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-15",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-16",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "exchange_timezone": "America/Sao_Paulo",
+            "collection_local_date": "2026-11-15",
+            "session_end_at": "2026-11-13T17:00:00-03:00",
+            "session_completed": true,
+            "library_version": "1.8.0",
+            "query_id": "be5957ee77f98edf85abf743fcbb67acb71a4d7d9aba27907fde1a0da6d5fee1",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\be5957ee77f98edf85abf743fcbb67acb71a4d7d9aba27907fde1a0da6d5fee1_1794711709398005300.json.gz",
+            "snapshot_sha256": "251c7a16549301d189b508489e884c8249d0d674024b19635a858993c8421c44",
+            "from_cache": true,
+            "requested_date": "2026-11-15",
+            "valuation_mode": "latest"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [
+            {
+              "ticker": "AMOB3",
+              "symbol": "AMOB3.SA",
+              "date": "2026-11-13",
+              "price": 10.550000190734863,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-14T01:57:46.651526+00:00",
+              "source": "https://finance.yahoo.com/quote/AMOB3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "10.550000190734863",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2026-10-30",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-13",
+              "session_end_at": "2026-11-13T17:00:00-03:00",
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "702be8d0d37ecbd04b80962110133a662a54bf4ac306d23fe60cb11d78c7b550",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\702be8d0d37ecbd04b80962110133a662a54bf4ac306d23fe60cb11d78c7b550_1794621466873270300.json.gz",
+              "snapshot_sha256": "b88eed54d50cf6bdaa7ec5cf9ca73ab227d5d4389a1708d2eca9820c4017ae3a",
+              "from_cache": false,
+              "requested_date": "2026-11-13",
+              "valuation_mode": "latest"
+            }
+          ],
+          "yfinance_status": "ok",
+          "outstanding": 37886057,
+          "issued_exact": "37886057",
+          "treasury_exact": "0",
+          "outstanding_exact": "37886057",
+          "value": 399697908.5761919,
+          "value_exact": "399697908.576191891505191"
+        }
+      ],
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "warnings": [
+        "quantidades_de_posicao_posterior_com_fonte_propria"
+      ],
+      "evidence": {
+        "cnpj": "35654688000108",
+        "document_id": "155654",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "AMOB3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 161022, referência 2026-01-01, versão 2",
+            "identity_conflict": false,
+            "issued": "37886057",
+            "treasury": "0",
+            "quantity_source": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+            "quantity_location": "issuer/automob_capital.html, quadro COMPOSIÇÃO ACIONÁRIA / ON; linhas TOTAL DE AÇÕES e AÇÕES EM TESOURARIA; Data-base:30/10/2026",
+            "precision": "exact_override",
+            "unit_evidence": {
+              "method": "official_html_position",
+              "source_document": {
+                "cnpj": "35654688000108",
+                "cvm": "027707",
+                "document_id": "RI-AUTOMOB-CAPITAL-20261030",
+                "type": "RI_HTML",
+                "reference": "2026-10-30",
+                "version": "snapshot_20261114T022428Z"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "37886057",
+                "QT_ACAO_ORDIN_TESOURO": "0"
+              },
+              "provenance": {
+                "html_sha256": "fc670bd1c39017cb7bf83744af002604e54497eada607ed729f84af6a1a43a5c",
+                "quantity_unit": "número de ações",
+                "table_rows": [
+                  [
+                    "COMPOSIÇÃO ACIONÁRIA",
+                    "ON",
+                    "%"
+                  ],
+                  [
+                    "SIMPAR S.A*",
+                    "27.182.925",
+                    "71,7%"
+                  ],
+                  [
+                    "JSP HOLDING S.A",
+                    "272.619",
+                    "0,7%"
+                  ],
+                  [
+                    "DIRETORES E C.A",
+                    "96.833",
+                    "0,3%"
+                  ],
+                  [
+                    "AÇÕES EM CIRCULAÇÃO",
+                    "10.333.680",
+                    "27,3%"
+                  ],
+                  [
+                    "EQUINOX PARTNERS INVESTMENT MANAGEMENT, LLC",
+                    "3.478.784",
+                    "9,2%"
+                  ],
+                  [
+                    "FOURTH SAIL CAPITAL US LP",
+                    "1.983.848",
+                    "5,2%"
+                  ],
+                  [
+                    "AÇÕES EM TESOURARIA",
+                    "0",
+                    "0,0%"
+                  ],
+                  [
+                    "TOTAL DE AÇÕES",
+                    "37.886.057",
+                    "100,0%"
+                  ]
+                ],
+                "date_label": "30/10/2026",
+                "source_identity": "RI oficial AUTOMOB, composição acionária",
+                "related_itr_document_id": "161955",
+                "html_text_sha256": "cb3f8cd28f048135a16e17702e53fd2636a7a25c591a3b39718aae18b2a3bcc7"
+              },
+              "html_text_file": "proofs/capital_html_35654688000108.txt",
+              "source_file": "issuer/automob_capital.html",
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "position_date": "2026-10-30",
+            "position_valid_to": "2026-10-30",
+            "position_records": [
+              {
+                "cnpj": "35654688000108",
+                "document_id": "155654",
+                "reference": "2025-12-31",
+                "version": "1",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "37886057",
+                "treasury": "0",
+                "scale": "1",
+                "precision": "exact_override",
+                "scenario": "latest",
+                "position_date": "2026-10-30",
+                "valid_from": "2026-10-30",
+                "valid_to": "2026-10-30",
+                "position_basis": "period_end",
+                "capital_document_id": "RI-AUTOMOB-CAPITAL-20261030",
+                "capital_document_type": "RI_HTML",
+                "capital_document_version": "snapshot_20261114T022428Z",
+                "source_reference": "2026-10-30",
+                "source": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+                "location": "issuer/automob_capital.html, quadro COMPOSIÇÃO ACIONÁRIA / ON; linhas TOTAL DE AÇÕES e AÇÕES EM TESOURARIA; Data-base:30/10/2026",
+                "reconciliation_reason": "Quadro oficial do RI apresenta explicitamente total ON e tesouraria ON em30/10/2026; possui identidade própria de snapshot. O ITR161955 refere-se a30/09 e não é usado como identificador desta posição de outubro. A data de coleta não prolonga a data-base. Posição independente para o denominador; FCO/CAPEX anuais e raw anual permanecem inalterados; nenhuma vigência posterior é inferida.",
+                "unit_evidence": {
+                  "method": "official_html_position",
+                  "source_document": {
+                    "cnpj": "35654688000108",
+                    "cvm": "027707",
+                    "document_id": "RI-AUTOMOB-CAPITAL-20261030",
+                    "type": "RI_HTML",
+                    "reference": "2026-10-30",
+                    "version": "snapshot_20261114T022428Z"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "37886057",
+                    "QT_ACAO_ORDIN_TESOURO": "0"
+                  },
+                  "provenance": {
+                    "html_sha256": "fc670bd1c39017cb7bf83744af002604e54497eada607ed729f84af6a1a43a5c",
+                    "quantity_unit": "número de ações",
+                    "table_rows": [
+                      [
+                        "COMPOSIÇÃO ACIONÁRIA",
+                        "ON",
+                        "%"
+                      ],
+                      [
+                        "SIMPAR S.A*",
+                        "27.182.925",
+                        "71,7%"
+                      ],
+                      [
+                        "JSP HOLDING S.A",
+                        "272.619",
+                        "0,7%"
+                      ],
+                      [
+                        "DIRETORES E C.A",
+                        "96.833",
+                        "0,3%"
+                      ],
+                      [
+                        "AÇÕES EM CIRCULAÇÃO",
+                        "10.333.680",
+                        "27,3%"
+                      ],
+                      [
+                        "EQUINOX PARTNERS INVESTMENT MANAGEMENT, LLC",
+                        "3.478.784",
+                        "9,2%"
+                      ],
+                      [
+                        "FOURTH SAIL CAPITAL US LP",
+                        "1.983.848",
+                        "5,2%"
+                      ],
+                      [
+                        "AÇÕES EM TESOURARIA",
+                        "0",
+                        "0,0%"
+                      ],
+                      [
+                        "TOTAL DE AÇÕES",
+                        "37.886.057",
+                        "100,0%"
+                      ]
+                    ],
+                    "date_label": "30/10/2026",
+                    "source_identity": "RI oficial AUTOMOB, composição acionária",
+                    "related_itr_document_id": "161955",
+                    "html_text_sha256": "cb3f8cd28f048135a16e17702e53fd2636a7a25c591a3b39718aae18b2a3bcc7"
+                  },
+                  "html_text_file": "proofs/capital_html_35654688000108.txt",
+                  "source_file": "issuer/automob_capital.html",
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "review_group": "stage6",
+                "capital_record_id": "d8a49e232425af2df74c40d0b099c7c2c579b1b569caedae2ceee96384f0959a"
+              }
+            ],
+            "position_basis": "period_end",
+            "capital_document_id": "RI-AUTOMOB-CAPITAL-20261030",
+            "capital_document_type": "RI_HTML",
+            "capital_document_version": "snapshot_20261114T022428Z",
+            "source_reference": "2026-10-30",
+            "position_sources": [
+              {
+                "source": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+                "location": "issuer/automob_capital.html, quadro COMPOSIÇÃO ACIONÁRIA / ON; linhas TOTAL DE AÇÕES e AÇÕES EM TESOURARIA; Data-base:30/10/2026",
+                "record_id": "d8a49e232425af2df74c40d0b099c7c2c579b1b569caedae2ceee96384f0959a",
+                "capital_document_id": "RI-AUTOMOB-CAPITAL-20261030",
+                "source_reference": "2026-10-30"
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+                "location": "issuer/automob_capital.html, quadro COMPOSIÇÃO ACIONÁRIA / ON; linhas TOTAL DE AÇÕES e AÇÕES EM TESOURARIA; Data-base:30/10/2026",
+                "record_id": "d8a49e232425af2df74c40d0b099c7c2c579b1b569caedae2ceee96384f0959a",
+                "capital_document_id": "RI-AUTOMOB-CAPITAL-20261030",
+                "source_reference": "2026-10-30"
+              }
+            ],
+            "price": 10.550000190734863,
+            "price_date": "2026-11-13",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/AMOB3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "AMOB3",
+              "symbol": "AMOB3.SA",
+              "date": "2026-11-13",
+              "price": 10.550000190734863,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-15T03:01:49.096627+00:00",
+              "source": "https://finance.yahoo.com/quote/AMOB3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "10.550000190734863",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-15",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-16",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-15",
+              "session_end_at": "2026-11-13T17:00:00-03:00",
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "be5957ee77f98edf85abf743fcbb67acb71a4d7d9aba27907fde1a0da6d5fee1",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\be5957ee77f98edf85abf743fcbb67acb71a4d7d9aba27907fde1a0da6d5fee1_1794711709398005300.json.gz",
+              "snapshot_sha256": "251c7a16549301d189b508489e884c8249d0d674024b19635a858993c8421c44",
+              "from_cache": true,
+              "requested_date": "2026-11-15",
+              "valuation_mode": "latest"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [
+              {
+                "ticker": "AMOB3",
+                "symbol": "AMOB3.SA",
+                "date": "2026-11-13",
+                "price": 10.550000190734863,
+                "currency": "BRL",
+                "adjusted": "false",
+                "provider": "yfinance",
+                "collected_at": "2026-11-14T01:57:46.651526+00:00",
+                "source": "https://finance.yahoo.com/quote/AMOB3.SA/history/",
+                "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+                "yahoo_close": "10.550000190734863",
+                "split_factor_after_quote": "1",
+                "split_reconciliation_complete": true,
+                "adjustment_basis": "reconstructed_trade_date",
+                "events_observed_through": "2026-11-13",
+                "params": {
+                  "start": "2026-10-30",
+                  "end": "2026-11-14",
+                  "interval": "1d",
+                  "auto_adjust": false,
+                  "back_adjust": false,
+                  "actions": true,
+                  "repair": false,
+                  "keepna": true,
+                  "rounding": false,
+                  "prepost": false,
+                  "timeout": 15
+                },
+                "ingestion_mode": "provider",
+                "exchange_timezone": "America/Sao_Paulo",
+                "collection_local_date": "2026-11-13",
+                "session_end_at": "2026-11-13T17:00:00-03:00",
+                "session_completed": true,
+                "library_version": "1.8.0",
+                "query_id": "702be8d0d37ecbd04b80962110133a662a54bf4ac306d23fe60cb11d78c7b550",
+                "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\702be8d0d37ecbd04b80962110133a662a54bf4ac306d23fe60cb11d78c7b550_1794621466873270300.json.gz",
+                "snapshot_sha256": "b88eed54d50cf6bdaa7ec5cf9ca73ab227d5d4389a1708d2eca9820c4017ae3a",
+                "from_cache": false,
+                "requested_date": "2026-11-13",
+                "valuation_mode": "latest"
+              }
+            ],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "35654688000108",
+            "document_id": "155654",
+            "reference": "2025-12-31",
+            "version": "1",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "37886057",
+            "treasury": "0",
+            "scale": "1",
+            "precision": "exact_override",
+            "scenario": "latest",
+            "position_date": "2026-10-30",
+            "valid_from": "2026-10-30",
+            "valid_to": "2026-10-30",
+            "position_basis": "period_end",
+            "capital_document_id": "RI-AUTOMOB-CAPITAL-20261030",
+            "capital_document_type": "RI_HTML",
+            "capital_document_version": "snapshot_20261114T022428Z",
+            "source_reference": "2026-10-30",
+            "source": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+            "location": "issuer/automob_capital.html, quadro COMPOSIÇÃO ACIONÁRIA / ON; linhas TOTAL DE AÇÕES e AÇÕES EM TESOURARIA; Data-base:30/10/2026",
+            "reconciliation_reason": "Quadro oficial do RI apresenta explicitamente total ON e tesouraria ON em30/10/2026; possui identidade própria de snapshot. O ITR161955 refere-se a30/09 e não é usado como identificador desta posição de outubro. A data de coleta não prolonga a data-base. Posição independente para o denominador; FCO/CAPEX anuais e raw anual permanecem inalterados; nenhuma vigência posterior é inferida.",
+            "unit_evidence": {
+              "method": "official_html_position",
+              "source_document": {
+                "cnpj": "35654688000108",
+                "cvm": "027707",
+                "document_id": "RI-AUTOMOB-CAPITAL-20261030",
+                "type": "RI_HTML",
+                "reference": "2026-10-30",
+                "version": "snapshot_20261114T022428Z"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "37886057",
+                "QT_ACAO_ORDIN_TESOURO": "0"
+              },
+              "provenance": {
+                "html_sha256": "fc670bd1c39017cb7bf83744af002604e54497eada607ed729f84af6a1a43a5c",
+                "quantity_unit": "número de ações",
+                "table_rows": [
+                  [
+                    "COMPOSIÇÃO ACIONÁRIA",
+                    "ON",
+                    "%"
+                  ],
+                  [
+                    "SIMPAR S.A*",
+                    "27.182.925",
+                    "71,7%"
+                  ],
+                  [
+                    "JSP HOLDING S.A",
+                    "272.619",
+                    "0,7%"
+                  ],
+                  [
+                    "DIRETORES E C.A",
+                    "96.833",
+                    "0,3%"
+                  ],
+                  [
+                    "AÇÕES EM CIRCULAÇÃO",
+                    "10.333.680",
+                    "27,3%"
+                  ],
+                  [
+                    "EQUINOX PARTNERS INVESTMENT MANAGEMENT, LLC",
+                    "3.478.784",
+                    "9,2%"
+                  ],
+                  [
+                    "FOURTH SAIL CAPITAL US LP",
+                    "1.983.848",
+                    "5,2%"
+                  ],
+                  [
+                    "AÇÕES EM TESOURARIA",
+                    "0",
+                    "0,0%"
+                  ],
+                  [
+                    "TOTAL DE AÇÕES",
+                    "37.886.057",
+                    "100,0%"
+                  ]
+                ],
+                "date_label": "30/10/2026",
+                "source_identity": "RI oficial AUTOMOB, composição acionária",
+                "related_itr_document_id": "161955",
+                "html_text_sha256": "cb3f8cd28f048135a16e17702e53fd2636a7a25c591a3b39718aae18b2a3bcc7"
+              },
+              "html_text_file": "proofs/capital_html_35654688000108.txt",
+              "source_file": "issuer/automob_capital.html",
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "review_group": "stage6",
+            "capital_record_id": "d8a49e232425af2df74c40d0b099c7c2c579b1b569caedae2ceee96384f0959a"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2026-10-30",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31",
+              "2026-09-30",
+              "2026-10-30"
+            ],
+            "records": [
+              {
+                "cnpj": "35654688000108",
+                "document_id": "155654",
+                "reference": "2025-12-31",
+                "version": "1",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "37886057",
+                "treasury": "0",
+                "scale": "1",
+                "precision": "exact_override",
+                "scenario": "latest",
+                "position_date": "2026-10-30",
+                "valid_from": "2026-10-30",
+                "valid_to": "2026-10-30",
+                "position_basis": "period_end",
+                "capital_document_id": "RI-AUTOMOB-CAPITAL-20261030",
+                "capital_document_type": "RI_HTML",
+                "capital_document_version": "snapshot_20261114T022428Z",
+                "source_reference": "2026-10-30",
+                "source": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+                "location": "issuer/automob_capital.html, quadro COMPOSIÇÃO ACIONÁRIA / ON; linhas TOTAL DE AÇÕES e AÇÕES EM TESOURARIA; Data-base:30/10/2026",
+                "reconciliation_reason": "Quadro oficial do RI apresenta explicitamente total ON e tesouraria ON em30/10/2026; possui identidade própria de snapshot. O ITR161955 refere-se a30/09 e não é usado como identificador desta posição de outubro. A data de coleta não prolonga a data-base. Posição independente para o denominador; FCO/CAPEX anuais e raw anual permanecem inalterados; nenhuma vigência posterior é inferida.",
+                "unit_evidence": {
+                  "method": "official_html_position",
+                  "source_document": {
+                    "cnpj": "35654688000108",
+                    "cvm": "027707",
+                    "document_id": "RI-AUTOMOB-CAPITAL-20261030",
+                    "type": "RI_HTML",
+                    "reference": "2026-10-30",
+                    "version": "snapshot_20261114T022428Z"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "37886057",
+                    "QT_ACAO_ORDIN_TESOURO": "0"
+                  },
+                  "provenance": {
+                    "html_sha256": "fc670bd1c39017cb7bf83744af002604e54497eada607ed729f84af6a1a43a5c",
+                    "quantity_unit": "número de ações",
+                    "table_rows": [
+                      [
+                        "COMPOSIÇÃO ACIONÁRIA",
+                        "ON",
+                        "%"
+                      ],
+                      [
+                        "SIMPAR S.A*",
+                        "27.182.925",
+                        "71,7%"
+                      ],
+                      [
+                        "JSP HOLDING S.A",
+                        "272.619",
+                        "0,7%"
+                      ],
+                      [
+                        "DIRETORES E C.A",
+                        "96.833",
+                        "0,3%"
+                      ],
+                      [
+                        "AÇÕES EM CIRCULAÇÃO",
+                        "10.333.680",
+                        "27,3%"
+                      ],
+                      [
+                        "EQUINOX PARTNERS INVESTMENT MANAGEMENT, LLC",
+                        "3.478.784",
+                        "9,2%"
+                      ],
+                      [
+                        "FOURTH SAIL CAPITAL US LP",
+                        "1.983.848",
+                        "5,2%"
+                      ],
+                      [
+                        "AÇÕES EM TESOURARIA",
+                        "0",
+                        "0,0%"
+                      ],
+                      [
+                        "TOTAL DE AÇÕES",
+                        "37.886.057",
+                        "100,0%"
+                      ]
+                    ],
+                    "date_label": "30/10/2026",
+                    "source_identity": "RI oficial AUTOMOB, composição acionária",
+                    "related_itr_document_id": "161955",
+                    "html_text_sha256": "cb3f8cd28f048135a16e17702e53fd2636a7a25c591a3b39718aae18b2a3bcc7"
+                  },
+                  "html_text_file": "proofs/capital_html_35654688000108.txt",
+                  "source_file": "issuer/automob_capital.html",
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "review_group": "stage6",
+                "capital_record_id": "d8a49e232425af2df74c40d0b099c7c2c579b1b569caedae2ceee96384f0959a"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "d8a49e232425af2df74c40d0b099c7c2c579b1b569caedae2ceee96384f0959a"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2026-10-30",
+            "position_valid_to": "2026-10-30"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "latest",
+        "valuation_date": "2026-11-15",
+        "position_date": "2026-10-30",
+        "position_valid_to": "2026-10-30",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+        "capital_scale_sources": [
+          {
+            "source": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+            "location": "issuer/automob_capital.html, quadro COMPOSIÇÃO ACIONÁRIA / ON; linhas TOTAL DE AÇÕES e AÇÕES EM TESOURARIA; Data-base:30/10/2026",
+            "record_id": "d8a49e232425af2df74c40d0b099c7c2c579b1b569caedae2ceee96384f0959a"
+          }
+        ],
+        "capital_scale_basis": "documented_sources_agree_on_units",
+        "exact_capital_override": {
+          "source": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+          "location": "issuer/automob_capital.html, quadro COMPOSIÇÃO ACIONÁRIA / ON; linhas TOTAL DE AÇÕES e AÇÕES EM TESOURARIA; Data-base:30/10/2026",
+          "reason": "Quadro oficial do RI apresenta explicitamente total ON e tesouraria ON em30/10/2026; possui identidade própria de snapshot. O ITR161955 refere-se a30/09 e não é usado como identificador desta posição de outubro. A data de coleta não prolonga a data-base. Posição independente para o denominador; FCO/CAPEX anuais e raw anual permanecem inalterados; nenhuma vigência posterior é inferida.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "37886057",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "37886057",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          }
+        },
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "AMOB3",
+            "from_date": "2026-10-30",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "AMOB3",
+            "from_date": "2026-10-30",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price",
+            "verified": false,
+            "mode": "missing",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2026-10-30",
+          "2026-11-13"
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "valuation_state": "partial",
+      "reconstruction_state": "complete",
+      "component_coverage": {
+        "expected_classes": 1,
+        "valued_classes": 1,
+        "invalid_component": false
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "capital_reconciliation": {
+        "raw": [
+          {
+            "CNPJ_CIA": "35.654.688/0001-08",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "AUTOMOB PARTICIPAÇÕES S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "37886057",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "37886057",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          }
+        ],
+        "exact_totals": {
+          "ON": [
+            37886057,
+            0
+          ],
+          "PN": [
+            0,
+            0
+          ]
+        },
+        "review": {
+          "source": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+          "location": "issuer/automob_capital.html, quadro COMPOSIÇÃO ACIONÁRIA / ON; linhas TOTAL DE AÇÕES e AÇÕES EM TESOURARIA; Data-base:30/10/2026",
+          "reason": "Quadro oficial do RI apresenta explicitamente total ON e tesouraria ON em30/10/2026; possui identidade própria de snapshot. O ITR161955 refere-se a30/09 e não é usado como identificador desta posição de outubro. A data de coleta não prolonga a data-base. Posição independente para o denominador; FCO/CAPEX anuais e raw anual permanecem inalterados; nenhuma vigência posterior é inferida.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "37886057",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "37886057",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          }
+        }
+      },
+      "partial_value_exact": "399697908.576191891505191",
+      "valuation_date": "2026-11-15",
+      "position_date": "2026-10-30",
+      "quote_dates": [
+        "2026-11-13"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "date_audit": [
+        {
+          "cnpj": "35654688000108",
+          "class_id": "ON",
+          "ticker": "AMOB3",
+          "requested_date": "2026-11-15",
+          "quote_requested_date": "2026-11-15",
+          "effective_quote_date": "2026-11-13",
+          "collected_at": "2026-11-15T03:01:49.096627+00:00",
+          "collected_at_local": "2026-11-15T00:01:49.096627-03:00",
+          "collected_after_run_started": false,
+          "provider": "yfinance",
+          "quote_from_cache": true,
+          "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\be5957ee77f98edf85abf743fcbb67acb71a4d7d9aba27907fde1a0da6d5fee1_1794711709398005300.json.gz",
+          "snapshot_sha256": "251c7a16549301d189b508489e884c8249d0d674024b19635a858993c8421c44",
+          "requested_in_collection": true,
+          "same_collection": true,
+          "latest_attempt_status": "ok",
+          "latest_attempt_collected_at": "2026-11-15T03:01:49.096627+00:00",
+          "freshness_status": "prior_close_after_refresh",
+          "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+        }
+      ],
+      "source_research": [
+        {
+          "cnpj": "35654688000108",
+          "scenario": "latest",
+          "document_id": "155654",
+          "reference": "2025-12-31",
+          "version": "1",
+          "status": "partial",
+          "checked_at": "2026-11-15T11:28:09.046532+00:00",
+          "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+          "missing_information": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ],
+          "supporting_sources": [
+            {
+              "cnpj": "35654688000108",
+              "ipe": {
+                "CNPJ_Companhia": "35.654.688/0001-08",
+                "Nome_Companhia": "AUTOMOB PARTICIPAÇÕES S.A.",
+                "Codigo_CVM": "27707",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Consolidada",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-10",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "027707IPE011020260140377172-86",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587128&numSequencia=1111834&numVersao=1",
+                "cnpj": "35654688000108"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587128&numSequencia=1111834&numVersao=1",
+              "started_at": "2026-11-15T11:07:40.286692+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587128&numSequencia=1111834&numVersao=1",
+                  "status": 200,
+                  "bytes": 151603,
+                  "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111834_v1_8ea71a2c1886.pdf",
+                  "sha256": "8ea71a2c18865bebbe00d6add8d80cee5784ca2fd5e3aed96928c646b311cb18",
+                  "collected_at": "2026-11-15T11:07:40.990597+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111834_v1_8ea71a2c1886.pdf",
+              "sha256": "8ea71a2c18865bebbe00d6add8d80cee5784ca2fd5e3aed96928c646b311cb18",
+              "status": "retrieved",
+              "pages": 6,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/35654688000108_1111834_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:41.084409+00:00"
+            },
+            {
+              "cnpj": "35654688000108",
+              "ipe": {
+                "CNPJ_Companhia": "35.654.688/0001-08",
+                "Nome_Companhia": "AUTOMOB PARTICIPAÇÕES S.A.",
+                "Codigo_CVM": "27707",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-10",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "027707IPE011020260147960670-48",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587124&numSequencia=1111830&numVersao=1",
+                "cnpj": "35654688000108"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587124&numSequencia=1111830&numVersao=1",
+              "started_at": "2026-11-15T11:07:40.372880+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587124&numSequencia=1111830&numVersao=1",
+                  "status": 200,
+                  "bytes": 26935,
+                  "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111830_v1_bb0229c26cd8.pdf",
+                  "sha256": "bb0229c26cd8d16292515bb941a68bd7ea986b4c62b46c307d13669668ea25c6",
+                  "collected_at": "2026-11-15T11:07:40.780254+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111830_v1_bb0229c26cd8.pdf",
+              "sha256": "bb0229c26cd8d16292515bb941a68bd7ea986b4c62b46c307d13669668ea25c6",
+              "status": "retrieved",
+              "pages": 1,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/35654688000108_1111830_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:40.802617+00:00"
+            }
+          ],
+          "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+          "active_market_records_modified": false
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "AMOB3",
+            "ticker_original": "AMOB3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 161022, referência 2026-01-01, versão 2"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2024-11-27",
+            "DT_CANCEL": "",
+            "DT_REG": "2024-11-27",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2024-09-24"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": null,
+    "valuation_mode": "latest",
+    "scenario": "latest",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [
+      "quantidades_de_posicao_posterior_com_fonte_propria"
+    ],
+    "tickers": [
+      "AMOB3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": null
+  },
+  "requirements": {
+    "cnpj": "35654688000108",
+    "cvm": "027707",
+    "name": "AUTOMOB PARTICIPAÇÕES S.A.",
+    "scenario": "latest",
+    "valuation_date": "2026-11-15",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "35654688000108",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "AUTOMOB PARTICIPAÇÕES S.A.",
+      "CD_CVM": "027707",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155654",
+      "DT_RECEB": "2026-03-24",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155654",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "027707"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": 1089712000.0,
+    "capex": 357443000.0,
+    "fcf": 732269000.0,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": true,
+    "accounting_status": "validated",
+    "accounting_issues": [],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "1089712.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 1089712000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "-377136.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -377136000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Aporte de capital em controladas",
+        "raw_value": "-19693.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -19693000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.02",
+        "description": "Adições ao ativo imobilizado",
+        "raw_value": "-357443.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -357443000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 357443000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.03",
+        "description": "Dividendos e juros sobre capital próprio recebidos",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.04",
+        "description": "Aquisição de empresas, líquido de caixa",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.05",
+        "description": "Investimento em títulos, valores mobiliários e aplicações financeiras",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.06",
+        "description": "Adições ao ativo intangível",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.07",
+        "description": "Reorganização societária",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.03.13",
+        "description": "Amortização de empréstimos e financiamentos, arrendamentos, debêntures e floor plan",
+        "raw_value": "-445685.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -445685000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Arrendamento não incorporado automaticamente",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "AMOB3",
+            "ticker_original": "AMOB3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 161022, referência 2026-01-01, versão 2"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2024-11-27",
+            "DT_CANCEL": "",
+            "DT_REG": "2024-11-27",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2024-09-24"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "events",
+    "valuation_state": "partial",
+    "reconstruction_state": "complete",
+    "component_coverage": {
+      "expected_classes": 1,
+      "valued_classes": 1,
+      "invalid_component": false
+    },
+    "accounting_observations": [
+      {
+        "code": "6.02.03",
+        "description": "Dividendos e juros sobre capital próprio recebidos",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.04",
+        "description": "Aquisição de empresas, líquido de caixa",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.05",
+        "description": "Investimento em títulos, valores mobiliários e aplicações financeiras",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.06",
+        "description": "Adições ao ativo intangível",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "include",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC"
+      },
+      {
+        "code": "6.02.07",
+        "description": "Reorganização societária",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      }
+    ],
+    "accounting_observation_count": 5,
+    "accounting_blocking_item_count": 0,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": true,
+      "identity": true,
+      "quantities": true,
+      "prices": true,
+      "events": false,
+      "capital_date": false
+    },
+    "scale_valid": true,
+    "capital_scale": 1.0,
+    "capital_position_date": "2026-10-30",
+    "capital_valid_to": "2026-10-30",
+    "capital_scale_sources": [
+      {
+        "source": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+        "location": "issuer/automob_capital.html, quadro COMPOSIÇÃO ACIONÁRIA / ON; linhas TOTAL DE AÇÕES e AÇÕES EM TESOURARIA; Data-base:30/10/2026",
+        "record_id": "d8a49e232425af2df74c40d0b099c7c2c579b1b569caedae2ceee96384f0959a"
+      }
+    ],
+    "capital_scale_basis": "documented_sources_agree_on_units",
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2026-10-30",
+        "position_valid_to": "2026-10-30"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "35.654.688/0001-08",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "AUTOMOB PARTICIPAÇÕES S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "37886057",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "37886057",
+        "QT_ACAO_ORDIN_TESOURO": "0",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "0"
+      }
+    ],
+    "capital_reconciliation": {
+      "raw": [
+        {
+          "CNPJ_CIA": "35.654.688/0001-08",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "AUTOMOB PARTICIPAÇÕES S.A.",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "37886057",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "37886057",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        }
+      ],
+      "exact_totals": {
+        "ON": [
+          37886057,
+          0
+        ],
+        "PN": [
+          0,
+          0
+        ]
+      },
+      "review": {
+        "source": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+        "location": "issuer/automob_capital.html, quadro COMPOSIÇÃO ACIONÁRIA / ON; linhas TOTAL DE AÇÕES e AÇÕES EM TESOURARIA; Data-base:30/10/2026",
+        "reason": "Quadro oficial do RI apresenta explicitamente total ON e tesouraria ON em30/10/2026; possui identidade própria de snapshot. O ITR161955 refere-se a30/09 e não é usado como identificador desta posição de outubro. A data de coleta não prolonga a data-base. Posição independente para o denominador; FCO/CAPEX anuais e raw anual permanecem inalterados; nenhuma vigência posterior é inferida.",
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "37886057",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "37886057",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        }
+      }
+    },
+    "assets": [
+      {
+        "cnpj": "35654688000108",
+        "cvm": "027707",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "AMOB3",
+        "ticker_original": "AMOB3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "149675",
+        "source_reference": "2025-01-01",
+        "source_version": "5",
+        "source_trading_from": "2024-12-16",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 149675, referência 2025-01-01, versão 5",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "35654688000108",
+        "cvm": "027707",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "AMOB3",
+        "ticker_original": "AMOB3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "161022",
+        "source_reference": "2026-01-01",
+        "source_version": "2",
+        "source_trading_from": "2024-12-16",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 161022, referência 2026-01-01, versão 2",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "35654688000108",
+        "cvm": "027707",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "AMOB3",
+        "ticker_original": "AMOB3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "161022",
+        "source_reference": "2026-01-01",
+        "source_version": "2",
+        "source_trading_from": "2024-12-16",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 161022, referência 2026-01-01, versão 2",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "AMOB3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "identity_conflict": false,
+        "issued": "37886057",
+        "issued_exact": "37886057",
+        "treasury": "0",
+        "treasury_exact": "0",
+        "outstanding": 37886057,
+        "outstanding_exact": "37886057",
+        "precision": "exact_override",
+        "quantity_source": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+        "quantity_location": "issuer/automob_capital.html, quadro COMPOSIÇÃO ACIONÁRIA / ON; linhas TOTAL DE AÇÕES e AÇÕES EM TESOURARIA; Data-base:30/10/2026",
+        "position_date": "2026-10-30",
+        "position_valid_to": "2026-10-30",
+        "position_basis": "period_end",
+        "position_time": null,
+        "position_timezone": null,
+        "price": 10.550000190734863,
+        "price_date": "2026-11-13",
+        "price_provider": "yfinance",
+        "price_source": "https://finance.yahoo.com/quote/AMOB3.SA/history/",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": "399697908.576191891505191",
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": "2026-11-15",
+        "quote_collected_at": "2026-11-15T03:01:49.096627+00:00",
+        "adjustment_basis": "reconstructed_trade_date",
+        "unit_evidence": {
+          "method": "official_html_position",
+          "source_document": {
+            "cnpj": "35654688000108",
+            "cvm": "027707",
+            "document_id": "RI-AUTOMOB-CAPITAL-20261030",
+            "type": "RI_HTML",
+            "reference": "2026-10-30",
+            "version": "snapshot_20261114T022428Z"
+          },
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "37886057",
+            "QT_ACAO_ORDIN_TESOURO": "0"
+          },
+          "provenance": {
+            "html_sha256": "fc670bd1c39017cb7bf83744af002604e54497eada607ed729f84af6a1a43a5c",
+            "quantity_unit": "número de ações",
+            "table_rows": [
+              [
+                "COMPOSIÇÃO ACIONÁRIA",
+                "ON",
+                "%"
+              ],
+              [
+                "SIMPAR S.A*",
+                "27.182.925",
+                "71,7%"
+              ],
+              [
+                "JSP HOLDING S.A",
+                "272.619",
+                "0,7%"
+              ],
+              [
+                "DIRETORES E C.A",
+                "96.833",
+                "0,3%"
+              ],
+              [
+                "AÇÕES EM CIRCULAÇÃO",
+                "10.333.680",
+                "27,3%"
+              ],
+              [
+                "EQUINOX PARTNERS INVESTMENT MANAGEMENT, LLC",
+                "3.478.784",
+                "9,2%"
+              ],
+              [
+                "FOURTH SAIL CAPITAL US LP",
+                "1.983.848",
+                "5,2%"
+              ],
+              [
+                "AÇÕES EM TESOURARIA",
+                "0",
+                "0,0%"
+              ],
+              [
+                "TOTAL DE AÇÕES",
+                "37.886.057",
+                "100,0%"
+              ]
+            ],
+            "date_label": "30/10/2026",
+            "source_identity": "RI oficial AUTOMOB, composição acionária",
+            "related_itr_document_id": "161955",
+            "html_text_sha256": "cb3f8cd28f048135a16e17702e53fd2636a7a25c591a3b39718aae18b2a3bcc7"
+          },
+          "html_text_file": "proofs/capital_html_35654688000108.txt",
+          "source_file": "issuer/automob_capital.html",
+          "role": "market_capital_position_only",
+          "numerator_changed": false
+        },
+        "position_records": [
+          {
+            "cnpj": "35654688000108",
+            "document_id": "155654",
+            "reference": "2025-12-31",
+            "version": "1",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "37886057",
+            "treasury": "0",
+            "scale": "1",
+            "precision": "exact_override",
+            "scenario": "latest",
+            "position_date": "2026-10-30",
+            "valid_from": "2026-10-30",
+            "valid_to": "2026-10-30",
+            "position_basis": "period_end",
+            "capital_document_id": "RI-AUTOMOB-CAPITAL-20261030",
+            "capital_document_type": "RI_HTML",
+            "capital_document_version": "snapshot_20261114T022428Z",
+            "source_reference": "2026-10-30",
+            "source": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+            "location": "issuer/automob_capital.html, quadro COMPOSIÇÃO ACIONÁRIA / ON; linhas TOTAL DE AÇÕES e AÇÕES EM TESOURARIA; Data-base:30/10/2026",
+            "reconciliation_reason": "Quadro oficial do RI apresenta explicitamente total ON e tesouraria ON em30/10/2026; possui identidade própria de snapshot. O ITR161955 refere-se a30/09 e não é usado como identificador desta posição de outubro. A data de coleta não prolonga a data-base. Posição independente para o denominador; FCO/CAPEX anuais e raw anual permanecem inalterados; nenhuma vigência posterior é inferida.",
+            "unit_evidence": {
+              "method": "official_html_position",
+              "source_document": {
+                "cnpj": "35654688000108",
+                "cvm": "027707",
+                "document_id": "RI-AUTOMOB-CAPITAL-20261030",
+                "type": "RI_HTML",
+                "reference": "2026-10-30",
+                "version": "snapshot_20261114T022428Z"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "37886057",
+                "QT_ACAO_ORDIN_TESOURO": "0"
+              },
+              "provenance": {
+                "html_sha256": "fc670bd1c39017cb7bf83744af002604e54497eada607ed729f84af6a1a43a5c",
+                "quantity_unit": "número de ações",
+                "table_rows": [
+                  [
+                    "COMPOSIÇÃO ACIONÁRIA",
+                    "ON",
+                    "%"
+                  ],
+                  [
+                    "SIMPAR S.A*",
+                    "27.182.925",
+                    "71,7%"
+                  ],
+                  [
+                    "JSP HOLDING S.A",
+                    "272.619",
+                    "0,7%"
+                  ],
+                  [
+                    "DIRETORES E C.A",
+                    "96.833",
+                    "0,3%"
+                  ],
+                  [
+                    "AÇÕES EM CIRCULAÇÃO",
+                    "10.333.680",
+                    "27,3%"
+                  ],
+                  [
+                    "EQUINOX PARTNERS INVESTMENT MANAGEMENT, LLC",
+                    "3.478.784",
+                    "9,2%"
+                  ],
+                  [
+                    "FOURTH SAIL CAPITAL US LP",
+                    "1.983.848",
+                    "5,2%"
+                  ],
+                  [
+                    "AÇÕES EM TESOURARIA",
+                    "0",
+                    "0,0%"
+                  ],
+                  [
+                    "TOTAL DE AÇÕES",
+                    "37.886.057",
+                    "100,0%"
+                  ]
+                ],
+                "date_label": "30/10/2026",
+                "source_identity": "RI oficial AUTOMOB, composição acionária",
+                "related_itr_document_id": "161955",
+                "html_text_sha256": "cb3f8cd28f048135a16e17702e53fd2636a7a25c591a3b39718aae18b2a3bcc7"
+              },
+              "html_text_file": "proofs/capital_html_35654688000108.txt",
+              "source_file": "issuer/automob_capital.html",
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "review_group": "stage6",
+            "capital_record_id": "d8a49e232425af2df74c40d0b099c7c2c579b1b569caedae2ceee96384f0959a"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": "2026-10-30",
+        "capital_document_id": "RI-AUTOMOB-CAPITAL-20261030",
+        "capital_document_type": "RI_HTML",
+        "capital_document_version": "snapshot_20261114T022428Z",
+        "position_sources": [
+          {
+            "source": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+            "location": "issuer/automob_capital.html, quadro COMPOSIÇÃO ACIONÁRIA / ON; linhas TOTAL DE AÇÕES e AÇÕES EM TESOURARIA; Data-base:30/10/2026",
+            "record_id": "d8a49e232425af2df74c40d0b099c7c2c579b1b569caedae2ceee96384f0959a",
+            "capital_document_id": "RI-AUTOMOB-CAPITAL-20261030",
+            "source_reference": "2026-10-30"
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/",
+            "location": "issuer/automob_capital.html, quadro COMPOSIÇÃO ACIONÁRIA / ON; linhas TOTAL DE AÇÕES e AÇÕES EM TESOURARIA; Data-base:30/10/2026",
+            "record_id": "d8a49e232425af2df74c40d0b099c7c2c579b1b569caedae2ceee96384f0959a",
+            "capital_document_id": "RI-AUTOMOB-CAPITAL-20261030",
+            "source_reference": "2026-10-30"
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": "ok"
+      }
+    ],
+    "quote_dates": [
+      "2026-11-13"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [],
+    "events": {
+      "verified": false,
+      "reason": null,
+      "source": null,
+      "interval": null,
+      "required_interval": [
+        "2026-10-30",
+        "2026-11-13"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "AMOB3",
+          "position_date": "2026-10-30",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2026-10-30",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "AMOB3",
+          "from_date": "2026-10-30",
+          "to_date": "2026-11-13",
+          "quote_date_basis": "class_price",
+          "verified": false,
+          "mode": "missing",
+          "reviews": [],
+          "capital_invariance_verified": false,
+          "capital_invariance_reviews": []
+        }
+      ],
+      "location": null,
+      "reviews": []
+    },
+    "missing_evidence": [
+      {
+        "requirement": "events",
+        "code": "eventos_societarios_nao_verificados",
+        "class_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "AMOB3",
+            "position_date": "2026-10-30",
+            "quote_date": "2026-11-13",
+            "required_interval": [
+              "2026-10-30",
+              "2026-11-13"
+            ],
+            "direction": "forward",
+            "needs_reconciliation": true
+          }
+        ],
+        "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+      },
+      {
+        "requirement": "capital_date",
+        "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+        "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+      },
+      {
+        "requirement": "capital_date",
+        "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+        "origin": "source_research"
+      },
+      {
+        "requirement": "events",
+        "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+        "origin": "source_research"
+      }
+    ],
+    "source_research": [
+      {
+        "cnpj": "35654688000108",
+        "scenario": "latest",
+        "document_id": "155654",
+        "reference": "2025-12-31",
+        "version": "1",
+        "status": "partial",
+        "checked_at": "2026-11-15T11:28:09.046532+00:00",
+        "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+        "missing_information": [
+          {
+            "requirement": "capital_date",
+            "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+          },
+          {
+            "requirement": "events",
+            "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+          }
+        ],
+        "supporting_sources": [
+          {
+            "cnpj": "35654688000108",
+            "ipe": {
+              "CNPJ_Companhia": "35.654.688/0001-08",
+              "Nome_Companhia": "AUTOMOB PARTICIPAÇÕES S.A.",
+              "Codigo_CVM": "27707",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Consolidada",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-10",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "027707IPE011020260140377172-86",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587128&numSequencia=1111834&numVersao=1",
+              "cnpj": "35654688000108"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587128&numSequencia=1111834&numVersao=1",
+            "started_at": "2026-11-15T11:07:40.286692+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587128&numSequencia=1111834&numVersao=1",
+                "status": 200,
+                "bytes": 151603,
+                "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111834_v1_8ea71a2c1886.pdf",
+                "sha256": "8ea71a2c18865bebbe00d6add8d80cee5784ca2fd5e3aed96928c646b311cb18",
+                "collected_at": "2026-11-15T11:07:40.990597+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111834_v1_8ea71a2c1886.pdf",
+            "sha256": "8ea71a2c18865bebbe00d6add8d80cee5784ca2fd5e3aed96928c646b311cb18",
+            "status": "retrieved",
+            "pages": 6,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/35654688000108_1111834_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:41.084409+00:00"
+          },
+          {
+            "cnpj": "35654688000108",
+            "ipe": {
+              "CNPJ_Companhia": "35.654.688/0001-08",
+              "Nome_Companhia": "AUTOMOB PARTICIPAÇÕES S.A.",
+              "Codigo_CVM": "27707",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-10",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "027707IPE011020260147960670-48",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587124&numSequencia=1111830&numVersao=1",
+              "cnpj": "35654688000108"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587124&numSequencia=1111830&numVersao=1",
+            "started_at": "2026-11-15T11:07:40.372880+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587124&numSequencia=1111830&numVersao=1",
+                "status": 200,
+                "bytes": 26935,
+                "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111830_v1_bb0229c26cd8.pdf",
+                "sha256": "bb0229c26cd8d16292515bb941a68bd7ea986b4c62b46c307d13669668ea25c6",
+                "collected_at": "2026-11-15T11:07:40.780254+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111830_v1_bb0229c26cd8.pdf",
+            "sha256": "bb0229c26cd8d16292515bb941a68bd7ea986b4c62b46c307d13669668ea25c6",
+            "status": "retrieved",
+            "pages": 1,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/35654688000108_1111830_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:40.802617+00:00"
+          }
+        ],
+        "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+        "active_market_records_modified": false
+      }
+    ],
+    "quote_date_audit": [
+      {
+        "cnpj": "35654688000108",
+        "class_id": "ON",
+        "ticker": "AMOB3",
+        "requested_date": "2026-11-15",
+        "quote_requested_date": "2026-11-15",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-15T03:01:49.096627+00:00",
+        "collected_at_local": "2026-11-15T00:01:49.096627-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": true,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\be5957ee77f98edf85abf743fcbb67acb71a4d7d9aba27907fde1a0da6d5fee1_1794711709398005300.json.gz",
+        "snapshot_sha256": "251c7a16549301d189b508489e884c8249d0d674024b19635a858993c8421c44",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-15T03:01:49.096627+00:00",
+        "freshness_status": "prior_close_after_refresh",
+        "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+      }
+    ],
+    "market_cap": null,
+    "partial_value": 399697908.5761919,
+    "yield_percent": null,
+    "supplier_estimates": [],
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [
+      "quantidades_de_posicao_posterior_com_fonte_propria"
+    ]
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false,
+  "stage10_supplementary_research": [
+    {
+      "cnpj": "35654688000108",
+      "name": "AUTOMOB PARTICIPAÇÕES S.A.",
+      "run_id": "20261115T034006_58923370",
+      "annual_document": {
+        "CNPJ_CIA": "35654688000108",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "AUTOMOB PARTICIPAÇÕES S.A.",
+        "CD_CVM": "027707",
+        "CATEG_DOC": "DFP",
+        "ID_DOC": "155654",
+        "DT_RECEB": "2026-03-24",
+        "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155654",
+        "archive": "dfp_cia_aberta_2025.zip",
+        "selection_issues": [],
+        "cvm_codes_observed": [
+          "027707"
+        ],
+        "exercise": "2025",
+        "older_reference_restatement": false
+      },
+      "fcf": 732269000.0,
+      "requested_date": "2026-11-15",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "AMOB3",
+          "issued": "37886057",
+          "treasury": "0",
+          "position_date": "2026-10-30",
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false
+        }
+      ],
+      "position_earliest": "2026-10-30",
+      "price_latest": "2026-11-13",
+      "monthly_reference_latest": "2026-10",
+      "monthly_documents": [
+        {
+          "CNPJ_Companhia": "35.654.688/0001-08",
+          "Nome_Companhia": "AUTOMOB PARTICIPAÇÕES S.A.",
+          "Codigo_CVM": "27707",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Consolidada",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-10",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "027707IPE011020260140377172-86",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587128&numSequencia=1111834&numVersao=1",
+          "cnpj": "35654688000108"
+        },
+        {
+          "CNPJ_Companhia": "35.654.688/0001-08",
+          "Nome_Companhia": "AUTOMOB PARTICIPAÇÕES S.A.",
+          "Codigo_CVM": "27707",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-10",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "027707IPE011020260147960670-48",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587124&numSequencia=1111830&numVersao=1",
+          "cnpj": "35654688000108"
+        }
+      ],
+      "event_documents": [],
+      "source_limitation": "Mês do formulário, entrega e aprovação não são data da quantidade. Não se afirma invariância por índice vazio; documentos ainda exigem associação, escopo e vigência.",
+      "active_records_modified": false,
+      "class_audit": [
+        {
+          "class_id": "ON",
+          "ticker": "AMOB3",
+          "annual_selected": {
+            "CNPJ_CIA": "35654688000108",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "AUTOMOB PARTICIPAÇÕES S.A.",
+            "CD_CVM": "027707",
+            "CATEG_DOC": "DFP",
+            "ID_DOC": "155654",
+            "DT_RECEB": "2026-03-24",
+            "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155654",
+            "archive": "dfp_cia_aberta_2025.zip",
+            "selection_issues": [],
+            "cvm_codes_observed": [
+              "027707"
+            ],
+            "exercise": "2025",
+            "older_reference_restatement": false
+          },
+          "baseline_issued": "37886057",
+          "baseline_treasury": "0",
+          "baseline_position_date": "2026-10-30",
+          "price_date": "2026-11-13",
+          "price": 10.550000190734863,
+          "currency": "BRL",
+          "adjusted": false,
+          "monthly_treasury": 0,
+          "monthly_position_date": "2026-10-31",
+          "monthly_source": {
+            "cnpj": "35654688000108",
+            "ipe": {
+              "CNPJ_Companhia": "35.654.688/0001-08",
+              "Nome_Companhia": "AUTOMOB PARTICIPAÇÕES S.A.",
+              "Codigo_CVM": "27707",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-10",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "027707IPE011020260147960670-48",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587124&numSequencia=1111830&numVersao=1",
+              "cnpj": "35654688000108"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587124&numSequencia=1111830&numVersao=1",
+            "started_at": "2026-11-15T11:07:40.372880+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587124&numSequencia=1111830&numVersao=1",
+                "status": 200,
+                "bytes": 26935,
+                "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111830_v1_bb0229c26cd8.pdf",
+                "sha256": "bb0229c26cd8d16292515bb941a68bd7ea986b4c62b46c307d13669668ea25c6",
+                "collected_at": "2026-11-15T11:07:40.780254+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111830_v1_bb0229c26cd8.pdf",
+            "sha256": "bb0229c26cd8d16292515bb941a68bd7ea986b4c62b46c307d13669668ea25c6",
+            "status": "retrieved",
+            "pages": 1,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/35654688000108_1111830_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:40.802617+00:00"
+          },
+          "issued_supported_by_monthly": false,
+          "monthly_covers_original_interval": false,
+          "active_market_records_modified": false,
+          "needed": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ]
+        }
+      ],
+      "monthly_issuer_forms": 1,
+      "sources": [
+        {
+          "cnpj": "35654688000108",
+          "ipe": {
+            "CNPJ_Companhia": "35.654.688/0001-08",
+            "Nome_Companhia": "AUTOMOB PARTICIPAÇÕES S.A.",
+            "Codigo_CVM": "27707",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "027707IPE011020260140377172-86",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587128&numSequencia=1111834&numVersao=1",
+            "cnpj": "35654688000108"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587128&numSequencia=1111834&numVersao=1",
+          "started_at": "2026-11-15T11:07:40.286692+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587128&numSequencia=1111834&numVersao=1",
+              "status": 200,
+              "bytes": 151603,
+              "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111834_v1_8ea71a2c1886.pdf",
+              "sha256": "8ea71a2c18865bebbe00d6add8d80cee5784ca2fd5e3aed96928c646b311cb18",
+              "collected_at": "2026-11-15T11:07:40.990597+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111834_v1_8ea71a2c1886.pdf",
+          "sha256": "8ea71a2c18865bebbe00d6add8d80cee5784ca2fd5e3aed96928c646b311cb18",
+          "status": "retrieved",
+          "pages": 6,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/35654688000108_1111834_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:41.084409+00:00"
+        },
+        {
+          "cnpj": "35654688000108",
+          "ipe": {
+            "CNPJ_Companhia": "35.654.688/0001-08",
+            "Nome_Companhia": "AUTOMOB PARTICIPAÇÕES S.A.",
+            "Codigo_CVM": "27707",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "027707IPE011020260147960670-48",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587124&numSequencia=1111830&numVersao=1",
+            "cnpj": "35654688000108"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587124&numSequencia=1111830&numVersao=1",
+          "started_at": "2026-11-15T11:07:40.372880+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587124&numSequencia=1111830&numVersao=1",
+              "status": 200,
+              "bytes": 26935,
+              "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111830_v1_bb0229c26cd8.pdf",
+              "sha256": "bb0229c26cd8d16292515bb941a68bd7ea986b4c62b46c307d13669668ea25c6",
+              "collected_at": "2026-11-15T11:07:40.780254+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111830_v1_bb0229c26cd8.pdf",
+          "sha256": "bb0229c26cd8d16292515bb941a68bd7ea986b4c62b46c307d13669668ea25c6",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/35654688000108_1111830_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:40.802617+00:00"
+        }
+      ],
+      "recent_acts": [],
+      "specific_missing": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "status": "partial_monthly_treasury",
+      "findings_limit": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "source_attempts_recorded": 2,
+      "scenario": "latest",
+      "binding": {
+        "cnpj": "35654688000108",
+        "document_id": "155654",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "35654688000108",
+          "ipe": {
+            "CNPJ_Companhia": "35.654.688/0001-08",
+            "Nome_Companhia": "AUTOMOB PARTICIPAÇÕES S.A.",
+            "Codigo_CVM": "27707",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "027707IPE011020260140377172-86",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587128&numSequencia=1111834&numVersao=1",
+            "cnpj": "35654688000108"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587128&numSequencia=1111834&numVersao=1",
+          "started_at": "2026-11-15T11:07:40.286692+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587128&numSequencia=1111834&numVersao=1",
+              "status": 200,
+              "bytes": 151603,
+              "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111834_v1_8ea71a2c1886.pdf",
+              "sha256": "8ea71a2c18865bebbe00d6add8d80cee5784ca2fd5e3aed96928c646b311cb18",
+              "collected_at": "2026-11-15T11:07:40.990597+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111834_v1_8ea71a2c1886.pdf",
+          "sha256": "8ea71a2c18865bebbe00d6add8d80cee5784ca2fd5e3aed96928c646b311cb18",
+          "status": "retrieved",
+          "pages": 6,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/35654688000108_1111834_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:41.084409+00:00"
+        },
+        {
+          "cnpj": "35654688000108",
+          "ipe": {
+            "CNPJ_Companhia": "35.654.688/0001-08",
+            "Nome_Companhia": "AUTOMOB PARTICIPAÇÕES S.A.",
+            "Codigo_CVM": "27707",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "027707IPE011020260147960670-48",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587124&numSequencia=1111830&numVersao=1",
+            "cnpj": "35654688000108"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587124&numSequencia=1111830&numVersao=1",
+          "started_at": "2026-11-15T11:07:40.372880+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587124&numSequencia=1111830&numVersao=1",
+              "status": 200,
+              "bytes": 26935,
+              "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111830_v1_bb0229c26cd8.pdf",
+              "sha256": "bb0229c26cd8d16292515bb941a68bd7ea986b4c62b46c307d13669668ea25c6",
+              "collected_at": "2026-11-15T11:07:40.780254+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111830_v1_bb0229c26cd8.pdf",
+          "sha256": "bb0229c26cd8d16292515bb941a68bd7ea986b4c62b46c307d13669668ea25c6",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/35654688000108_1111830_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:40.802617+00:00"
+        }
+      ],
+      "finding": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "report_source_sha256": "ef905ae9c57b2695ab3f63c47c1b4cb8ed09b746983fea391cc7b7302e9f6646",
+      "report_supplementary_context_only": true
+    },
+    {
+      "cnpj": "35654688000108",
+      "scenario": "latest",
+      "document_id": "155654",
+      "reference": "2025-12-31",
+      "version": "1",
+      "status": "partial",
+      "checked_at": "2026-11-15T11:28:09.046532+00:00",
+      "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "35654688000108",
+          "ipe": {
+            "CNPJ_Companhia": "35.654.688/0001-08",
+            "Nome_Companhia": "AUTOMOB PARTICIPAÇÕES S.A.",
+            "Codigo_CVM": "27707",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "027707IPE011020260140377172-86",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587128&numSequencia=1111834&numVersao=1",
+            "cnpj": "35654688000108"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587128&numSequencia=1111834&numVersao=1",
+          "started_at": "2026-11-15T11:07:40.286692+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587128&numSequencia=1111834&numVersao=1",
+              "status": 200,
+              "bytes": 151603,
+              "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111834_v1_8ea71a2c1886.pdf",
+              "sha256": "8ea71a2c18865bebbe00d6add8d80cee5784ca2fd5e3aed96928c646b311cb18",
+              "collected_at": "2026-11-15T11:07:40.990597+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111834_v1_8ea71a2c1886.pdf",
+          "sha256": "8ea71a2c18865bebbe00d6add8d80cee5784ca2fd5e3aed96928c646b311cb18",
+          "status": "retrieved",
+          "pages": 6,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/35654688000108_1111834_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:41.084409+00:00"
+        },
+        {
+          "cnpj": "35654688000108",
+          "ipe": {
+            "CNPJ_Companhia": "35.654.688/0001-08",
+            "Nome_Companhia": "AUTOMOB PARTICIPAÇÕES S.A.",
+            "Codigo_CVM": "27707",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "027707IPE011020260147960670-48",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587124&numSequencia=1111830&numVersao=1",
+            "cnpj": "35654688000108"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587124&numSequencia=1111830&numVersao=1",
+          "started_at": "2026-11-15T11:07:40.372880+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587124&numSequencia=1111830&numVersao=1",
+              "status": 200,
+              "bytes": 26935,
+              "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111830_v1_bb0229c26cd8.pdf",
+              "sha256": "bb0229c26cd8d16292515bb941a68bd7ea986b4c62b46c307d13669668ea25c6",
+              "collected_at": "2026-11-15T11:07:40.780254+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/35654688000108_1111830_v1_bb0229c26cd8.pdf",
+          "sha256": "bb0229c26cd8d16292515bb941a68bd7ea986b4c62b46c307d13669668ea25c6",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/35654688000108_1111830_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:40.802617+00:00"
+        }
+      ],
+      "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "active_market_records_modified": false,
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json",
+      "report_source_sha256": "a02e177affbd3d402a79134dc9b955b54bb9b43d417d3d97cdad775aa981f35b",
+      "report_supplementary_context_only": true
+    }
+  ],
+  "active_information_missing": [
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "code": "eventos_societarios_nao_verificados",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "AMOB3",
+          "position_date": "2026-10-30",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2026-10-30",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+    },
+    {
+      "requirement": "capital_date",
+      "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+      "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    }
+  ]
+}

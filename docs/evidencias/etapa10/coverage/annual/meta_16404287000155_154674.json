@@ -1,0 +1,83 @@
+{
+  "cnpj": "16404287000155",
+  "name": "SUZANO S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "16404287000155",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "SUZANO S.A.",
+    "CD_CVM": "013986",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "154674",
+    "DT_RECEB": "2026-02-10",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154674",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "013986"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T11:01:03.166751+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154674&numVersao=1&numProtocolo=013986DFP311220250100154674-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T11:01:03.563216+00:00",
+      "status": 200,
+      "bytes": 8130221,
+      "sha256": "02d55f4da160601e231a2080b21a3e6cf0721de87b904659c2d85ad1f9b8a036",
+      "file": "docs/evidencias/etapa10/coverage/annual/raw_16404287000155_154674_attempt1_02d55f4da160.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "16404287000155",
+    "cvm": "013986",
+    "document_id": "154674",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMTM5ODYiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa10/coverage/annual/index_16404287000155_2026.json",
+    "sha256": "da2b4b3d48743f093e8e8d727245b34d848a755471e33f8ea36f9b2897129b0f"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "013986",
+      "companyName": "SUZANO S.A.",
+      "tradingName": "SUZANO S.A."
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "10/02/2026 18:21:12",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=154674",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154674&numVersao=1&numProtocolo=013986DFP311220250100154674-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-02-10T18:21:12",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "SUZANO S.A."
+  },
+  "members": [
+    "013986DFP31-12-2025v1.xml",
+    "154674_013986_15112026080122.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa10/coverage/annual/dfp_16404287000155_154674_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154674&numVersao=1&numProtocolo=013986DFP311220250100154674-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "02d55f4da160601e231a2080b21a3e6cf0721de87b904659c2d85ad1f9b8a036",
+  "bytes": 8130221
+}

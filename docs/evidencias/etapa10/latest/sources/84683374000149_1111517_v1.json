@@ -1,0 +1,37 @@
+{
+  "cnpj": "84683374000149",
+  "ipe": {
+    "CNPJ_Companhia": "84.683.374/0001-49",
+    "Nome_Companhia": "TUPY SA",
+    "Codigo_CVM": "6343",
+    "Data_Referencia": "2026-10-01",
+    "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+    "Tipo": "Posição Consolidada",
+    "Especie": "",
+    "Assunto": "",
+    "Data_Entrega": "2026-11-10",
+    "Tipo_Apresentacao": "AP - Apresentação",
+    "Protocolo_Entrega": "006343IPE011020260151805652-06",
+    "Versao": "1",
+    "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586811&numSequencia=1111517&numVersao=1",
+    "cnpj": "84683374000149"
+  },
+  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586811&numSequencia=1111517&numVersao=1",
+  "started_at": "2026-11-15T11:07:45.318985+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586811&numSequencia=1111517&numVersao=1",
+      "status": 200,
+      "bytes": 75000,
+      "file": "docs/evidencias/etapa10/latest/sources/84683374000149_1111517_v1_393c8c7d0e70.pdf",
+      "sha256": "393c8c7d0e7059aad6005c7facd59a850a16e88016b5a1470c882c0c79159f74",
+      "collected_at": "2026-11-15T11:07:45.860304+00:00"
+    }
+  ],
+  "file": "docs/evidencias/etapa10/latest/sources/84683374000149_1111517_v1_393c8c7d0e70.pdf",
+  "sha256": "393c8c7d0e7059aad6005c7facd59a850a16e88016b5a1470c882c0c79159f74",
+  "status": "retrieved",
+  "pages": 3,
+  "extracted_pages": "docs/evidencias/etapa10/latest/sources/84683374000149_1111517_v1_pages.json",
+  "finished_at": "2026-11-15T11:07:45.892280+00:00"
+}

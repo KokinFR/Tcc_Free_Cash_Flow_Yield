@@ -1,0 +1,422 @@
+{
+  "cnpj": "84429695000111",
+  "cvm": "005410",
+  "name": "WEG S.A.",
+  "sector": "Emp. Adm. Part. - Máqs., Equip., Veíc. e Peças",
+  "registry_status": "ATIVO",
+  "document": {
+    "CNPJ_CIA": "84429695000111",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "WEG S.A.",
+    "CD_CVM": "005410",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "154872",
+    "DT_RECEB": "2026-02-25",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154872",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "005410"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "statement": "DFC_MI_con",
+  "statement_assessment": {
+    "chosen": "DFC_MI_con",
+    "issues": [],
+    "warnings": [],
+    "states": {
+      "DFC_MI_con": "populated",
+      "DFC_MD_con": "absent",
+      "DFC_MI_ind": "populated",
+      "DFC_MD_ind": "absent",
+      "BPA_con": "populated"
+    },
+    "evidence": null
+  },
+  "flow": {
+    "fco": 6451033000.0,
+    "capex": 2691321000.0,
+    "fcf": 3759712000.0,
+    "period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "6451033.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 6451033000.0,
+        "declared_zero": false,
+        "decision": "fco",
+        "reason": "Total de caixa das atividades operacionais 6.01"
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "-2910810.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -2910810000.0,
+        "declared_zero": false,
+        "decision": "subtotal",
+        "reason": "Investimento total não é CAPEX; não utilizado na soma"
+      },
+      {
+        "code": "6.02.01",
+        "description": "Investimentos",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "declared_zero": true,
+        "decision": "ambiguous",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      },
+      {
+        "code": "6.02.02",
+        "description": "Imobilizado",
+        "raw_value": "-2563450.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -2563450000.0,
+        "declared_zero": false,
+        "decision": "include",
+        "reason": "DFC completa identifica expressamente aquisição de imobilizado, de caixa; concilia a rubrica abreviada do CSV. Não usar adições sem caixa das notas.",
+        "review_source": "https://api.mziq.com/mzfilemanager/v2/d/50c1bd3e-8ac6-42d9-884f-b9d69f690602/82dc7059-c26b-2e2d-c09b-278dde76456a?origin=2",
+        "review": {
+          "decision": "include",
+          "reason": "DFC completa identifica expressamente aquisição de imobilizado, de caixa; concilia a rubrica abreviada do CSV. Não usar adições sem caixa das notas.",
+          "source": "https://api.mziq.com/mzfilemanager/v2/d/50c1bd3e-8ac6-42d9-884f-b9d69f690602/82dc7059-c26b-2e2d-c09b-278dde76456a?origin=2",
+          "location": "PDF físico18 DFC; nota12 físico36",
+          "description": "Imobilizado",
+          "raw_value": "-2563450.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "sign": "negative",
+          "reviewed_at": "2026-11-13",
+          "valid_until": "2027-11-13",
+          "revalidate_on": "qualquer mudança de documento, versão, conta, valor ou descrição; no máximo na validade"
+        }
+      },
+      {
+        "code": "6.02.03",
+        "description": "Intangível",
+        "raw_value": "-127871.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -127871000.0,
+        "declared_zero": false,
+        "decision": "include",
+        "reason": "DFC completa identifica expressamente aquisição de intangível, separada de alienações e de combinação de negócios.",
+        "review_source": "https://api.mziq.com/mzfilemanager/v2/d/50c1bd3e-8ac6-42d9-884f-b9d69f690602/82dc7059-c26b-2e2d-c09b-278dde76456a?origin=2",
+        "review": {
+          "decision": "include",
+          "reason": "DFC completa identifica expressamente aquisição de intangível, separada de alienações e de combinação de negócios.",
+          "source": "https://api.mziq.com/mzfilemanager/v2/d/50c1bd3e-8ac6-42d9-884f-b9d69f690602/82dc7059-c26b-2e2d-c09b-278dde76456a?origin=2",
+          "location": "PDF físico18 DFC; nota13 físico38",
+          "description": "Intangível",
+          "raw_value": "-127871.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "sign": "negative",
+          "reviewed_at": "2026-11-13",
+          "valid_until": "2027-11-13",
+          "revalidate_on": "qualquer mudança de documento, versão, conta, valor ou descrição; no máximo na validade"
+        }
+      },
+      {
+        "code": "6.02.04",
+        "description": "Recebimento na venda de Ativo Imobilizado e Intangível",
+        "raw_value": "49783.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 49783000.0,
+        "declared_zero": false,
+        "decision": "exclude",
+        "reason": "Receita de alienação não é desembolso de aquisição"
+      },
+      {
+        "code": "6.02.05",
+        "description": "Ajuste Acumulado de Conversão",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "declared_zero": true,
+        "decision": "ambiguous",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      },
+      {
+        "code": "6.02.06",
+        "description": "Aquisição de Participação de não Controladores",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "declared_zero": true,
+        "decision": "exclude",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.07",
+        "description": "Aplicação Financeira de Longo Prazo",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "declared_zero": true,
+        "decision": "exclude",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.08",
+        "description": "Ágio em transação de capital",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "declared_zero": true,
+        "decision": "ambiguous",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      },
+      {
+        "code": "6.02.09",
+        "description": "Aquisição de empresa - combinação de negócio (líquido do caixa)",
+        "raw_value": "-200575.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -200575000.0,
+        "declared_zero": false,
+        "decision": "exclude",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.10",
+        "description": "Caixa adquirido de combinação de negócios",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "declared_zero": true,
+        "decision": "exclude",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.11",
+        "description": "Aplicações financeiras mantidas até o vencimento",
+        "raw_value": "-75379.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -75379000.0,
+        "declared_zero": false,
+        "decision": "exclude",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.12",
+        "description": "Resgate de aplicações financeiras",
+        "raw_value": "6682.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 6682000.0,
+        "declared_zero": false,
+        "decision": "exclude",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.13",
+        "description": "Rendimento s/ aplicações financeiras",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "declared_zero": true,
+        "decision": "exclude",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.14",
+        "description": "Resultado de venda de intangível",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "declared_zero": true,
+        "decision": "exclude",
+        "reason": "Receita de alienação não é desembolso de aquisição"
+      },
+      {
+        "code": "6.02.15",
+        "description": "Aquisição de participação societária - coligadas",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "declared_zero": true,
+        "decision": "exclude",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      }
+    ],
+    "issues": [],
+    "warnings": [],
+    "provisional_fcf": null,
+    "status": "validated"
+  },
+  "capital_raw": [
+    {
+      "CNPJ_CIA": "84.429.695/0001-11",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "WEG S.A.",
+      "QT_ACAO_ORDIN_CAP_INTEGR": "4197317998",
+      "QT_ACAO_PREF_CAP_INTEGR": "0",
+      "QT_ACAO_TOTAL_CAP_INTEGR": "4197317998",
+      "QT_ACAO_ORDIN_TESOURO": "1622025",
+      "QT_ACAO_PREF_TESOURO": "0",
+      "QT_ACAO_TOTAL_TESOURO": "1622025"
+    }
+  ],
+  "market": {
+    "market_cap": 203533211650.22998,
+    "partial_value": 203533211650.22998,
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "WEGE3",
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "identity_location": "valor_mobiliario + geral; FCA ID 152581, referência 2025-01-01, versão 2",
+        "identity_conflict": false,
+        "issued": "4197317998",
+        "treasury": "1622025",
+        "quantity_source": "https://api.mziq.com/mzfilemanager/v2/d/50c1bd3e-8ac6-42d9-884f-b9d69f690602/04c048b4-e203-06a7-4f36-7c894db628dd?origin=2",
+        "quantity_location": "DFP físico3 capital (unidades) e notas de capital",
+        "precision": "exact",
+        "price": "48.51",
+        "price_date": "2025-12-30",
+        "currency": "BRL",
+        "adjusted": false,
+        "price_source": "https://api.mziq.com/mzfilemanager/v2/d/50c1bd3e-8ac6-42d9-884f-b9d69f690602/04c048b4-e203-06a7-4f36-7c894db628dd?origin=2",
+        "price_location": "PDF físico32 tabela3: fechamento anual2025; data efetiva inferida do último pregão B3; sem série retroajustada",
+        "provider_status": "credential_required",
+        "outstanding": 4195695973.0,
+        "value": 203533211650.22998
+      }
+    ],
+    "issues": [],
+    "warnings": [
+      "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+    ],
+    "evidence": {
+      "cnpj": "84429695000111",
+      "document_id": "154872",
+      "reference": "2025-12-31",
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "WEGE3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 152581, referência 2025-01-01, versão 2",
+          "identity_conflict": false,
+          "issued": "4197317998",
+          "treasury": "1622025",
+          "quantity_source": "https://api.mziq.com/mzfilemanager/v2/d/50c1bd3e-8ac6-42d9-884f-b9d69f690602/04c048b4-e203-06a7-4f36-7c894db628dd?origin=2",
+          "quantity_location": "DFP físico3 capital (unidades) e notas de capital",
+          "precision": "exact",
+          "price": "48.51",
+          "price_date": "2025-12-30",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://api.mziq.com/mzfilemanager/v2/d/50c1bd3e-8ac6-42d9-884f-b9d69f690602/04c048b4-e203-06a7-4f36-7c894db628dd?origin=2",
+          "price_location": "PDF físico32 tabela3: fechamento anual2025; data efetiva inferida do último pregão B3; sem série retroajustada",
+          "provider_status": "credential_required"
+        }
+      ],
+      "batch_manifest": {
+        "imported_at": "2026-11-13T15:37:53.544238+00:00",
+        "mode": "structured_file_import",
+        "files": {
+          "capital": {
+            "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+            "rows": 4,
+            "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+          },
+          "quotes": {
+            "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+            "rows": 3,
+            "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+          },
+          "events": {
+            "sha256": "eef879bf3e096457c892b05e53fa81298f854fafcd6dd2e467c6a9cd07f31fe1",
+            "rows": 3,
+            "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\eef879bf3e096457c892b05e53fa81298f854fafcd6dd2e467c6a9cd07f31fe1\\events.csv"
+          }
+        },
+        "identity_collection": {
+          "year": 2025,
+          "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+          "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+          "retrieved_at": "2026-11-13T15:39:39.801941+00:00",
+          "mode": "automatic_cvm_fca",
+          "assets": 445,
+          "companies": 337
+        }
+      },
+      "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+      "all_classes_verified": true,
+      "position_reconciliation": [
+        {
+          "cnpj": "84429695000111",
+          "document_id": "154872",
+          "reference": "2025-12-31",
+          "version": "1",
+          "class_id": "ON",
+          "kind": "ON",
+          "issued": "4197317998",
+          "treasury": "1622025",
+          "scale": "1",
+          "precision": "exact",
+          "source": "https://api.mziq.com/mzfilemanager/v2/d/50c1bd3e-8ac6-42d9-884f-b9d69f690602/04c048b4-e203-06a7-4f36-7c894db628dd?origin=2",
+          "location": "DFP físico3 capital (unidades) e notas de capital",
+          "reconciliation_reason": "",
+          "ingestion_mode": "file_import"
+        }
+      ],
+      "capital_scale": 1.0,
+      "capital_scale_source": "https://api.mziq.com/mzfilemanager/v2/d/50c1bd3e-8ac6-42d9-884f-b9d69f690602/04c048b4-e203-06a7-4f36-7c894db628dd?origin=2",
+      "events_review": "Revisão retrospectiva na referência: capital de31/12 conciliado ao relatório anual e preço de fechamento do mesmo exercício. Cancelamentos/recompras do exercício já refletidos na posição final; não se empregam quantidades atuais. Data30/12 inferida do calendário B3. Não é auditoria independente do livro intradiário.",
+      "events_review_source": "https://api.mziq.com/mzfilemanager/v2/d/50c1bd3e-8ac6-42d9-884f-b9d69f690602/04c048b4-e203-06a7-4f36-7c894db628dd?origin=2",
+      "events_location": "DFP físico3 capital (unidades) e notas de capital",
+      "events_interval": [
+        "2025-12-30",
+        "2025-12-31"
+      ]
+    },
+    "checks": {
+      "identity": true,
+      "quantities": true,
+      "scale": true,
+      "prices": true,
+      "events": true
+    }
+  },
+  "yield_percent": 1.8472228534677828,
+  "status": "calculado",
+  "issues": [],
+  "warnings": [
+    "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+  ],
+  "tickers": [
+    "WEGE3"
+  ],
+  "rank": 2
+}

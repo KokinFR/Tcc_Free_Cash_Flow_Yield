@@ -1,0 +1,160 @@
+{
+  "events": [
+    {
+      "cnpj": "06626253000151",
+      "cvm": "022608",
+      "document_id": "154977",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "ticker": "PGMN3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "evidence_kind": "documented_price_quantity_basis",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154977&numVersao=1&numProtocolo=022608DFP311220250100154977-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "source_sha256": "0c062a49843d031fb99bf2d980d369db5d9384feab376c13320d5fe198541a91",
+      "location": "Páginas físicas 2, 11, 23, 81, 82, 83 da anual e fontes complementares individualizadas.",
+      "reason": "A evolução completa de ações integralizadas na nota18.1 reconcilia662.673.160ON; o próprio990146 reconcilia3.968.088+1.700.000−2.610.004−4.162+11.150=3.065.072 próprias, com última compra26/12 e nenhuma operação30–31. O aumento aprovado16/12 não é automaticamente emitido nessa data: o aviso985813p7 condiciona crédito das ações à homologação;1005931 comprova homologação24/02/2026 e crédito posterior. O preço30/12 éEX-JCP/EX-direito desde26/12, sem split; não se adicionam26.225.046 ações futuras.",
+      "documentary_judgment": "Compatibilidade das ações ordinárias efetivamente existentes no fechamento, com os registros anuais e o livro de próprias. Direitos e recibos de subscrição são instrumentos distintos de novas ações já creditadas; esta prova não transforma aprovação16/12 em vigência nem usa capital de fevereiro num cenário histórico.",
+      "scope_limitation": "Houve negociação separada de direitos/recibos no aumento privado. A revisão cobre a capitalização das ações ordinárias efetivamente emitidas, preservando a observação de instrumentos condicionais; não é estimativa de capital totalmente diluído. Root deve revisar a adequação desse escopo à metodologia antes de registrar esta proposta especial.",
+      "supporting_sources": [
+        {
+          "file": "docs/evidencias/etapa9/coverage/pdf/06626253000151_154977_v1.pdf",
+          "sha256": "0c062a49843d031fb99bf2d980d369db5d9384feab376c13320d5fe198541a91",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154977&numVersao=1&numProtocolo=022608DFP311220250100154977-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "pages": [
+            2,
+            11,
+            23,
+            81,
+            82,
+            83
+          ],
+          "role": "complete_primary_annual_with_selected_document_binding"
+        },
+        {
+          "file": "docs/evidencias/etapa9/capital/sources/06626253000151_990146_v1_4bc7a706836a.pdf",
+          "sha256": "4bc7a706836a8cd3e8214373d5cc05664842f5d14a8751c38d522ab2751943f7",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465440&numSequencia=990146&numVersao=1",
+          "pages": [
+            1,
+            2
+          ],
+          "source_document": {
+            "cnpj": "06626253000151",
+            "index_archive": "docs/evidencias/etapa7/research/ipe_2026_recheck.zip",
+            "CNPJ_Companhia": "06.626.253/0001-51",
+            "Nome_Companhia": "EMPREENDIMENTOS PAGUE MENOS SA",
+            "Codigo_CVM": "22608",
+            "Data_Referencia": "2025-12-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-01-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022608IPE011220250158511806-81",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465440&numSequencia=990146&numVersao=1"
+          }
+        },
+        {
+          "file": "docs/evidencias/etapa9/capital/sources/06626253000151_985843_v1_15cdecc9d497.pdf",
+          "sha256": "15cdecc9d4974f3379aae097e3ce84846f43d6411fb38831c0de3b54b5bb33e2",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1461137&numSequencia=985843&numVersao=1",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "source_document": {
+            "cnpj": "06626253000151",
+            "index_archive": "docs/evidencias/etapa8/accounting/extra_events/ipe_cia_aberta_2025.zip",
+            "CNPJ_Companhia": "06.626.253/0001-51",
+            "Nome_Companhia": "EMPREENDIMENTOS PAGUE MENOS SA",
+            "Codigo_CVM": "22608",
+            "Data_Referencia": "2025-12-23",
+            "Categoria": "Aviso aos Acionistas",
+            "Tipo": "Outros avisos",
+            "Especie": "",
+            "Assunto": "Atualização Aumento de Capital e JCP",
+            "Data_Entrega": "2025-12-23",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022608IPE231220250177773849-98",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1461137&numSequencia=985843&numVersao=1"
+          }
+        },
+        {
+          "file": "docs/evidencias/etapa9/capital/sources/06626253000151_985813_v2_c6acb5a664a0.pdf",
+          "sha256": "c6acb5a664a06c750376cbf70665425ca411a1adae86b7040cd25da58ffedddf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1461107&numSequencia=985813&numVersao=2",
+          "pages": [
+            2,
+            6,
+            7,
+            8,
+            9
+          ],
+          "source_document": {
+            "cnpj": "06626253000151",
+            "index_archive": "docs/evidencias/etapa8/accounting/extra_events/ipe_cia_aberta_2025.zip",
+            "CNPJ_Companhia": "06.626.253/0001-51",
+            "Nome_Companhia": "EMPREENDIMENTOS PAGUE MENOS SA",
+            "Codigo_CVM": "22608",
+            "Data_Referencia": "2025-12-16",
+            "Categoria": "Aviso aos Acionistas",
+            "Tipo": "Aumento de capital por subscrição privada deliberado em RCA",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2025-12-23",
+            "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+            "Protocolo_Entrega": "022608IPE161220250218381034-69",
+            "Versao": "2",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1461107&numSequencia=985813&numVersao=2"
+          }
+        },
+        {
+          "file": "docs/evidencias/etapa9/capital/sources/06626253000151_1005931_v1_9a1b0f8489dc.pdf",
+          "sha256": "9a1b0f8489dc2a70b227aea98fcf30e6ca9ffea4498e4d4a38fe5236e73570f6",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1481225&numSequencia=1005931&numVersao=1",
+          "pages": [
+            1,
+            2
+          ],
+          "source_document": {
+            "cnpj": "06626253000151",
+            "index_archive": "docs/evidencias/etapa7/research/ipe_2026_recheck.zip",
+            "CNPJ_Companhia": "06.626.253/0001-51",
+            "Nome_Companhia": "EMPREENDIMENTOS PAGUE MENOS SA",
+            "Codigo_CVM": "22608",
+            "Data_Referencia": "2026-02-24",
+            "Categoria": "Aviso aos Acionistas",
+            "Tipo": "Outros avisos",
+            "Especie": "",
+            "Assunto": "Resultado de Subscrições de Sobras e Homologação do Aumento de Capital",
+            "Data_Entrega": "2026-02-24",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022608IPE240220260122540707-16",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1481225&numSequencia=1005931&numVersao=1"
+          }
+        }
+      ],
+      "expected_position": {
+        "position_date": "2025-12-31",
+        "issued": 662673160,
+        "treasury": 3065072
+      },
+      "reviewed_at": "2026-11-15T05:45:53.734491+00:00",
+      "method": "complete_documentary_reconciliation_scoped_to_actual_class_interval"
+    }
+  ],
+  "baseline_run": "20261115T012614_c081c348",
+  "active_records_modified": false
+}

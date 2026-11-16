@@ -1,0 +1,76 @@
+{
+  "cnpj": "07628528000159",
+  "name": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+  "annual_document": {
+    "CNPJ_CIA": "07628528000159",
+    "DT_REFER": "2026-06-30",
+    "VERSAO": "1",
+    "DENOM_CIA": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+    "CD_CVM": "020036",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "161221",
+    "DT_RECEB": "2026-09-03",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=161221",
+    "archive": "dfp_cia_aberta_2026.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "020036"
+    ],
+    "exercise": "2026",
+    "older_reference_restatement": false
+  },
+  "requested_date": "2026-11-14",
+  "collected_at": "2026-11-15T02:23:08.220780+00:00",
+  "role": "market_capital_position_only",
+  "numerator_changed": false,
+  "temporal_transport_proven": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjAwMzYiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiIzIn0=",
+    "file": "docs/evidencias/etapa8/capital/latest_itr/index_07628528000159_2026-11-14.json",
+    "sha256": "9817d401b1aa8a1075cf6ad39108fe71bff4f7eb789ded206e6188202ef494cc"
+  },
+  "expected": {
+    "cnpj": "07628528000159",
+    "cvm": "020036",
+    "document_id": "161952",
+    "type": "ITR",
+    "reference": "2026-09-30",
+    "version": "1"
+  },
+  "filing": {
+    "company": {
+      "codeCVM": "020036",
+      "companyName": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+      "tradingName": "BRASILAGRO"
+    },
+    "dateReference": "30/09/2026",
+    "delivery": "Apresentação",
+    "deliveryDate": "03/11/2026 22:03:26",
+    "status": "Ativo",
+    "category": "ITR-Informações Trimestrais",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=161952",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=161952&numVersao=1&numProtocolo=020036ITR300920260100161952-77&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-11-03T22:03:26",
+    "dateTimeReference": "2026-09-30T00:00:00",
+    "tradingName": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS"
+  },
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=161952&numVersao=1&numProtocolo=020036ITR300920260100161952-77&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+  "path": "docs/evidencias/etapa8/capital/latest_itr/itr_07628528000159_161952_v1_ca24bcdf4f61.zip",
+  "sha256": "ca24bcdf4f61522af04e347e46acc041d4e12ffa8e07ad5a4acc91cb5ff265c6",
+  "bytes": 6965522,
+  "http_status": 200,
+  "members": [
+    "020036ITR30-09-2026v1.xml",
+    "161952_020036_14112026232325.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraITR.xml"
+  ],
+  "status": "package_obtained"
+}

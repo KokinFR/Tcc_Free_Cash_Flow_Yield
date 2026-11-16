@@ -1,0 +1,349 @@
+{
+  "cnpj": "45987245000192",
+  "document": {
+    "CNPJ_CIA": "45987245000192",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "BIOMA EDUCAÇÃO S.A.",
+    "CD_CVM": "000701",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155970",
+    "DT_RECEB": "2026-04-01",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155970",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "000701"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "classes": [
+    {
+      "class_id": "ON",
+      "kind": "ON",
+      "ticker": "BIED3",
+      "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+      "identity_location": "valor_mobiliario + geral; FCA ID 149316, referência 2025-01-01, versão 3",
+      "identity_conflict": false,
+      "issued": 26633197,
+      "treasury": 0,
+      "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+      "quantity_location": "DFP composição de capital ID155970 e FRE ID157856 / capital ID351634",
+      "precision": "exact_cross_source",
+      "unit_evidence": {
+        "method": "exact_cross_source_counts",
+        "dfp_raw": {
+          "CNPJ_CIA": "45.987.245/0001-92",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "BIOMA EDUCAÇÃO S.A.",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "26633197",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "26633197",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        },
+        "fre_records": [
+          {
+            "CNPJ_Companhia": "45.987.245/0001-92",
+            "Data_Referencia": "2025-12-31",
+            "Versao": "10",
+            "ID_Documento": "157856",
+            "Nome_Companhia": "BIOMA EDUCAÇÃO S.A.",
+            "ID_Capital_Social": "351634",
+            "Tipo_Capital": "Capital Integralizado",
+            "Data_Autorizacao_Aprovacao": "2025-08-06",
+            "Valor_Capital": "349986465.86",
+            "Prazo_Integralizacao": "",
+            "Quantidade_Acoes_Ordinarias": "26633197",
+            "Quantidade_Acoes_Preferenciais": "0",
+            "Quantidade_Total_Acoes": "26633197"
+          }
+        ],
+        "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+        "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+      },
+      "position_date": "2025-12-31",
+      "position_valid_to": "2025-12-31",
+      "position_records": [
+        {
+          "cnpj": "45987245000192",
+          "document_id": "155970",
+          "reference": "2025-12-31",
+          "version": "1",
+          "position_date": "2025-12-31",
+          "valid_from": "2025-12-31",
+          "valid_to": "2025-12-31",
+          "class_id": "ON",
+          "kind": "ON",
+          "issued": 26633197,
+          "treasury": 0,
+          "scale": "1",
+          "precision": "exact_cross_source",
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155970 e FRE ID157856 / capital ID351634",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "45.987.245/0001-92",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "BIOMA EDUCAÇÃO S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "26633197",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "26633197",
+              "QT_ACAO_ORDIN_TESOURO": "0",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "0"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "45.987.245/0001-92",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "10",
+                "ID_Documento": "157856",
+                "Nome_Companhia": "BIOMA EDUCAÇÃO S.A.",
+                "ID_Capital_Social": "351634",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2025-08-06",
+                "Valor_Capital": "349986465.86",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "26633197",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "26633197"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "ingestion_mode": "automatic_cvm_reconciliation",
+          "capital_record_id": "fb1ba63b625f3ac1ae0e65c358eb9f82955c2ea8a2d299aa26632fea77356bd3"
+        }
+      ],
+      "position_sources": [
+        {
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155970 e FRE ID157856 / capital ID351634",
+          "record_id": "fb1ba63b625f3ac1ae0e65c358eb9f82955c2ea8a2d299aa26632fea77356bd3",
+          "capital_document_id": null,
+          "source_reference": null
+        }
+      ],
+      "quantity_sources": [
+        {
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155970 e FRE ID157856 / capital ID351634",
+          "record_id": "fb1ba63b625f3ac1ae0e65c358eb9f82955c2ea8a2d299aa26632fea77356bd3",
+          "capital_document_id": null,
+          "source_reference": null
+        }
+      ],
+      "price": 4.099999904632568,
+      "price_date": "2025-12-30",
+      "currency": "BRL",
+      "adjusted": false,
+      "price_source": "https://finance.yahoo.com/quote/BIED3.SA/history/",
+      "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+      "price_evidence": {
+        "ticker": "BIED3",
+        "symbol": "BIED3.SA",
+        "date": "2025-12-30",
+        "price": 4.099999904632568,
+        "currency": "BRL",
+        "adjusted": "false",
+        "provider": "yfinance",
+        "collected_at": "2026-11-15T03:02:06.939984+00:00",
+        "source": "https://finance.yahoo.com/quote/BIED3.SA/history/",
+        "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+        "yahoo_close": "4.099999904632568",
+        "split_factor_after_quote": "1",
+        "split_reconciliation_complete": true,
+        "adjustment_basis": "reconstructed_trade_date",
+        "events_observed_through": "2026-11-15",
+        "params": {
+          "start": "2025-12-17",
+          "end": "2026-11-16",
+          "interval": "1d",
+          "auto_adjust": false,
+          "back_adjust": false,
+          "actions": true,
+          "repair": false,
+          "keepna": true,
+          "rounding": false,
+          "prepost": false,
+          "timeout": 15
+        },
+        "ingestion_mode": "provider",
+        "exchange_timezone": "America/Sao_Paulo",
+        "collection_local_date": "2026-11-15",
+        "session_end_at": null,
+        "session_completed": true,
+        "library_version": "1.8.0",
+        "query_id": "03ecddb4062501555b8561965e52a1f3554a35573420c04c022487f7c4b1a462",
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\03ecddb4062501555b8561965e52a1f3554a35573420c04c022487f7c4b1a462_1794711727197679000.json.gz",
+        "snapshot_sha256": "819181f1b509c680b3185dc1341db45c0930075fd1131f92823dc7254155b7de",
+        "from_cache": false,
+        "requested_date": "2025-12-31",
+        "valuation_mode": "retrospective"
+      },
+      "price_provider": "yfinance",
+      "alternative_quotes": [],
+      "yfinance_status": "ok",
+      "outstanding": 26633197,
+      "issued_exact": "26633197",
+      "treasury_exact": "0",
+      "outstanding_exact": "26633197",
+      "value": 109196105.16006039,
+      "value_exact": "109196105.160060396159896"
+    }
+  ],
+  "groups": {
+    "dmpl": [
+      {
+        "page": 28,
+        "snippets": [
+          ". BIOMA EDUCAÇÃO S.A. (Anteriormente denominada Bahema Educação S.A.) Demonstrações das mutações do patrimônio líquido Exercícios findos em 31 de dezembro de 2025 e 2024 Atribuível aos acionistas controladores Capital social Reservas de capital 28"
+        ]
+      }
+    ],
+    "dfc": [
+      {
+        "page": 12,
+        "snippets": [
+          "12 Fluxo de Caixa Encerramos o período com um saldo de caixa de R$12,1 milhões. O principal destaque do período foi o crescimento relevante na geração de caixa oper"
+        ]
+      },
+      {
+        "page": 19,
+        "snippets": [
+          "trações do resultado, do resultado abrangente, das mutações do patrimônio líquido e dos fluxos de caixa para o exercício findo nessa data, bem como as correspondentes notas explicativas, incluindo as políticas contábeis materiais e outras informações"
+        ]
+      },
+      {
+        "page": 20,
+        "snippets": [
+          "el. O teste de recuperabilidade do ágio é baseado, preponderantemente, na metodologia do fluxo de caixa descontado e envolve elevado grau de subjetividade e julgamento por parte da Administração, especialmente em função das premissas significativas",
+          "eceitas, custos e margens futuras por unidade de ensino; • taxa de desconto aplicada aos fluxos de caixa projetados; • taxa de crescimento na perpetuidade; • expectativas quanto ao desempenho operacional das unidades e ao ambiente competitivo do setor;",
+          "ências do CPC 01 – Redução ao Valor Recuperável de Ativos; • Avaliação das projeções de fluxo de caixa futuras elaboradas para as principais UGCs, incluindo a comparação das premissas utilizadas com resultados históricos e orçamentos e planos de negó"
+        ]
+      },
+      {
+        "page": 29,
+        "snippets": [
+          "amento de mensalidades - - - 1.925 4.134 Outras contas a pagar - 503 18.097 (1.826) 389 Fluxo de caixa líquido gerado nas atividades operacionais (2.357) 17.635 57.270 119.324 Atividades de investimentos Integralização de capital em controlada 12 (",
+          "Redução) de caixa e equivalentes de caixa 14 (6.140) (3.627) (21.257) Demonstrações dos fluxos de caixa individuais e consolidadas Exercícios findos em 31 de dezembro de 2025 e 2024 Controladora Consolidado As notas explicativas são parte integrante"
+        ]
+      },
+      {
+        "page": 37,
+        "snippets": [
+          "ntro de um modelo de negócios cujo objetivo seja manter ativos financeiros para receber fluxos de caixa contratuais.  Seus termos contratuais geram, em datas específicas, fluxos de caixa que são relativos somente ao pagamento de principal e juros so",
+          "eber fluxos de caixa contratuais.  Seus termos contratuais geram, em datas específicas, fluxos de caixa que são relativos somente ao pagamento de principal e juros sobre o valor principal em aberto.  Todos os ativos financeiros não classificados c"
+        ]
+      },
+      {
+        "page": 42,
+        "snippets": [
+          "valor em uso e o seu valor justo menos custos para vender. O valor em uso é baseado em fluxos de caixa futuros estimados, descontados a valor presente usando uma taxa de desconto antes dos impostos que reflita as avaliações atuais de mercado do val"
+        ]
+      },
+      {
+        "page": 44,
+        "snippets": [
+          "vos e passivos financeiros, com foco na avaliação das características contratuais dos fluxos de caixa e no modelo de negócios da entidade. Adicionalmente, introduzem aprimoramentos nos requisitos de divulgação, visando aumentar a transparência sob"
+        ]
+      },
+      {
+        "page": 51,
+        "snippets": [
+          "07.032 (a) Em 31 de dezembro de 2025 foi realizado teste de recuperação considerando os fluxos de caixa descontados das controladas, resultando no retorno econômico sobre os ágios, em linha com o Pronunciamento Técnico - CPC 01 – Redução ao valor recu"
+        ]
+      },
+      {
+        "page": 58,
+        "snippets": [
+          "panhia, tendo sido as referidas projeções aprovadas pela Administração. A projeção de fluxo de caixa contemplou o período de cinco anos acrescido do valor residual calculado pela perpetuação do saldo de caixa no quinto ano e utilizando uma taxa de"
+        ]
+      },
+      {
+        "page": 66,
+        "snippets": [
+          "2025, a Companhia realizou operações de empréstimo (mútuo) com o objetivo de otimizar o fluxo de caixa e a estrutura de capital. As principais operações estão demonstradas a seguir: Controladora Mútuos a pagar 31/12/2025 31/12/2024 Mútuo BRJ Educaç"
+        ]
+      },
+      {
+        "page": 76,
+        "snippets": [
+          "valores justos. O cálculo dos valores justos foi efetuado por meio de uma projeção dos fluxos de caixa futuros descontados a valor presente por taxas observadas no mercado, devido à proximidade das taxas não houve variações relevantes."
+        ]
+      }
+    ],
+    "own": [
+      {
+        "page": 33,
+        "snippets": [
+          "suas controladas diretas e indiretas declaram e confirmam que todas as informações relevantes próprias contidas nas demonstrações contábeis individuais e consolidadas estão sendo evidenciadas e que correspondem às utilizadas pela Administração da C"
+        ]
+      },
+      {
+        "page": 69,
+        "snippets": [
+          "s Participantes invistam recursos próprios na aquisição ou subscrição e manutenção de Ações Próprias sob sua conta e risco, de modo a promover: (a) o alinhamento dos interesses dos participantes com os dos acionistas da Companhia; e (b) o estímulo",
+          "Educação, pelo prazo de 03 (três) anos contados da data da aquisição ou subscrição das Ações Próprias, mantendo, neste período, sob sua plena e legítima titularidade e propriedade, as Ações Próprias (“Prazo de Carência do Matching”), e (ii) observ",
+          "prias, mantendo, neste período, sob sua plena e legítima titularidade e propriedade, as Ações Próprias (“Prazo de Carência do Matching”), e (ii) observar todos os demais termos e condições do Plano. Em 30 de junho de 2022, conforme aprovado em Reuni"
+        ]
+      }
+    ],
+    "incentive": [
+      {
+        "page": 42,
+        "snippets": [
+          "ue um reembolso de caixa ou uma redução em pagamentos futuros seja possível. Plano de pagamento baseado em ações O Grupo oferece planos de remuneração com base em ações a seus funcionários, executivos e prestadores de serviços, segundo os quais o Gru"
+        ]
+      }
+    ],
+    "issue": [
+      {
+        "page": 28,
+        "snippets": [
+          "rcícios findos em 31 de dezembro de 2025 e 2024 Atribuível aos acionistas controladores Capital social Reservas de capital 28"
+        ]
+      },
+      {
+        "page": 48,
+        "snippets": [
+          "Não circulante 7.753 - 2.288 - (a) Em 25 de novembro de 2025 foi aprovada a redução do capital social da investida Escolas BESA Ltda. no valor de R$20.000 com restituição do valor das cotas para a Companhia. A restituição se dará da seguinte forma: i) O valor de R$4.537 fo"
+        ]
+      },
+      {
+        "page": 52,
+        "snippets": [
+          "rte Expr. e Educação Infantil. (f) Em 25 de novembro de 2025 foi aprovada a redução do capital social da investida Escolas BESA Ltda. no valor de R$20.000 com restituição do valor das cotas para a Companhia. A restituição se dará da seguinte forma: a) o valor de R$4.537 foi"
+        ]
+      },
+      {
+        "page": 68,
+        "snippets": [
+          "ezembro de 2024), líquido dos referidos custos de emissão. Em 06 de agosto de 2025 foi homologado o aumento de capital da Companhia parcialmente subscrito, no montante total de R$ 1.055, mediante a subscrição particular de 242.615 novas açõe",
+          "a e R$ 3,915 por ação foi destinado à reserva de capital da Companhia. 22.2 Reserva de capital e outras reservas Saldo em 31 de dezembro de 2024 53.143 Venda de controlada com participação de não controladores (a) (50) Aumento de capital por subscrição d",
+          "24 53.143 Venda de controlada com participação de não controladores (a) (50) Aumento de capital por subscrição de ações (105) Glosa de prejuízo fiscal aproveitado em parcelamento de controlada (b) (611) Estorno IR diferido Controlada Viva Participação (c) (6.964) Aç"
+        ]
+      },
+      {
+        "page": 70,
+        "snippets": [
+          "ng no âmbito do Programa de Outorga de Ações da Companhia para o exercício de 2022, foi homologado o aumento de capital da Companhia parcialmente subscrito, no montante total de R$ 1.055, mediante a subscrição particular de 242.615 novas ações",
+          "instrumento de patrimônio, sendo o resultado lançado em contrapartida de uma reserva de capital específica para esse fim: 31/12/2025 Despesa com reconhecimento do “matching” apropriada no resultado no exercício 482 23. Receita líquida Receita operacional bruta"
+        ]
+      },
+      {
+        "page": 76,
+        "snippets": [
+          "ntados a valor presente por taxas observadas no mercado, devido à proximidade das taxas não houve variações relevantes."
+        ]
+      }
+    ]
+  }
+}

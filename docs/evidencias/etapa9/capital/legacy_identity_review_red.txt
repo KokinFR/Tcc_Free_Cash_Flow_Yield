@@ -1,0 +1,227 @@
+test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members (test_capital9_xml.LegacyCapitalTests.test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members) ... 
+  test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members (test_capital9_xml.LegacyCapitalTests.test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members) (identifier='') ... FAIL
+  test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members (test_capital9_xml.LegacyCapitalTests.test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members) (identifier='0') ... FAIL
+  test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members (test_capital9_xml.LegacyCapitalTests.test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members) (identifier='-1') ... FAIL
+  test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members (test_capital9_xml.LegacyCapitalTests.test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members) (identifier='authoring-17') ... FAIL
+test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata (test_capital9_xml.LegacyCapitalTests.test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata) ... 
+  test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata (test_capital9_xml.LegacyCapitalTests.test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata) (replacement='<NumeroIdentificacaoPeriodo>2</NumeroIdentificacaoPeriodo>') ... FAIL
+  test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata (test_capital9_xml.LegacyCapitalTests.test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata) (replacement='<NumeroIdentificacaoPeriodo>1</NumeroIdentificacaoPeriodo><NumeroIdentificacaoPeriodo>1</NumeroIdentificacaoPeriodo>') ... FAIL
+  test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata (test_capital9_xml.LegacyCapitalTests.test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata) (replacement='<NumeroIdentificacaoPeriodo>1</NumeroIdentificacaoPeriodo><DataFimPeriodo>2018-12-31T00:00:00</DataFimPeriodo>') ... FAIL
+  test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata (test_capital9_xml.LegacyCapitalTests.test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata) (replacement='<NumeroIdentificacaoPeriodo>1</NumeroIdentificacaoPeriodo><DataInicioPeriodo>2020-01-01T00:00:00</DataInicioPeriodo>') ... FAIL
+  test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata (test_capital9_xml.LegacyCapitalTests.test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata) (replacement='<NumeroIdentificacaoPeriodo>1</NumeroIdentificacaoPeriodo><DataFimPeriodo>not-a-date</DataFimPeriodo>') ... FAIL
+  test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata (test_capital9_xml.LegacyCapitalTests.test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata) (replacement='<NumeroIdentificacaoPeriodo>1</NumeroIdentificacaoPeriodo><DataFimPeriodo>2019-12-31T00:00:00</DataFimPeriodo><DataFimPeriodo>2019-12-31T00:00:00</DataFimPeriodo>') ... FAIL
+test_capital_member_populated_identity_cannot_contradict_the_bound_document (test_capital9_xml.LegacyCapitalTests.test_capital_member_populated_identity_cannot_contradict_the_bound_document) ... 
+  test_capital_member_populated_identity_cannot_contradict_the_bound_document (test_capital9_xml.LegacyCapitalTests.test_capital_member_populated_identity_cannot_contradict_the_bound_document) (field='12.345.678/0001-90') ... FAIL
+  test_capital_member_populated_identity_cannot_contradict_the_bound_document (test_capital9_xml.LegacyCapitalTests.test_capital_member_populated_identity_cannot_contradict_the_bound_document) (field='12345-6') ... FAIL
+  test_capital_member_populated_identity_cannot_contradict_the_bound_document (test_capital9_xml.LegacyCapitalTests.test_capital_member_populated_identity_cannot_contradict_the_bound_document) (field='Exemplo S.A.') ... FAIL
+  test_capital_member_populated_identity_cannot_contradict_the_bound_document (test_capital9_xml.LegacyCapitalTests.test_capital_member_populated_identity_cannot_contradict_the_bound_document) (field='<NumeroSequencialDocumento>17') ... FAIL
+  test_capital_member_populated_identity_cannot_contradict_the_bound_document (test_capital9_xml.LegacyCapitalTests.test_capital_member_populated_identity_cannot_contradict_the_bound_document) (field='2019-12-31T00:00:00') ... FAIL
+  test_capital_member_populated_identity_cannot_contradict_the_bound_document (test_capital9_xml.LegacyCapitalTests.test_capital_member_populated_identity_cannot_contradict_the_bound_document) (field='<NumeroVersaoDocumento>1') ... FAIL
+  test_capital_member_populated_identity_cannot_contradict_the_bound_document (test_capital9_xml.LegacyCapitalTests.test_capital_member_populated_identity_cannot_contradict_the_bound_document) (field='<CodigoTipoDocumento>4') ... FAIL
+  test_capital_member_populated_identity_cannot_contradict_the_bound_document (test_capital9_xml.LegacyCapitalTests.test_capital_member_populated_identity_cannot_contradict_the_bound_document) (field='<CodigoEscalaQuantidade>1') ... FAIL
+  test_capital_member_populated_identity_cannot_contradict_the_bound_document (test_capital9_xml.LegacyCapitalTests.test_capital_member_populated_identity_cannot_contradict_the_bound_document) (field='<NumeroSequencialRegistroCvm>23') ... FAIL
+test_capital_placeholders_do_not_replace_complete_public_and_authoring_identity (test_capital9_xml.LegacyCapitalTests.test_capital_placeholders_do_not_replace_complete_public_and_authoring_identity) ... FAIL
+test_filename_or_reference_never_bypasses_outer_document_identity (test_capital9_xml.LegacyCapitalTests.test_filename_or_reference_never_bypasses_outer_document_identity) ... ok
+test_incomplete_duplicate_negative_or_fractional_capital_is_rejected (test_capital9_xml.LegacyCapitalTests.test_incomplete_duplicate_negative_or_fractional_capital_is_rejected) ... ok
+test_legacy_nested_position_preserves_exact_six_counts_and_document_binding (test_capital9_xml.LegacyCapitalTests.test_legacy_nested_position_preserves_exact_six_counts_and_document_binding) ... ok
+test_matching_pdf_cannot_validate_an_impossible_total_or_excess_treasury (test_capital9_xml.LegacyCapitalTests.test_matching_pdf_cannot_validate_an_impossible_total_or_excess_treasury) ... ok
+test_metadata_only_or_ambiguous_nested_packages_are_not_accepted (test_capital9_xml.LegacyCapitalTests.test_metadata_only_or_ambiguous_nested_packages_are_not_accepted) ... ok
+test_nested_identity_must_match_the_envelope_even_with_matching_six_counts (test_capital9_xml.LegacyCapitalTests.test_nested_identity_must_match_the_envelope_even_with_matching_six_counts) ... ok
+test_partial_form_identity_requires_the_same_cvm_registry_and_local_document (test_capital9_xml.LegacyCapitalTests.test_partial_form_identity_requires_the_same_cvm_registry_and_local_document) ... ok
+test_public_registry_key_is_preserved_separately_from_authoring_registry_key (test_capital9_xml.LegacyCapitalTests.test_public_registry_key_is_preserved_separately_from_authoring_registry_key) ... ERROR
+test_real_cosans_use_the_original_preserved_package_and_pdf_page (test_capital9_xml.LegacyCapitalTests.test_real_cosans_use_the_original_preserved_package_and_pdf_page) ... ok
+test_scale_and_pdf_units_and_each_count_still_require_corroboration (test_capital9_xml.LegacyCapitalTests.test_scale_and_pdf_units_and_each_count_still_require_corroboration) ... ok
+
+======================================================================
+ERROR: test_public_registry_key_is_preserved_separately_from_authoring_registry_key (test_capital9_xml.LegacyCapitalTests.test_public_registry_key_is_preserved_separately_from_authoring_registry_key)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 131, in test_public_registry_key_is_preserved_separately_from_authoring_registry_key
+    self.assertEqual(result['provenance']['legacy_registry_ids'],
+                     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'legacy_registry_ids'
+
+======================================================================
+FAIL: test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members (test_capital9_xml.LegacyCapitalTests.test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members) (identifier='')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 78, in test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members
+    with self.subTest(identifier=identifier), self.assertRaises(ValueError):
+                                              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members (test_capital9_xml.LegacyCapitalTests.test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members) (identifier='0')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 78, in test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members
+    with self.subTest(identifier=identifier), self.assertRaises(ValueError):
+                                              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members (test_capital9_xml.LegacyCapitalTests.test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members) (identifier='-1')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 78, in test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members
+    with self.subTest(identifier=identifier), self.assertRaises(ValueError):
+                                              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members (test_capital9_xml.LegacyCapitalTests.test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members) (identifier='authoring-17')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 78, in test_authoring_document_ids_are_positive_and_cannot_be_missing_in_both_members
+    with self.subTest(identifier=identifier), self.assertRaises(ValueError):
+                                              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata (test_capital9_xml.LegacyCapitalTests.test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata) (replacement='<NumeroIdentificacaoPeriodo>2</NumeroIdentificacaoPeriodo>')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 106, in test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata
+    with self.subTest(replacement=replacement), self.assertRaises(ValueError):
+                                                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata (test_capital9_xml.LegacyCapitalTests.test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata) (replacement='<NumeroIdentificacaoPeriodo>1</NumeroIdentificacaoPeriodo><NumeroIdentificacaoPeriodo>1</NumeroIdentificacaoPeriodo>')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 106, in test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata
+    with self.subTest(replacement=replacement), self.assertRaises(ValueError):
+                                                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata (test_capital9_xml.LegacyCapitalTests.test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata) (replacement='<NumeroIdentificacaoPeriodo>1</NumeroIdentificacaoPeriodo><DataFimPeriodo>2018-12-31T00:00:00</DataFimPeriodo>')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 106, in test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata
+    with self.subTest(replacement=replacement), self.assertRaises(ValueError):
+                                                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata (test_capital9_xml.LegacyCapitalTests.test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata) (replacement='<NumeroIdentificacaoPeriodo>1</NumeroIdentificacaoPeriodo><DataInicioPeriodo>2020-01-01T00:00:00</DataInicioPeriodo>')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 106, in test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata
+    with self.subTest(replacement=replacement), self.assertRaises(ValueError):
+                                                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata (test_capital9_xml.LegacyCapitalTests.test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata) (replacement='<NumeroIdentificacaoPeriodo>1</NumeroIdentificacaoPeriodo><DataFimPeriodo>not-a-date</DataFimPeriodo>')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 106, in test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata
+    with self.subTest(replacement=replacement), self.assertRaises(ValueError):
+                                                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata (test_capital9_xml.LegacyCapitalTests.test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata) (replacement='<NumeroIdentificacaoPeriodo>1</NumeroIdentificacaoPeriodo><DataFimPeriodo>2019-12-31T00:00:00</DataFimPeriodo><DataFimPeriodo>2019-12-31T00:00:00</DataFimPeriodo>')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 106, in test_capital_member_current_period_rejects_contradictory_or_duplicate_metadata
+    with self.subTest(replacement=replacement), self.assertRaises(ValueError):
+                                                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_capital_member_populated_identity_cannot_contradict_the_bound_document (test_capital9_xml.LegacyCapitalTests.test_capital_member_populated_identity_cannot_contradict_the_bound_document) (field='12.345.678/0001-90')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 95, in test_capital_member_populated_identity_cannot_contradict_the_bound_document
+    with self.subTest(field=before), self.assertRaises(ValueError):
+                                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_capital_member_populated_identity_cannot_contradict_the_bound_document (test_capital9_xml.LegacyCapitalTests.test_capital_member_populated_identity_cannot_contradict_the_bound_document) (field='12345-6')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 95, in test_capital_member_populated_identity_cannot_contradict_the_bound_document
+    with self.subTest(field=before), self.assertRaises(ValueError):
+                                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_capital_member_populated_identity_cannot_contradict_the_bound_document (test_capital9_xml.LegacyCapitalTests.test_capital_member_populated_identity_cannot_contradict_the_bound_document) (field='Exemplo S.A.')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 95, in test_capital_member_populated_identity_cannot_contradict_the_bound_document
+    with self.subTest(field=before), self.assertRaises(ValueError):
+                                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_capital_member_populated_identity_cannot_contradict_the_bound_document (test_capital9_xml.LegacyCapitalTests.test_capital_member_populated_identity_cannot_contradict_the_bound_document) (field='<NumeroSequencialDocumento>17')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 95, in test_capital_member_populated_identity_cannot_contradict_the_bound_document
+    with self.subTest(field=before), self.assertRaises(ValueError):
+                                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_capital_member_populated_identity_cannot_contradict_the_bound_document (test_capital9_xml.LegacyCapitalTests.test_capital_member_populated_identity_cannot_contradict_the_bound_document) (field='2019-12-31T00:00:00')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 95, in test_capital_member_populated_identity_cannot_contradict_the_bound_document
+    with self.subTest(field=before), self.assertRaises(ValueError):
+                                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_capital_member_populated_identity_cannot_contradict_the_bound_document (test_capital9_xml.LegacyCapitalTests.test_capital_member_populated_identity_cannot_contradict_the_bound_document) (field='<NumeroVersaoDocumento>1')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 95, in test_capital_member_populated_identity_cannot_contradict_the_bound_document
+    with self.subTest(field=before), self.assertRaises(ValueError):
+                                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_capital_member_populated_identity_cannot_contradict_the_bound_document (test_capital9_xml.LegacyCapitalTests.test_capital_member_populated_identity_cannot_contradict_the_bound_document) (field='<CodigoTipoDocumento>4')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 95, in test_capital_member_populated_identity_cannot_contradict_the_bound_document
+    with self.subTest(field=before), self.assertRaises(ValueError):
+                                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_capital_member_populated_identity_cannot_contradict_the_bound_document (test_capital9_xml.LegacyCapitalTests.test_capital_member_populated_identity_cannot_contradict_the_bound_document) (field='<CodigoEscalaQuantidade>1')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 95, in test_capital_member_populated_identity_cannot_contradict_the_bound_document
+    with self.subTest(field=before), self.assertRaises(ValueError):
+                                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_capital_member_populated_identity_cannot_contradict_the_bound_document (test_capital9_xml.LegacyCapitalTests.test_capital_member_populated_identity_cannot_contradict_the_bound_document) (field='<NumeroSequencialRegistroCvm>23')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 95, in test_capital_member_populated_identity_cannot_contradict_the_bound_document
+    with self.subTest(field=before), self.assertRaises(ValueError):
+                                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_capital_placeholders_do_not_replace_complete_public_and_authoring_identity (test_capital9_xml.LegacyCapitalTests.test_capital_placeholders_do_not_replace_complete_public_and_authoring_identity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital9_xml.py", line 124, in test_capital_placeholders_do_not_replace_complete_public_and_authoring_identity
+    with self.assertRaises(ValueError):parse_native_capital(package(capital=contradicted), EXPECTED, PDF)
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.131s
+
+FAILED (failures=20, errors=1)

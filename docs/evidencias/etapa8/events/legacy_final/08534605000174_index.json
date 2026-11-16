@@ -1,0 +1,650 @@
+{
+  "cnpj": "08534605000174",
+  "document": {
+    "CNPJ_CIA": "08534605000174",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "RENOVA ENERGIA S.A.",
+    "CD_CVM": "021636",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155951",
+    "DT_RECEB": "2026-03-31",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155951",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "021636"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "classes": [
+    {
+      "class_id": "ON",
+      "kind": "ON",
+      "ticker": "RNEW3",
+      "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+      "identity_location": "valor_mobiliario + geral; FCA ID 153742, referência 2025-01-01, versão 4",
+      "identity_conflict": false,
+      "issued": 310743613,
+      "treasury": 0,
+      "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+      "quantity_location": "DFP composição de capital ID155951 e FRE ID156603 / capital ID349872",
+      "precision": "exact_cross_source",
+      "unit_evidence": {
+        "method": "exact_cross_source_counts",
+        "dfp_raw": {
+          "CNPJ_CIA": "08.534.605/0001-74",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "RENOVA ENERGIA S.A.",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "310743613",
+          "QT_ACAO_PREF_CAP_INTEGR": "62370987",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "373114600",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        },
+        "fre_records": [
+          {
+            "CNPJ_Companhia": "08.534.605/0001-74",
+            "Data_Referencia": "2025-12-31",
+            "Versao": "8",
+            "ID_Documento": "156603",
+            "Nome_Companhia": "RENOVA ENERGIA S.A.",
+            "ID_Capital_Social": "349872",
+            "Tipo_Capital": "Capital Integralizado",
+            "Data_Autorizacao_Aprovacao": "2025-09-18",
+            "Valor_Capital": "4706879256.79",
+            "Prazo_Integralizacao": "",
+            "Quantidade_Acoes_Ordinarias": "310743613",
+            "Quantidade_Acoes_Preferenciais": "62370987",
+            "Quantidade_Total_Acoes": "373114600"
+          }
+        ],
+        "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+        "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+      },
+      "position_date": "2025-12-31",
+      "position_valid_to": "2025-12-31",
+      "position_records": [
+        {
+          "cnpj": "08534605000174",
+          "document_id": "155951",
+          "reference": "2025-12-31",
+          "version": "1",
+          "position_date": "2025-12-31",
+          "valid_from": "2025-12-31",
+          "valid_to": "2025-12-31",
+          "class_id": "ON",
+          "kind": "ON",
+          "issued": 310743613,
+          "treasury": 0,
+          "scale": "1",
+          "precision": "exact_cross_source",
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155951 e FRE ID156603 / capital ID349872",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "08.534.605/0001-74",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "RENOVA ENERGIA S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "310743613",
+              "QT_ACAO_PREF_CAP_INTEGR": "62370987",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "373114600",
+              "QT_ACAO_ORDIN_TESOURO": "0",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "0"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "08.534.605/0001-74",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "8",
+                "ID_Documento": "156603",
+                "Nome_Companhia": "RENOVA ENERGIA S.A.",
+                "ID_Capital_Social": "349872",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2025-09-18",
+                "Valor_Capital": "4706879256.79",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "310743613",
+                "Quantidade_Acoes_Preferenciais": "62370987",
+                "Quantidade_Total_Acoes": "373114600"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "ingestion_mode": "automatic_cvm_reconciliation",
+          "capital_record_id": "da5feb3ee57b2c83aef97cc5c793d421bcbe986f67ffc69f20705adfebe654dc"
+        }
+      ],
+      "position_sources": [
+        {
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155951 e FRE ID156603 / capital ID349872",
+          "record_id": "da5feb3ee57b2c83aef97cc5c793d421bcbe986f67ffc69f20705adfebe654dc",
+          "capital_document_id": null,
+          "source_reference": null
+        }
+      ],
+      "quantity_sources": [
+        {
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155951 e FRE ID156603 / capital ID349872",
+          "record_id": "da5feb3ee57b2c83aef97cc5c793d421bcbe986f67ffc69f20705adfebe654dc",
+          "capital_document_id": null,
+          "source_reference": null
+        }
+      ],
+      "price": 0.9399999976158142,
+      "price_date": "2025-12-30",
+      "currency": "BRL",
+      "adjusted": false,
+      "price_source": "https://finance.yahoo.com/quote/RNEW3.SA/history/",
+      "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+      "price_evidence": {
+        "ticker": "RNEW3",
+        "symbol": "RNEW3.SA",
+        "date": "2025-12-30",
+        "price": 0.9399999976158142,
+        "currency": "BRL",
+        "adjusted": "false",
+        "provider": "yfinance",
+        "collected_at": "2026-11-15T03:03:39.381699+00:00",
+        "source": "https://finance.yahoo.com/quote/RNEW3.SA/history/",
+        "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+        "yahoo_close": "0.9399999976158142",
+        "split_factor_after_quote": "1",
+        "split_reconciliation_complete": true,
+        "adjustment_basis": "reconstructed_trade_date",
+        "events_observed_through": "2026-11-15",
+        "params": {
+          "start": "2025-12-17",
+          "end": "2026-11-16",
+          "interval": "1d",
+          "auto_adjust": false,
+          "back_adjust": false,
+          "actions": true,
+          "repair": false,
+          "keepna": true,
+          "rounding": false,
+          "prepost": false,
+          "timeout": 15
+        },
+        "ingestion_mode": "provider",
+        "exchange_timezone": "America/Sao_Paulo",
+        "collection_local_date": "2026-11-15",
+        "session_end_at": null,
+        "session_completed": true,
+        "library_version": "1.8.0",
+        "query_id": "fce16a13982b86ae322a651a6fe7dbf2adeae357eac98299c989c2c03dfa75f7",
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\fce16a13982b86ae322a651a6fe7dbf2adeae357eac98299c989c2c03dfa75f7_1794711819676627200.json.gz",
+        "snapshot_sha256": "f04a4280707c5fb51f0bed80a2a304836e029a09643938a001d506d0e49b3cdf",
+        "from_cache": false,
+        "requested_date": "2025-12-31",
+        "valuation_mode": "retrospective"
+      },
+      "price_provider": "yfinance",
+      "alternative_quotes": [],
+      "yfinance_status": "ok",
+      "outstanding": 310743613,
+      "issued_exact": "310743613",
+      "treasury_exact": "0",
+      "outstanding_exact": "310743613",
+      "value": 292098995.4791295,
+      "value_exact": "292098995.4791294904447046"
+    },
+    {
+      "class_id": "PNA",
+      "kind": "PN",
+      "ticker": "RNEW4",
+      "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+      "identity_location": "valor_mobiliario + geral; FCA ID 153742, referência 2025-01-01, versão 4",
+      "identity_conflict": false,
+      "issued": 62370987,
+      "treasury": 0,
+      "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+      "quantity_location": "DFP composição de capital ID155951 e FRE ID156603 / capital ID349872",
+      "precision": "exact_cross_source",
+      "unit_evidence": {
+        "method": "exact_cross_source_counts",
+        "dfp_raw": {
+          "CNPJ_CIA": "08.534.605/0001-74",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "RENOVA ENERGIA S.A.",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "310743613",
+          "QT_ACAO_PREF_CAP_INTEGR": "62370987",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "373114600",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        },
+        "fre_records": [
+          {
+            "CNPJ_Companhia": "08.534.605/0001-74",
+            "Data_Referencia": "2025-12-31",
+            "Versao": "8",
+            "ID_Documento": "156603",
+            "Nome_Companhia": "RENOVA ENERGIA S.A.",
+            "ID_Capital_Social": "349872",
+            "Tipo_Capital": "Capital Integralizado",
+            "Data_Autorizacao_Aprovacao": "2025-09-18",
+            "Valor_Capital": "4706879256.79",
+            "Prazo_Integralizacao": "",
+            "Quantidade_Acoes_Ordinarias": "310743613",
+            "Quantidade_Acoes_Preferenciais": "62370987",
+            "Quantidade_Total_Acoes": "373114600"
+          }
+        ],
+        "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+        "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+      },
+      "position_date": "2025-12-31",
+      "position_valid_to": "2025-12-31",
+      "position_records": [
+        {
+          "cnpj": "08534605000174",
+          "document_id": "155951",
+          "reference": "2025-12-31",
+          "version": "1",
+          "position_date": "2025-12-31",
+          "valid_from": "2025-12-31",
+          "valid_to": "2025-12-31",
+          "class_id": "PNA",
+          "kind": "PN",
+          "issued": 62370987,
+          "treasury": 0,
+          "scale": "1",
+          "precision": "exact_cross_source",
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155951 e FRE ID156603 / capital ID349872",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "08.534.605/0001-74",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "RENOVA ENERGIA S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "310743613",
+              "QT_ACAO_PREF_CAP_INTEGR": "62370987",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "373114600",
+              "QT_ACAO_ORDIN_TESOURO": "0",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "0"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "08.534.605/0001-74",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "8",
+                "ID_Documento": "156603",
+                "Nome_Companhia": "RENOVA ENERGIA S.A.",
+                "ID_Capital_Social": "349872",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2025-09-18",
+                "Valor_Capital": "4706879256.79",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "310743613",
+                "Quantidade_Acoes_Preferenciais": "62370987",
+                "Quantidade_Total_Acoes": "373114600"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "ingestion_mode": "automatic_cvm_reconciliation",
+          "capital_record_id": "61c7ccbdcc5607139e7964dfd232cd382fabeb3daab09ab1b796a51f7005b59e"
+        }
+      ],
+      "position_sources": [
+        {
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155951 e FRE ID156603 / capital ID349872",
+          "record_id": "61c7ccbdcc5607139e7964dfd232cd382fabeb3daab09ab1b796a51f7005b59e",
+          "capital_document_id": null,
+          "source_reference": null
+        }
+      ],
+      "quantity_sources": [
+        {
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155951 e FRE ID156603 / capital ID349872",
+          "record_id": "61c7ccbdcc5607139e7964dfd232cd382fabeb3daab09ab1b796a51f7005b59e",
+          "capital_document_id": null,
+          "source_reference": null
+        }
+      ],
+      "price": 0.8899999856948853,
+      "price_date": "2025-12-30",
+      "currency": "BRL",
+      "adjusted": false,
+      "price_source": "https://finance.yahoo.com/quote/RNEW4.SA/history/",
+      "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+      "price_evidence": {
+        "ticker": "RNEW4",
+        "symbol": "RNEW4.SA",
+        "date": "2025-12-30",
+        "price": 0.8899999856948853,
+        "currency": "BRL",
+        "adjusted": "false",
+        "provider": "yfinance",
+        "collected_at": "2026-11-15T03:03:39.946926+00:00",
+        "source": "https://finance.yahoo.com/quote/RNEW4.SA/history/",
+        "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+        "yahoo_close": "0.8899999856948853",
+        "split_factor_after_quote": "1",
+        "split_reconciliation_complete": true,
+        "adjustment_basis": "reconstructed_trade_date",
+        "events_observed_through": "2026-11-15",
+        "params": {
+          "start": "2025-12-17",
+          "end": "2026-11-16",
+          "interval": "1d",
+          "auto_adjust": false,
+          "back_adjust": false,
+          "actions": true,
+          "repair": false,
+          "keepna": true,
+          "rounding": false,
+          "prepost": false,
+          "timeout": 15
+        },
+        "ingestion_mode": "provider",
+        "exchange_timezone": "America/Sao_Paulo",
+        "collection_local_date": "2026-11-15",
+        "session_end_at": null,
+        "session_completed": true,
+        "library_version": "1.8.0",
+        "query_id": "7e288f7e87fe56d8d7da4d3a3961c97d6b56fc3a5ac820a534eaf32a8b8d3f29",
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\7e288f7e87fe56d8d7da4d3a3961c97d6b56fc3a5ac820a534eaf32a8b8d3f29_1794711820267178700.json.gz",
+        "snapshot_sha256": "fa56ea44307583a6d95e5195b44fe23a627abb94e42ef3b860509692d8cfcd29",
+        "from_cache": false,
+        "requested_date": "2025-12-31",
+        "valuation_mode": "retrospective"
+      },
+      "price_provider": "yfinance",
+      "alternative_quotes": [],
+      "yfinance_status": "ok",
+      "outstanding": 62370987,
+      "issued_exact": "62370987",
+      "treasury_exact": "0",
+      "outstanding_exact": "62370987",
+      "value": 55510177.537775874,
+      "value_exact": "55510177.5377758770127911"
+    }
+  ],
+  "groups": {
+    "dmpl": [
+      {
+        "page": 25,
+        "snippets": [
+          "embro de 2025 e as respectivas demonstrações do resultado, do resultado abrangente, das mutações do patrimônio líquido e dos fluxos de caixa para o exercício findo nessa data, bem como as correspondentes notas explicativas, incluindo as políticas contábeis materiai"
+        ]
+      },
+      {
+        "page": 30,
+        "snippets": [
+          "as demonstrações individuais e consolidadas do resultado, do resultado abrangente, das mutações do patrimônio líquido e dos fluxos de caixa e respectivas notas explicativas para o exercício findo naquela data, apresentados como valores correspondentes nas demons"
+        ]
+      },
+      {
+        "page": 38,
+        "snippets": [
+          "Demonstrações Financeiras Anuais Página 36 de 116 Demonstrações das Mutações do Patrimônio Líquido para o exercício findo em 31 de dezembro de 2025 e 2024 Em milhares de reais Capital Social Total do patrimônio líquido controladora e c"
+        ]
+      }
+    ],
+    "dfc": [
+      {
+        "page": 4,
+        "snippets": [
+          ".....14 2.8. Empréstimos e Financiamentos.......................................15 2.9. Fluxo de Caixa...................................................................15 2.10. Balanço Patrimonial......................................................"
+        ]
+      },
+      {
+        "page": 17,
+        "snippets": [
+          "s. ¹Taxas repactuadas no plano de recuperação judicial. 2. Informações Financeiras 2.9 Fluxo de Caixa Em 2025, o caixa da Companhia, que considera caixa e equivalentes de caixa e aplicações financeiras, encerrou em R$ 72,3 milhões, apresentando um"
+        ]
+      },
+      {
+        "page": 25,
+        "snippets": [
+          "trações do resultado, do resultado abrangente, das mutações do patrimônio líquido e dos fluxos de caixa para o exercício findo nessa data, bem como as correspondentes notas explicativas, incluindo as políticas contábeis materiais e outras informaçõe",
+          "de 2025, o desempenho individual e consolidado de suas operações e os seus respectivos fluxos de caixa individuais e consolidados para o exercício findo nessa data, de acordo com as práticas contábeis adotadas no Brasil e com as normas contábeis in"
+        ]
+      },
+      {
+        "page": 29,
+        "snippets": [
+          "hia e suas controladas e sua capacidade de continuar operando com base nas projeções de fluxos de caixa preparadas pela Companhia e aprovadas pelo Conselho de Administração. Com base nos resultados dos procedimentos acima resumidos e nas evidências"
+        ]
+      },
+      {
+        "page": 30,
+        "snippets": [
+          "lidadas do resultado, do resultado abrangente, das mutações do patrimônio líquido e dos fluxos de caixa e respectivas notas explicativas para o exercício findo naquela data, apresentados como valores correspondentes nas demonstrações financeiras indiv"
+        ]
+      },
+      {
+        "page": 39,
+        "snippets": [
+          "Demonstrações Financeiras Anuais Página 37 de 116 Demonstrações dos Fluxos de Caixa para o exercício findo em 31 de dezembro de 2025 e 2024 Em milhares de reais Nota Controladora Consolidado explicativa 31/12/2025 31/12/2024 31/",
+          "Nota Controladora Consolidado explicativa 31/12/2025 31/12/2024 31/12/2025 31/12/2024 FLUXOS DE CAIXA DAS ATIVIDADES OPERACIONAIS Prejuízo líquido do exercício (162.231) (117.069) (162.231) (117.069) Ajustes para reconciliar o prejuízo líquido do pe",
+          "19.076) Caixa líquido gerado pelas atividades operacionais 44.856 40.273 30.496 149.537 FLUXOS DE CAIXA DAS ATIVIDADES DE INVESTIMENTO Aportes de capital em investidas 9 (56.026) (10.471) - - Recursos para futuro aumento de capital 9 (7.725) (8.665) -"
+        ]
+      },
+      {
+        "page": 40,
+        "snippets": [
+          "Demonstrações Financeiras Anuais Página 38 de 116 FLUXOS DE CAIXA DAS ATIVIDADES DE FINANCIAMENTO Partes Relacionadas - ações resgatáveis 9 9.223 - - - Recursos para futuro aumento de capital 2 - 2 - Custos na c"
+        ]
+      },
+      {
+        "page": 60,
+        "snippets": [
+          "alor justo menos os custos na venda ou o valor em uso. Na avaliação do valor em uso, os fluxos de caixa futuros estimados são descontados ao valor presente pela taxa de desconto, antes dos tributos, que reflita uma avaliação atual de mercado do valo",
+          "do valor da moeda no tempo e os riscos específicos do ativo para o qual a estimativa de fluxos de caixa futuros não foi ajustada."
+        ]
+      },
+      {
+        "page": 61,
+        "snippets": [
+          "iscos e as incertezas relativos à obrigação. Quando a provisão é mensurada com base nos fluxos de caixa estimados para liquidar a obrigação, seu valor contábil corresponde ao valor presente desses fluxos de caixa (em que o efeito do valor temporal d",
+          "ados para liquidar a obrigação, seu valor contábil corresponde ao valor presente desses fluxos de caixa (em que o efeito do valor temporal do dinheiro é relevante). Quando alguns ou todos os benefícios econômicos requeridos para liquidação de uma pro",
+          "baseado no modelo de negócio pelo qual eles são mantidos e nas características de seus fluxos de caixa contratuais. A classificação depende da natureza e finalidade dos ativos financeiros e é determinada na data do reconhecimento inicial. A Compa"
+        ]
+      },
+      {
+        "page": 62,
+        "snippets": [
+          "e modelo de negócios cujo objetivo seja manter ativos financeiros, com o fim de receber fluxos de caixa contratuais e (ii) os termos contratuais do ativo financeiro derem origem, em datas especificadas, a fluxos de caixa que constituam, exclusivamen",
+          "(ii) os termos contratuais do ativo financeiro derem origem, em datas especificadas, a fluxos de caixa que constituam, exclusivamente, pagamentos de principal e juros sobre o valor do principal em aberto. Os ativos financeiros ao custo amortizado s"
+        ]
+      },
+      {
+        "page": 63,
+        "snippets": [
+          "as a usar o subtotal do lucro operacional como ponto de partida para a demonstração dos fluxos de caixa ao apresentar fluxos de caixa operacionais pelo método indireto. * Para fins de esclarecimentos, exercícios anuais iniciados em ou após 1º de jane",
+          "operacional como ponto de partida para a demonstração dos fluxos de caixa ao apresentar fluxos de caixa operacionais pelo método indireto. * Para fins de esclarecimentos, exercícios anuais iniciados em ou após 1º de janeiro de 2027, consideram encerr"
+        ]
+      },
+      {
+        "page": 64,
+        "snippets": [
+          "isquer informações que possam razoavelmente afetar, no curto, médio ou longo prazos: i. Fluxos de caixa prospectivos; ii. Acesso a financiamento; iii. Custo de capital; iv. Investimentos ou desinvestimentos IFRS S2 Devem ser divulgadas informações"
+        ]
+      },
+      {
+        "page": 84,
+        "snippets": [
+          "seu ativo utilizando o método do valor em uso dos ativos, calculou o valor presente dos fluxos de caixas futuros projetados dos projetos, considerando uma taxa de desconto nominal que reflete o custo de capital dos projetos (WACC), e a direção da Co",
+          "iormente, são ajustadas ao valor presente e mudanças nos valores ou tempestividades dos fluxos de caixa estimados. Os custos de desmobilização do ativo são capitalizados como parte do valor contábil do ativo imobilizado e serão depreciados ao longo da"
+        ]
+      },
+      {
+        "page": 86,
+        "snippets": [
+          "ração de seu passivo de arrendamento e do direito de uso, procedeu ao uso da técnica de fluxo de caixa descontado sem considerar a inflação futura projetada nos fluxos a serem descontados, conforme vedação imposta pelo CPC 06 (R2). Essa vedação pod"
+        ]
+      },
+      {
+        "page": 108,
+        "snippets": [
+          "e inclui o monitoramento dos níveis de exposição de cada risco de mercado e previsão de fluxo de caixa futuros. Essas práticas determinam também que a atualização das informações em sistemas operacionais, assim como a informação e operacionalização"
+        ]
+      },
+      {
+        "page": 111,
+        "snippets": [
+          "or justo corrente de outro instrumento que seja substancialmente o mesmo, de análise de fluxo de caixa descontado e modelos de apreçamento de opções. O objetivo da técnica de avaliação é estabelecer qual seria o preço da transação na data de mensur"
+        ]
+      },
+      {
+        "page": 113,
+        "snippets": [
+          "as e os prazos de amortização contratuais. As tabelas foram elaboradas de acordo com os fluxos de caixa não descontados dos passivos financeiros com base na data mais próxima em que a Companhia e suas controladas devem quitar as respectivas obrigaçõ",
+          "panhia e suas controladas devem quitar as respectivas obrigações. As tabelas incluem os fluxos de caixa dos juros e do principal. Na medida em que os fluxos de juros são pós-fixados, o valor não descontado foi obtido com base nas curvas de juros no"
+        ]
+      },
+      {
+        "page": 117,
+        "snippets": [
+          "perações não envolvendo caixa, portanto, essas não estão refletidas na demonstração dos fluxos de caixa: Nota Controladora Consolidado explicativa 31/12/2025 31/12/2024 31/12/2025 31/12/2024 Provisão para perda sobre investimento 9 - 4.400 - - Aumen"
+        ]
+      }
+    ],
+    "own": [
+      {
+        "page": 56,
+        "snippets": [
+          "na CVM pelo Conselho de Administração em 31 de março de 2026. Todas as informações relevantes próprias das demonstrações financeiras, e somente elas, estão sendo evidenciadas e correspondem as utilizadas pela administração em sua gestão das atividade"
+        ]
+      },
+      {
+        "page": 57,
+        "snippets": [
+          "ações ordinárias e preferenciais disponíveis durante o exercício, excluídas as ações em tesouraria. O lucro (prejuízo) por ação diluído é calculado por meio da divisão do lucro (prejuízo) líquido atribuído aos detentores de ações ordinárias e pr",
+          "pra de ações com valor de exercício inferior ao valor de mercado, excluídas as ações em tesouraria. 2.1.8 Tributação A despesa com imposto de renda e contribuição social representa a soma dos impostos correntes e diferidos. a) Tributos corren"
+        ]
+      }
+    ],
+    "incentive": [],
+    "issue": [
+      {
+        "page": 26,
+        "snippets": [
+          "e encerramento. Além disso, o Conselho de Administração aprovou em 28 de abril de 2025 a homologação do aumento de capital social da Companhia, por subscrição privada de ações, para capitalização dos créditos detidos pelo VC Energia II Fundo d",
+          "VC Energia II Fundo de Investimento em Participações (“Credor”). O aumento de capital é homologado no valor atualizado dos créditos detidos pelo Credor contra a Companhia, correspondente a R$ 534.474 mil. No entanto, em 13 de maio de 2025 a “2ª",
+          "foi revogada a declaração de nulidade da operação, considerando-se então como efetiva a homologação do referido aumento de capital social. Principais assuntos de auditoria Principais assuntos de auditoria são aqueles que, em nosso julgamento"
+        ]
+      },
+      {
+        "page": 29,
+        "snippets": [
+          "peração Judicial (PRJ) e mensuração dos passivos decorrentes dos acordos de recuperação homologados Conforme mencionado na Nota Explicativa nº 1.2, em função dos impactos do encerramento da recuperação judicial descritos na nota explicativa n",
+          "tidas, consideramos que o saldo da dívida decorrente dos planos de recuperação judicial homologados e as divulgações correlatas são aceitáveis no contexto das demonstrações financeiras individuais e consolidadas tomadas em conjunto."
+        ]
+      },
+      {
+        "page": 42,
+        "snippets": [
+          "lquer outra forma de disponibilização de ativos de geração de energia e participação no capital social de outras sociedades. Relação de entidades controladas Veja política contábil na nota explicativa 2.1.3."
+        ]
+      },
+      {
+        "page": 44,
+        "snippets": [
+          "as tratativas no âmbito da Recuperação Judicial os novos aditamentos foram submetidos à homologação em 14 de outubro de 2024, e em 15 de outubro de 2024 foi realizado o pagamento de R$18,9 milhões referente aos juros acumulados do período, com",
+          "realizado o pagamento de R$18,9 milhões referente aos juros acumulados do período, com homologação final dos aditivos ocorridos em 30 de outubro de 2024."
+        ]
+      },
+      {
+        "page": 46,
+        "snippets": [
+          "volvimento entre as partes. Para transação existem condições precedentes, destacam-se a homologação pelo juízo da Recuperação Judicial e a autorização do CADE. Consolidado 2025 2024 Negociação casa dos ventos 658 25.374 Recebimento acordo t"
+        ]
+      },
+      {
+        "page": 48,
+        "snippets": [
+          "Assembleias Gerais de Credores realizadas nessa mesma data. Os referidos planos foram homologados pelo Juízo da Recuperação Judicial em 18 de dezembro de 2020, tendo a decisão sido publicada no Diário da Justiça Eletrônico do Tribunal de Just",
+          "exercício de 2020 considerando a data da aprovação pela Assembleia Geral de Credores e homologação pelo Juízo. Os passivos do Grupo Renova negociados no âmbito da recuperação judicial foram segregados em quatro classes. O quadro abaixo demons"
+        ]
+      },
+      {
+        "page": 49,
+        "snippets": [
+          "te salarial até o limite de 5 salários-mínimos com prazo de pagamento de 30 dias após a homologação do plano. b) Valor adicional de até R$10 mil para cada credor trabalhista limitado ao valor do respectivo crédito em até 60 dias da data de hom",
+          "da credor trabalhista limitado ao valor do respectivo crédito em até 60 dias da data de homologação do plano. c) O pagamento do saldo remanescente será realizado por meio de uma das duas opções abaixo: i. Opção A: pagamento de 100% do valor d",
+          "do saldo remanescente em até 18 meses após um período de carência de 6 meses da data de homologação, reajustado pelo equivalente a 120% da variação do CDI. Os credores trabalhistas tiveram 120 dias da data da publicação do plano para escolha d"
+        ]
+      },
+      {
+        "page": 50,
+        "snippets": [
+          "Demonstrações Financeiras Anuais Página 48 de 116 Com a homologação do 7º aditivo ao Plano de Recuperação, o fluxo de pagamento foi reestruturado para os créditos dos credores com garantia real – classe II, onde:",
+          "serão remunerados a 100% do CDI a partir da data do pedido. • Durante os 24 meses após a homologação do 7º Aditamento, a Renova poderá optar por uma nova fórmula de remuneração, composta por: • IPCA acumulado (pro rata temporis); • NTN-B 2035"
+        ]
+      },
+      {
+        "page": 53,
+        "snippets": [
+          "O Conselho de Administração aprovou que o Aumento de Capital poderia ser parcialmente homologado, desde que respeitada a Subscrição Mínima, inclusive por meio da capitalização dos Créditos. Em 12 de fevereiro de 2025, o Juízo Recuperacional",
+          "ões assumidas pelo Credor. Em 28 de abril de 2025, o Conselho de Administração aprovou a homologação do aumento de capital social da Companhia, por subscrição privada, para capitalização dos créditos detidos pelo VC Energia II Fundo de Investi",
+          "Energia II Fundo de Investimento em Participações (“Credor”). O Aumento de Capital foi homologado no valor atualizado dos créditos, correspondente a R$ 534 milhões, representado por 494.883.865 novas ações ordinárias, nominativas e sem valor no"
+        ]
+      },
+      {
+        "page": 54,
+        "snippets": [
+          "ras Anuais Página 52 de 116 As subscrições condicionadas, total ou proporcionalmente, à homologação total do Aumento de Capital seriam canceladas e os valores pagos pelos subscritores seriam devolvidos aos subscritores em 30 de abril de 2025,",
+          "ubscrições condicionadas, total ou proporcionalmente, à homologação total do Aumento de Capital seriam canceladas e os valores pagos pelos subscritores seriam devolvidos aos subscritores em 30 de abril de 2025, conforme os procedimentos estabelecidos pela instituição escrit",
+          "ção de conversão de crédito realizada pela Companhia mediante capitalização de créditos homologada em 28 de abril de 2025. Em 26 de maio de 2025, em novo julgamento de embargos de declaração opostos pela Companhia, foi revogada a declaração de"
+        ]
+      },
+      {
+        "page": 74,
+        "snippets": [
+          "ii) Redução do capital excedente para absorção dos prejuízos acumulados. (iv) Aumento de capital com extinção de mútuos entre partes relacionadas"
+        ]
+      },
+      {
+        "page": 88,
+        "snippets": [
+          "Total de empréstimos 752 (64) 688 31.881 31.881 32.569 (i) Em 30 de outubro de 2024, foi homologado o 7º aditivo ao plano de recuperação das Sociedades Consolidadas do Grupo Renova e o 5º aditamento ao plano da Alto Sertão Participações S.A e Ou"
+        ]
+      },
+      {
+        "page": 89,
+        "snippets": [
+          "strações Financeiras Anuais Página 87 de 116 13.2. Consolidado Em outubro de 2024, foi homologado o 7º aditivo ao plano de recuperação das Sociedades Consolidadas do Grupo Renova e o 5º aditamento ao plano da Alto Sertão Participações S.A e Ou"
+        ]
+      },
+      {
+        "page": 97,
+        "snippets": [
+          "bilidade dos negócios atuar em consonância com a legislação ambiental vigente, bem como homologar parceiros de negócios que estejam alinhados com esses valores."
+        ]
+      },
+      {
+        "page": 98,
+        "snippets": [
+          "hia. c) Aumento de Capital O Conselho de Administração aprovou em 28 de abril de 2025 a homologação do aumento de capital social da Companhia, por subscrição privada de ações, dentro do limite do capital autorizado, aprovado pelo Conselho de",
+          "Energia II Fundo de Investimento em Participações (“Credor”). O Aumento de Capital foi homologado no valor atualizado dos créditos detidos pelo Credor contra a Companhia, correspondente a R$534.475, e representado por 494.883.865 novas ações o"
+        ]
+      },
+      {
+        "page": 112,
+        "snippets": [
+          "ações Financeiras Anuais Página 110 de 116 No exercício findo em 31 de dezembro de 2025 não houve transferências entre avaliações de valor justo nível 1 e nível 2 nem entre o nível 3 e nível 2. d) Risco de Mercado O risco de mercado é apresentado como a possibilidade de perd"
+        ]
+      }
+    ]
+  }
+}

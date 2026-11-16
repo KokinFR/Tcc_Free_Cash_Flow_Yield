@@ -1,0 +1,83 @@
+{
+  "cnpj": "05917486000140",
+  "name": "LIVETECH DA BAHIA INDÚSTRIA E COMÉRCIO S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "05917486000140",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "LIVETECH DA BAHIA INDÚSTRIA E COMÉRCIO S.A.",
+    "CD_CVM": "025895",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155859",
+    "DT_RECEB": "2026-03-30",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155859",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "025895"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T03:09:39.256892+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155859&numVersao=1&numProtocolo=025895DFP311220250100155859-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T03:09:40.698021+00:00",
+      "status": 200,
+      "bytes": 15403462,
+      "sha256": "9e262e2620fcb26d696b1efd13d17f810609b15d16705205f90d5e5dc5ce6216",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_05917486000140_155859_attempt1_9e262e2620fc.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "05917486000140",
+    "cvm": "025895",
+    "document_id": "155859",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjU4OTUiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_05917486000140_2026.json",
+    "sha256": "775d19b5627b1ea1e6d8f3e109e65a84157014b58caa12b5d417db9441e1cf8b"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "025895",
+      "companyName": "LIVETECH DA BAHIA INDÚSTRIA E COMÉRCIO S.A.",
+      "tradingName": "WDC NETWORKS"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "30/03/2026 21:54:45",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155859",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155859&numVersao=1&numProtocolo=025895DFP311220250100155859-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-30T21:54:45",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "LIVETECH DA BAHIA INDÚSTRIA E COMÉRCIO S.A."
+  },
+  "members": [
+    "025895DFP31-12-2025v1.xml",
+    "155859_025895_15112026000958.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_05917486000140_155859_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155859&numVersao=1&numProtocolo=025895DFP311220250100155859-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "9e262e2620fcb26d696b1efd13d17f810609b15d16705205f90d5e5dc5ce6216",
+  "bytes": 15403462
+}

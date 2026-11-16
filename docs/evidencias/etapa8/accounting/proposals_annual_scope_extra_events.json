@@ -1,0 +1,152 @@
+[
+  {
+    "cnpj": "04902979000144",
+    "cvm": "000922",
+    "document_id": "156293",
+    "reference": "2025-12-31",
+    "version": "1",
+    "class_id": "ON",
+    "ticker": "BAZA3",
+    "from_date": "2025-12-30",
+    "to_date": "2025-12-31",
+    "status": "verified",
+    "evidence_kind": "capital_invariance",
+    "quantities": [
+      "issued",
+      "treasury"
+    ],
+    "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "source_sha256": "cf397f5de62ef95044b4f5e34341131bab239b0b037279101cf8108aca5a670e",
+    "location": "DFP156293v1,PDFfísico[2, 9, 10, 51, 70, 71];revisãoindependente events/independent_baza_gps_scope_review.json",
+    "reason": "A DFP anual selecionada apresenta56058315ON e0próprias; a nota15 identifica integralmente os titulares pordomicílio eporacionista, além das reservas2253MIL. A DMPL anual completa conserva3654918MIL de capital e2253MIL na coluna combinada de reservas/opções/tesouraria, com0 em todas as transações pertinentes. A DFC anual discrimina o subtotal financeiro inteiro exclusivamente emJCP448643MIL, sem fluxo de compra/venda de ações próprias. As tabelas completas e notas reconciliadas demonstram ausência de movimentos próprios pertinentes no ano que contém30–31/12; o julgamento documental resolve o intervalo sem exigir mensal por rotina. Não se usa zero isolado, ausênciaAPI, posição de administrador nem carteira bancária deTVM como tesouraria de ações.",
+    "supporting_sources": [
+      {
+        "kind": "complete_annual_capital_dfc_dmpl_scope_judgment",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "file": "docs/evidencias/etapa8/capital/annual/dfp_04902979000144_156293_v1.zip",
+        "sha256": "cf397f5de62ef95044b4f5e34341131bab239b0b037279101cf8108aca5a670e",
+        "pdf_file": "docs/evidencias/etapa8/accounting/extra_events/04902979000144_native_156293_v1.pdf",
+        "pdf_sha256": "0cc41822590ffa814ec6fbadc2860e91894dc07152ddf5f57b2ff5a1a43d4adc",
+        "pages": [
+          2,
+          9,
+          10,
+          51,
+          70,
+          71
+        ],
+        "component": "issued_and_treasury",
+        "scope": [
+          "2025-01-01",
+          "2025-12-31"
+        ]
+      }
+    ],
+    "expected_position": {
+      "issued": "56058315",
+      "treasury": "0",
+      "position_date": "2025-12-31"
+    },
+    "documentary_judgment": "Suficiência da representação anual completa de capital/fluxos/DMPL. Não existe frase literal nenhum movimento30–31/12 nem livro mensal próprio utilizado. A decisão depende do instrumento integral conciliado, sem conflito positivo conhecido, e exige revalidação em outra versão/período.",
+    "reconciliation_arithmetic": {
+      "issued": 56058315,
+      "treasury": 0,
+      "capital_mil_opening": 3654918,
+      "capital_mil_closing": 3654918,
+      "capital_reserves_mil_opening": 2253,
+      "capital_reserves_mil_closing": 2253,
+      "financing_mil": -448643,
+      "financing_only_cash_line": "JCP"
+    },
+    "classification": "sufficient_complete_annual_scope_judgment",
+    "financial_components_not_modified": true,
+    "automatic_zero_or_missing_api_pass": false,
+    "independent_review_file": "docs/evidencias/etapa8/events/independent_baza_gps_scope_review.json"
+  },
+  {
+    "cnpj": "09229201000130",
+    "cvm": "025712",
+    "document_id": "155121",
+    "reference": "2025-12-31",
+    "version": "1",
+    "class_id": "ON",
+    "ticker": "GGPS3",
+    "from_date": "2025-12-30",
+    "to_date": "2025-12-31",
+    "status": "verified",
+    "evidence_kind": "capital_invariance",
+    "quantities": [
+      "issued",
+      "treasury"
+    ],
+    "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155121&numVersao=1&numProtocolo=025712DFP311220250100155121-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "source_sha256": "dd1c4cda338e4fa263bc71205b8459a519fa53296c82f6a74c3abef0ec575244",
+    "location": "DFP155121v1,PDFfísico[2, 7, 9, 19, 21, 133, 134, 135, 137];revisãoindependente events/independent_baza_gps_scope_review.json",
+    "reason": "O instrumento anual completo reconcilia674854731+2425971(PROCA)+72729277(bonificação)=750009979ON; o quadro de capital declara0próprias e a nota33 distribui integralmente o capital entre titulares. A DFC individual fecha todo financiamento32.775MIL de emissão−219.276MIL de dividendos=−186.501MIL; a DMPL reconcilia154614MIL iniciais+34201MIL de reservas=188815MIL na coluna combinada, sem recompra ou entrega própria residual. O aviso981161AnexoII separa aprovação11/12,base16/12,ex17/12 e crédito19/12; registros de titulares18/12 e anual comprovam execução anterior ao intervalo, sem fundir as datas. As frações agrupadas/leiloadas não cancelam emitidas. O conjunto completo resolve30–31/12 por julgamento documental; não se impõe mensal próprio universal nem se usa posição do controlador como tesouraria.",
+    "supporting_sources": [
+      {
+        "kind": "complete_annual_capital_dfc_dmpl_scope_judgment",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155121&numVersao=1&numProtocolo=025712DFP311220250100155121-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "file": "docs/evidencias/etapa8/capital/annual/dfp_09229201000130_155121_v1.zip",
+        "sha256": "dd1c4cda338e4fa263bc71205b8459a519fa53296c82f6a74c3abef0ec575244",
+        "pdf_file": "docs/evidencias/etapa8/accounting/extra_events/batch3/09229201000130_native_155121_v1.pdf",
+        "pdf_sha256": "efdcca022a34f9f6f4a92e44525430176879099f3b9f804e7083e77703f271f1",
+        "pages": [
+          2,
+          7,
+          9,
+          19,
+          21,
+          133,
+          134,
+          135,
+          137
+        ],
+        "component": "issued_and_treasury",
+        "scope": [
+          "2025-01-01",
+          "2025-12-31"
+        ]
+      },
+      {
+        "kind": "bonus_credit_and_fraction_treatment_notice",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1456449&numSequencia=981161&numVersao=1",
+        "file": "docs/evidencias/etapa8/accounting/extra_events/batch3/gps_aviso_981161.pdf",
+        "sha256": "66e6c5808ce8711fc56c9b2619eaeeceaa660df067c3c017db7275594447cbe9",
+        "pages": [
+          1,
+          3,
+          4
+        ],
+        "component": "issued"
+      }
+    ],
+    "expected_position": {
+      "issued": "750009979",
+      "treasury": "0",
+      "position_date": "2025-12-31"
+    },
+    "documentary_judgment": "Suficiência da representação anual completa de capital/fluxos/DMPL. Não existe frase literal nenhum movimento30–31/12 nem livro mensal próprio utilizado. A decisão depende do instrumento integral conciliado, sem conflito positivo conhecido, e exige revalidação em outra versão/período.",
+    "reconciliation_arithmetic": {
+      "issued_opening": 674854731,
+      "proca_shares": 2425971,
+      "bonus_shares": 72729277,
+      "issued_closing": 750009979,
+      "treasury": 0,
+      "financing_mil": {
+        "issued_cash": 32775,
+        "dividends": -219276,
+        "total": -186501
+      },
+      "combined_reserve_mil": {
+        "opening": 154614,
+        "movement": 34201,
+        "closing": 188815
+      }
+    },
+    "classification": "sufficient_complete_annual_scope_judgment",
+    "financial_components_not_modified": true,
+    "automatic_zero_or_missing_api_pass": false,
+    "independent_review_file": "docs/evidencias/etapa8/events/independent_baza_gps_scope_review.json"
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "cnpj": "02255187000108",
+  "ipe": {
+    "CNPJ_Companhia": "02.255.187/0001-08",
+    "Nome_Companhia": "UNIFIQUE TELECOMUNICAÇÕES S.A.",
+    "Codigo_CVM": "26050",
+    "Data_Referencia": "2025-12-01",
+    "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+    "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+    "Especie": "",
+    "Assunto": "",
+    "Data_Entrega": "2026-01-09",
+    "Tipo_Apresentacao": "AP - Apresentação",
+    "Protocolo_Entrega": "026050IPE011220250118636264-54",
+    "Versao": "1",
+    "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465474&numSequencia=990180&numVersao=1",
+    "cnpj": "02255187000108",
+    "index_archive": "docs/evidencias/etapa7/research/ipe_2026_recheck.zip",
+    "index_archive_sha256": "498337a805a0efb1f5856a79fa74c9507141b0b932ddf81f19a627dc46e5279e"
+  },
+  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465474&numSequencia=990180&numVersao=1",
+  "started_at": "2026-11-15T11:00:27.828559+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465474&numSequencia=990180&numVersao=1",
+      "status": 200,
+      "bytes": 80383,
+      "sha256": "51365f031ed512078ca0046c02007e0a5ac161c94ed81f7b6ad546533846ed5f",
+      "file": "docs/evidencias/etapa10/capital/sources/02255187000108_990180_v1_51365f031ed5.pdf",
+      "collected_at": "2026-11-15T11:00:28.458673+00:00"
+    }
+  ],
+  "status": "retrieved",
+  "file": "docs/evidencias/etapa10/capital/sources/02255187000108_990180_v1_51365f031ed5.pdf",
+  "sha256": "51365f031ed512078ca0046c02007e0a5ac161c94ed81f7b6ad546533846ed5f",
+  "bytes": 80383,
+  "pages": 1,
+  "extracted_pages": "docs/evidencias/etapa10/capital/sources/02255187000108_990180_v1_pages.json",
+  "finished_at": "2026-11-15T11:00:28.470017+00:00"
+}

@@ -1,0 +1,513 @@
+[
+  {
+    "cnpj": "03467321000199",
+    "cvm": "014605",
+    "document_id": "155319",
+    "reference": "2025-12-31",
+    "version": "1",
+    "class_id": "ON",
+    "ticker": "ENMT3",
+    "from_date": "2025-12-30",
+    "to_date": "2025-12-31",
+    "status": "proposed_documentary_scope_review",
+    "evidence_kind": "capital_invariance",
+    "quantities": [
+      "issued",
+      "treasury"
+    ],
+    "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489868&numSequencia=1014574&numVersao=1",
+    "source_sha256": "5ea99c6a34eaaefecdbeff01afe75c884f247a38d759dd707812a9d84639a98f",
+    "location": "Anual completa; páginas físicas 16,18,45,46,62.",
+    "facts": [
+      "Nota25.1 física62 fixa75529774ON e143412165PN, nas mesmas quantidades de2024. O único aumento monetário2025,3341MIL por reservas, ocorreu SEM emissão de novas ações; não se usa28/04, data da aprovação, como data efetiva presumida de emissão.",
+      "DMPL completa física16 concilia1677113+3341=1680454MIL. Todos os demais movimentos são reservas, dividendos, resultado e ajustes. A variação de ILP é1722MIL em reserva de capital.",
+      "Nota11 físicas45–46 identifica expressamente as ações do ILP como units ENGI11 da CONTROLADORA EnergisaS/A, não ações ENMT3/ENMT4. O5ºprograma encerrou em20/05 sem transferência por performance não atingida; os demais têm vesting2026–2028. Não há fluxo de tesouraria da emissora ENMT nesse plano.",
+      "DFC física18 discrimina todos os financiamentos e concilia o subtotal sem Outros. A tesouraria0 por classe do quadro exato CVM é lida junto à DMPL, à DFC e à identidade expressa do plano, não isoladamente."
+    ],
+    "reason": "Nota25.1 física62 fixa75529774ON e143412165PN, nas mesmas quantidades de2024. O único aumento monetário2025,3341MIL por reservas, ocorreu SEM emissão de novas ações; não se usa28/04, data da aprovação, como data efetiva presumida de emissão. DMPL completa física16 concilia1677113+3341=1680454MIL. Todos os demais movimentos são reservas, dividendos, resultado e ajustes. A variação de ILP é1722MIL em reserva de capital. Nota11 físicas45–46 identifica expressamente as ações do ILP como units ENGI11 da CONTROLADORA EnergisaS/A, não ações ENMT3/ENMT4. O5ºprograma encerrou em20/05 sem transferência por performance não atingida; os demais têm vesting2026–2028. Não há fluxo de tesouraria da emissora ENMT nesse plano. DFC física18 discrimina todos os financiamentos e concilia o subtotal sem Outros. A tesouraria0 por classe do quadro exato CVM é lida junto à DMPL, à DFC e à identidade expressa do plano, não isoladamente. Julgamento de completude documental solicitado explicitamente, restrito ao intervalo30–31/12/2025 e à classe/ticker identificados; não é mera comparação de saldos, nem inferência de ausência a partir de API vazia.",
+    "scope_limitation": "Sem frase literal de nenhuma operação30–31/12 ou livro mensal próprio neste lote. A conclusão usa integralmente notas de capital e programas, DMPL e DFC. Não comprova invariância após31/12, nem acompanha o cenário de último fechamento de2026. Fonte monetáriaMIL não é convertida em quantidade exata; preserva-se o quadro exato CVM já selecionado. Qualquer conflito positivo conhecido impede aplicação.",
+    "expected_position": {
+      "issued": "75529774",
+      "treasury": "0",
+      "position_date": "2025-12-31"
+    },
+    "financial_components_not_modified": true,
+    "supporting_sources": [
+      {
+        "kind": "complete_annual_primary_equity_and_cash_reconciliation",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489868&numSequencia=1014574&numVersao=1",
+        "file": "docs/evidencias/etapa5/historical/annual_03467321000199_202512.pdf",
+        "sha256": "5ea99c6a34eaaefecdbeff01afe75c884f247a38d759dd707812a9d84639a98f",
+        "pages": [
+          16,
+          18,
+          45,
+          46,
+          62
+        ],
+        "financing_cash_mil": [
+          2614880,
+          -983303,
+          -702187,
+          -123431,
+          -78938,
+          -1203874,
+          -3999
+        ],
+        "financing_total_mil": -480852,
+        "residual_mil": 0,
+        "capital_mil": "1680454"
+      },
+      {
+        "kind": "preserved_exact_capital_fact",
+        "document": {
+          "CNPJ_CIA": "03467321000199",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A",
+          "CD_CVM": "014605",
+          "CATEG_DOC": "DFP",
+          "ID_DOC": "155319",
+          "DT_RECEB": "2026-03-12",
+          "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155319",
+          "archive": "dfp_cia_aberta_2025.zip",
+          "selection_issues": [],
+          "cvm_codes_observed": [
+            "014605"
+          ],
+          "exercise": "2025",
+          "older_reference_restatement": false
+        },
+        "class_id": "ON",
+        "ticker": "ENMT3",
+        "issued_exact": "75529774",
+        "treasury_exact": "0",
+        "position_date": "2025-12-31"
+      }
+    ]
+  },
+  {
+    "cnpj": "03467321000199",
+    "cvm": "014605",
+    "document_id": "155319",
+    "reference": "2025-12-31",
+    "version": "1",
+    "class_id": "PN",
+    "ticker": "ENMT4",
+    "from_date": "2025-12-30",
+    "to_date": "2025-12-31",
+    "status": "proposed_documentary_scope_review",
+    "evidence_kind": "capital_invariance",
+    "quantities": [
+      "issued",
+      "treasury"
+    ],
+    "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489868&numSequencia=1014574&numVersao=1",
+    "source_sha256": "5ea99c6a34eaaefecdbeff01afe75c884f247a38d759dd707812a9d84639a98f",
+    "location": "Anual completa; páginas físicas 16,18,45,46,62.",
+    "facts": [
+      "Nota25.1 física62 fixa75529774ON e143412165PN, nas mesmas quantidades de2024. O único aumento monetário2025,3341MIL por reservas, ocorreu SEM emissão de novas ações; não se usa28/04, data da aprovação, como data efetiva presumida de emissão.",
+      "DMPL completa física16 concilia1677113+3341=1680454MIL. Todos os demais movimentos são reservas, dividendos, resultado e ajustes. A variação de ILP é1722MIL em reserva de capital.",
+      "Nota11 físicas45–46 identifica expressamente as ações do ILP como units ENGI11 da CONTROLADORA EnergisaS/A, não ações ENMT3/ENMT4. O5ºprograma encerrou em20/05 sem transferência por performance não atingida; os demais têm vesting2026–2028. Não há fluxo de tesouraria da emissora ENMT nesse plano.",
+      "DFC física18 discrimina todos os financiamentos e concilia o subtotal sem Outros. A tesouraria0 por classe do quadro exato CVM é lida junto à DMPL, à DFC e à identidade expressa do plano, não isoladamente."
+    ],
+    "reason": "Nota25.1 física62 fixa75529774ON e143412165PN, nas mesmas quantidades de2024. O único aumento monetário2025,3341MIL por reservas, ocorreu SEM emissão de novas ações; não se usa28/04, data da aprovação, como data efetiva presumida de emissão. DMPL completa física16 concilia1677113+3341=1680454MIL. Todos os demais movimentos são reservas, dividendos, resultado e ajustes. A variação de ILP é1722MIL em reserva de capital. Nota11 físicas45–46 identifica expressamente as ações do ILP como units ENGI11 da CONTROLADORA EnergisaS/A, não ações ENMT3/ENMT4. O5ºprograma encerrou em20/05 sem transferência por performance não atingida; os demais têm vesting2026–2028. Não há fluxo de tesouraria da emissora ENMT nesse plano. DFC física18 discrimina todos os financiamentos e concilia o subtotal sem Outros. A tesouraria0 por classe do quadro exato CVM é lida junto à DMPL, à DFC e à identidade expressa do plano, não isoladamente. Julgamento de completude documental solicitado explicitamente, restrito ao intervalo30–31/12/2025 e à classe/ticker identificados; não é mera comparação de saldos, nem inferência de ausência a partir de API vazia.",
+    "scope_limitation": "Sem frase literal de nenhuma operação30–31/12 ou livro mensal próprio neste lote. A conclusão usa integralmente notas de capital e programas, DMPL e DFC. Não comprova invariância após31/12, nem acompanha o cenário de último fechamento de2026. Fonte monetáriaMIL não é convertida em quantidade exata; preserva-se o quadro exato CVM já selecionado. Qualquer conflito positivo conhecido impede aplicação.",
+    "expected_position": {
+      "issued": "143412165",
+      "treasury": "0",
+      "position_date": "2025-12-31"
+    },
+    "financial_components_not_modified": true,
+    "supporting_sources": [
+      {
+        "kind": "complete_annual_primary_equity_and_cash_reconciliation",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489868&numSequencia=1014574&numVersao=1",
+        "file": "docs/evidencias/etapa5/historical/annual_03467321000199_202512.pdf",
+        "sha256": "5ea99c6a34eaaefecdbeff01afe75c884f247a38d759dd707812a9d84639a98f",
+        "pages": [
+          16,
+          18,
+          45,
+          46,
+          62
+        ],
+        "financing_cash_mil": [
+          2614880,
+          -983303,
+          -702187,
+          -123431,
+          -78938,
+          -1203874,
+          -3999
+        ],
+        "financing_total_mil": -480852,
+        "residual_mil": 0,
+        "capital_mil": "1680454"
+      },
+      {
+        "kind": "preserved_exact_capital_fact",
+        "document": {
+          "CNPJ_CIA": "03467321000199",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A",
+          "CD_CVM": "014605",
+          "CATEG_DOC": "DFP",
+          "ID_DOC": "155319",
+          "DT_RECEB": "2026-03-12",
+          "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155319",
+          "archive": "dfp_cia_aberta_2025.zip",
+          "selection_issues": [],
+          "cvm_codes_observed": [
+            "014605"
+          ],
+          "exercise": "2025",
+          "older_reference_restatement": false
+        },
+        "class_id": "PN",
+        "ticker": "ENMT4",
+        "issued_exact": "143412165",
+        "treasury_exact": "0",
+        "position_date": "2025-12-31"
+      }
+    ]
+  },
+  {
+    "cnpj": "76484013000145",
+    "cvm": "018627",
+    "document_id": "154938",
+    "reference": "2025-12-31",
+    "version": "1",
+    "class_id": "ON",
+    "ticker": "SAPR3",
+    "from_date": "2025-12-30",
+    "to_date": "2025-12-31",
+    "status": "proposed_documentary_scope_review",
+    "evidence_kind": "capital_invariance",
+    "quantities": [
+      "issued",
+      "treasury"
+    ],
+    "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482784&numSequencia=1007490&numVersao=1",
+    "source_sha256": "a79e22f9a9ad1674f999d87d95c3111b1f59122025b1d2808cdb8ddf75643291",
+    "location": "Anual completa; páginas físicas 71,72,122,123.",
+    "facts": [
+      "Nota23a físicas122–123 apresenta503735259ON e1007470260PN, total1511205519ações integralizadas. Os titulares conciliam integralmente as duas classes, sem linha de próprias.",
+      "DMPL completa física71:capital líquido de custos5996137MIL permanece durante2025. Todos os movimentos são lucro, reservas, dividendos e ajustes; não existe emissão, cancelamento, aquisição ou entrega de ações próprias no instrumento completo. Não se identificou plano de ações da emissora.",
+      "DFC física72 discrimina financiamentos, amortizações, juros, arrendamentos, PPP, custos de captação, depósitos vinculados e proventos e concilia exatamente o subtotal. A tesouraria0 do quadro exato CVM é corroborada pelas mutações e fluxos completos.",
+      "A nota informa units de1ON+4PN. As duas classes são avaliadas separadamente emSAPR3/SAPR4; nenhuma unit é somada à capitalização e não se altera a composição do modelo por esta revisão."
+    ],
+    "reason": "Nota23a físicas122–123 apresenta503735259ON e1007470260PN, total1511205519ações integralizadas. Os titulares conciliam integralmente as duas classes, sem linha de próprias. DMPL completa física71:capital líquido de custos5996137MIL permanece durante2025. Todos os movimentos são lucro, reservas, dividendos e ajustes; não existe emissão, cancelamento, aquisição ou entrega de ações próprias no instrumento completo. Não se identificou plano de ações da emissora. DFC física72 discrimina financiamentos, amortizações, juros, arrendamentos, PPP, custos de captação, depósitos vinculados e proventos e concilia exatamente o subtotal. A tesouraria0 do quadro exato CVM é corroborada pelas mutações e fluxos completos. A nota informa units de1ON+4PN. As duas classes são avaliadas separadamente emSAPR3/SAPR4; nenhuma unit é somada à capitalização e não se altera a composição do modelo por esta revisão. Julgamento de completude documental solicitado explicitamente, restrito ao intervalo30–31/12/2025 e à classe/ticker identificados; não é mera comparação de saldos, nem inferência de ausência a partir de API vazia.",
+    "scope_limitation": "Sem frase literal de nenhuma operação30–31/12 ou livro mensal próprio neste lote. A conclusão usa integralmente notas de capital e programas, DMPL e DFC. Não comprova invariância após31/12, nem acompanha o cenário de último fechamento de2026. Fonte monetáriaMIL não é convertida em quantidade exata; preserva-se o quadro exato CVM já selecionado. Qualquer conflito positivo conhecido impede aplicação.",
+    "expected_position": {
+      "issued": "503735259",
+      "treasury": "0",
+      "position_date": "2025-12-31"
+    },
+    "financial_components_not_modified": true,
+    "supporting_sources": [
+      {
+        "kind": "complete_annual_primary_equity_and_cash_reconciliation",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482784&numSequencia=1007490&numVersao=1",
+        "file": "docs/evidencias/etapa5/historical/annual_76484013000145_202512.pdf",
+        "sha256": "a79e22f9a9ad1674f999d87d95c3111b1f59122025b1d2808cdb8ddf75643291",
+        "pages": [
+          71,
+          72,
+          122,
+          123
+        ],
+        "financing_cash_mil": [
+          904082,
+          -385468,
+          -524692,
+          -145421,
+          -40179,
+          -5002,
+          -28169,
+          -412743
+        ],
+        "financing_total_mil": -637592,
+        "residual_mil": 0,
+        "capital_mil": "5996137"
+      },
+      {
+        "kind": "preserved_exact_capital_fact",
+        "document": {
+          "CNPJ_CIA": "76484013000145",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "CIA SANEAMENTO DO PARANA - SANEPAR",
+          "CD_CVM": "018627",
+          "CATEG_DOC": "DFP",
+          "ID_DOC": "154938",
+          "DT_RECEB": "2026-02-26",
+          "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154938",
+          "archive": "dfp_cia_aberta_2025.zip",
+          "selection_issues": [],
+          "cvm_codes_observed": [
+            "018627"
+          ],
+          "exercise": "2025",
+          "older_reference_restatement": false
+        },
+        "class_id": "ON",
+        "ticker": "SAPR3",
+        "issued_exact": "503735259",
+        "treasury_exact": "0",
+        "position_date": "2025-12-31"
+      }
+    ]
+  },
+  {
+    "cnpj": "76484013000145",
+    "cvm": "018627",
+    "document_id": "154938",
+    "reference": "2025-12-31",
+    "version": "1",
+    "class_id": "PN",
+    "ticker": "SAPR4",
+    "from_date": "2025-12-30",
+    "to_date": "2025-12-31",
+    "status": "proposed_documentary_scope_review",
+    "evidence_kind": "capital_invariance",
+    "quantities": [
+      "issued",
+      "treasury"
+    ],
+    "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482784&numSequencia=1007490&numVersao=1",
+    "source_sha256": "a79e22f9a9ad1674f999d87d95c3111b1f59122025b1d2808cdb8ddf75643291",
+    "location": "Anual completa; páginas físicas 71,72,122,123.",
+    "facts": [
+      "Nota23a físicas122–123 apresenta503735259ON e1007470260PN, total1511205519ações integralizadas. Os titulares conciliam integralmente as duas classes, sem linha de próprias.",
+      "DMPL completa física71:capital líquido de custos5996137MIL permanece durante2025. Todos os movimentos são lucro, reservas, dividendos e ajustes; não existe emissão, cancelamento, aquisição ou entrega de ações próprias no instrumento completo. Não se identificou plano de ações da emissora.",
+      "DFC física72 discrimina financiamentos, amortizações, juros, arrendamentos, PPP, custos de captação, depósitos vinculados e proventos e concilia exatamente o subtotal. A tesouraria0 do quadro exato CVM é corroborada pelas mutações e fluxos completos.",
+      "A nota informa units de1ON+4PN. As duas classes são avaliadas separadamente emSAPR3/SAPR4; nenhuma unit é somada à capitalização e não se altera a composição do modelo por esta revisão."
+    ],
+    "reason": "Nota23a físicas122–123 apresenta503735259ON e1007470260PN, total1511205519ações integralizadas. Os titulares conciliam integralmente as duas classes, sem linha de próprias. DMPL completa física71:capital líquido de custos5996137MIL permanece durante2025. Todos os movimentos são lucro, reservas, dividendos e ajustes; não existe emissão, cancelamento, aquisição ou entrega de ações próprias no instrumento completo. Não se identificou plano de ações da emissora. DFC física72 discrimina financiamentos, amortizações, juros, arrendamentos, PPP, custos de captação, depósitos vinculados e proventos e concilia exatamente o subtotal. A tesouraria0 do quadro exato CVM é corroborada pelas mutações e fluxos completos. A nota informa units de1ON+4PN. As duas classes são avaliadas separadamente emSAPR3/SAPR4; nenhuma unit é somada à capitalização e não se altera a composição do modelo por esta revisão. Julgamento de completude documental solicitado explicitamente, restrito ao intervalo30–31/12/2025 e à classe/ticker identificados; não é mera comparação de saldos, nem inferência de ausência a partir de API vazia.",
+    "scope_limitation": "Sem frase literal de nenhuma operação30–31/12 ou livro mensal próprio neste lote. A conclusão usa integralmente notas de capital e programas, DMPL e DFC. Não comprova invariância após31/12, nem acompanha o cenário de último fechamento de2026. Fonte monetáriaMIL não é convertida em quantidade exata; preserva-se o quadro exato CVM já selecionado. Qualquer conflito positivo conhecido impede aplicação.",
+    "expected_position": {
+      "issued": "1007470260",
+      "treasury": "0",
+      "position_date": "2025-12-31"
+    },
+    "financial_components_not_modified": true,
+    "supporting_sources": [
+      {
+        "kind": "complete_annual_primary_equity_and_cash_reconciliation",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482784&numSequencia=1007490&numVersao=1",
+        "file": "docs/evidencias/etapa5/historical/annual_76484013000145_202512.pdf",
+        "sha256": "a79e22f9a9ad1674f999d87d95c3111b1f59122025b1d2808cdb8ddf75643291",
+        "pages": [
+          71,
+          72,
+          122,
+          123
+        ],
+        "financing_cash_mil": [
+          904082,
+          -385468,
+          -524692,
+          -145421,
+          -40179,
+          -5002,
+          -28169,
+          -412743
+        ],
+        "financing_total_mil": -637592,
+        "residual_mil": 0,
+        "capital_mil": "5996137"
+      },
+      {
+        "kind": "preserved_exact_capital_fact",
+        "document": {
+          "CNPJ_CIA": "76484013000145",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "CIA SANEAMENTO DO PARANA - SANEPAR",
+          "CD_CVM": "018627",
+          "CATEG_DOC": "DFP",
+          "ID_DOC": "154938",
+          "DT_RECEB": "2026-02-26",
+          "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154938",
+          "archive": "dfp_cia_aberta_2025.zip",
+          "selection_issues": [],
+          "cvm_codes_observed": [
+            "018627"
+          ],
+          "exercise": "2025",
+          "older_reference_restatement": false
+        },
+        "class_id": "PN",
+        "ticker": "SAPR4",
+        "issued_exact": "1007470260",
+        "treasury_exact": "0",
+        "position_date": "2025-12-31"
+      }
+    ]
+  },
+  {
+    "cnpj": "04913711000108",
+    "cvm": "001171",
+    "document_id": "155558",
+    "reference": "2025-12-31",
+    "version": "1",
+    "class_id": "ON",
+    "ticker": "BPAR3",
+    "from_date": "2025-12-30",
+    "to_date": "2025-12-31",
+    "status": "proposed_documentary_scope_review",
+    "evidence_kind": "capital_invariance",
+    "quantities": [
+      "issued",
+      "treasury"
+    ],
+    "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1493359&numSequencia=1018065&numVersao=1",
+    "source_sha256": "ab95ad75302ec44b19b219f7a9ff4cc4d09c9460780a84c92eada459db039e3c",
+    "location": "Anual completa; páginas físicas 40,42,87.",
+    "facts": [
+      "Nota17a física87, conferida visualmente porque o PDF não tem camada textual nessas páginas, fixa9521649ON integralizadas e concilia todos os titulares. Ações de administradores/controlador não são tesouraria.",
+      "DMPL completa física40 contém semestre e ano inteiro2025. Capital1881601MIL permanece de01/01 e01/07 a31/12. Movimentos anuais são lucro, ajustes de adoção daRes.CMN4966, reservas, JCP/dividendos e avaliação de ativos; não há operação de próprias ou programa de ações da emissora.",
+      "DFC física42 tem somente JCP41910MIL nas atividades de financiamento, integralmente conciliado. Não há recebimento de emissão nem aquisição/entrega de próprias. A tesouraria0 do quadro exato CVM é corroborada por esse conjunto completo.",
+      "A DFC publicada tem diferença de1MIL entre a linha de aumento líquido234024 e a repetição final234023. Essa diferença é registrada como limitação de apresentação da própria DFC; não foi alterada e não cria divergência no subtotal específico de financiamento41910, na DMPL ou na quantidade acionária."
+    ],
+    "reason": "Nota17a física87, conferida visualmente porque o PDF não tem camada textual nessas páginas, fixa9521649ON integralizadas e concilia todos os titulares. Ações de administradores/controlador não são tesouraria. DMPL completa física40 contém semestre e ano inteiro2025. Capital1881601MIL permanece de01/01 e01/07 a31/12. Movimentos anuais são lucro, ajustes de adoção daRes.CMN4966, reservas, JCP/dividendos e avaliação de ativos; não há operação de próprias ou programa de ações da emissora. DFC física42 tem somente JCP41910MIL nas atividades de financiamento, integralmente conciliado. Não há recebimento de emissão nem aquisição/entrega de próprias. A tesouraria0 do quadro exato CVM é corroborada por esse conjunto completo. A DFC publicada tem diferença de1MIL entre a linha de aumento líquido234024 e a repetição final234023. Essa diferença é registrada como limitação de apresentação da própria DFC; não foi alterada e não cria divergência no subtotal específico de financiamento41910, na DMPL ou na quantidade acionária. Julgamento de completude documental solicitado explicitamente, restrito ao intervalo30–31/12/2025 e à classe/ticker identificados; não é mera comparação de saldos, nem inferência de ausência a partir de API vazia.",
+    "scope_limitation": "Sem frase literal de nenhuma operação30–31/12 ou livro mensal próprio neste lote. A conclusão usa integralmente notas de capital e programas, DMPL e DFC. Não comprova invariância após31/12, nem acompanha o cenário de último fechamento de2026. Fonte monetáriaMIL não é convertida em quantidade exata; preserva-se o quadro exato CVM já selecionado. Qualquer conflito positivo conhecido impede aplicação.",
+    "expected_position": {
+      "issued": "9521649",
+      "treasury": "0",
+      "position_date": "2025-12-31"
+    },
+    "financial_components_not_modified": true,
+    "supporting_sources": [
+      {
+        "kind": "complete_annual_primary_equity_and_cash_reconciliation",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1493359&numSequencia=1018065&numVersao=1",
+        "file": "docs/evidencias/etapa5/historical/annual_04913711000108_202512.pdf",
+        "sha256": "ab95ad75302ec44b19b219f7a9ff4cc4d09c9460780a84c92eada459db039e3c",
+        "pages": [
+          40,
+          42,
+          87
+        ],
+        "financing_cash_mil": [
+          -41910
+        ],
+        "financing_total_mil": -41910,
+        "residual_mil": 0,
+        "capital_mil": "1881601"
+      },
+      {
+        "kind": "preserved_exact_capital_fact",
+        "document": {
+          "CNPJ_CIA": "04913711000108",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "BCO ESTADO DO PARA S.A.",
+          "CD_CVM": "001171",
+          "CATEG_DOC": "DFP",
+          "ID_DOC": "155558",
+          "DT_RECEB": "2026-03-20",
+          "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155558",
+          "archive": "dfp_cia_aberta_2025.zip",
+          "selection_issues": [],
+          "cvm_codes_observed": [
+            "001171"
+          ],
+          "exercise": "2025",
+          "older_reference_restatement": false
+        },
+        "class_id": "ON",
+        "ticker": "BPAR3",
+        "issued_exact": "9521649",
+        "treasury_exact": "0",
+        "position_date": "2025-12-31"
+      }
+    ]
+  },
+  {
+    "cnpj": "45987245000192",
+    "cvm": "000701",
+    "document_id": "155970",
+    "reference": "2025-12-31",
+    "version": "1",
+    "class_id": "ON",
+    "ticker": "BIED3",
+    "from_date": "2025-12-30",
+    "to_date": "2025-12-31",
+    "status": "proposed_documentary_scope_review",
+    "evidence_kind": "capital_invariance",
+    "quantities": [
+      "issued",
+      "treasury"
+    ],
+    "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1499540&numSequencia=1024246&numVersao=1",
+    "source_sha256": "788ad82886ddcb3593c5e8f8802afc74ba27f812598683dd5325b32df23924e1",
+    "location": "Anual completa; páginas físicas 28,29,67,68,69,70.",
+    "facts": [
+      "Nota22.1 físicas67–68 fixa26633197ON integralizadas. A única emissão2025 é242615ON de matching, que concilia26390582+242615=26633197; o documento relata a subscrição e integralização à vista em créditos, não uma aprovação de emissão futura.",
+      "Nota22.5 físicas69–70 vincula essa emissão à homologação de06/08/2025 e declara não existir programa de outorga para2023,2024 ou2025. A expressão AçõesPróprias no regulamento designa ações adquiridas e mantidas pelo PARTICIPANTE, não uma conta de tesouraria da companhia.",
+      "DMPL completa física28 mostra somente105MIL da emissão no capital e−105MIL na reserva, com482MIL de custo do matching e demais alterações patrimoniais explicitadas. O aumento total de1055MIL foi integralizado em créditos: não se inventa recebimento de caixa.",
+      "DFC física29:fluxos financeiros da controladora−8420+27174−7382=11372MIL. Não há fluxo de ações próprias; no consolidado,−30707−17683=−48390MIL. Tesouraria0 CVM em conjunto com a DMPL, a emissão explicada e o escopo dos programas encerra a ponte30–31/12."
+    ],
+    "reason": "Nota22.1 físicas67–68 fixa26633197ON integralizadas. A única emissão2025 é242615ON de matching, que concilia26390582+242615=26633197; o documento relata a subscrição e integralização à vista em créditos, não uma aprovação de emissão futura. Nota22.5 físicas69–70 vincula essa emissão à homologação de06/08/2025 e declara não existir programa de outorga para2023,2024 ou2025. A expressão AçõesPróprias no regulamento designa ações adquiridas e mantidas pelo PARTICIPANTE, não uma conta de tesouraria da companhia. DMPL completa física28 mostra somente105MIL da emissão no capital e−105MIL na reserva, com482MIL de custo do matching e demais alterações patrimoniais explicitadas. O aumento total de1055MIL foi integralizado em créditos: não se inventa recebimento de caixa. DFC física29:fluxos financeiros da controladora−8420+27174−7382=11372MIL. Não há fluxo de ações próprias; no consolidado,−30707−17683=−48390MIL. Tesouraria0 CVM em conjunto com a DMPL, a emissão explicada e o escopo dos programas encerra a ponte30–31/12. Julgamento de completude documental solicitado explicitamente, restrito ao intervalo30–31/12/2025 e à classe/ticker identificados; não é mera comparação de saldos, nem inferência de ausência a partir de API vazia.",
+    "scope_limitation": "Sem frase literal de nenhuma operação30–31/12 ou livro mensal próprio neste lote. A conclusão usa integralmente notas de capital e programas, DMPL e DFC. Não comprova invariância após31/12, nem acompanha o cenário de último fechamento de2026. Fonte monetáriaMIL não é convertida em quantidade exata; preserva-se o quadro exato CVM já selecionado. Qualquer conflito positivo conhecido impede aplicação.",
+    "expected_position": {
+      "issued": "26633197",
+      "treasury": "0",
+      "position_date": "2025-12-31"
+    },
+    "financial_components_not_modified": true,
+    "supporting_sources": [
+      {
+        "kind": "complete_annual_primary_equity_and_cash_reconciliation",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1499540&numSequencia=1024246&numVersao=1",
+        "file": "docs/evidencias/etapa5/historical/annual_45987245000192_202512.pdf",
+        "sha256": "788ad82886ddcb3593c5e8f8802afc74ba27f812598683dd5325b32df23924e1",
+        "pages": [
+          28,
+          29,
+          67,
+          68,
+          69,
+          70
+        ],
+        "financing_cash_mil": [
+          -8420,
+          27174,
+          -7382
+        ],
+        "financing_total_mil": 11372,
+        "residual_mil": 0,
+        "capital_mil": "349986"
+      },
+      {
+        "kind": "preserved_exact_capital_fact",
+        "document": {
+          "CNPJ_CIA": "45987245000192",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "BIOMA EDUCAÇÃO S.A.",
+          "CD_CVM": "000701",
+          "CATEG_DOC": "DFP",
+          "ID_DOC": "155970",
+          "DT_RECEB": "2026-04-01",
+          "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155970",
+          "archive": "dfp_cia_aberta_2025.zip",
+          "selection_issues": [],
+          "cvm_codes_observed": [
+            "000701"
+          ],
+          "exercise": "2025",
+          "older_reference_restatement": false
+        },
+        "class_id": "ON",
+        "ticker": "BIED3",
+        "issued_exact": "26633197",
+        "treasury_exact": "0",
+        "position_date": "2025-12-31"
+      }
+    ]
+  }
+]

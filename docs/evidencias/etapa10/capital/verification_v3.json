@@ -1,0 +1,28 @@
+{
+  "assertions": [
+    {
+      "check": "cpfl_identity_explicit_own_nonacquisition_cash_ilp_and_full_financing_reconciliation",
+      "passed": true
+    },
+    {
+      "check": "cedro11167pn_effective_before_interval",
+      "passed": true
+    }
+  ],
+  "physical_refs_verified": 6,
+  "market_simulation": {
+    "cnpj": "02429144000193",
+    "checks": {
+      "identity": true,
+      "quantities": true,
+      "scale": true,
+      "prices": true,
+      "events": true,
+      "capital_date": true
+    },
+    "market_cap": 61403640162.52045,
+    "issues": []
+  },
+  "active_files_modified": false,
+  "scope": "Bound_documentary_conclusions_and_isolated_market_simulation_only"
+}

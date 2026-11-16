@@ -1,0 +1,166 @@
+[
+  {
+    "cnpj": "02365069000144",
+    "name": "Padtec",
+    "status": "documentary_unit_conflict",
+    "document_id": "154916",
+    "version": "1",
+    "reference": "2025-12-31",
+    "facts": {
+      "structured_scale": "UNIDADE",
+      "structured_fco": "28858",
+      "structured_6.02.01": "-26416",
+      "annual_complete_scale": "MIL",
+      "annual_complete_fco": "28858",
+      "annual_complete_operating_acquisitions": "-26416"
+    },
+    "source_pages": [
+      21,
+      50
+    ],
+    "reason": "A DFC completa do mesmo documento, físico50, identifica Aquisição de ativo imobilizado e intangível, 26.416, e FCO28.858 em milhares de reais. O CSV e o quadro padronizado dizem Unidade. A decisão de natureza é possível, mas não se deve liberarFCF2.442reais quando o corpo anual corresponderia a2.442.000reais. Nenhuma escala foi corrigida por magnitude.",
+    "specific_missing_information": "Conciliação explícita do conflito de unidade entre o cabeçalho padronizado/CSV e a demonstração completa auditada, com revisão de unidade de toda a DFC vinculada ao documento; ou retificação do emissor. Não basta aplicar include à rubrica Investimentos.",
+    "source": {
+      "cnpj": "02365069000144",
+      "name": "PADTEC HOLDING S.A.",
+      "document_id": "154916",
+      "reference": "2025-12-31",
+      "version": "1",
+      "cvm": "018414",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154916&numVersao=1&numProtocolo=018414DFP311220250100154916-73&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "file": "docs/evidencias/etapa9/coverage/pdf/02365069000144_154916_v1.pdf",
+      "sha256": "fba3885b090f80e53691a9ea897092ed01d2b995cf4f4b015cb39b94e9230e36",
+      "package_file": "docs/evidencias/etapa9/coverage/annual/dfp_02365069000144_154916_v1.zip",
+      "package_sha256": "3a2578f4ea9a1417a247666e0eb7dc86008925e6b81329f53acface117ec351f",
+      "pdf_member": "154916_018414_15112026022123.pdf",
+      "page_count": 110,
+      "pages_file": "docs/evidencias/etapa9/coverage/pages/02365069000144_154916_v1.json",
+      "cashflow_candidates": [
+        3,
+        4,
+        6,
+        8,
+        12,
+        15,
+        16,
+        18,
+        21,
+        25,
+        45,
+        50,
+        52,
+        55
+      ]
+    }
+  },
+  {
+    "cnpj": "07882930000165",
+    "name": "Mitre",
+    "status": "documentary_cash_scope_unreconciled",
+    "document_id": "155123",
+    "version": "1",
+    "reference": "2025-12-31",
+    "facts": {
+      "6.02.11_cash_acquisition_investment_mil": -94,
+      "note_cash_participation_purchase_mil": -44990,
+      "note_cash_participation_sale_mil": 69677,
+      "note_net_cash_investments_sold_mil": -10
+    },
+    "source_pages": [
+      24,
+      109
+    ],
+    "reason": "A nota esclarece compras e vendas de participações em SPEs, mas o agregado da nota (24.677MIL) não é uma abertura direta da linha−94MIL da DFC selecionada. Não escolher automaticamente exclusão por investimento nem usar a igualdade de natureza de outra operação como prova da linha.",
+    "specific_missing_information": "Associação dos−94MIL de6.02.11 aos eventos/participações específicas, confirmando se caixa adquirido, contraprestação societária ou aquisição operacional; e conciliação do escopo da nota com a DFC consolidada.",
+    "source": {
+      "cnpj": "07882930000165",
+      "name": "MITRE REALTY EMPREENDIMENTOS E PARTICIPAÇÕES S.A.",
+      "document_id": "155123",
+      "reference": "2025-12-31",
+      "version": "1",
+      "cvm": "024902",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155123&numVersao=1&numProtocolo=024902DFP311220250100155123-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "file": "docs/evidencias/etapa9/coverage/pdf/07882930000165_155123_v1.pdf",
+      "sha256": "5ddb3e8af9c24af01dd21c612faf867ed10c8aebaee2441890e29ae5fb1e86fe",
+      "package_file": "docs/evidencias/etapa9/coverage/annual/dfp_07882930000165_155123_v1.zip",
+      "package_sha256": "068ea8559593926ab02804fc9f3388f6f0cc3c2b52df9ff788ad1d9aa66565c8",
+      "pdf_member": "155123_024902_15112026022155.pdf",
+      "page_count": 149,
+      "pages_file": "docs/evidencias/etapa9/coverage/pages/07882930000165_155123_v1.json",
+      "cashflow_candidates": [
+        4,
+        6,
+        8,
+        10,
+        11,
+        15,
+        19,
+        21,
+        23,
+        24,
+        29,
+        60,
+        65,
+        94
+      ]
+    }
+  },
+  {
+    "cnpj": "53113791000122",
+    "name": "TOTVS",
+    "status": "mixed_discontinued_cashflow_requires_components",
+    "document_id": "154722",
+    "version": "1",
+    "reference": "2025-12-31",
+    "facts": {
+      "6.02.09_acquisition_obligations_mil": -97068,
+      "6.02.12_cvc_fund_mil": -60325,
+      "6.02.17_RJ_Dimensa_mil": -578823,
+      "note_discontinued_operating_cash_mil": 115764,
+      "note_discontinued_investing_cash_mil": -240844,
+      "note_discontinued_financing_cash_mil": -38848
+    },
+    "source_pages": [
+      25,
+      26,
+      57,
+      74,
+      75,
+      76,
+      81
+    ],
+    "reason": "Obrigações por aquisições societárias e fundoCVC têm natureza separável. Porém o rótulo RJParticipações/Dimensa em6.02.17 não comprova que todo−578.823MIL seja só investimento societário: a nota5 apresenta fluxos operacionais/de investimento/financiamento das operações descontinuadas e reclassificações. Sem conciliar o agregado, não proponho a liberação doFCF pela exclusão das outras duas linhas.",
+    "specific_missing_information": "Conciliação de6.02.17 com caixa/desconsolidação/reclassificações e abertura de eventual caixa operacional de aquisição de ativos, preservando o escopo doFCOanual selecionado. A palavra Participações no nome da sociedade não resolve o requisito.",
+    "source": {
+      "cnpj": "53113791000122",
+      "name": "TOTVS S.A.",
+      "document_id": "154722",
+      "reference": "2025-12-31",
+      "version": "1",
+      "cvm": "019992",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154722&numVersao=1&numProtocolo=019992DFP311220250100154722-61&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "file": "docs/evidencias/etapa9/coverage/pdf/53113791000122_154722_v1.pdf",
+      "sha256": "cd2df4a0942cb34d5aa104fa1041d8a9ad51738d3eef9230807376a145ed0303",
+      "package_file": "docs/evidencias/etapa9/coverage/annual/dfp_53113791000122_154722_v1.zip",
+      "package_sha256": "b2ce86953c5ed94891238cf378c256222b420d84619983686425c4efff054ae6",
+      "pdf_member": "154722_019992_15112026022320.pdf",
+      "page_count": 132,
+      "pages_file": "docs/evidencias/etapa9/coverage/pages/53113791000122_154722_v1.json",
+      "cashflow_candidates": [
+        7,
+        10,
+        11,
+        15,
+        22,
+        25,
+        26,
+        30,
+        57,
+        75,
+        76,
+        81,
+        122
+      ]
+    }
+  }
+]

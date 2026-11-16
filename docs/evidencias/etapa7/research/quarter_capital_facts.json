@@ -1,0 +1,176 @@
+[
+  {
+    "cnpj": "09346601000125",
+    "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162472",
+    "expected": {
+      "cnpj": "09346601000125",
+      "cvm": "021610",
+      "document_id": "162472",
+      "type": "ITR",
+      "reference": "2026-09-30",
+      "version": "2"
+    },
+    "pdf_file": "quarter_09346601000125_document.pdf",
+    "used_for_fcf": false,
+    "page": 2,
+    "status": "validated_native_capital",
+    "facts": {
+      "source_document": {
+        "cnpj": "09346601000125",
+        "cvm": "021610",
+        "document_id": "162472",
+        "type": "ITR",
+        "reference": "2026-09-30",
+        "version": "2"
+      },
+      "position_date": "2026-09-30",
+      "valid_to": "2026-09-30",
+      "scale": "1",
+      "issued": {
+        "ON": "5046500000",
+        "PN": "0",
+        "total": "5046500000"
+      },
+      "treasury": {
+        "ON": "70371597",
+        "PN": "0",
+        "total": "70371597"
+      },
+      "raw_values": {
+        "QT_ACAO_ORDIN_CAP_INTEGR": "5046500000",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "5046500000",
+        "QT_ACAO_ORDIN_TESOURO": "70371597",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "70371597"
+      },
+      "provenance": {
+        "package_sha256": "ec3132f0070c8593b349fbb3330af4e38556b92f9787ee7b024827aafb8c1267",
+        "xml_member": "021610ITR30-09-2026v2.xml",
+        "xml_sha256": "32ab29520f521ee1e7e7dd6371e2c46b167ca195067bb063e390bcf1eb3984a3",
+        "pdf_member": "162472_021610_14112026011920.pdf",
+        "pdf_sha256": "b5b39a00a4de3eebc29e634ae5803342580b7e012ac3c8f4f5f7d944ac991b69",
+        "pdf_text_sha256": "cf94f986719f12d5dd739d3a1689476408384db9293cf43f7b1ef260221975eb",
+        "quantity_unit": "unidades",
+        "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>5046500000</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>5046500000</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>70371597</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>70371597</QtdeTotalAcoes>\n          </Tesouraria>\n          <ReceitaBruta>\n            <DataApuracaoReceitaBruta>01/07/2026</DataApuracaoReceitaBruta>\n            <DataApuracaoReceitaBrutaComparativo>30/09/2026</DataApuracaoReceitaBrutaComparativo>\n            <ValorReceitaBrutaConsolidada>9357702</ValorReceitaBrutaConsolidada>\n            <ValorReceitaBrutaConsolidadaComparativo>8169833</ValorReceitaBrutaConsolidadaComparativo>\n          </ReceitaBruta>\n        </ComposicaoCapital>\n      "
+      },
+      "latest_validity_proven": false
+    }
+  },
+  {
+    "cnpj": "02351144000118",
+    "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=161967",
+    "expected": {
+      "cnpj": "02351144000118",
+      "cvm": "020800",
+      "document_id": "161967",
+      "type": "ITR",
+      "reference": "2026-09-30",
+      "version": "1"
+    },
+    "pdf_file": "quarter_02351144000118_document.pdf",
+    "used_for_fcf": false,
+    "page": 2,
+    "status": "validated_native_capital",
+    "facts": {
+      "source_document": {
+        "cnpj": "02351144000118",
+        "cvm": "020800",
+        "document_id": "161967",
+        "type": "ITR",
+        "reference": "2026-09-30",
+        "version": "1"
+      },
+      "position_date": "2026-09-30",
+      "valid_to": "2026-09-30",
+      "scale": "1",
+      "issued": {
+        "ON": "66002915",
+        "PN": "0",
+        "total": "66002915"
+      },
+      "treasury": {
+        "ON": "65143",
+        "PN": "0",
+        "total": "65143"
+      },
+      "raw_values": {
+        "QT_ACAO_ORDIN_CAP_INTEGR": "66002915",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "66002915",
+        "QT_ACAO_ORDIN_TESOURO": "65143",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "65143"
+      },
+      "provenance": {
+        "package_sha256": "a1a7a26d02b0951f32298ece830af8fd478488a7276925c110d7b200fb4a20db",
+        "xml_member": "020800ITR30-09-2026v1.xml",
+        "xml_sha256": "c9dac802599993d8b9f6d2be10653a9007111e21752260419863c927f8a3788b",
+        "pdf_member": "161967_020800_14112026012014.pdf",
+        "pdf_sha256": "1c40b657615a2c8b8554f1e8337c82a945a75a22236d7f931391d983140e1dd5",
+        "pdf_text_sha256": "f562a016a0ba61959382b9f5bdda457039f6a5a61e9cae52f279f7b6aa573d45",
+        "quantity_unit": "unidades",
+        "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>66002915</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>66002915</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>65143</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>65143</QtdeTotalAcoes>\n          </Tesouraria>\n          <ReceitaBruta>\n            <DataApuracaoReceitaBruta>30/09/2026</DataApuracaoReceitaBruta>\n            <DataApuracaoReceitaBrutaComparativo>30/09/2025</DataApuracaoReceitaBrutaComparativo>\n            <ValorReceitaBrutaConsolidada>2523215</ValorReceitaBrutaConsolidada>\n            <ValorReceitaBrutaConsolidadaComparativo>2007268</ValorReceitaBrutaConsolidadaComparativo>\n          </ReceitaBruta>\n        </ComposicaoCapital>\n      "
+      },
+      "latest_validity_proven": false
+    }
+  },
+  {
+    "cnpj": "52270350000171",
+    "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162575",
+    "expected": {
+      "cnpj": "52270350000171",
+      "cvm": "027634",
+      "document_id": "162575",
+      "type": "ITR",
+      "reference": "2026-09-30",
+      "version": "1"
+    },
+    "pdf_file": "quarter_52270350000171_document.pdf",
+    "used_for_fcf": false,
+    "page": 2,
+    "status": "validated_native_capital",
+    "facts": {
+      "source_document": {
+        "cnpj": "52270350000171",
+        "cvm": "027634",
+        "document_id": "162575",
+        "type": "ITR",
+        "reference": "2026-09-30",
+        "version": "1"
+      },
+      "position_date": "2026-09-30",
+      "valid_to": "2026-09-30",
+      "scale": "1",
+      "issued": {
+        "ON": "29458065",
+        "PN": "0",
+        "total": "29458065"
+      },
+      "treasury": {
+        "ON": "1918",
+        "PN": "0",
+        "total": "1918"
+      },
+      "raw_values": {
+        "QT_ACAO_ORDIN_CAP_INTEGR": "29458065",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "29458065",
+        "QT_ACAO_ORDIN_TESOURO": "1918",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "1918"
+      },
+      "provenance": {
+        "package_sha256": "535fe9ba05dc2ea28e1601909904ef844784e94ee93e91d9b7c67d5da722179a",
+        "xml_member": "027634ITR30-09-2026v1.xml",
+        "xml_sha256": "f580f92c34ea962cd213771111cf4a245a3c3e2baed404fa34ce60e67326dde2",
+        "pdf_member": "162575_027634_14112026012054.pdf",
+        "pdf_sha256": "50ee8a2ec4b3b8725894adc57bba164d0c947cfb8361d1032085ea8c383f325e",
+        "pdf_text_sha256": "3d5f26ce3aea2a8054e037c865281b057c54ccd6c2993b4c0abae8288c50d2a2",
+        "quantity_unit": "unidades",
+        "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>29458065</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>29458065</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>1918</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>1918</QtdeTotalAcoes>\n          </Tesouraria>\n          <ReceitaBruta>\n            <DataApuracaoReceitaBruta>30/09/2026</DataApuracaoReceitaBruta>\n            <DataApuracaoReceitaBrutaComparativo>30/09/2025</DataApuracaoReceitaBrutaComparativo>\n            <ValorReceitaBrutaConsolidada>19134</ValorReceitaBrutaConsolidada>\n            <ValorReceitaBrutaConsolidadaComparativo>19134</ValorReceitaBrutaConsolidadaComparativo>\n          </ReceitaBruta>\n        </ComposicaoCapital>\n      "
+      },
+      "latest_validity_proven": false
+    }
+  }
+]

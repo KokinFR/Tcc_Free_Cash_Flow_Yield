@@ -1,0 +1,219 @@
+{
+  "steps": [
+    "Retomada da navegação após processamento yfinance real já concluído pela tela; log e captura da execução preservados",
+    "Cobertura por requisito, situação de negociação, fontes e estatísticas reais do provedor",
+    "Petrobras preserva denominador e yield documentados; estimativas Yahoo aparecem separadas por símbolo",
+    "WEG, TIM e Vale conferidas contra as memórias: CAPEX, individual, FCF provisório e golden shares",
+    "Filtros de mercado reconciliam ao universo; CSV contém todas as companhias e as datas do indicador",
+    "Cenário último fechamento separado: numerador anual preservado e capital sem vigência bloqueia publicação",
+    "Método atualizado e navegação móvel sem transbordamento da página"
+  ],
+  "errors": [],
+  "run_requests": [
+    {
+      "refresh": false,
+      "scenario": "latest",
+      "market_provider": "cached",
+      "reconcile_capital": false
+    }
+  ],
+  "runs": {
+    "current": {
+      "id": "20261113T143446_359db4b7",
+      "scenario": "current",
+      "as_of": "2026-11-13",
+      "reference_year": null,
+      "valuation_mode": "retrospective",
+      "valuation_label": "FCF anual / valor de mercado na referência do balanço",
+      "trading_counts": {
+        "equity_identified": 313,
+        "no_equity_identified": 317,
+        "identity_unresolved": 583,
+        "unit_only": 6
+      },
+      "yfinance_last_network": {
+        "started_at": "2026-11-13T17:33:02.150400+00:00",
+        "finished_at": "2026-11-13T17:33:27.206755+00:00",
+        "requested_as_of": "2026-11-13",
+        "requested_symbols": 431,
+        "batch_size": 5,
+        "concurrency": 1,
+        "statistics": {
+          "logical_queries": 431,
+          "network_queries": 10,
+          "attempts": 10,
+          "cache_hits": 421,
+          "succeeded": 363,
+          "failed": 68,
+          "not_attempted": 0
+        },
+        "library_version": "1.8.0",
+        "scope": "consultas lógicas por ativo; não contagem de requisições HTTP internas da biblioteca"
+      },
+      "started_at": "2026-11-13T17:32:52.419081+00:00",
+      "finished_at": "2026-11-13T17:34:46.768023+00:00",
+      "universe": 1219,
+      "calculated": 2,
+      "pending": 1217,
+      "fcf_available": 426,
+      "coverage": {
+        "identity": 313,
+        "quantities": 130,
+        "scale": 130,
+        "prices": 257,
+        "events": 7,
+        "capital_date": 130
+      },
+      "market_complete": 6,
+      "index_rows": 14015,
+      "cvm_registration_count": 1224,
+      "notices": [
+        "Universo: emissores com entrega DFP no catálogo coletado, inclusive registros históricos e companhias sem ações negociadas.",
+        "Seleção pela última data de recebimento por companhia entre todos os exercícios disponíveis; ITR excluída.",
+        "O catálogo CVM atualiza continuamente os últimos cinco anos. Entregas recentes de exercícios mais antigos podem não constar nos ZIPs congelados. A execução não certifica exaustividade do RAD.",
+        "Mercado: fechamento bruto na referência do balanço ou pregão anterior em até sete dias, com revisão de eventos; análise retrospectiva, sem backtest.",
+        "Histórico usa as versões ainda disponíveis nos ZIPs: não reconstrói automaticamente informação conhecida no passado.",
+        "Cenário: FCF anual / valor de mercado na referência do balanço. Numerador anual CVM; posição e pregão têm datas próprias. Estimativas marketCap do fornecedor não são somadas nem usadas no cálculo validado."
+      ],
+      "issue_counts": {
+        "escala_quantidade_nao_verificada": 772,
+        "identidade_ativo_classe_nao_verificada": 589,
+        "cotacoes_compativeis_ausentes": 588,
+        "capex_ambiguo": 458,
+        "capex_nao_identificado": 443,
+        "composicao_capital_ausente": 338,
+        "sem_acao_b3_identificada_no_cadastro_da_data": 317,
+        "eventos_societarios_nao_verificados": 307,
+        "valor_mercado_nao_positivo_finito": 206,
+        "quantidade": 184,
+        "valor_mercado_incompleto_quantidades": 184,
+        "classes_capital_nao_reconciliadas": 184,
+        "classe": 57,
+        "valor_mercado_incompleto_precos": 57,
+        "dfc_documento_selecionado_ausente": 5,
+        "entregas_mesmo_dia_referencias_distintas": 4,
+        "conta_duplicada_mesmo_documento": 3,
+        "dfc_integralmente_zerada_exige_comprovacao": 3,
+        "dfc_individual_incompleta": 3,
+        "consolidado_sem_conteudo_aplicabilidade_nao_comprovada": 2,
+        "classes_duplicadas_ou_ausentes": 1,
+        "capex_conflito_de_sinal": 1
+      },
+      "policy_files": {
+        "config/market_evidence.json": "fda2612f91c3fca553be36c1b99b0323053f04ee79c8dd08a3b76f15dbcec3b1",
+        "config/accounting_reviews.json": "102f2e75b3f2e459d6a5cbebab43e0bfe0829bf0ff00e3db7d5c86e6a2ab2181"
+      },
+      "price_provider_counts": {
+        "yfinance": 264,
+        "documented_import": 3,
+        "documented_review": 1,
+        "brapi": 1
+      }
+    },
+    "latest": {
+      "id": "20261113T143824_23bdb628",
+      "scenario": "latest",
+      "as_of": "2026-11-13",
+      "reference_year": null,
+      "valuation_mode": "latest",
+      "valuation_label": "FCF da última DFP anual / valor de mercado no último fechamento disponível",
+      "trading_counts": {
+        "equity_identified": 313,
+        "no_equity_identified": 332,
+        "identity_unresolved": 569,
+        "unit_only": 5
+      },
+      "yfinance_last_network": {
+        "started_at": "2026-11-13T17:33:02.150400+00:00",
+        "finished_at": "2026-11-13T17:33:27.206755+00:00",
+        "requested_as_of": "2026-11-13",
+        "requested_symbols": 431,
+        "batch_size": 5,
+        "concurrency": 1,
+        "statistics": {
+          "logical_queries": 431,
+          "network_queries": 10,
+          "attempts": 10,
+          "cache_hits": 421,
+          "succeeded": 363,
+          "failed": 68,
+          "not_attempted": 0
+        },
+        "library_version": "1.8.0",
+        "scope": "consultas lógicas por ativo; não contagem de requisições HTTP internas da biblioteca"
+      },
+      "started_at": "2026-11-13T17:37:10.324135+00:00",
+      "finished_at": "2026-11-13T17:38:25.067013+00:00",
+      "universe": 1219,
+      "calculated": 0,
+      "pending": 1219,
+      "fcf_available": 426,
+      "coverage": {
+        "identity": 312,
+        "quantities": 126,
+        "scale": 126,
+        "prices": 272,
+        "events": 0,
+        "capital_date": 0
+      },
+      "market_complete": 0,
+      "index_rows": 14015,
+      "cvm_registration_count": 1224,
+      "notices": [
+        "Universo: emissores com entrega DFP no catálogo coletado, inclusive registros históricos e companhias sem ações negociadas.",
+        "Seleção pela última data de recebimento por companhia entre todos os exercícios disponíveis; ITR excluída.",
+        "O catálogo CVM atualiza continuamente os últimos cinco anos. Entregas recentes de exercícios mais antigos podem não constar nos ZIPs congelados. A execução não certifica exaustividade do RAD.",
+        "Mercado: último fechamento diário concluído disponível; posição acionária válida no pregão e eventos revisados, com FCF da última DFP anual.",
+        "Histórico usa as versões ainda disponíveis nos ZIPs: não reconstrói automaticamente informação conhecida no passado.",
+        "Cenário: FCF da última DFP anual / valor de mercado no último fechamento disponível. Numerador anual CVM; posição e pregão têm datas próprias. Estimativas marketCap do fornecedor não são somadas nem usadas no cálculo validado."
+      ],
+      "issue_counts": {
+        "escala_quantidade_nao_verificada": 761,
+        "identidade_ativo_classe_nao_verificada": 575,
+        "cotacoes_compativeis_ausentes": 573,
+        "capex_ambiguo": 458,
+        "capex_nao_identificado": 443,
+        "composicao_capital_ausente": 333,
+        "sem_acao_b3_identificada_no_cadastro_da_data": 332,
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual": 314,
+        "eventos_societarios_nao_verificados": 314,
+        "valor_mercado_nao_positivo_finito": 204,
+        "quantidade": 188,
+        "valor_mercado_incompleto_quantidades": 188,
+        "classes_capital_nao_reconciliadas": 188,
+        "classe": 42,
+        "valor_mercado_incompleto_precos": 42,
+        "dfc_documento_selecionado_ausente": 5,
+        "entregas_mesmo_dia_referencias_distintas": 4,
+        "conta_duplicada_mesmo_documento": 3,
+        "dfc_integralmente_zerada_exige_comprovacao": 3,
+        "dfc_individual_incompleta": 3,
+        "classes_duplicadas_ou_ausentes": 2,
+        "consolidado_sem_conteudo_aplicabilidade_nao_comprovada": 2,
+        "capex_conflito_de_sinal": 1
+      },
+      "policy_files": {
+        "config/market_evidence.json": "fda2612f91c3fca553be36c1b99b0323053f04ee79c8dd08a3b76f15dbcec3b1",
+        "config/accounting_reviews.json": "102f2e75b3f2e459d6a5cbebab43e0bfe0829bf0ff00e3db7d5c86e6a2ab2181"
+      },
+      "price_provider_counts": {
+        "yfinance": 282
+      }
+    }
+  },
+  "screenshots": [
+    "01_yfinance_segundo_plano.png",
+    "02_cobertura_retrospectiva.png",
+    "03_ranking_retrospectivo.png",
+    "04_petrobras_classes_fontes.png",
+    "05_memoria_tim.png",
+    "05_memoria_vale.png",
+    "05_memoria_weg.png",
+    "06_universo_sem_acao.png",
+    "07_cobertura_ultimo_fechamento.png",
+    "08_ranking_ultimo_fechamento.png",
+    "09_petrobras_capital_pendente_atual.png",
+    "10_metodo_fontes.png",
+    "11_mobile.png"
+  ]
+}

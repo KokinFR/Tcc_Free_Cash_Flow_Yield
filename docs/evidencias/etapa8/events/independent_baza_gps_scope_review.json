@@ -1,0 +1,202 @@
+[
+  {
+    "cnpj": "04902979000144",
+    "ticker": "BAZA3",
+    "document_id": "156293",
+    "version": "1",
+    "required_interval": [
+      "2025-12-30",
+      "2025-12-31"
+    ],
+    "source": {
+      "cnpj": "04902979000144",
+      "capital": {
+        "cnpj": "04902979000144",
+        "document_id": "156293",
+        "reference": "2025-12-31",
+        "version": "1",
+        "cvm": "000922",
+        "class_id": "ON",
+        "kind": "ON",
+        "issued": "56058315",
+        "treasury": "0",
+        "scale": "1",
+        "precision": "exact_override",
+        "position_date": "2025-12-31",
+        "valid_from": "2025-12-31",
+        "valid_to": "2025-12-31",
+        "position_basis": "period_end",
+        "capital_document_id": "156293",
+        "capital_document_type": "DFP",
+        "capital_document_version": "1",
+        "source_reference": "2025-12-31",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "location": "dfp_04902979000144_156293_v1.zip; composição do capital, página física 2",
+        "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+        "unit_evidence": {
+          "method": "native_cvm_xml_pdf_units",
+          "source_document": {
+            "cnpj": "04902979000144",
+            "cvm": "000922",
+            "document_id": "156293",
+            "type": "DFP",
+            "reference": "2025-12-31",
+            "version": "1"
+          },
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "56058315",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "56058315",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          },
+          "provenance": {
+            "package_sha256": "cf397f5de62ef95044b4f5e34341131bab239b0b037279101cf8108aca5a670e",
+            "xml_member": "000922DFP31-12-2025v1.xml",
+            "xml_sha256": "1235a4f8fd28b5e3660b77fe3c6a340e4d10161651997f65a6111fcb02408117",
+            "pdf_member": "156293_000922_14112026224109.pdf",
+            "pdf_sha256": "0cc41822590ffa814ec6fbadc2860e91894dc07152ddf5f57b2ff5a1a43d4adc",
+            "pdf_text_sha256": "8c14b563517d8ba78b22492ff55808fa857e7e073490f0216b120af29281db8c",
+            "quantity_unit": "unidades",
+            "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>56058315</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>56058315</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+          },
+          "role": "market_capital_position_only",
+          "numerator_changed": false
+        },
+        "ingestion_mode": "automatic_native_cvm_capital",
+        "capital_record_id": "7e9b466b81fcb4bd356ef18548d44be79539b763385b775338ba92daf8de9461"
+      },
+      "file": "docs/evidencias/etapa8/accounting/extra_events/04902979000144_native_156293_v1.pdf",
+      "sha256": "0cc41822590ffa814ec6fbadc2860e91894dc07152ddf5f57b2ff5a1a43d4adc",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_04902979000144_156293_v1.zip",
+      "package_sha256": "cf397f5de62ef95044b4f5e34341131bab239b0b037279101cf8108aca5a670e",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156293&numVersao=1&numProtocolo=000922DFP311220250100156293-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "member": "156293_000922_14112026224109.pdf",
+      "pages": 106
+    },
+    "reviewed_pages": [
+      2,
+      9,
+      10,
+      70
+    ],
+    "automatic_verification": false,
+    "recommendation": "eligible_for_explicit_document_bound_scope_judgment",
+    "basis": "Instrumento anual completo pode ser suficiente sem livro mensal adicional quando reconcilia capital/classes/tesouraria e todos os movimentos pr?prios pertinentes. N?o converter o simples saldo final zero ou resposta vazia de API em invari?ncia. N?o reescrever aus?ncia de linhas como declara??o literal do emissor.",
+    "scope_limitation": "A fonte cont?m zero de pr?prias em31/12 e nenhum movimento pr?prio nas tabelas completas revisadas; n?o cont?m frase literal nenhum movimento no intervalo30?31/12. A sufici?ncia depende da completude da representa??o anual, explicitada como julgamento documental, e de inexist?ncia de conflito positivo conhecido. Fonte mensal n?o ? obrigat?ria por rotina, mas eventual declara??o/retifica??o contr?ria prevalece como conflito.",
+    "issued": "56058315",
+    "treasury": "0",
+    "facts": [
+      "DFP quadro f?sico2:56058315ON integralizadas;zeroON pr?prias.",
+      "DMPL f?sica10:capital3654918MIL e rubrica combinada reservas/op??es/tesouraria2253MIL sem movimento em todas as transa??es2025; notas15b/d f?sica70 identificam integralmente capital e reservas2253MIL.",
+      "DFC f?sica9:atividade de financiamento tem somente JCP448643MIL, conciliando todo subtotal; n?o h? compra/venda pr?pria declarada.",
+      "Nota15 f?sica70:todos56058315 titulares distribu?dos entre domiciliados noPa?s/exterior e Uni?o/circula??o, sem tesouraria ou outra esp?cie."
+    ],
+    "exclude_as_evidence": [
+      "Carteira de tesouraria banc?ria dasp90?92 ? portf?lio deTVM/riscos e n?o a??es pr?prias."
+    ]
+  },
+  {
+    "cnpj": "09229201000130",
+    "ticker": "GGPS3",
+    "document_id": "155121",
+    "version": "1",
+    "required_interval": [
+      "2025-12-30",
+      "2025-12-31"
+    ],
+    "source": {
+      "cnpj": "09229201000130",
+      "capital": {
+        "cnpj": "09229201000130",
+        "document_id": "155121",
+        "reference": "2025-12-31",
+        "version": "1",
+        "cvm": "025712",
+        "class_id": "ON",
+        "kind": "ON",
+        "issued": "750009979",
+        "treasury": "0",
+        "scale": "1",
+        "precision": "exact_override",
+        "position_date": "2025-12-31",
+        "valid_from": "2025-12-31",
+        "valid_to": "2025-12-31",
+        "position_basis": "period_end",
+        "capital_document_id": "155121",
+        "capital_document_type": "DFP",
+        "capital_document_version": "1",
+        "source_reference": "2025-12-31",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155121&numVersao=1&numProtocolo=025712DFP311220250100155121-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "location": "dfp_09229201000130_155121_v1.zip; composição do capital, página física 2",
+        "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+        "unit_evidence": {
+          "method": "native_cvm_xml_pdf_units",
+          "source_document": {
+            "cnpj": "09229201000130",
+            "cvm": "025712",
+            "document_id": "155121",
+            "type": "DFP",
+            "reference": "2025-12-31",
+            "version": "1"
+          },
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "750009979",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "750009979",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          },
+          "provenance": {
+            "package_sha256": "dd1c4cda338e4fa263bc71205b8459a519fa53296c82f6a74c3abef0ec575244",
+            "xml_member": "025712DFP31-12-2025v1.xml",
+            "xml_sha256": "5adc62f432f16c4c4d914f4941b166cad955ba4f86df284594a1ab6a6eeff2f1",
+            "pdf_member": "155121_025712_14112026230156.pdf",
+            "pdf_sha256": "efdcca022a34f9f6f4a92e44525430176879099f3b9f804e7083e77703f271f1",
+            "pdf_text_sha256": "76e366460f419e7d38c05fbf663ee536a41ebf740139c643b2b269172cd7381b",
+            "quantity_unit": "unidades",
+            "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>750009979</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>750009979</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+          },
+          "role": "market_capital_position_only",
+          "numerator_changed": false
+        },
+        "ingestion_mode": "automatic_native_cvm_capital",
+        "capital_record_id": "d38e9072835054ae9640025309337a4e1516969b39631333ba2f2ab6f2ca86b7"
+      },
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155121&numVersao=1&numProtocolo=025712DFP311220250100155121-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "file": "docs/evidencias/etapa8/accounting/extra_events/batch3/09229201000130_native_155121_v1.pdf",
+      "sha256": "efdcca022a34f9f6f4a92e44525430176879099f3b9f804e7083e77703f271f1",
+      "package": "docs/evidencias/etapa8/capital/annual/dfp_09229201000130_155121_v1.zip",
+      "package_sha256": "dd1c4cda338e4fa263bc71205b8459a519fa53296c82f6a74c3abef0ec575244",
+      "member": "155121_025712_14112026230156.pdf",
+      "pages": 169
+    },
+    "reviewed_pages": [
+      2,
+      7,
+      9,
+      19,
+      20,
+      21,
+      133,
+      134,
+      135
+    ],
+    "automatic_verification": false,
+    "recommendation": "eligible_for_explicit_document_bound_scope_judgment",
+    "basis": "Instrumento anual completo pode ser suficiente sem livro mensal adicional quando reconcilia capital/classes/tesouraria e todos os movimentos pr?prios pertinentes. N?o converter o simples saldo final zero ou resposta vazia de API em invari?ncia. N?o reescrever aus?ncia de linhas como declara??o literal do emissor.",
+    "scope_limitation": "A fonte cont?m zero de pr?prias em31/12 e nenhum movimento pr?prio nas tabelas completas revisadas; n?o cont?m frase literal nenhum movimento no intervalo30?31/12. A sufici?ncia depende da completude da representa??o anual, explicitada como julgamento documental, e de inexist?ncia de conflito positivo conhecido. Fonte mensal n?o ? obrigat?ria por rotina, mas eventual declara??o/retifica??o contr?ria prevalece como conflito.",
+    "issued": "750009979",
+    "treasury": "0",
+    "facts": [
+      "DFP quadro f?sico2:750009979ON integralizadas;zeroON pr?prias.",
+      "Nota33 f?sica133:rollforward674854731+75155248=750009979; identifica todos os titulares e classes.",
+      "Nota33 f?sica135 decomp?e emiss?es2025:2425971ON doPROCA e72729277ON de bonifica??o;n?o confundir op??es de aquisi??o de controladas com a??es pr?prias.",
+      "DMPL f?sica21:coluna combinada reservas/op??es/tesouraria154614+34201constitui??oreserva=188815MIL;nenhuma compra/entrega pr?pria apresentada.",
+      "DFC individual f?sica7:32775MIL recebidos por emiss?o e219276MIL dividendos encerram subtotal(-186501MIL);sem opera??o pr?pria identificada. DFC consolidada f?sicas19?20 identifica separadamente fluxos de aquisi??es/d?vidas/dividendos, sem recompra pr?pria."
+    ],
+    "additional_dependency": "Data efetiva da bonifica??o deve continuar vinculada ao aviso981161AnexoII j? coletado pela equipe(contabiliza??o do total n?o substitui cr?dito/ex)."
+  }
+]

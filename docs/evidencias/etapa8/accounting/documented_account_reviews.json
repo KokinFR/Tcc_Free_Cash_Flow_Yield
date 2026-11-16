@@ -1,0 +1,45 @@
+[
+  {
+    "cnpj": "05878397000132",
+    "reference": "2025-12-31",
+    "version": "1",
+    "document_id": "155236",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.02": {
+        "decision": "include",
+        "reason": "A DFC consolidada anual identifica pagamento de caixa por propriedades para investimento, separado de participação societária, alienações e aplicações financeiras. Nota2.16 comprova que são shopping centers físicos em operação/desenvolvimento mantidos para receita de aluguel, ativos operacionais de longo prazo ao custo com depreciação. Deduzir386081MIL uma vez, junto a26310MIL de imobilizado e101827MIL de intangível; não usar o CAPEX gerencial de483,3milhões, de outro escopo, nem as adições patrimoniais sem caixa.",
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155236",
+        "source_sha256": "7fac55ae53e42baa6079740e8e153e9dbdccb3c95449222b14ff350743c570dc",
+        "source_pdf_sha256": "33aeef595d3172f6918d219486eece491b8be84220ec6177e074a71f94601199",
+        "location": "DFP155236v1; PDF físico23 DFC padronizada, físico44 DFC completa (CVM42), físico57 nota2.16 (CVM55)",
+        "description": "Pagamentos para aquisição de propriedades para  investimentos (shopping centers)",
+        "raw_value": "-386081.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "negative",
+        "reviewed_at": "2026-11-14",
+        "valid_until": "2027-11-14",
+        "revalidate_on": "qualquer mudança de documento, versão, rubrica, descrição, valor, escala ou moeda; no máximo na validade"
+      }
+    },
+    "supporting_sources": [
+      {
+        "kind": "complete_annual_financial_statements",
+        "file": "allos_annual_155236.zip",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155236",
+        "sha256": "7fac55ae53e42baa6079740e8e153e9dbdccb3c95449222b14ff350743c570dc",
+        "pdf_file": "allos_annual_155236.pdf",
+        "pdf_sha256": "33aeef595d3172f6918d219486eece491b8be84220ec6177e074a71f94601199",
+        "pages": [
+          23,
+          44,
+          57
+        ],
+        "reference": "2025-12-31",
+        "version": "1"
+      }
+    ],
+    "scope": "Somente a compra de propriedades físicas identificadas nesta DFP; não é classificação automática de todo investimento financeiro ou propriedade mencionada em outra conta."
+  }
+]

@@ -1,0 +1,455 @@
+{
+  "cnpj": "20258278000170",
+  "document": {
+    "CNPJ_CIA": "20258278000170",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "OUROFINO S.A.",
+    "CD_CVM": "023507",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155090",
+    "DT_RECEB": "2026-03-05",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155090",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "023507"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "classes": [
+    {
+      "class_id": "ON",
+      "kind": "ON",
+      "ticker": "OFSA3",
+      "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+      "identity_location": "valor_mobiliario + geral; FCA ID 148466, referência 2025-01-01, versão 1",
+      "identity_conflict": false,
+      "issued": 53949006,
+      "treasury": 181400,
+      "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+      "quantity_location": "DFP composição de capital ID155090 e FRE ID156613 / capital ID349908",
+      "precision": "exact_cross_source",
+      "unit_evidence": {
+        "method": "exact_cross_source_counts",
+        "dfp_raw": {
+          "CNPJ_CIA": "20.258.278/0001-70",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "OUROFINO S.A.",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "53949006",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "53949006",
+          "QT_ACAO_ORDIN_TESOURO": "181400",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "181400"
+        },
+        "fre_records": [
+          {
+            "CNPJ_Companhia": "20.258.278/0001-70",
+            "Data_Referencia": "2025-12-31",
+            "Versao": "3",
+            "ID_Documento": "156613",
+            "Nome_Companhia": "OUROFINO S.A.",
+            "ID_Capital_Social": "349908",
+            "Tipo_Capital": "Capital Emitido",
+            "Data_Autorizacao_Aprovacao": "2024-10-29",
+            "Valor_Capital": "479823731.62",
+            "Prazo_Integralizacao": "",
+            "Quantidade_Acoes_Ordinarias": "53949006",
+            "Quantidade_Acoes_Preferenciais": "0",
+            "Quantidade_Total_Acoes": "53949006"
+          },
+          {
+            "CNPJ_Companhia": "20.258.278/0001-70",
+            "Data_Referencia": "2025-12-31",
+            "Versao": "3",
+            "ID_Documento": "156613",
+            "Nome_Companhia": "OUROFINO S.A.",
+            "ID_Capital_Social": "349910",
+            "Tipo_Capital": "Capital Integralizado",
+            "Data_Autorizacao_Aprovacao": "2024-10-29",
+            "Valor_Capital": "479823731.62",
+            "Prazo_Integralizacao": "",
+            "Quantidade_Acoes_Ordinarias": "53949006",
+            "Quantidade_Acoes_Preferenciais": "0",
+            "Quantidade_Total_Acoes": "53949006"
+          }
+        ],
+        "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+        "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+      },
+      "position_date": "2025-12-31",
+      "position_valid_to": "2025-12-31",
+      "position_records": [
+        {
+          "cnpj": "20258278000170",
+          "document_id": "155090",
+          "reference": "2025-12-31",
+          "version": "1",
+          "position_date": "2025-12-31",
+          "valid_from": "2025-12-31",
+          "valid_to": "2025-12-31",
+          "class_id": "ON",
+          "kind": "ON",
+          "issued": 53949006,
+          "treasury": 181400,
+          "scale": "1",
+          "precision": "exact_cross_source",
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155090 e FRE ID156613 / capital ID349908",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "20.258.278/0001-70",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "OUROFINO S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "53949006",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "53949006",
+              "QT_ACAO_ORDIN_TESOURO": "181400",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "181400"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "20.258.278/0001-70",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "3",
+                "ID_Documento": "156613",
+                "Nome_Companhia": "OUROFINO S.A.",
+                "ID_Capital_Social": "349908",
+                "Tipo_Capital": "Capital Emitido",
+                "Data_Autorizacao_Aprovacao": "2024-10-29",
+                "Valor_Capital": "479823731.62",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "53949006",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "53949006"
+              },
+              {
+                "CNPJ_Companhia": "20.258.278/0001-70",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "3",
+                "ID_Documento": "156613",
+                "Nome_Companhia": "OUROFINO S.A.",
+                "ID_Capital_Social": "349910",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2024-10-29",
+                "Valor_Capital": "479823731.62",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "53949006",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "53949006"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "ingestion_mode": "automatic_cvm_reconciliation",
+          "capital_record_id": "d169fd4fe986bf50e915d81c1954ec4a9719ca34f684e32aecd288bb2e9e726e"
+        }
+      ],
+      "position_sources": [
+        {
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155090 e FRE ID156613 / capital ID349908",
+          "record_id": "d169fd4fe986bf50e915d81c1954ec4a9719ca34f684e32aecd288bb2e9e726e",
+          "capital_document_id": null,
+          "source_reference": null
+        }
+      ],
+      "quantity_sources": [
+        {
+          "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "location": "DFP composição de capital ID155090 e FRE ID156613 / capital ID349908",
+          "record_id": "d169fd4fe986bf50e915d81c1954ec4a9719ca34f684e32aecd288bb2e9e726e",
+          "capital_document_id": null,
+          "source_reference": null
+        }
+      ],
+      "price": 23.0,
+      "price_date": "2025-12-30",
+      "currency": "BRL",
+      "adjusted": false,
+      "price_source": "https://finance.yahoo.com/quote/OFSA3.SA/history/",
+      "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+      "price_evidence": {
+        "ticker": "OFSA3",
+        "symbol": "OFSA3.SA",
+        "date": "2025-12-30",
+        "price": 23.0,
+        "currency": "BRL",
+        "adjusted": "false",
+        "provider": "yfinance",
+        "collected_at": "2026-11-15T03:03:18.443281+00:00",
+        "source": "https://finance.yahoo.com/quote/OFSA3.SA/history/",
+        "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+        "yahoo_close": "23.0",
+        "split_factor_after_quote": "1",
+        "split_reconciliation_complete": true,
+        "adjustment_basis": "reconstructed_trade_date",
+        "events_observed_through": "2026-11-15",
+        "params": {
+          "start": "2025-12-17",
+          "end": "2026-11-16",
+          "interval": "1d",
+          "auto_adjust": false,
+          "back_adjust": false,
+          "actions": true,
+          "repair": false,
+          "keepna": true,
+          "rounding": false,
+          "prepost": false,
+          "timeout": 15
+        },
+        "ingestion_mode": "provider",
+        "exchange_timezone": "America/Sao_Paulo",
+        "collection_local_date": "2026-11-15",
+        "session_end_at": null,
+        "session_completed": true,
+        "library_version": "1.8.0",
+        "query_id": "5a16dfe37a7df5c2e780cc13284f2b948e9bf7cbcf592bafbee91f2528f913b7",
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\5a16dfe37a7df5c2e780cc13284f2b948e9bf7cbcf592bafbee91f2528f913b7_1794711798781457000.json.gz",
+        "snapshot_sha256": "5921da66ccc4370f538d47065d7a4cb12d685d52e0a843f247d1e79be1b0b607",
+        "from_cache": false,
+        "requested_date": "2025-12-31",
+        "valuation_mode": "retrospective"
+      },
+      "price_provider": "yfinance",
+      "alternative_quotes": [],
+      "yfinance_status": "ok",
+      "outstanding": 53767606,
+      "issued_exact": "53949006",
+      "treasury_exact": "181400",
+      "outstanding_exact": "53767606",
+      "value": 1236654938.0,
+      "value_exact": "1236654938.0"
+    }
+  ],
+  "groups": {
+    "dmpl": [
+      {
+        "page": 41,
+        "snippets": [
+          "8 Ourofino S.A. Demonstrações das Mutações do Patrimônio Líquido Exercícios findos em 31 de dezembro de 2025 e 2024 Em milhares de reais Incentivos de longo Reserva de Ajustes de Participação Total do Capi"
+        ]
+      }
+    ],
+    "dfc": [
+      {
+        "page": 34,
+        "snippets": [
+          "lidadas do resultado, do resultado abrangente, das mutações do patrimônio líquido e dos fluxos de caixa para o exercício findo nessa data, bem como as correspondentes notas explicativas, incluindo as políticas contábeis materiais e outras informações",
+          "de dezembro de 2025, o desempenho individual e consolidado de suas operações e os seus fluxos de caixa individuais e consolidados para o exercício findo nessa data, de acordo com as práticas contábeis adotadas no Brasil e com as normas contábeis inte"
+        ]
+      },
+      {
+        "page": 42,
+        "snippets": [
+          "10 Ourofino S.A. Demonstrações dos Fluxos de Caixa Exercícios findos em 31 de dezembro de 2025 e 2024 Em milhares de reais, exceto quando indicado de outra forma (i) Os recebimentos de divide",
+          "uido gerado pelas (aplicado nas) atividades operacionais (6.542) 12.198 99.914 73.936 Fluxos de caixa das atividades de investimentos: Caixa incorporado de controlada 15.396 Aplicações de recursos em ativos intangíveis 16 (18.265) (26.897) Aquisi",
+          "rado pelas (aplicado nas) atividades de investimento 139.000 93.064 (41.770) (42.884) Fluxos de caixa das atividades de financiamentos: Obtenção de empréstimos e financiamentos 29 31.544 166.408 Pagamentos de empréstimos e financiamentos 29 (39.922"
+        ]
+      },
+      {
+        "page": 48,
+        "snippets": [
+          "ão os riscos e as incertezas relativos à obrigação. Quando a provisão é mensurada pelos fluxos de caixa estimados para liquidar a obrigação presente, seu valor contábil corresponde ao valor presente desses fluxos de caixa (quando o efeito do valor d",
+          "liquidar a obrigação presente, seu valor contábil corresponde ao valor presente desses fluxos de caixa (quando o efeito do valor da moeda no tempo for relevante). Quando se espera que Este documento foi assinado digitalmente por Daniel Marino De To"
+        ]
+      },
+      {
+        "page": 49,
+        "snippets": [
+          "de desenvolvimento e registro de produtos, sempre que praticável, por meio do método de fluxo de caixa descontado, considerando dentre outros aspectos:  Premissas de geração futura de receitas, fundamentadas nos tamanhos dos mercados (atual e pr",
+          "registro das provisões é feito quando o valor de recuperação (valor presente líquido do fluxo de caixa) for inferior ao valor do ativo registrado, de acordo com a política contábil do Grupo apresentada na Nota 8.9. A avaliação sobre a recuperabilid"
+        ]
+      },
+      {
+        "page": 50,
+        "snippets": [
+          "o dos passivos financeiros, para fins de divulgação, é estimado mediante o desconto dos fluxos de caixa contratuais futuros pela taxa de juros vigente no mercado, que está disponível para instrumentos financeiros similares. Os instrumentos financeir"
+        ]
+      },
+      {
+        "page": 53,
+        "snippets": [
+          "nstração do resultado. Os ativos financeiros são baixados quando os direitos de receber fluxos de caixa tenham vencido ou tenham sido transferidos, neste último caso, desde que tenham sido transferidos, significativamente, todos os riscos e os ben",
+          "(um \"evento de perda\") e caso aquele evento (ou eventos) de perda tenha um impacto nos fluxos de caixa futuros estimados do ativo financeiro ou grupo de ativos financeiros e desde que tal impacto possa ser estimado de maneira confiável. Segundo o"
+        ]
+      },
+      {
+        "page": 56,
+        "snippets": [
+          "do “impairment”, os ativos são agrupados nos níveis mais baixos para os quais existiam fluxos de caixa identificáveis separadamente. 8.10 Fornecedores As contas a pagar aos fornecedores são obrigações a pagar por bens ou serviços que foram adqu"
+        ]
+      },
+      {
+        "page": 58,
+        "snippets": [
+          "as a usar o subtotal do lucro operacional como ponto de partida para a demonstração dos fluxos de caixa ao apresentar fluxos de caixa operacionais pelo método indireto. O Grupo ainda está no processo de avaliação do impacto do novo padrão, particu",
+          "operacional como ponto de partida para a demonstração dos fluxos de caixa ao apresentar fluxos de caixa operacionais pelo método indireto. O Grupo ainda está no processo de avaliação do impacto do novo padrão, particularmente com relação à estrutura",
+          "com relação à estrutura da demonstração de lucros e perdas do Grupo, a demonstração dos fluxos de caixa e as divulgações adicionais exigidas para MPMs. O Grupo também está avaliando o impacto sobre como as informações são agrupadas nas demonstrações"
+        ]
+      },
+      {
+        "page": 81,
+        "snippets": [
+          "tração, por seus serviços, está apresentada a seguir: 29. Outras Divulgações sobre os Fluxos de Caixa (Consolidado) 2025 2024 Incentivos de longo prazo 6.019 7.060 Salários 4.084 3.527 Remuneração variável 1.919 1.844 Encargos trabalhistas",
+          "Aumento no caixa e equivalentes de caixa (17.498) (17.498) Movimentações que afetaram o fluxo de caixa 98.346 (17.498) 80.848 Juros capitalizados 954 954 Variações cambiais e juros 30.929 634 31.563 Movimentações que não afetaram o fluxo de cai",
+          "54 954 Variações cambiais e juros 30.929 634 31.563 Movimentações que não afetaram o fluxo de caixa 31.883 634 32.517 Saldo em 31 de dezembro de 2025 489.583 (250.821) 238.762 Saldo em 1º de janeiro de 2024 431.974 181 (304.029) 128.126 Capta"
+        ]
+      },
+      {
+        "page": 83,
+        "snippets": [
+          "ncia seus riscos financeiros como fundamento para sua estratégia de crescimento e de um fluxo de caixa saudável e dispõe de um comitê financeiro que estabelece as estratégias de administração de tais exposições, podendo fazer uso de instrumentos fi",
+          "ros) e a sua mensuração inclui uma análise com base na exposição contábil e previsão de fluxos de caixa futuros. a) Riscos de mercado (i) Risco cambial O risco cambial é o risco de que as alterações das taxas de câmbio de moedas estrangeiras pos"
+        ]
+      },
+      {
+        "page": 84,
+        "snippets": [
+          "ais, exceto quando indicado de outra forma estrangeira é feito regularmente, através do fluxo de caixa projetado de entradas e saídas de ativos e passivos cambiais. Ao longo do ano existem oscilações nas variações entre os ativos e passivos em moed"
+        ]
+      },
+      {
+        "page": 86,
+        "snippets": [
+          "ias operacionais visando assegurar liquidez, rentabilidade e segurança. A previsão do fluxo de caixa é elaborada com base no orçamento aprovado e posteriores atualizações. Essa previsão leva em consideração, além de todos os planos operacionais,",
+          "a de vencimento das dívidas. A tesouraria monitora diariamente as previsões contidas no fluxo de caixa para assegurar que ela tenha recursos suficientes para atender às necessidades operacionais. Adicionalmente, o Grupo possui linhas de crédito pré"
+        ]
+      },
+      {
+        "page": 87,
+        "snippets": [
+          "de reais, exceto quando indicado de outra forma Os valores divulgados na tabela são os fluxos de caixa não descontados contratados. (i) Os valores incluídos na tabela são os fluxos contratuais de caixa não descontados, e, portanto, incluem enc"
+        ]
+      },
+      {
+        "page": 92,
+        "snippets": [
+          "strações do resultado, do resultado abrangente, das mutações do patrimônio líquido, dos fluxos de caixa e do valor adicionado para o exercício findo naquela data; • Relatório anual da Administração, referente ao exercício findo em 31 de dezembro de"
+        ]
+      },
+      {
+        "page": 93,
+        "snippets": [
+          "strações do resultado, do resultado abrangente, das mutações do patrimônio líquido, dos fluxos de caixa e do valor adicionado para o exercício findo nesta data, assim como o resumo das principais políticas contábeis e as demais notas explicativas. Ad"
+        ]
+      }
+    ],
+    "own": [
+      {
+        "page": 38,
+        "snippets": [
+          "628.287 Patrimônio líquido 20 Capital social 479.689 599.823 479.689 599.823 Ações em tesouraria (5.125) (5.125) (5.125) (5.125) Investimentos em controladas 14 413.827 641.141 Opções outorgadas 6.678 7.693 6.678 7.693 Imobilizado 15 9.161 102"
+        ]
+      },
+      {
+        "page": 41,
+        "snippets": [
+          "l do Capital Ações em prazo Reserva retenção avaliação Lucros dos não patrimônio social tesouraria outorgados legal de lucros patrimonial acumulados Total controladores líquido Em 1º de janeiro de 2025 599.823 (5.125) 7.693 36.441 98.623 18.943 75"
+        ]
+      },
+      {
+        "page": 47,
+        "snippets": [
+          "dadas, incluindo as mudanças, estão apresentadas na Nota 8. Todas as informações relevantes próprias das demonstrações financeiras, e somente elas, estão sendo evidenciadas, e correspondem àquelas utilizadas pela Administração na sua gestão. A"
+        ]
+      },
+      {
+        "page": 73,
+        "snippets": [
+          "esligamentos seguindo boas práticas de mercado. O Plano ILP será liquidado com ações em tesouraria, sendo tratados como remuneração (encargos via folha de pagamento), mas com a possibilidade de liquidação em caixa e comprometimento de até 2% do"
+        ]
+      },
+      {
+        "page": 86,
+        "snippets": [
+          "ra suportar os investimentos previstos e todo o cronograma de vencimento das dívidas. A tesouraria monitora diariamente as previsões contidas no fluxo de caixa para assegurar que ela tenha recursos suficientes para atender às necessidades opera"
+        ]
+      }
+    ],
+    "incentive": [
+      {
+        "page": 41,
+        "snippets": [
+          "134) (120.134) (120.134) Dividendos distribuídos complementares (3.096) (3.096) (3.096) Incentivo de longo prazo outorgado (1.015) (1.015) (1.015) Destinação do lucro: Reserva legal 20 (b) 11.116 (11.116) Juros sobre o capital próprio e dividendos 20",
+          "uros sobre o capital próprio e dividendos distribuídos 20 (b) (32.975) (32.975) (32.975) Incentivo de longo prazo outorgado (320) (320) (320) Destinação do lucro: Reserva legal 20 (b) 6.717 (6.717) - - Juros sobre o capital próprio e dividendos 20 (b)"
+        ]
+      },
+      {
+        "page": 49,
+        "snippets": [
+          "forma confiável. e) Valor justo do Plano de Remuneração baseado em Ações (i) Plano de Incentivo de Longo prazo – “ILP” O valor justo das ações foi calculado utilizando a simulação de Monte Carlo, o qual, leva em consideração a volatilidade histórica",
+          "rado e seus impactos contábeis foram reavaliados ao término do vesting. (ii) Plano de Incentivo de Longo prazo – “Phantom Units” O valor justo do Plano foi calculado com base no maior entre o valor da ação ou múltiplos de EBITDA e será remensurado ao"
+        ]
+      },
+      {
+        "page": 63,
+        "snippets": [
+          "Saldo inicial 641.141 664.281 Resultado de equivalência patrimonial 119.754 153.003 Incentivo de longo prazo (627) (305) Juros sobre o capital próprio (i) (26.276) (46.526) Dividendos recebidos (i) (25.618) (131.300) Baixa de investimento por inc"
+        ]
+      },
+      {
+        "page": 65,
+        "snippets": [
+          "57.192 680.879 Lucro líquido do exercício 75.030 36.114 88.255 77.426 124.369 152.456 Incentivo de longo prazo (485) (239) (142) (66) (627) (305) Juros sobre o capital próprio (11.000) (16.920) (15.276) (29.606) (26.276) (46.526) Dividendos distribuí"
+        ]
+      },
+      {
+        "page": 73,
+        "snippets": [
+          "reais, exceto quando indicado de outra forma d) Plano de Remuneração Baseado em Ações – Incentivo de Longo Prazo Em Assembleia Geral Extraordinária realizada em 29 de janeiro de 2021, os acionistas aprovaram o Plano de Incentivo de Longo Prazo Baseado",
+          "l Extraordinária realizada em 29 de janeiro de 2021, os acionistas aprovaram o Plano de Incentivo de Longo Prazo Baseado em Ações (“Plano ILP”) da Companhia. O Plano ILP tem como objetivo permitir que as pessoas elegíveis, sujeito a determinadas cond"
+        ]
+      },
+      {
+        "page": 78,
+        "snippets": [
+          "resultado do incentivo de curto prazo foi de R$18.309 (2024 – R$18.323). c) Plano de Incentivo de Longo Prazo – “Phantom Units” Em Assembleia Geral Extraordinária realizada em 23 de setembro de 2022, os acionistas aprovaram a criação do novo Program",
+          ", os acionistas aprovaram a criação do novo Programa de Outorga no âmbito do Plano de Incentivo de Longo Prazo e logo após em ata de reunião do Conselho de Administração realizada em 19 de outubro de 2022, foi aprovado o Plano de Incentivo de Longo Pra",
+          "o Conselho de Administração realizada em 19 de outubro de 2022, foi aprovado o Plano de Incentivo de Longo Prazo (“Phantom Units”), em substituição ao Plano de Remuneração Baseado em Ações Restritas (“RSU”). O Plano Phantom Units tem como objetivo in"
+        ]
+      }
+    ],
+    "issue": [
+      {
+        "page": 41,
+        "snippets": [
+          "Em milhares de reais Incentivos de longo Reserva de Ajustes de Participação Total do Capital Ações em prazo Reserva retenção avaliação Lucros dos não patrimônio social tesouraria outorgados legal de lucros patrimonial acumulados Total controladores líquido Em"
+        ]
+      },
+      {
+        "page": 54,
+        "snippets": [
+          "rrentes e diferidos são apresentados líquidos, por entidade contribuinte, no passivo quando houver montantes a pagar, ou no ativo quando os montantes antecipadamente pagos excedam o total devido na data do relatório. O imposto de renda e a contribuição"
+        ]
+      },
+      {
+        "page": 72,
+        "snippets": [
+          "o aos acionistas, nos termos do artigo 173 da Lei das Sociedades por Ações (“Redução de Capital”). A Companhia ressalta que a Redução de Capital aprovada está em linha com a estratégia de criação de valor a todos os acionistas, sem prejuízo do seu crescimento",
+          "as Sociedades por Ações (“Redução de Capital”). A Companhia ressalta que a Redução de Capital aprovada está em linha com a estratégia de criação de valor a todos os acionistas, sem prejuízo do seu crescimento e da sua capacidade de investimento. O pagamento foi realizado"
+        ]
+      },
+      {
+        "page": 76,
+        "snippets": [
+          "incipal do Grupo e os créditos de ICMS, são relativos, substancialmente as operações de bonificações e aquisições de produtos intermediários. (ii) Referem-se as provisões e baixas de projetos descontinuados ou postergados por decisão da Adminis"
+        ]
+      },
+      {
+        "page": 88,
+        "snippets": [
+          "do capital e a ajusta considerando as mudanças nas condições econômicas. A estrutura de capital decorre da escolha entre capital próprio (aportes de capital e retenção de lucros) e capital de terceiros para financiar suas operações. O monitoramento do cap",
+          "as mudanças nas condições econômicas. A estrutura de capital decorre da escolha entre capital próprio (aportes de capital e retenção de lucros) e capital de terceiros para financiar suas operações. O monitoramento do capital é feito com base no grau de ala"
+        ]
+      }
+    ]
+  }
+}

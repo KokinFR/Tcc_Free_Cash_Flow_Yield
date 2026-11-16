@@ -1,0 +1,83 @@
+{
+  "cnpj": "40159947000164",
+  "name": "HMOBI PARTICIPAÇÕES S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "40159947000164",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "HMOBI PARTICIPAÇÕES S.A.",
+    "CD_CVM": "025674",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155737",
+    "DT_RECEB": "2026-03-26",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155737",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "025674"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:10:37.396566+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155737&numVersao=1&numProtocolo=025674DFP311220250100155737-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:10:37.954298+00:00",
+      "status": 200,
+      "bytes": 9689517,
+      "sha256": "3a57a7e5b1937168758646ecc87b2ac4437404654c78db051a66021f731a97de",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_40159947000164_155737_attempt1_3a57a7e5b193.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "40159947000164",
+    "cvm": "025674",
+    "document_id": "155737",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjU2NzQiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_40159947000164_2026.json",
+    "sha256": "f4c1e911dbbb89ca0fb180923e4b3ae49308b9e5a89ae3bfd9f53676e90a5396"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "025674",
+      "companyName": "HMOBI Participações S.A.",
+      "tradingName": "HMOBI S.A"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "26/03/2026 18:51:44",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155737",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155737&numVersao=1&numProtocolo=025674DFP311220250100155737-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-26T18:51:44",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "HMOBI Participações S.A."
+  },
+  "members": [
+    "025674DFP31-12-2025v1.xml",
+    "155737_025674_14112026231106.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_40159947000164_155737_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155737&numVersao=1&numProtocolo=025674DFP311220250100155737-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "3a57a7e5b1937168758646ecc87b2ac4437404654c78db051a66021f731a97de",
+  "bytes": 9689517
+}

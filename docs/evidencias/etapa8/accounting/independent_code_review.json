@@ -1,0 +1,362 @@
+{
+  "reviewed_at": "2026-11-15T03:04:27.572681+00:00",
+  "fixed_point": "docs/evidencias/etapa8/antes/",
+  "baseline_run": "20261114T013733_4f361a0d",
+  "scope": [
+    "src/fcf/accounting.py",
+    "tests/test_accounting8.py",
+    "src/fcf/official_identity.py",
+    "src/fcf/market.py",
+    "src/fcf/market_batch.py",
+    "scripts/register_stage8_identities.py",
+    "tests/test_identity8.py"
+  ],
+  "method": "Snapshot diff and two review axes; workspace has no Git repository/commit range. Production mutation was limited to the separately authorized accounting regression fix.",
+  "standards": {
+    "sources": [
+      "README.md",
+      "pyproject.toml"
+    ],
+    "hard_findings": [],
+    "actionable_smells": []
+  },
+  "spec": {
+    "source": "C:/Users/KokinFR/.codex/attachments/13047355-b910-40b1-810a-3759523a24c7/Pasted text.txt",
+    "findings": [
+      {
+        "id": "A8-ACCOUNTING-MIX",
+        "severity": "P1",
+        "status": "fixed_and_verified",
+        "description": "New financial tokens could exclude mixed equipment/concession-rights purchases because the existing operating-word list did not recognize the asset.",
+        "reproductions": [
+          "Aquisicao de equipamentos e mutuos",
+          "Aquisicao de direitos de concessao e mutuos",
+          "Aquisicao de concessoes e cotas de FIDC"
+        ],
+        "fix": "explicit_operating_mix guards ambiguous mixtures without including these asset words automatically in CAPEX; loan concessions remain financial.",
+        "red_failures": 3,
+        "green": {
+          "tests": 101,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "successful": true
+        },
+        "current_real_gain_impact": 0
+      }
+    ],
+    "open_material_findings": []
+  },
+  "accounting": {
+    "current_code_sha256": "c1f8fa9bac92fb19a5a1cf5772dc8f26688c5ce2ed455c091e7f12e38fe290ce",
+    "baseline_code_sha256": "525fed72971b7450537218f3653f63cc5774756362014c8223593da9a63f3f9d",
+    "financial_functions_ast_unchanged": {
+      "account_audit": true,
+      "accounting_observations": true,
+      "analyze_cashflow": true,
+      "choose_statement": true
+    },
+    "replay_summary": {
+      "baseline_run": "20261114T013733_4f361a0d",
+      "baseline_code_sha256": "525fed72971b7450537218f3653f63cc5774756362014c8223593da9a63f3f9d",
+      "after_code_sha256": "c1f8fa9bac92fb19a5a1cf5772dc8f26688c5ce2ed455c091e7f12e38fe290ce",
+      "replayed_documents": 1214,
+      "numeric_or_issue_changes": 48,
+      "new_valid_fcfs": 24,
+      "prior_valid_numerators_unchanged": 478,
+      "prior_valid_changes": [],
+      "new_fcfs_with_identity_quantities_prices": 7,
+      "new_fcfs_with_complete_market": 0
+    },
+    "gain_rows_equal_to_first_replay": true,
+    "new_gain_description_review": [
+      {
+        "cnpj": "00000000000191",
+        "document_id": "154715",
+        "code": "6.02.13",
+        "description": "Aporte de capital social - Broto S.A.",
+        "value_brl": -15000000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "00000000000191",
+        "document_id": "154715",
+        "code": "6.02.16",
+        "description": "Aporte de capital social - Brasilprev Seguros e Previdência S.A.",
+        "value_brl": 0.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "00000000000191",
+        "document_id": "154715",
+        "code": "6.02.17",
+        "description": "Aporte de capital social - Brasilcap Capitalização S.A.",
+        "value_brl": 0.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "00000000000191",
+        "document_id": "154715",
+        "code": "6.02.18",
+        "description": "Aporte de capital social - Quod",
+        "value_brl": 0.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "02258422000197",
+        "document_id": "155904",
+        "code": "6.02.04",
+        "description": "Operações de mútuos c/empresas ligadas",
+        "value_brl": -4440000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "02800026000140",
+        "document_id": "155805",
+        "code": "6.02.13",
+        "description": "Aquisição de cotas de investimento (FIDC)",
+        "value_brl": -2000000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "03279285000130",
+        "document_id": "155711",
+        "code": "6.02.06",
+        "description": "Aquisições de empresas, líquidos dos caixas adquiridos",
+        "value_brl": -30232000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "04212396000191",
+        "document_id": "155852",
+        "code": "6.02.09",
+        "description": "Mútuo com partes relacionadas",
+        "value_brl": -20210000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "04972092000122",
+        "document_id": "155847",
+        "code": "6.02.07",
+        "description": "Mútuo a receber com partes relacionadas",
+        "value_brl": -91000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "06047087000139",
+        "document_id": "154910",
+        "code": "6.02.01",
+        "description": "Pagamento em aquisição de negócios, liquido do caixa adquirido",
+        "value_brl": 132000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "07594978000178",
+        "document_id": "155246",
+        "code": "6.02.10",
+        "description": "Mútuos de Terceiros",
+        "value_brl": 15851000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "09288252000132",
+        "document_id": "155312",
+        "code": "6.02.01",
+        "description": "Mútuos (concessões)",
+        "value_brl": -7565000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "26982634000180",
+        "document_id": "156232",
+        "code": "6.02.02",
+        "description": "Aquisição de cotas e fundos de investimento",
+        "value_brl": -8546000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "33611500000119",
+        "document_id": "154830",
+        "code": "6.02.06",
+        "description": "Pagamento na aquisição de controle de empresa",
+        "value_brl": -699118000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "33839910000111",
+        "document_id": "155474",
+        "code": "6.02.09",
+        "description": "Ações em tesouraria",
+        "value_brl": -2528291.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "60840055000131",
+        "document_id": "155089",
+        "code": "6.02.05",
+        "description": "Pagamentos de empresas adquiridas, menos caixa e equivalentes de caixa",
+        "value_brl": -174382000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "76627504000106",
+        "document_id": "156100",
+        "code": "6.02.08",
+        "description": "Operações de Mútuos c/Empresas Ligadas",
+        "value_brl": 60845000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "80680093000181",
+        "document_id": "154858",
+        "code": "6.02.01",
+        "description": "Mútuos com partes relacionadas",
+        "value_brl": -110000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "92690783000109",
+        "document_id": "154833",
+        "code": "6.02.06",
+        "description": "Pagamento na aquisição de controle de empresa",
+        "value_brl": -699118000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "09527023000123",
+        "document_id": "146052",
+        "code": "6.02.02",
+        "description": "Caixa despendido para aquisições de empresas, líquido do caixa recebido",
+        "value_brl": -2016000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "12648266000124",
+        "document_id": "154596",
+        "code": "6.02.02",
+        "description": "Caixa despendido para aquisições de empresas, líquido do caixa recebido",
+        "value_brl": -2015000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "08936792000112",
+        "document_id": "34929",
+        "code": "6.02.01",
+        "description": "Aquisições de negócios, líquidas de caixa",
+        "value_brl": -50606000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "36461242000120",
+        "document_id": "25577",
+        "code": "6.02.03",
+        "description": "Adição Investimentos, Líquida Cx.Empresas Adquiridas",
+        "value_brl": -240230000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "17162280000137",
+        "document_id": "124863",
+        "code": "6.02.02",
+        "description": "Mútuo a receber de partes relacionadas",
+        "value_brl": -1445000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "71550388000142",
+        "document_id": "53657",
+        "code": "6.02.02",
+        "description": "Caixa liquido adquirido em aquisição de negócios",
+        "value_brl": 169703000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "60882628000190",
+        "document_id": "14355",
+        "code": "6.02.04",
+        "description": "Ações em Tesouraria",
+        "value_brl": -26308000.0,
+        "decision_after": "exclude"
+      },
+      {
+        "cnpj": "04128563000110",
+        "document_id": "100848",
+        "code": "6.02.08",
+        "description": "Aquisição de Investimento, Líquido do Caixa e Equivalentes de Caixa das Empresas Adquiridas",
+        "value_brl": -336382000.0,
+        "decision_after": "exclude"
+      }
+    ],
+    "annual_only": true,
+    "allos": {
+      "document": {
+        "cnpj": "05878397000132",
+        "document_id": "155236",
+        "version": "1",
+        "reference": "2025-12-31"
+      },
+      "fco": 1726228000.0,
+      "capex": 514218000.0,
+      "fcf": 1212010000.0,
+      "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155236",
+      "wrong_version_rejected": true,
+      "changed_raw_value_rejected": true
+    }
+  },
+  "prior_results": {
+    "same_input_yields_checked": 17,
+    "all_yields_and_market_caps_identical": true,
+    "baseline_files_checked": 25,
+    "baseline_file_hashes_unchanged": true,
+    "rows_file": "docs/evidencias/etapa8/accounting/independent_review/prior_yields_same_input_replay.json"
+  },
+  "identity_market": {
+    "real_snapshot_files_verified": 10,
+    "isin_kind_not_ticker_suffix": true,
+    "snapshot_is_not_quantity_evidence": true,
+    "before_snapshot_quote_rejected_end_to_end": true,
+    "within_snapshot_quote_accepted_end_to_end": true,
+    "capital_price_event_checks_preserved": true,
+    "unsupported_isin_kinds_remain_unresolved": true,
+    "no_market_service_network_change": true
+  },
+  "wdc_primary_source": {
+    "ipe": {
+      "CNPJ_Companhia": "05.917.486/0001-40",
+      "Nome_Companhia": "LIVETECH DA BAHIA INDÚSTRIA E COMÉRCIO S.A.",
+      "Codigo_CVM": "25895",
+      "Data_Referencia": "2025-09-18",
+      "Categoria": "Fato Relevante",
+      "Tipo": "",
+      "Especie": "",
+      "Assunto": "Alteração do código de negociação (Ticker) \"WDCN3\"",
+      "Data_Entrega": "2025-09-18",
+      "Tipo_Apresentacao": "AP - Apresentação",
+      "Protocolo_Entrega": "025895IPE180920250188206589-32",
+      "Versao": "1",
+      "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1424778&numSequencia=949490&numVersao=1"
+    },
+    "collected_at": "2026-11-15T02:56:41.246881+00:00",
+    "attempts": [
+      {
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1424778&numSequencia=949490&numVersao=1",
+        "status": 200,
+        "bytes": 835355,
+        "sha256": "97f39e4351ff94e52f0e519e99a94058a212064d5c7e0c41dab87f5fc396624f",
+        "final_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1424778&numSequencia=949490&numVersao=1"
+      }
+    ],
+    "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1424778&numSequencia=949490&numVersao=1",
+    "status": 200,
+    "bytes": 835355,
+    "sha256": "97f39e4351ff94e52f0e519e99a94058a212064d5c7e0c41dab87f5fc396624f",
+    "final_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1424778&numSequencia=949490&numVersao=1",
+    "file": "docs/evidencias/etapa8/accounting/independent_review/wdc_ticker_949490_v1.pdf",
+    "pages": 2
+  },
+  "limitations": [
+    "The 17 checks reuse identical baseline inputs; integrated runs may legitimately change market components only with explicit source-backed comparisons.",
+    "The lexical classifier is not proof for arbitrary unseen descriptions; all24 real gained cases and specified mixed-asset regressions were examined.",
+    "Root owns full reprocessing, report/ranking integration and browser validation."
+  ]
+}

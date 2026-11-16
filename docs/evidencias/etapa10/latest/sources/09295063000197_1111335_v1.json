@@ -1,0 +1,41 @@
+{
+  "cnpj": "09295063000197",
+  "ipe": {
+    "CNPJ_Companhia": "09.295.063/0001-97",
+    "Nome_Companhia": "TECHNOS SA",
+    "Codigo_CVM": "22519",
+    "Data_Referencia": "2026-11-09",
+    "Categoria": "Reunião da Administração",
+    "Tipo": "Conselho de Administração",
+    "Especie": "Ata",
+    "Assunto": "Aprovação das Demonstrações Financeiras da Companhia, referentes ao 3º trimestre de 2026||Cancelamento de ações em tesouraria, sem redução do valor do capital social da Companhia||Instituição de novo programa de recompra de ações de emissão da Companhia||Ratificação da extinção do plano de recompra de ações da Companhia aprovado em 12 de maio de 2025",
+    "Data_Entrega": "2026-11-09",
+    "Tipo_Apresentacao": "AP - Apresentação",
+    "Protocolo_Entrega": "022519IPE091120260102426183-85",
+    "Versao": "1",
+    "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586629&numSequencia=1111335&numVersao=1",
+    "cnpj": "09295063000197"
+  },
+  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586629&numSequencia=1111335&numVersao=1",
+  "started_at": "2026-11-15T11:14:54.677640+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586629&numSequencia=1111335&numVersao=1",
+      "status": 200,
+      "bytes": 86534,
+      "file": "docs/evidencias/etapa10/latest/sources/09295063000197_1111335_v1_1ec56fb34115.response",
+      "sha256": "1ec56fb34115858d663bca6ba5cb4492d506853a541b64944cc82efd08b521d2",
+      "collected_at": "2026-11-15T11:14:55.095061+00:00"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586629&numSequencia=1111335&numVersao=1",
+      "status": 200,
+      "bytes": 4195,
+      "file": "docs/evidencias/etapa10/latest/sources/09295063000197_1111335_v1_fd759b62c89d.response",
+      "sha256": "fd759b62c89d81c7ca2645d1baa1d3e91796dba2f1a36bc640bfba8477de34e2",
+      "collected_at": "2026-11-15T11:14:55.381268+00:00"
+    }
+  ],
+  "status": "source_unavailable",
+  "finished_at": "2026-11-15T11:14:55.381291+00:00"
+}

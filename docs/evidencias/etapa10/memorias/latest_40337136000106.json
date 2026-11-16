@@ -1,0 +1,3126 @@
+{
+  "run_id": "20261115T083740_ebceb69b",
+  "scenario": "latest",
+  "company": {
+    "cnpj": "40337136000106",
+    "cvm": "026000",
+    "name": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+    "sector": "Agricultura (Açúcar, Álcool e Cana)",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "40337136000106",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+      "CD_CVM": "026000",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155400",
+      "DT_RECEB": "2026-03-16",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155400",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "026000"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 36017000.0,
+      "capex": 1497000.0,
+      "fcf": 34520000.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "36017.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 36017000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "2219.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 2219000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Recursos Aplicados em Contratos de Mútuo",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "Aquisição de Imobilizado",
+          "raw_value": "-1497.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -1497000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 1497000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.03",
+          "description": "Recursos provenientes de alienação de imobilizado",
+          "raw_value": "3716.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 3716000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.03.08",
+          "description": "Arrendamentos pagos",
+          "raw_value": "-187.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -187000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente",
+          "economic_decision": "exclude",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "observations": [
+        {
+          "code": "6.02.01",
+          "description": "Recursos Aplicados em Contratos de Mútuo",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        }
+      ],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "40.337.136/0001-06",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "96227",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "96227",
+        "QT_ACAO_ORDIN_TESOURO": "20",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "20"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "partial_value": 951488004.7800779,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "LAND3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 156407, referência 2026-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": "96226962",
+          "treasury": "19887",
+          "quantity_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "quantity_location": "PDF fisico[2, 22, 23, 96, 97, 98];nota anual e fontes complementares preservadas",
+          "precision": "exact_override",
+          "unit_evidence": {
+            "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+            "source_document": {
+              "cnpj": "40337136000106",
+              "cvm": "026000",
+              "document_id": "155400",
+              "type": "DFP",
+              "reference": "2025-12-31",
+              "version": "1"
+            },
+            "raw_values": {
+              "QT_ACAO_ORDIN_CAP_INTEGR": "96227",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "96227",
+              "QT_ACAO_ORDIN_TESOURO": "20",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "20"
+            },
+            "physical_pages": [
+              2,
+              22,
+              23,
+              96,
+              97,
+              98
+            ],
+            "proof": "Nota19.1 declara96.226.962ON. Nota19.3 narra182.921recompradas-163.034entregues=19.887mantidas. O valor563MIL reconcilia exatamente a coluna da DMPL, que nao tem movimentos2025; nota19.7 declara nenhuma outorga ate aprovacao das demonstracoes. Inteiro confirmado pelo conjunto atual, nao MIL20multiplicado.",
+            "supporting_sources": [
+              {
+                "kind": "selected_native_annual_notes_dfc_dmpl",
+                "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "file": "docs/evidencias/etapa8/capital/annual/dfp_40337136000106_155400_v1.zip",
+                "sha256": "bcfbe25382959a3c550046cbd36077335d5c8cf9975277f53cb5bef8712e1c08",
+                "pdf_member": "155400_026000_14112026230529.pdf",
+                "pdf_sha256": "026d8c7ee65ca65d80612d93d0a0d75cc6185e3c86d9e32556eaae72c90232df",
+                "pages": [
+                  2,
+                  22,
+                  23,
+                  96,
+                  97,
+                  98
+                ],
+                "source_document": {
+                  "cnpj": "40337136000106",
+                  "cvm": "026000",
+                  "document_id": "155400",
+                  "type": "DFP",
+                  "reference": "2025-12-31",
+                  "version": "1"
+                },
+                "text_file": "docs/evidencias/etapa8/accounting/capital_notes/40337136000106_155400_v1.txt",
+                "scope": [
+                  "2025-01-01",
+                  "2025-12-31"
+                ]
+              }
+            ],
+            "quantity_unit": "unidades",
+            "package_sha256": "bcfbe25382959a3c550046cbd36077335d5c8cf9975277f53cb5bef8712e1c08",
+            "pdf_sha256": "026d8c7ee65ca65d80612d93d0a0d75cc6185e3c86d9e32556eaae72c90232df",
+            "role": "market_capital_position_only",
+            "numerator_changed": false
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "40337136000106",
+              "cvm": "026000",
+              "document_id": "155400",
+              "reference": "2025-12-31",
+              "version": "1",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": "96226962",
+              "treasury": "19887",
+              "scale": "1",
+              "precision": "exact_override",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "position_basis": "period_end",
+              "capital_document_id": "155400",
+              "capital_document_type": "DFP",
+              "capital_document_version": "1",
+              "source_reference": "2025-12-31",
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+              "location": "PDF fisico[2, 22, 23, 96, 97, 98];nota anual e fontes complementares preservadas",
+              "reconciliation_reason": "Nota19.1 declara96.226.962ON. Nota19.3 narra182.921recompradas-163.034entregues=19.887mantidas. O valor563MIL reconcilia exatamente a coluna da DMPL, que nao tem movimentos2025; nota19.7 declara nenhuma outorga ate aprovacao das demonstracoes. Inteiro confirmado pelo conjunto atual, nao MIL20multiplicado.",
+              "ingestion_mode": "documented_primary_annual_note",
+              "unit_evidence": {
+                "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+                "source_document": {
+                  "cnpj": "40337136000106",
+                  "cvm": "026000",
+                  "document_id": "155400",
+                  "type": "DFP",
+                  "reference": "2025-12-31",
+                  "version": "1"
+                },
+                "raw_values": {
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "96227",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "96227",
+                  "QT_ACAO_ORDIN_TESOURO": "20",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "20"
+                },
+                "physical_pages": [
+                  2,
+                  22,
+                  23,
+                  96,
+                  97,
+                  98
+                ],
+                "proof": "Nota19.1 declara96.226.962ON. Nota19.3 narra182.921recompradas-163.034entregues=19.887mantidas. O valor563MIL reconcilia exatamente a coluna da DMPL, que nao tem movimentos2025; nota19.7 declara nenhuma outorga ate aprovacao das demonstracoes. Inteiro confirmado pelo conjunto atual, nao MIL20multiplicado.",
+                "supporting_sources": [
+                  {
+                    "kind": "selected_native_annual_notes_dfc_dmpl",
+                    "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                    "file": "docs/evidencias/etapa8/capital/annual/dfp_40337136000106_155400_v1.zip",
+                    "sha256": "bcfbe25382959a3c550046cbd36077335d5c8cf9975277f53cb5bef8712e1c08",
+                    "pdf_member": "155400_026000_14112026230529.pdf",
+                    "pdf_sha256": "026d8c7ee65ca65d80612d93d0a0d75cc6185e3c86d9e32556eaae72c90232df",
+                    "pages": [
+                      2,
+                      22,
+                      23,
+                      96,
+                      97,
+                      98
+                    ],
+                    "source_document": {
+                      "cnpj": "40337136000106",
+                      "cvm": "026000",
+                      "document_id": "155400",
+                      "type": "DFP",
+                      "reference": "2025-12-31",
+                      "version": "1"
+                    },
+                    "text_file": "docs/evidencias/etapa8/accounting/capital_notes/40337136000106_155400_v1.txt",
+                    "scope": [
+                      "2025-01-01",
+                      "2025-12-31"
+                    ]
+                  }
+                ],
+                "quantity_unit": "unidades",
+                "package_sha256": "bcfbe25382959a3c550046cbd36077335d5c8cf9975277f53cb5bef8712e1c08",
+                "pdf_sha256": "026d8c7ee65ca65d80612d93d0a0d75cc6185e3c86d9e32556eaae72c90232df",
+                "role": "market_capital_position_only",
+                "numerator_changed": false
+              },
+              "capital_record_id": "93b5dd197f9fdd751cc6c09f7a6a729acfce94b18da0f4f19fb904fdb5b67ccd"
+            }
+          ],
+          "position_basis": "period_end",
+          "capital_document_id": "155400",
+          "capital_document_type": "DFP",
+          "capital_document_version": "1",
+          "source_reference": "2025-12-31",
+          "position_sources": [
+            {
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+              "location": "PDF fisico[2, 22, 23, 96, 97, 98];nota anual e fontes complementares preservadas",
+              "record_id": "93b5dd197f9fdd751cc6c09f7a6a729acfce94b18da0f4f19fb904fdb5b67ccd",
+              "capital_document_id": "155400",
+              "source_reference": "2025-12-31"
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+              "location": "PDF fisico[2, 22, 23, 96, 97, 98];nota anual e fontes complementares preservadas",
+              "record_id": "93b5dd197f9fdd751cc6c09f7a6a729acfce94b18da0f4f19fb904fdb5b67ccd",
+              "capital_document_id": "155400",
+              "source_reference": "2025-12-31"
+            }
+          ],
+          "price": 9.890000343322754,
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/LAND3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "LAND3",
+            "symbol": "LAND3.SA",
+            "date": "2026-11-13",
+            "price": 9.890000343322754,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-15T03:03:00.095680+00:00",
+            "source": "https://finance.yahoo.com/quote/LAND3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "9.890000343322754",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-15",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-16",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "exchange_timezone": "America/Sao_Paulo",
+            "collection_local_date": "2026-11-15",
+            "session_end_at": "2026-11-13T17:00:00-03:00",
+            "session_completed": true,
+            "library_version": "1.8.0",
+            "query_id": "f9be2c44ffaf0e4ba05615c22636444b49821702b9a3472262f00a33af0ed834",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\f9be2c44ffaf0e4ba05615c22636444b49821702b9a3472262f00a33af0ed834_1794711780384101800.json.gz",
+            "snapshot_sha256": "3c33f625c254463e951cee4d6b37a8573c756cc1ceed18c889412c213f892ee9",
+            "from_cache": true,
+            "requested_date": "2026-11-15",
+            "valuation_mode": "latest"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [
+            {
+              "ticker": "LAND3",
+              "symbol": "LAND3.SA",
+              "date": "2026-11-12",
+              "price": 9.899999618530273,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:06:01.246733+00:00",
+              "source": "https://finance.yahoo.com/quote/LAND3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "9.899999618530273",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "3601924baee2cdc6222166327399869dc262e08abb08115bb04272a8bf963c21",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\3601924baee2cdc6222166327399869dc262e08abb08115bb04272a8bf963c21_1794589561722972200.json.gz",
+              "snapshot_sha256": "d7a76361896d6747df40a0721912f62040cd2fb57d4d815d33760c27387d2eca",
+              "requested_date": "2026-11-13",
+              "valuation_mode": "latest"
+            }
+          ],
+          "yfinance_status": "ok",
+          "outstanding": 96207075,
+          "issued_exact": "96226962",
+          "treasury_exact": "19887",
+          "outstanding_exact": "96207075",
+          "value": 951488004.7800779,
+          "value_exact": "951488004.780077943284550"
+        }
+      ],
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "warnings": [
+        "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+      ],
+      "evidence": {
+        "cnpj": "40337136000106",
+        "document_id": "155400",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "LAND3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 156407, referência 2026-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": "96226962",
+            "treasury": "19887",
+            "quantity_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "quantity_location": "PDF fisico[2, 22, 23, 96, 97, 98];nota anual e fontes complementares preservadas",
+            "precision": "exact_override",
+            "unit_evidence": {
+              "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+              "source_document": {
+                "cnpj": "40337136000106",
+                "cvm": "026000",
+                "document_id": "155400",
+                "type": "DFP",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "96227",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "96227",
+                "QT_ACAO_ORDIN_TESOURO": "20",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "20"
+              },
+              "physical_pages": [
+                2,
+                22,
+                23,
+                96,
+                97,
+                98
+              ],
+              "proof": "Nota19.1 declara96.226.962ON. Nota19.3 narra182.921recompradas-163.034entregues=19.887mantidas. O valor563MIL reconcilia exatamente a coluna da DMPL, que nao tem movimentos2025; nota19.7 declara nenhuma outorga ate aprovacao das demonstracoes. Inteiro confirmado pelo conjunto atual, nao MIL20multiplicado.",
+              "supporting_sources": [
+                {
+                  "kind": "selected_native_annual_notes_dfc_dmpl",
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                  "file": "docs/evidencias/etapa8/capital/annual/dfp_40337136000106_155400_v1.zip",
+                  "sha256": "bcfbe25382959a3c550046cbd36077335d5c8cf9975277f53cb5bef8712e1c08",
+                  "pdf_member": "155400_026000_14112026230529.pdf",
+                  "pdf_sha256": "026d8c7ee65ca65d80612d93d0a0d75cc6185e3c86d9e32556eaae72c90232df",
+                  "pages": [
+                    2,
+                    22,
+                    23,
+                    96,
+                    97,
+                    98
+                  ],
+                  "source_document": {
+                    "cnpj": "40337136000106",
+                    "cvm": "026000",
+                    "document_id": "155400",
+                    "type": "DFP",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/40337136000106_155400_v1.txt",
+                  "scope": [
+                    "2025-01-01",
+                    "2025-12-31"
+                  ]
+                }
+              ],
+              "quantity_unit": "unidades",
+              "package_sha256": "bcfbe25382959a3c550046cbd36077335d5c8cf9975277f53cb5bef8712e1c08",
+              "pdf_sha256": "026d8c7ee65ca65d80612d93d0a0d75cc6185e3c86d9e32556eaae72c90232df",
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "position_records": [
+              {
+                "cnpj": "40337136000106",
+                "cvm": "026000",
+                "document_id": "155400",
+                "reference": "2025-12-31",
+                "version": "1",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "96226962",
+                "treasury": "19887",
+                "scale": "1",
+                "precision": "exact_override",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "position_basis": "period_end",
+                "capital_document_id": "155400",
+                "capital_document_type": "DFP",
+                "capital_document_version": "1",
+                "source_reference": "2025-12-31",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "location": "PDF fisico[2, 22, 23, 96, 97, 98];nota anual e fontes complementares preservadas",
+                "reconciliation_reason": "Nota19.1 declara96.226.962ON. Nota19.3 narra182.921recompradas-163.034entregues=19.887mantidas. O valor563MIL reconcilia exatamente a coluna da DMPL, que nao tem movimentos2025; nota19.7 declara nenhuma outorga ate aprovacao das demonstracoes. Inteiro confirmado pelo conjunto atual, nao MIL20multiplicado.",
+                "ingestion_mode": "documented_primary_annual_note",
+                "unit_evidence": {
+                  "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+                  "source_document": {
+                    "cnpj": "40337136000106",
+                    "cvm": "026000",
+                    "document_id": "155400",
+                    "type": "DFP",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "96227",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "96227",
+                    "QT_ACAO_ORDIN_TESOURO": "20",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "20"
+                  },
+                  "physical_pages": [
+                    2,
+                    22,
+                    23,
+                    96,
+                    97,
+                    98
+                  ],
+                  "proof": "Nota19.1 declara96.226.962ON. Nota19.3 narra182.921recompradas-163.034entregues=19.887mantidas. O valor563MIL reconcilia exatamente a coluna da DMPL, que nao tem movimentos2025; nota19.7 declara nenhuma outorga ate aprovacao das demonstracoes. Inteiro confirmado pelo conjunto atual, nao MIL20multiplicado.",
+                  "supporting_sources": [
+                    {
+                      "kind": "selected_native_annual_notes_dfc_dmpl",
+                      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                      "file": "docs/evidencias/etapa8/capital/annual/dfp_40337136000106_155400_v1.zip",
+                      "sha256": "bcfbe25382959a3c550046cbd36077335d5c8cf9975277f53cb5bef8712e1c08",
+                      "pdf_member": "155400_026000_14112026230529.pdf",
+                      "pdf_sha256": "026d8c7ee65ca65d80612d93d0a0d75cc6185e3c86d9e32556eaae72c90232df",
+                      "pages": [
+                        2,
+                        22,
+                        23,
+                        96,
+                        97,
+                        98
+                      ],
+                      "source_document": {
+                        "cnpj": "40337136000106",
+                        "cvm": "026000",
+                        "document_id": "155400",
+                        "type": "DFP",
+                        "reference": "2025-12-31",
+                        "version": "1"
+                      },
+                      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/40337136000106_155400_v1.txt",
+                      "scope": [
+                        "2025-01-01",
+                        "2025-12-31"
+                      ]
+                    }
+                  ],
+                  "quantity_unit": "unidades",
+                  "package_sha256": "bcfbe25382959a3c550046cbd36077335d5c8cf9975277f53cb5bef8712e1c08",
+                  "pdf_sha256": "026d8c7ee65ca65d80612d93d0a0d75cc6185e3c86d9e32556eaae72c90232df",
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "capital_record_id": "93b5dd197f9fdd751cc6c09f7a6a729acfce94b18da0f4f19fb904fdb5b67ccd"
+              }
+            ],
+            "position_basis": "period_end",
+            "capital_document_id": "155400",
+            "capital_document_type": "DFP",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "position_sources": [
+              {
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "location": "PDF fisico[2, 22, 23, 96, 97, 98];nota anual e fontes complementares preservadas",
+                "record_id": "93b5dd197f9fdd751cc6c09f7a6a729acfce94b18da0f4f19fb904fdb5b67ccd",
+                "capital_document_id": "155400",
+                "source_reference": "2025-12-31"
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "location": "PDF fisico[2, 22, 23, 96, 97, 98];nota anual e fontes complementares preservadas",
+                "record_id": "93b5dd197f9fdd751cc6c09f7a6a729acfce94b18da0f4f19fb904fdb5b67ccd",
+                "capital_document_id": "155400",
+                "source_reference": "2025-12-31"
+              }
+            ],
+            "price": 9.890000343322754,
+            "price_date": "2026-11-13",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/LAND3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "LAND3",
+              "symbol": "LAND3.SA",
+              "date": "2026-11-13",
+              "price": 9.890000343322754,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-15T03:03:00.095680+00:00",
+              "source": "https://finance.yahoo.com/quote/LAND3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "9.890000343322754",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-15",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-16",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-15",
+              "session_end_at": "2026-11-13T17:00:00-03:00",
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "f9be2c44ffaf0e4ba05615c22636444b49821702b9a3472262f00a33af0ed834",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\f9be2c44ffaf0e4ba05615c22636444b49821702b9a3472262f00a33af0ed834_1794711780384101800.json.gz",
+              "snapshot_sha256": "3c33f625c254463e951cee4d6b37a8573c756cc1ceed18c889412c213f892ee9",
+              "from_cache": true,
+              "requested_date": "2026-11-15",
+              "valuation_mode": "latest"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [
+              {
+                "ticker": "LAND3",
+                "symbol": "LAND3.SA",
+                "date": "2026-11-12",
+                "price": 9.899999618530273,
+                "currency": "BRL",
+                "adjusted": "false",
+                "provider": "yfinance",
+                "collected_at": "2026-11-13T17:06:01.246733+00:00",
+                "source": "https://finance.yahoo.com/quote/LAND3.SA/history/",
+                "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+                "yahoo_close": "9.899999618530273",
+                "split_factor_after_quote": "1",
+                "split_reconciliation_complete": true,
+                "adjustment_basis": "reconstructed_trade_date",
+                "events_observed_through": "2026-11-13",
+                "params": {
+                  "start": "2025-12-17",
+                  "end": "2026-11-14",
+                  "interval": "1d",
+                  "auto_adjust": false,
+                  "back_adjust": false,
+                  "actions": true,
+                  "repair": false,
+                  "keepna": true,
+                  "rounding": false,
+                  "prepost": false,
+                  "timeout": 15
+                },
+                "ingestion_mode": "provider",
+                "library_version": "1.8.0",
+                "query_id": "3601924baee2cdc6222166327399869dc262e08abb08115bb04272a8bf963c21",
+                "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\3601924baee2cdc6222166327399869dc262e08abb08115bb04272a8bf963c21_1794589561722972200.json.gz",
+                "snapshot_sha256": "d7a76361896d6747df40a0721912f62040cd2fb57d4d815d33760c27387d2eca",
+                "requested_date": "2026-11-13",
+                "valuation_mode": "latest"
+              }
+            ],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "40337136000106",
+            "cvm": "026000",
+            "document_id": "155400",
+            "reference": "2025-12-31",
+            "version": "1",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "96226962",
+            "treasury": "19887",
+            "scale": "1",
+            "precision": "exact_override",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "position_basis": "period_end",
+            "capital_document_id": "155400",
+            "capital_document_type": "DFP",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "PDF fisico[2, 22, 23, 96, 97, 98];nota anual e fontes complementares preservadas",
+            "reconciliation_reason": "Nota19.1 declara96.226.962ON. Nota19.3 narra182.921recompradas-163.034entregues=19.887mantidas. O valor563MIL reconcilia exatamente a coluna da DMPL, que nao tem movimentos2025; nota19.7 declara nenhuma outorga ate aprovacao das demonstracoes. Inteiro confirmado pelo conjunto atual, nao MIL20multiplicado.",
+            "ingestion_mode": "documented_primary_annual_note",
+            "unit_evidence": {
+              "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+              "source_document": {
+                "cnpj": "40337136000106",
+                "cvm": "026000",
+                "document_id": "155400",
+                "type": "DFP",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "96227",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "96227",
+                "QT_ACAO_ORDIN_TESOURO": "20",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "20"
+              },
+              "physical_pages": [
+                2,
+                22,
+                23,
+                96,
+                97,
+                98
+              ],
+              "proof": "Nota19.1 declara96.226.962ON. Nota19.3 narra182.921recompradas-163.034entregues=19.887mantidas. O valor563MIL reconcilia exatamente a coluna da DMPL, que nao tem movimentos2025; nota19.7 declara nenhuma outorga ate aprovacao das demonstracoes. Inteiro confirmado pelo conjunto atual, nao MIL20multiplicado.",
+              "supporting_sources": [
+                {
+                  "kind": "selected_native_annual_notes_dfc_dmpl",
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                  "file": "docs/evidencias/etapa8/capital/annual/dfp_40337136000106_155400_v1.zip",
+                  "sha256": "bcfbe25382959a3c550046cbd36077335d5c8cf9975277f53cb5bef8712e1c08",
+                  "pdf_member": "155400_026000_14112026230529.pdf",
+                  "pdf_sha256": "026d8c7ee65ca65d80612d93d0a0d75cc6185e3c86d9e32556eaae72c90232df",
+                  "pages": [
+                    2,
+                    22,
+                    23,
+                    96,
+                    97,
+                    98
+                  ],
+                  "source_document": {
+                    "cnpj": "40337136000106",
+                    "cvm": "026000",
+                    "document_id": "155400",
+                    "type": "DFP",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/40337136000106_155400_v1.txt",
+                  "scope": [
+                    "2025-01-01",
+                    "2025-12-31"
+                  ]
+                }
+              ],
+              "quantity_unit": "unidades",
+              "package_sha256": "bcfbe25382959a3c550046cbd36077335d5c8cf9975277f53cb5bef8712e1c08",
+              "pdf_sha256": "026d8c7ee65ca65d80612d93d0a0d75cc6185e3c86d9e32556eaae72c90232df",
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "capital_record_id": "93b5dd197f9fdd751cc6c09f7a6a729acfce94b18da0f4f19fb904fdb5b67ccd"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ],
+            "records": [
+              {
+                "cnpj": "40337136000106",
+                "cvm": "026000",
+                "document_id": "155400",
+                "reference": "2025-12-31",
+                "version": "1",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "96226962",
+                "treasury": "19887",
+                "scale": "1",
+                "precision": "exact_override",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "position_basis": "period_end",
+                "capital_document_id": "155400",
+                "capital_document_type": "DFP",
+                "capital_document_version": "1",
+                "source_reference": "2025-12-31",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "location": "PDF fisico[2, 22, 23, 96, 97, 98];nota anual e fontes complementares preservadas",
+                "reconciliation_reason": "Nota19.1 declara96.226.962ON. Nota19.3 narra182.921recompradas-163.034entregues=19.887mantidas. O valor563MIL reconcilia exatamente a coluna da DMPL, que nao tem movimentos2025; nota19.7 declara nenhuma outorga ate aprovacao das demonstracoes. Inteiro confirmado pelo conjunto atual, nao MIL20multiplicado.",
+                "ingestion_mode": "documented_primary_annual_note",
+                "unit_evidence": {
+                  "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+                  "source_document": {
+                    "cnpj": "40337136000106",
+                    "cvm": "026000",
+                    "document_id": "155400",
+                    "type": "DFP",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "96227",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "96227",
+                    "QT_ACAO_ORDIN_TESOURO": "20",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "20"
+                  },
+                  "physical_pages": [
+                    2,
+                    22,
+                    23,
+                    96,
+                    97,
+                    98
+                  ],
+                  "proof": "Nota19.1 declara96.226.962ON. Nota19.3 narra182.921recompradas-163.034entregues=19.887mantidas. O valor563MIL reconcilia exatamente a coluna da DMPL, que nao tem movimentos2025; nota19.7 declara nenhuma outorga ate aprovacao das demonstracoes. Inteiro confirmado pelo conjunto atual, nao MIL20multiplicado.",
+                  "supporting_sources": [
+                    {
+                      "kind": "selected_native_annual_notes_dfc_dmpl",
+                      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                      "file": "docs/evidencias/etapa8/capital/annual/dfp_40337136000106_155400_v1.zip",
+                      "sha256": "bcfbe25382959a3c550046cbd36077335d5c8cf9975277f53cb5bef8712e1c08",
+                      "pdf_member": "155400_026000_14112026230529.pdf",
+                      "pdf_sha256": "026d8c7ee65ca65d80612d93d0a0d75cc6185e3c86d9e32556eaae72c90232df",
+                      "pages": [
+                        2,
+                        22,
+                        23,
+                        96,
+                        97,
+                        98
+                      ],
+                      "source_document": {
+                        "cnpj": "40337136000106",
+                        "cvm": "026000",
+                        "document_id": "155400",
+                        "type": "DFP",
+                        "reference": "2025-12-31",
+                        "version": "1"
+                      },
+                      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/40337136000106_155400_v1.txt",
+                      "scope": [
+                        "2025-01-01",
+                        "2025-12-31"
+                      ]
+                    }
+                  ],
+                  "quantity_unit": "unidades",
+                  "package_sha256": "bcfbe25382959a3c550046cbd36077335d5c8cf9975277f53cb5bef8712e1c08",
+                  "pdf_sha256": "026d8c7ee65ca65d80612d93d0a0d75cc6185e3c86d9e32556eaae72c90232df",
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "capital_record_id": "93b5dd197f9fdd751cc6c09f7a6a729acfce94b18da0f4f19fb904fdb5b67ccd"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "93b5dd197f9fdd751cc6c09f7a6a729acfce94b18da0f4f19fb904fdb5b67ccd"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "latest",
+        "valuation_date": "2026-11-15",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "capital_scale_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "PDF fisico[2, 22, 23, 96, 97, 98];nota anual e fontes complementares preservadas",
+            "record_id": "93b5dd197f9fdd751cc6c09f7a6a729acfce94b18da0f4f19fb904fdb5b67ccd"
+          }
+        ],
+        "capital_scale_basis": "documented_sources_agree_on_units",
+        "exact_capital_override": {
+          "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "location": "PDF fisico[2, 22, 23, 96, 97, 98];nota anual e fontes complementares preservadas",
+          "reason": "Nota19.1 declara96.226.962ON. Nota19.3 narra182.921recompradas-163.034entregues=19.887mantidas. O valor563MIL reconcilia exatamente a coluna da DMPL, que nao tem movimentos2025; nota19.7 declara nenhuma outorga ate aprovacao das demonstracoes. Inteiro confirmado pelo conjunto atual, nao MIL20multiplicado.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "96227",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "96227",
+            "QT_ACAO_ORDIN_TESOURO": "20",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "20"
+          }
+        },
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "LAND3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "LAND3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price",
+            "verified": false,
+            "mode": "missing",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-31",
+          "2026-11-13"
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "valuation_state": "partial",
+      "reconstruction_state": "complete",
+      "component_coverage": {
+        "expected_classes": 1,
+        "valued_classes": 1,
+        "invalid_component": false
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "capital_reconciliation": {
+        "raw": [
+          {
+            "CNPJ_CIA": "40.337.136/0001-06",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "96227",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "96227",
+            "QT_ACAO_ORDIN_TESOURO": "20",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "20"
+          }
+        ],
+        "exact_totals": {
+          "ON": [
+            96226962,
+            19887
+          ],
+          "PN": [
+            0,
+            0
+          ]
+        },
+        "review": {
+          "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "location": "PDF fisico[2, 22, 23, 96, 97, 98];nota anual e fontes complementares preservadas",
+          "reason": "Nota19.1 declara96.226.962ON. Nota19.3 narra182.921recompradas-163.034entregues=19.887mantidas. O valor563MIL reconcilia exatamente a coluna da DMPL, que nao tem movimentos2025; nota19.7 declara nenhuma outorga ate aprovacao das demonstracoes. Inteiro confirmado pelo conjunto atual, nao MIL20multiplicado.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "96227",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "96227",
+            "QT_ACAO_ORDIN_TESOURO": "20",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "20"
+          }
+        }
+      },
+      "partial_value_exact": "951488004.780077943284550",
+      "valuation_date": "2026-11-15",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2026-11-13"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "date_audit": [
+        {
+          "cnpj": "40337136000106",
+          "class_id": "ON",
+          "ticker": "LAND3",
+          "requested_date": "2026-11-15",
+          "quote_requested_date": "2026-11-15",
+          "effective_quote_date": "2026-11-13",
+          "collected_at": "2026-11-15T03:03:00.095680+00:00",
+          "collected_at_local": "2026-11-15T00:03:00.095680-03:00",
+          "collected_after_run_started": false,
+          "provider": "yfinance",
+          "quote_from_cache": true,
+          "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\f9be2c44ffaf0e4ba05615c22636444b49821702b9a3472262f00a33af0ed834_1794711780384101800.json.gz",
+          "snapshot_sha256": "3c33f625c254463e951cee4d6b37a8573c756cc1ceed18c889412c213f892ee9",
+          "requested_in_collection": true,
+          "same_collection": true,
+          "latest_attempt_status": "ok",
+          "latest_attempt_collected_at": "2026-11-15T03:03:00.095680+00:00",
+          "freshness_status": "prior_close_after_refresh",
+          "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+        }
+      ],
+      "source_research": [
+        {
+          "cnpj": "40337136000106",
+          "scenario": "latest",
+          "document_id": "155400",
+          "reference": "2025-12-31",
+          "version": "1",
+          "status": "partial",
+          "checked_at": "2026-11-15T11:28:09.046555+00:00",
+          "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+          "missing_information": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 19887 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ],
+          "supporting_sources": [
+            {
+              "cnpj": "40337136000106",
+              "ipe": {
+                "CNPJ_Companhia": "40.337.136/0001-06",
+                "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+                "Codigo_CVM": "26000",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Consolidada",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-10",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "026000IPE011020260113846635-41",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587318&numSequencia=1112024&numVersao=1",
+                "cnpj": "40337136000106"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587318&numSequencia=1112024&numVersao=1",
+              "started_at": "2026-11-15T11:07:40.431472+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587318&numSequencia=1112024&numVersao=1",
+                  "status": 200,
+                  "bytes": 75751,
+                  "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1112024_v1_99804f0c0dac.pdf",
+                  "sha256": "99804f0c0dac967c9ccbac008f25738fad1a518793f8a9e977724b2d737c8871",
+                  "collected_at": "2026-11-15T11:07:41.346705+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1112024_v1_99804f0c0dac.pdf",
+              "sha256": "99804f0c0dac967c9ccbac008f25738fad1a518793f8a9e977724b2d737c8871",
+              "status": "retrieved",
+              "pages": 3,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/40337136000106_1112024_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:41.399215+00:00"
+            },
+            {
+              "cnpj": "40337136000106",
+              "ipe": {
+                "CNPJ_Companhia": "40.337.136/0001-06",
+                "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+                "Codigo_CVM": "26000",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-10",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "026000IPE011020260178266982-13",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587088&numSequencia=1111794&numVersao=1",
+                "cnpj": "40337136000106"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587088&numSequencia=1111794&numVersao=1",
+              "started_at": "2026-11-15T11:07:40.442785+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587088&numSequencia=1111794&numVersao=1",
+                  "status": 200,
+                  "bytes": 27018,
+                  "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1111794_v1_31be3cc617ec.pdf",
+                  "sha256": "31be3cc617ec5421a7ce4bb43cff4862838c6682f3f9c480e4ab4a7dd0d0fd9c",
+                  "collected_at": "2026-11-15T11:07:40.850712+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1111794_v1_31be3cc617ec.pdf",
+              "sha256": "31be3cc617ec5421a7ce4bb43cff4862838c6682f3f9c480e4ab4a7dd0d0fd9c",
+              "status": "retrieved",
+              "pages": 1,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/40337136000106_1111794_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:40.866302+00:00"
+            }
+          ],
+          "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+          "active_market_records_modified": false
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "LAND3",
+            "ticker_original": "LAND3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 156407, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2021-07-14",
+            "DT_CANCEL": "",
+            "DT_REG": "2021-07-14",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2021-07-14"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": null,
+    "valuation_mode": "latest",
+    "scenario": "latest",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [
+      "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+    ],
+    "tickers": [
+      "LAND3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": null
+  },
+  "requirements": {
+    "cnpj": "40337136000106",
+    "cvm": "026000",
+    "name": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+    "scenario": "latest",
+    "valuation_date": "2026-11-15",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "40337136000106",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+      "CD_CVM": "026000",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155400",
+      "DT_RECEB": "2026-03-16",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155400",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "026000"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": 36017000.0,
+    "capex": 1497000.0,
+    "fcf": 34520000.0,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": true,
+    "accounting_status": "validated",
+    "accounting_issues": [],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "36017.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 36017000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "2219.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 2219000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Recursos Aplicados em Contratos de Mútuo",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.02",
+        "description": "Aquisição de Imobilizado",
+        "raw_value": "-1497.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -1497000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 1497000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.03",
+        "description": "Recursos provenientes de alienação de imobilizado",
+        "raw_value": "3716.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 3716000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Receita de alienação não é desembolso de aquisição",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.03.08",
+        "description": "Arrendamentos pagos",
+        "raw_value": "-187.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -187000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Arrendamento não incorporado automaticamente",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "LAND3",
+            "ticker_original": "LAND3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 156407, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2021-07-14",
+            "DT_CANCEL": "",
+            "DT_REG": "2021-07-14",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2021-07-14"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "events",
+    "valuation_state": "partial",
+    "reconstruction_state": "complete",
+    "component_coverage": {
+      "expected_classes": 1,
+      "valued_classes": 1,
+      "invalid_component": false
+    },
+    "accounting_observations": [
+      {
+        "code": "6.02.01",
+        "description": "Recursos Aplicados em Contratos de Mútuo",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      }
+    ],
+    "accounting_observation_count": 1,
+    "accounting_blocking_item_count": 0,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": true,
+      "identity": true,
+      "quantities": true,
+      "prices": true,
+      "events": false,
+      "capital_date": false
+    },
+    "scale_valid": true,
+    "capital_scale": 1.0,
+    "capital_position_date": "2025-12-31",
+    "capital_valid_to": "2025-12-31",
+    "capital_scale_sources": [
+      {
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "location": "PDF fisico[2, 22, 23, 96, 97, 98];nota anual e fontes complementares preservadas",
+        "record_id": "93b5dd197f9fdd751cc6c09f7a6a729acfce94b18da0f4f19fb904fdb5b67ccd"
+      }
+    ],
+    "capital_scale_basis": "documented_sources_agree_on_units",
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "40.337.136/0001-06",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "96227",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "96227",
+        "QT_ACAO_ORDIN_TESOURO": "20",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "20"
+      }
+    ],
+    "capital_reconciliation": {
+      "raw": [
+        {
+          "CNPJ_CIA": "40.337.136/0001-06",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "96227",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "96227",
+          "QT_ACAO_ORDIN_TESOURO": "20",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "20"
+        }
+      ],
+      "exact_totals": {
+        "ON": [
+          96226962,
+          19887
+        ],
+        "PN": [
+          0,
+          0
+        ]
+      },
+      "review": {
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "location": "PDF fisico[2, 22, 23, 96, 97, 98];nota anual e fontes complementares preservadas",
+        "reason": "Nota19.1 declara96.226.962ON. Nota19.3 narra182.921recompradas-163.034entregues=19.887mantidas. O valor563MIL reconcilia exatamente a coluna da DMPL, que nao tem movimentos2025; nota19.7 declara nenhuma outorga ate aprovacao das demonstracoes. Inteiro confirmado pelo conjunto atual, nao MIL20multiplicado.",
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "96227",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "96227",
+          "QT_ACAO_ORDIN_TESOURO": "20",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "20"
+        }
+      }
+    },
+    "assets": [
+      {
+        "cnpj": "40337136000106",
+        "cvm": "026000",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "LAND3",
+        "ticker_original": "LAND3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "153493",
+        "source_reference": "2025-01-01",
+        "source_version": "3",
+        "source_trading_from": "2021-08-02",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 153493, referência 2025-01-01, versão 3",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "40337136000106",
+        "cvm": "026000",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "LAND3",
+        "ticker_original": "LAND3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "156407",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2021-08-02",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 156407, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "40337136000106",
+        "cvm": "026000",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "LAND3",
+        "ticker_original": "LAND3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "156407",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2021-08-02",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 156407, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "LAND3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "identity_conflict": false,
+        "issued": "96226962",
+        "issued_exact": "96226962",
+        "treasury": "19887",
+        "treasury_exact": "19887",
+        "outstanding": 96207075,
+        "outstanding_exact": "96207075",
+        "precision": "exact_override",
+        "quantity_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "quantity_location": "PDF fisico[2, 22, 23, 96, 97, 98];nota anual e fontes complementares preservadas",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "position_basis": "period_end",
+        "position_time": null,
+        "position_timezone": null,
+        "price": 9.890000343322754,
+        "price_date": "2026-11-13",
+        "price_provider": "yfinance",
+        "price_source": "https://finance.yahoo.com/quote/LAND3.SA/history/",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": "951488004.780077943284550",
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": "2026-11-15",
+        "quote_collected_at": "2026-11-15T03:03:00.095680+00:00",
+        "adjustment_basis": "reconstructed_trade_date",
+        "unit_evidence": {
+          "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+          "source_document": {
+            "cnpj": "40337136000106",
+            "cvm": "026000",
+            "document_id": "155400",
+            "type": "DFP",
+            "reference": "2025-12-31",
+            "version": "1"
+          },
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "96227",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "96227",
+            "QT_ACAO_ORDIN_TESOURO": "20",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "20"
+          },
+          "physical_pages": [
+            2,
+            22,
+            23,
+            96,
+            97,
+            98
+          ],
+          "proof": "Nota19.1 declara96.226.962ON. Nota19.3 narra182.921recompradas-163.034entregues=19.887mantidas. O valor563MIL reconcilia exatamente a coluna da DMPL, que nao tem movimentos2025; nota19.7 declara nenhuma outorga ate aprovacao das demonstracoes. Inteiro confirmado pelo conjunto atual, nao MIL20multiplicado.",
+          "supporting_sources": [
+            {
+              "kind": "selected_native_annual_notes_dfc_dmpl",
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+              "file": "docs/evidencias/etapa8/capital/annual/dfp_40337136000106_155400_v1.zip",
+              "sha256": "bcfbe25382959a3c550046cbd36077335d5c8cf9975277f53cb5bef8712e1c08",
+              "pdf_member": "155400_026000_14112026230529.pdf",
+              "pdf_sha256": "026d8c7ee65ca65d80612d93d0a0d75cc6185e3c86d9e32556eaae72c90232df",
+              "pages": [
+                2,
+                22,
+                23,
+                96,
+                97,
+                98
+              ],
+              "source_document": {
+                "cnpj": "40337136000106",
+                "cvm": "026000",
+                "document_id": "155400",
+                "type": "DFP",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "text_file": "docs/evidencias/etapa8/accounting/capital_notes/40337136000106_155400_v1.txt",
+              "scope": [
+                "2025-01-01",
+                "2025-12-31"
+              ]
+            }
+          ],
+          "quantity_unit": "unidades",
+          "package_sha256": "bcfbe25382959a3c550046cbd36077335d5c8cf9975277f53cb5bef8712e1c08",
+          "pdf_sha256": "026d8c7ee65ca65d80612d93d0a0d75cc6185e3c86d9e32556eaae72c90232df",
+          "role": "market_capital_position_only",
+          "numerator_changed": false
+        },
+        "position_records": [
+          {
+            "cnpj": "40337136000106",
+            "cvm": "026000",
+            "document_id": "155400",
+            "reference": "2025-12-31",
+            "version": "1",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "96226962",
+            "treasury": "19887",
+            "scale": "1",
+            "precision": "exact_override",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "position_basis": "period_end",
+            "capital_document_id": "155400",
+            "capital_document_type": "DFP",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "PDF fisico[2, 22, 23, 96, 97, 98];nota anual e fontes complementares preservadas",
+            "reconciliation_reason": "Nota19.1 declara96.226.962ON. Nota19.3 narra182.921recompradas-163.034entregues=19.887mantidas. O valor563MIL reconcilia exatamente a coluna da DMPL, que nao tem movimentos2025; nota19.7 declara nenhuma outorga ate aprovacao das demonstracoes. Inteiro confirmado pelo conjunto atual, nao MIL20multiplicado.",
+            "ingestion_mode": "documented_primary_annual_note",
+            "unit_evidence": {
+              "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+              "source_document": {
+                "cnpj": "40337136000106",
+                "cvm": "026000",
+                "document_id": "155400",
+                "type": "DFP",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "96227",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "96227",
+                "QT_ACAO_ORDIN_TESOURO": "20",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "20"
+              },
+              "physical_pages": [
+                2,
+                22,
+                23,
+                96,
+                97,
+                98
+              ],
+              "proof": "Nota19.1 declara96.226.962ON. Nota19.3 narra182.921recompradas-163.034entregues=19.887mantidas. O valor563MIL reconcilia exatamente a coluna da DMPL, que nao tem movimentos2025; nota19.7 declara nenhuma outorga ate aprovacao das demonstracoes. Inteiro confirmado pelo conjunto atual, nao MIL20multiplicado.",
+              "supporting_sources": [
+                {
+                  "kind": "selected_native_annual_notes_dfc_dmpl",
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                  "file": "docs/evidencias/etapa8/capital/annual/dfp_40337136000106_155400_v1.zip",
+                  "sha256": "bcfbe25382959a3c550046cbd36077335d5c8cf9975277f53cb5bef8712e1c08",
+                  "pdf_member": "155400_026000_14112026230529.pdf",
+                  "pdf_sha256": "026d8c7ee65ca65d80612d93d0a0d75cc6185e3c86d9e32556eaae72c90232df",
+                  "pages": [
+                    2,
+                    22,
+                    23,
+                    96,
+                    97,
+                    98
+                  ],
+                  "source_document": {
+                    "cnpj": "40337136000106",
+                    "cvm": "026000",
+                    "document_id": "155400",
+                    "type": "DFP",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/40337136000106_155400_v1.txt",
+                  "scope": [
+                    "2025-01-01",
+                    "2025-12-31"
+                  ]
+                }
+              ],
+              "quantity_unit": "unidades",
+              "package_sha256": "bcfbe25382959a3c550046cbd36077335d5c8cf9975277f53cb5bef8712e1c08",
+              "pdf_sha256": "026d8c7ee65ca65d80612d93d0a0d75cc6185e3c86d9e32556eaae72c90232df",
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "capital_record_id": "93b5dd197f9fdd751cc6c09f7a6a729acfce94b18da0f4f19fb904fdb5b67ccd"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": "2025-12-31",
+        "capital_document_id": "155400",
+        "capital_document_type": "DFP",
+        "capital_document_version": "1",
+        "position_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "PDF fisico[2, 22, 23, 96, 97, 98];nota anual e fontes complementares preservadas",
+            "record_id": "93b5dd197f9fdd751cc6c09f7a6a729acfce94b18da0f4f19fb904fdb5b67ccd",
+            "capital_document_id": "155400",
+            "source_reference": "2025-12-31"
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155400&numVersao=1&numProtocolo=026000DFP311220250100155400-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "PDF fisico[2, 22, 23, 96, 97, 98];nota anual e fontes complementares preservadas",
+            "record_id": "93b5dd197f9fdd751cc6c09f7a6a729acfce94b18da0f4f19fb904fdb5b67ccd",
+            "capital_document_id": "155400",
+            "source_reference": "2025-12-31"
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": "ok"
+      }
+    ],
+    "quote_dates": [
+      "2026-11-13"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [],
+    "events": {
+      "verified": false,
+      "reason": null,
+      "source": null,
+      "interval": null,
+      "required_interval": [
+        "2025-12-31",
+        "2026-11-13"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "LAND3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "LAND3",
+          "from_date": "2025-12-31",
+          "to_date": "2026-11-13",
+          "quote_date_basis": "class_price",
+          "verified": false,
+          "mode": "missing",
+          "reviews": [],
+          "capital_invariance_verified": false,
+          "capital_invariance_reviews": []
+        }
+      ],
+      "location": null,
+      "reviews": []
+    },
+    "missing_evidence": [
+      {
+        "requirement": "events",
+        "code": "eventos_societarios_nao_verificados",
+        "class_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "LAND3",
+            "position_date": "2025-12-31",
+            "quote_date": "2026-11-13",
+            "required_interval": [
+              "2025-12-31",
+              "2026-11-13"
+            ],
+            "direction": "forward",
+            "needs_reconciliation": true
+          }
+        ],
+        "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+      },
+      {
+        "requirement": "capital_date",
+        "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+        "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+      },
+      {
+        "requirement": "capital_date",
+        "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+        "origin": "source_research"
+      },
+      {
+        "requirement": "events",
+        "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 19887 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+        "origin": "source_research"
+      }
+    ],
+    "source_research": [
+      {
+        "cnpj": "40337136000106",
+        "scenario": "latest",
+        "document_id": "155400",
+        "reference": "2025-12-31",
+        "version": "1",
+        "status": "partial",
+        "checked_at": "2026-11-15T11:28:09.046555+00:00",
+        "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+        "missing_information": [
+          {
+            "requirement": "capital_date",
+            "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+          },
+          {
+            "requirement": "events",
+            "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 19887 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+          }
+        ],
+        "supporting_sources": [
+          {
+            "cnpj": "40337136000106",
+            "ipe": {
+              "CNPJ_Companhia": "40.337.136/0001-06",
+              "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+              "Codigo_CVM": "26000",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Consolidada",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-10",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "026000IPE011020260113846635-41",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587318&numSequencia=1112024&numVersao=1",
+              "cnpj": "40337136000106"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587318&numSequencia=1112024&numVersao=1",
+            "started_at": "2026-11-15T11:07:40.431472+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587318&numSequencia=1112024&numVersao=1",
+                "status": 200,
+                "bytes": 75751,
+                "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1112024_v1_99804f0c0dac.pdf",
+                "sha256": "99804f0c0dac967c9ccbac008f25738fad1a518793f8a9e977724b2d737c8871",
+                "collected_at": "2026-11-15T11:07:41.346705+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1112024_v1_99804f0c0dac.pdf",
+            "sha256": "99804f0c0dac967c9ccbac008f25738fad1a518793f8a9e977724b2d737c8871",
+            "status": "retrieved",
+            "pages": 3,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/40337136000106_1112024_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:41.399215+00:00"
+          },
+          {
+            "cnpj": "40337136000106",
+            "ipe": {
+              "CNPJ_Companhia": "40.337.136/0001-06",
+              "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+              "Codigo_CVM": "26000",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-10",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "026000IPE011020260178266982-13",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587088&numSequencia=1111794&numVersao=1",
+              "cnpj": "40337136000106"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587088&numSequencia=1111794&numVersao=1",
+            "started_at": "2026-11-15T11:07:40.442785+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587088&numSequencia=1111794&numVersao=1",
+                "status": 200,
+                "bytes": 27018,
+                "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1111794_v1_31be3cc617ec.pdf",
+                "sha256": "31be3cc617ec5421a7ce4bb43cff4862838c6682f3f9c480e4ab4a7dd0d0fd9c",
+                "collected_at": "2026-11-15T11:07:40.850712+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1111794_v1_31be3cc617ec.pdf",
+            "sha256": "31be3cc617ec5421a7ce4bb43cff4862838c6682f3f9c480e4ab4a7dd0d0fd9c",
+            "status": "retrieved",
+            "pages": 1,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/40337136000106_1111794_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:40.866302+00:00"
+          }
+        ],
+        "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+        "active_market_records_modified": false
+      }
+    ],
+    "quote_date_audit": [
+      {
+        "cnpj": "40337136000106",
+        "class_id": "ON",
+        "ticker": "LAND3",
+        "requested_date": "2026-11-15",
+        "quote_requested_date": "2026-11-15",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-15T03:03:00.095680+00:00",
+        "collected_at_local": "2026-11-15T00:03:00.095680-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": true,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\f9be2c44ffaf0e4ba05615c22636444b49821702b9a3472262f00a33af0ed834_1794711780384101800.json.gz",
+        "snapshot_sha256": "3c33f625c254463e951cee4d6b37a8573c756cc1ceed18c889412c213f892ee9",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-15T03:03:00.095680+00:00",
+        "freshness_status": "prior_close_after_refresh",
+        "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+      }
+    ],
+    "market_cap": null,
+    "partial_value": 951488004.7800779,
+    "yield_percent": null,
+    "supplier_estimates": [],
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [
+      "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+    ]
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false,
+  "stage10_supplementary_research": [
+    {
+      "cnpj": "40337136000106",
+      "name": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+      "run_id": "20261115T034006_58923370",
+      "annual_document": {
+        "CNPJ_CIA": "40337136000106",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+        "CD_CVM": "026000",
+        "CATEG_DOC": "DFP",
+        "ID_DOC": "155400",
+        "DT_RECEB": "2026-03-16",
+        "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155400",
+        "archive": "dfp_cia_aberta_2025.zip",
+        "selection_issues": [],
+        "cvm_codes_observed": [
+          "026000"
+        ],
+        "exercise": "2025",
+        "older_reference_restatement": false
+      },
+      "fcf": 34520000.0,
+      "requested_date": "2026-11-15",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "LAND3",
+          "issued": "96226962",
+          "treasury": "19887",
+          "position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false
+        }
+      ],
+      "position_earliest": "2025-12-31",
+      "price_latest": "2026-11-13",
+      "monthly_reference_latest": "2026-10",
+      "monthly_documents": [
+        {
+          "CNPJ_Companhia": "40.337.136/0001-06",
+          "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+          "Codigo_CVM": "26000",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Consolidada",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-10",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "026000IPE011020260113846635-41",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587318&numSequencia=1112024&numVersao=1",
+          "cnpj": "40337136000106"
+        },
+        {
+          "CNPJ_Companhia": "40.337.136/0001-06",
+          "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+          "Codigo_CVM": "26000",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-10",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "026000IPE011020260178266982-13",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587088&numSequencia=1111794&numVersao=1",
+          "cnpj": "40337136000106"
+        }
+      ],
+      "event_documents": [
+        {
+          "CNPJ_Companhia": "40.337.136/0001-06",
+          "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+          "Codigo_CVM": "26000",
+          "Data_Referencia": "2026-04-23",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Ata",
+          "Assunto": "Eleição de Membros dos Conselhos de Administração e Fiscal||Reforma Estatutária||Remuneração dos Administradores e Conselheiros||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-04-23",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "026000IPE230420260168398120-19",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1507936&numSequencia=1032642&numVersao=1",
+          "cnpj": "40337136000106"
+        },
+        {
+          "CNPJ_Companhia": "40.337.136/0001-06",
+          "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+          "Codigo_CVM": "26000",
+          "Data_Referencia": "2026-04-23",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Edital de Convocação",
+          "Assunto": "Alteração e consolidação do Estatuto Social||Eleição de Membros dos Conselhos de Administração e Fiscal||Remuneração dos Administradores e Conselheiros||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-03-23",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "026000IPE230420260157442961-95",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1493839&numSequencia=1018545&numVersao=1",
+          "cnpj": "40337136000106"
+        },
+        {
+          "CNPJ_Companhia": "40.337.136/0001-06",
+          "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+          "Codigo_CVM": "26000",
+          "Data_Referencia": "2026-04-23",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Proposta da Administração",
+          "Assunto": "Alteraração e consolidação do Estatuto Social da Companhia||Aprovar e remuneração do Conselho Fiscal||Definir número de membros do Conselho de Administração||Deliberar acerca das independência dos candidatos||Examinar, discutir e votar as Demonstrações Financeiras, acompanhadas do Relatório dos Auditores Independentes, relativas ao exercício social findo em 31 de dezembro de 2025||Fixar remuneração globas dos administradores||Instalar o Conselho Fiscal e eleger os seus membros||Tomar as contas dos administradores",
+          "Data_Entrega": "2026-03-23",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "026000IPE230420260121653794-45",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1493945&numSequencia=1018651&numVersao=1",
+          "cnpj": "40337136000106"
+        },
+        {
+          "CNPJ_Companhia": "40.337.136/0001-06",
+          "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+          "Codigo_CVM": "26000",
+          "Data_Referencia": "2026-03-31",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Especie": "",
+          "Assunto": "Demonstrações financeiras intermediárias de 31 de março de 2026",
+          "Data_Entrega": "2026-05-11",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "026000IPE310320260187018160-44",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1520185&numSequencia=1044891&numVersao=1",
+          "cnpj": "40337136000106"
+        },
+        {
+          "CNPJ_Companhia": "40.337.136/0001-06",
+          "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+          "Codigo_CVM": "26000",
+          "Data_Referencia": "2026-06-30",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Especie": "",
+          "Assunto": "Demonstrações financeiras intermediárias de 30 de junho de 2026",
+          "Data_Entrega": "2026-08-10",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "026000IPE300620260112262639-90",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1555452&numSequencia=1080158&numVersao=1",
+          "cnpj": "40337136000106"
+        },
+        {
+          "CNPJ_Companhia": "40.337.136/0001-06",
+          "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+          "Codigo_CVM": "26000",
+          "Data_Referencia": "2026-09-30",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Especie": "",
+          "Assunto": "Demonstrações Financeiras Intermediárias de 30 de setembro de 2026",
+          "Data_Entrega": "2026-11-09",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "026000IPE300920260182299011-81",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586657&numSequencia=1111363&numVersao=1",
+          "cnpj": "40337136000106"
+        },
+        {
+          "CNPJ_Companhia": "40.337.136/0001-06",
+          "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+          "Codigo_CVM": "26000",
+          "Data_Referencia": "2026-05-11",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Aprovação das demonstrações financeiras intermediárias de 31 de março de 2026",
+          "Data_Entrega": "2026-05-11",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "026000IPE110520260125651166-55",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1520164&numSequencia=1044870&numVersao=1",
+          "cnpj": "40337136000106"
+        },
+        {
+          "CNPJ_Companhia": "40.337.136/0001-06",
+          "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+          "Codigo_CVM": "26000",
+          "Data_Referencia": "2026-08-10",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Aprovação das demonstrações financeiras intermediárias de 30 de junho de 2026||Aprovação políticas",
+          "Data_Entrega": "2026-08-10",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "026000IPE100820260141278151-61",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1555447&numSequencia=1080153&numVersao=1",
+          "cnpj": "40337136000106"
+        },
+        {
+          "CNPJ_Companhia": "40.337.136/0001-06",
+          "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+          "Codigo_CVM": "26000",
+          "Data_Referencia": "2026-03-16",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho Fiscal",
+          "Especie": "Ata",
+          "Assunto": "Parecer acerca das Demonstrações Financeiras",
+          "Data_Entrega": "2026-03-16",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "026000IPE160320260101369467-25",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1491028&numSequencia=1015734&numVersao=1",
+          "cnpj": "40337136000106"
+        }
+      ],
+      "source_limitation": "Mês do formulário, entrega e aprovação não são data da quantidade. Não se afirma invariância por índice vazio; documentos ainda exigem associação, escopo e vigência.",
+      "active_records_modified": false,
+      "class_audit": [
+        {
+          "class_id": "ON",
+          "ticker": "LAND3",
+          "annual_selected": {
+            "CNPJ_CIA": "40337136000106",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+            "CD_CVM": "026000",
+            "CATEG_DOC": "DFP",
+            "ID_DOC": "155400",
+            "DT_RECEB": "2026-03-16",
+            "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155400",
+            "archive": "dfp_cia_aberta_2025.zip",
+            "selection_issues": [],
+            "cvm_codes_observed": [
+              "026000"
+            ],
+            "exercise": "2025",
+            "older_reference_restatement": false
+          },
+          "baseline_issued": "96226962",
+          "baseline_treasury": "19887",
+          "baseline_position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "price": 9.890000343322754,
+          "currency": "BRL",
+          "adjusted": false,
+          "monthly_treasury": 19887,
+          "monthly_position_date": "2026-10-31",
+          "monthly_source": {
+            "cnpj": "40337136000106",
+            "ipe": {
+              "CNPJ_Companhia": "40.337.136/0001-06",
+              "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+              "Codigo_CVM": "26000",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-10",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "026000IPE011020260178266982-13",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587088&numSequencia=1111794&numVersao=1",
+              "cnpj": "40337136000106"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587088&numSequencia=1111794&numVersao=1",
+            "started_at": "2026-11-15T11:07:40.442785+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587088&numSequencia=1111794&numVersao=1",
+                "status": 200,
+                "bytes": 27018,
+                "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1111794_v1_31be3cc617ec.pdf",
+                "sha256": "31be3cc617ec5421a7ce4bb43cff4862838c6682f3f9c480e4ab4a7dd0d0fd9c",
+                "collected_at": "2026-11-15T11:07:40.850712+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1111794_v1_31be3cc617ec.pdf",
+            "sha256": "31be3cc617ec5421a7ce4bb43cff4862838c6682f3f9c480e4ab4a7dd0d0fd9c",
+            "status": "retrieved",
+            "pages": 1,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/40337136000106_1111794_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:40.866302+00:00"
+          },
+          "issued_supported_by_monthly": false,
+          "monthly_covers_original_interval": false,
+          "active_market_records_modified": false,
+          "needed": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 19887 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ]
+        }
+      ],
+      "monthly_issuer_forms": 1,
+      "sources": [
+        {
+          "cnpj": "40337136000106",
+          "ipe": {
+            "CNPJ_Companhia": "40.337.136/0001-06",
+            "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+            "Codigo_CVM": "26000",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "026000IPE011020260113846635-41",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587318&numSequencia=1112024&numVersao=1",
+            "cnpj": "40337136000106"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587318&numSequencia=1112024&numVersao=1",
+          "started_at": "2026-11-15T11:07:40.431472+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587318&numSequencia=1112024&numVersao=1",
+              "status": 200,
+              "bytes": 75751,
+              "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1112024_v1_99804f0c0dac.pdf",
+              "sha256": "99804f0c0dac967c9ccbac008f25738fad1a518793f8a9e977724b2d737c8871",
+              "collected_at": "2026-11-15T11:07:41.346705+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1112024_v1_99804f0c0dac.pdf",
+          "sha256": "99804f0c0dac967c9ccbac008f25738fad1a518793f8a9e977724b2d737c8871",
+          "status": "retrieved",
+          "pages": 3,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/40337136000106_1112024_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:41.399215+00:00"
+        },
+        {
+          "cnpj": "40337136000106",
+          "ipe": {
+            "CNPJ_Companhia": "40.337.136/0001-06",
+            "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+            "Codigo_CVM": "26000",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "026000IPE011020260178266982-13",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587088&numSequencia=1111794&numVersao=1",
+            "cnpj": "40337136000106"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587088&numSequencia=1111794&numVersao=1",
+          "started_at": "2026-11-15T11:07:40.442785+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587088&numSequencia=1111794&numVersao=1",
+              "status": 200,
+              "bytes": 27018,
+              "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1111794_v1_31be3cc617ec.pdf",
+              "sha256": "31be3cc617ec5421a7ce4bb43cff4862838c6682f3f9c480e4ab4a7dd0d0fd9c",
+              "collected_at": "2026-11-15T11:07:40.850712+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1111794_v1_31be3cc617ec.pdf",
+          "sha256": "31be3cc617ec5421a7ce4bb43cff4862838c6682f3f9c480e4ab4a7dd0d0fd9c",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/40337136000106_1111794_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:40.866302+00:00"
+        }
+      ],
+      "recent_acts": [],
+      "specific_missing": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 19887 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "status": "partial_monthly_treasury",
+      "findings_limit": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "source_attempts_recorded": 2,
+      "scenario": "latest",
+      "binding": {
+        "cnpj": "40337136000106",
+        "document_id": "155400",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 19887 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "40337136000106",
+          "ipe": {
+            "CNPJ_Companhia": "40.337.136/0001-06",
+            "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+            "Codigo_CVM": "26000",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "026000IPE011020260113846635-41",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587318&numSequencia=1112024&numVersao=1",
+            "cnpj": "40337136000106"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587318&numSequencia=1112024&numVersao=1",
+          "started_at": "2026-11-15T11:07:40.431472+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587318&numSequencia=1112024&numVersao=1",
+              "status": 200,
+              "bytes": 75751,
+              "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1112024_v1_99804f0c0dac.pdf",
+              "sha256": "99804f0c0dac967c9ccbac008f25738fad1a518793f8a9e977724b2d737c8871",
+              "collected_at": "2026-11-15T11:07:41.346705+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1112024_v1_99804f0c0dac.pdf",
+          "sha256": "99804f0c0dac967c9ccbac008f25738fad1a518793f8a9e977724b2d737c8871",
+          "status": "retrieved",
+          "pages": 3,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/40337136000106_1112024_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:41.399215+00:00"
+        },
+        {
+          "cnpj": "40337136000106",
+          "ipe": {
+            "CNPJ_Companhia": "40.337.136/0001-06",
+            "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+            "Codigo_CVM": "26000",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "026000IPE011020260178266982-13",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587088&numSequencia=1111794&numVersao=1",
+            "cnpj": "40337136000106"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587088&numSequencia=1111794&numVersao=1",
+          "started_at": "2026-11-15T11:07:40.442785+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587088&numSequencia=1111794&numVersao=1",
+              "status": 200,
+              "bytes": 27018,
+              "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1111794_v1_31be3cc617ec.pdf",
+              "sha256": "31be3cc617ec5421a7ce4bb43cff4862838c6682f3f9c480e4ab4a7dd0d0fd9c",
+              "collected_at": "2026-11-15T11:07:40.850712+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1111794_v1_31be3cc617ec.pdf",
+          "sha256": "31be3cc617ec5421a7ce4bb43cff4862838c6682f3f9c480e4ab4a7dd0d0fd9c",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/40337136000106_1111794_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:40.866302+00:00"
+        }
+      ],
+      "finding": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "report_source_sha256": "ef905ae9c57b2695ab3f63c47c1b4cb8ed09b746983fea391cc7b7302e9f6646",
+      "report_supplementary_context_only": true
+    },
+    {
+      "cnpj": "40337136000106",
+      "scenario": "latest",
+      "document_id": "155400",
+      "reference": "2025-12-31",
+      "version": "1",
+      "status": "partial",
+      "checked_at": "2026-11-15T11:28:09.046555+00:00",
+      "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 19887 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "40337136000106",
+          "ipe": {
+            "CNPJ_Companhia": "40.337.136/0001-06",
+            "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+            "Codigo_CVM": "26000",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "026000IPE011020260113846635-41",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587318&numSequencia=1112024&numVersao=1",
+            "cnpj": "40337136000106"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587318&numSequencia=1112024&numVersao=1",
+          "started_at": "2026-11-15T11:07:40.431472+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587318&numSequencia=1112024&numVersao=1",
+              "status": 200,
+              "bytes": 75751,
+              "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1112024_v1_99804f0c0dac.pdf",
+              "sha256": "99804f0c0dac967c9ccbac008f25738fad1a518793f8a9e977724b2d737c8871",
+              "collected_at": "2026-11-15T11:07:41.346705+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1112024_v1_99804f0c0dac.pdf",
+          "sha256": "99804f0c0dac967c9ccbac008f25738fad1a518793f8a9e977724b2d737c8871",
+          "status": "retrieved",
+          "pages": 3,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/40337136000106_1112024_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:41.399215+00:00"
+        },
+        {
+          "cnpj": "40337136000106",
+          "ipe": {
+            "CNPJ_Companhia": "40.337.136/0001-06",
+            "Nome_Companhia": "TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A.",
+            "Codigo_CVM": "26000",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "026000IPE011020260178266982-13",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587088&numSequencia=1111794&numVersao=1",
+            "cnpj": "40337136000106"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587088&numSequencia=1111794&numVersao=1",
+          "started_at": "2026-11-15T11:07:40.442785+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587088&numSequencia=1111794&numVersao=1",
+              "status": 200,
+              "bytes": 27018,
+              "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1111794_v1_31be3cc617ec.pdf",
+              "sha256": "31be3cc617ec5421a7ce4bb43cff4862838c6682f3f9c480e4ab4a7dd0d0fd9c",
+              "collected_at": "2026-11-15T11:07:40.850712+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/40337136000106_1111794_v1_31be3cc617ec.pdf",
+          "sha256": "31be3cc617ec5421a7ce4bb43cff4862838c6682f3f9c480e4ab4a7dd0d0fd9c",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/40337136000106_1111794_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:40.866302+00:00"
+        }
+      ],
+      "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "active_market_records_modified": false,
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json",
+      "report_source_sha256": "a02e177affbd3d402a79134dc9b955b54bb9b43d417d3d97cdad775aa981f35b",
+      "report_supplementary_context_only": true
+    }
+  ],
+  "active_information_missing": [
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 19887 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 19887 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "code": "eventos_societarios_nao_verificados",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "LAND3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+    },
+    {
+      "requirement": "capital_date",
+      "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+      "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 19887 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    }
+  ]
+}

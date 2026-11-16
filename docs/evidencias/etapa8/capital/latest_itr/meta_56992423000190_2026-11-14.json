@@ -1,0 +1,70 @@
+{
+  "cnpj": "56992423000190",
+  "name": "BICICLETAS MONARK S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "56992423000190",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "BICICLETAS MONARK S.A.",
+    "CD_CVM": "001694",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155759",
+    "DT_RECEB": "2026-03-27",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155759",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "001694"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "requested_date": "2026-11-14",
+  "collected_at": "2026-11-15T02:21:38.300177+00:00",
+  "role": "market_capital_position_only",
+  "numerator_changed": false,
+  "temporal_transport_proven": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMTY5NCIsImxhbmd1YWdlIjoicHQtYnIiLCJzdGF0dXMiOnRydWUsInllYXIiOiIyMDI2IiwidHlwZVJlcG9ydCI6IjMifQ==",
+    "file": "docs/evidencias/etapa8/capital/latest_itr/index_56992423000190_2026-11-14.json",
+    "sha256": "5a2f2ee1f529be147c1dc422c676b841b3c9bcf23691fc0c3e7dd73d85bdc0c3"
+  },
+  "expected": {
+    "cnpj": "56992423000190",
+    "cvm": "001694",
+    "document_id": "157527",
+    "type": "ITR",
+    "reference": "2026-03-31",
+    "version": "1"
+  },
+  "filing": {
+    "company": {
+      "codeCVM": "001694",
+      "companyName": "BICICLETAS MONARK S.A.",
+      "tradingName": "BIC MONARK"
+    },
+    "dateReference": "31/03/2026",
+    "delivery": "Apresentação",
+    "deliveryDate": "15/05/2026 12:43:09",
+    "status": "Ativo",
+    "category": "ITR-Informações Trimestrais",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=157527",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=157527&numVersao=1&numProtocolo=001694ITR310320260100157527-72&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-05-15T12:43:09",
+    "dateTimeReference": "2026-03-31T00:00:00",
+    "tradingName": "BICICLETAS MONARK S.A."
+  },
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=157527&numVersao=1&numProtocolo=001694ITR310320260100157527-72&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+  "path": "docs/evidencias/etapa8/capital/latest_itr/itr_56992423000190_157527_v1_35eacd572b4d.zip",
+  "sha256": "35eacd572b4d57eb9b6e1e69994270d55d4e1d0e74c2d0877cfeea11bc2b08bb",
+  "bytes": 4247,
+  "http_status": 200,
+  "status": "source_unavailable",
+  "issue": "resposta_nao_e_pacote_nativo_zip"
+}

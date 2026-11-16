@@ -1,0 +1,92 @@
+{
+  "cnpj": "92660570000126",
+  "name": "TREVISA INVESTIMENTOS S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "92660570000126",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "TREVISA INVESTIMENTOS S.A.",
+    "CD_CVM": "008192",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155804",
+    "DT_RECEB": "2026-03-27",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155804",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "008192"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T03:10:38.149375+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155804&numVersao=1&numProtocolo=008192DFP311220250100155804-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T03:10:38.594366+00:00",
+      "status": 200,
+      "bytes": 4261,
+      "sha256": "fb6d30fb8fef8745febe4c3c456adf28085d51cd0b098a73573c30f2b35d8d1e",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_92660570000126_155804_attempt1_fb6d30fb8fef.bin",
+      "issue": "resposta_nao_e_pacote_nativo_zip"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155804",
+      "collected_at": "2026-11-15T03:10:39.062467+00:00",
+      "status": 200,
+      "bytes": 5195216,
+      "sha256": "ff0160213857270758d7fca0f8a80baa439a7607da9c2873d2f74153484ac43b",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_92660570000126_155804_attempt2_ff0160213857.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "92660570000126",
+    "cvm": "008192",
+    "document_id": "155804",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiODE5MiIsImxhbmd1YWdlIjoicHQtYnIiLCJzdGF0dXMiOnRydWUsInllYXIiOiIyMDI2IiwidHlwZVJlcG9ydCI6IjQifQ==",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_92660570000126_2026.json",
+    "sha256": "9cd10d6dc72f4bc82cd9b8a8e12a1225e99f55becefdf7c9df0afc6351511806"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "008192",
+      "companyName": "TREVISA INVESTIMENTOS S.A.",
+      "tradingName": "TREVISA"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "27/03/2026 20:29:55",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155804",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155804&numVersao=1&numProtocolo=008192DFP311220250100155804-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-27T20:29:55",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "TREVISA INVESTIMENTOS S.A."
+  },
+  "members": [
+    "008192DFP31-12-2025v1.xml",
+    "155804_008192_15112026001055.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_92660570000126_155804_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155804",
+  "sha256": "ff0160213857270758d7fca0f8a80baa439a7607da9c2873d2f74153484ac43b",
+  "bytes": 5195216
+}

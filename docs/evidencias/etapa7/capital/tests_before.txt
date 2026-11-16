@@ -1,0 +1,86 @@
+test_explicit_precision_override_does_not_erase_source_or_another_review (test_capital_positions7.CapitalPositionsTests.test_explicit_precision_override_does_not_erase_source_or_another_review) ... ERROR
+test_explicit_revision_supersedes_only_referenced_same_date_fact (test_capital_positions7.CapitalPositionsTests.test_explicit_revision_supersedes_only_referenced_same_date_fact) ... ERROR
+test_import_preserves_previous_dates_and_other_document_versions (test_capital_positions7.CapitalPositionsTests.test_import_preserves_previous_dates_and_other_document_versions) ... FAIL
+test_latest_legacy_overlay_keeps_annual_point_even_with_later_position (test_capital_positions7.CapitalPositionsTests.test_latest_legacy_overlay_keeps_annual_point_even_with_later_position) ... FAIL
+test_real_collection_preserves_annual_and_later_positions_and_is_idempotent (test_capital_positions7.CapitalPositionsTests.test_real_collection_preserves_annual_and_later_positions_and_is_idempotent) ... FAIL
+test_same_day_conflicting_sources_remain_visible_without_last_record_wins (test_capital_positions7.CapitalPositionsTests.test_same_day_conflicting_sources_remain_visible_without_last_record_wins) ... ERROR
+test_same_day_equivalent_sources_are_corroboration_not_duplicate_classes (test_capital_positions7.CapitalPositionsTests.test_same_day_equivalent_sources_are_corroboration_not_duplicate_classes) ... ERROR
+test_unbound_revision_or_newer_publication_does_not_resolve_conflict (test_capital_positions7.CapitalPositionsTests.test_unbound_revision_or_newer_publication_does_not_resolve_conflict) ... ERROR
+
+======================================================================
+ERROR: test_explicit_precision_override_does_not_erase_source_or_another_review (test_capital_positions7.CapitalPositionsTests.test_explicit_precision_override_does_not_erase_source_or_another_review)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital_positions7.py", line 143, in test_explicit_precision_override_does_not_erase_source_or_another_review
+    from fcf.capital import merge_capital_positions
+ImportError: cannot import name 'merge_capital_positions' from 'fcf.capital' (C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\src\fcf\capital.py)
+
+======================================================================
+ERROR: test_explicit_revision_supersedes_only_referenced_same_date_fact (test_capital_positions7.CapitalPositionsTests.test_explicit_revision_supersedes_only_referenced_same_date_fact)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital_positions7.py", line 119, in test_explicit_revision_supersedes_only_referenced_same_date_fact
+    from fcf.capital import capital_record_id, merge_capital_positions
+ImportError: cannot import name 'capital_record_id' from 'fcf.capital' (C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\src\fcf\capital.py)
+
+======================================================================
+ERROR: test_same_day_conflicting_sources_remain_visible_without_last_record_wins (test_capital_positions7.CapitalPositionsTests.test_same_day_conflicting_sources_remain_visible_without_last_record_wins)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital_positions7.py", line 113, in test_same_day_conflicting_sources_remain_visible_without_last_record_wins
+    self.assertTrue(share['quantity_conflict'])
+                    ~~~~~^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'quantity_conflict'
+
+======================================================================
+ERROR: test_same_day_equivalent_sources_are_corroboration_not_duplicate_classes (test_capital_positions7.CapitalPositionsTests.test_same_day_equivalent_sources_are_corroboration_not_duplicate_classes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital_positions7.py", line 103, in test_same_day_equivalent_sources_are_corroboration_not_duplicate_classes
+    self.assertEqual(share['issued'], 100)
+                     ~~~~~^^^^^^^^^^
+KeyError: 'issued'
+
+======================================================================
+ERROR: test_unbound_revision_or_newer_publication_does_not_resolve_conflict (test_capital_positions7.CapitalPositionsTests.test_unbound_revision_or_newer_publication_does_not_resolve_conflict)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital_positions7.py", line 133, in test_unbound_revision_or_newer_publication_does_not_resolve_conflict
+    from fcf.capital import capital_record_id
+ImportError: cannot import name 'capital_record_id' from 'fcf.capital' (C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\src\fcf\capital.py)
+
+======================================================================
+FAIL: test_import_preserves_previous_dates_and_other_document_versions (test_capital_positions7.CapitalPositionsTests.test_import_preserves_previous_dates_and_other_document_versions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital_positions7.py", line 91, in test_import_preserves_previous_dates_and_other_document_versions
+    self.assertEqual({p['position_date'] for p in first}, {'2025-12-31', '2026-09-30'})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the second set but not the first:
+'2025-12-31'
+
+======================================================================
+FAIL: test_latest_legacy_overlay_keeps_annual_point_even_with_later_position (test_capital_positions7.CapitalPositionsTests.test_latest_legacy_overlay_keeps_annual_point_even_with_later_position)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital_positions7.py", line 163, in test_latest_legacy_overlay_keeps_annual_point_even_with_later_position
+    self.assertEqual(available, {('2025-12-31', '2026-09-30')})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+('2026-09-30',)
+Items in the second set but not the first:
+('2025-12-31', '2026-09-30')
+
+======================================================================
+FAIL: test_real_collection_preserves_annual_and_later_positions_and_is_idempotent (test_capital_positions7.CapitalPositionsTests.test_real_collection_preserves_annual_and_later_positions_and_is_idempotent)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_capital_positions7.py", line 68, in test_real_collection_preserves_annual_and_later_positions_and_is_idempotent
+    self.assertEqual(len(first), 4)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+AssertionError: 2 != 4
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.049s
+
+FAILED (failures=3, errors=5)

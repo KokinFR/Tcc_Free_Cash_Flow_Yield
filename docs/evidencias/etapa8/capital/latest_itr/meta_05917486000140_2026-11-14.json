@@ -1,0 +1,76 @@
+{
+  "cnpj": "05917486000140",
+  "name": "LIVETECH DA BAHIA INDÚSTRIA E COMÉRCIO S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "05917486000140",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "LIVETECH DA BAHIA INDÚSTRIA E COMÉRCIO S.A.",
+    "CD_CVM": "025895",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155859",
+    "DT_RECEB": "2026-03-30",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155859",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "025895"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "requested_date": "2026-11-14",
+  "collected_at": "2026-11-15T03:09:50.424943+00:00",
+  "role": "market_capital_position_only",
+  "numerator_changed": false,
+  "temporal_transport_proven": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjU4OTUiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiIzIn0=",
+    "file": "docs/evidencias/etapa8/capital/latest_itr/index_05917486000140_2026-11-14.json",
+    "sha256": "2342660b7e3858a7268dade9bb9335278476dedcf4583c41c104ed38f3397c54"
+  },
+  "expected": {
+    "cnpj": "05917486000140",
+    "cvm": "025895",
+    "document_id": "162357",
+    "type": "ITR",
+    "reference": "2026-09-30",
+    "version": "1"
+  },
+  "filing": {
+    "company": {
+      "codeCVM": "025895",
+      "companyName": "LIVETECH DA BAHIA INDÚSTRIA E COMÉRCIO S.A.",
+      "tradingName": "WDC NETWORKS"
+    },
+    "dateReference": "30/09/2026",
+    "delivery": "Apresentação",
+    "deliveryDate": "11/11/2026 20:44:54",
+    "status": "Ativo",
+    "category": "ITR-Informações Trimestrais",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=162357",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162357&numVersao=1&numProtocolo=025895ITR300920260100162357-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-11-11T20:44:54",
+    "dateTimeReference": "2026-09-30T00:00:00",
+    "tradingName": "LIVETECH DA BAHIA INDÚSTRIA E COMÉRCIO S.A."
+  },
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162357&numVersao=1&numProtocolo=025895ITR300920260100162357-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+  "path": "docs/evidencias/etapa8/capital/latest_itr/itr_05917486000140_162357_v1_bf9abe82ccfb.zip",
+  "sha256": "bf9abe82ccfb91a1fc77774bb2082162887841224611c017583b9269116e102b",
+  "bytes": 6828444,
+  "http_status": 200,
+  "members": [
+    "025895ITR30-09-2026v1.xml",
+    "162357_025895_15112026001018.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraITR.xml"
+  ],
+  "status": "package_obtained"
+}

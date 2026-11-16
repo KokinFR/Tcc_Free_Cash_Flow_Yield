@@ -1,0 +1,83 @@
+{
+  "cnpj": "09346601000125",
+  "name": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+  "annual_document": {
+    "CNPJ_CIA": "09346601000125",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+    "CD_CVM": "021610",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "154935",
+    "DT_RECEB": "2026-02-26",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154935",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "021610"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:01:46.842543+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154935&numVersao=1&numProtocolo=021610DFP311220250100154935-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:01:47.391651+00:00",
+      "status": 200,
+      "bytes": 18285492,
+      "sha256": "095a204c9eb85ba841536402614767ebfadfc2fc23b19c365c1b2e2b76ee5219",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_09346601000125_154935_attempt1_095a204c9eb8.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "09346601000125",
+    "cvm": "021610",
+    "document_id": "154935",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjE2MTAiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_09346601000125_2026.json",
+    "sha256": "eb120fe7eef2b930d1ccce3caebab55fcfc0b5308cfea9719a8f17b761292d8e"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "021610",
+      "companyName": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+      "tradingName": "B3"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "26/02/2026 18:40:11",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=154935",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154935&numVersao=1&numProtocolo=021610DFP311220250100154935-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-02-26T18:40:11",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "B3 S.A. - BRASIL, BOLSA, BALCÃO"
+  },
+  "members": [
+    "021610DFP31-12-2025v1.xml",
+    "154935_021610_14112026230204.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_09346601000125_154935_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154935&numVersao=1&numProtocolo=021610DFP311220250100154935-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "095a204c9eb85ba841536402614767ebfadfc2fc23b19c365c1b2e2b76ee5219",
+  "bytes": 18285492
+}

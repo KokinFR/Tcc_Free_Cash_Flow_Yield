@@ -1,0 +1,106 @@
+[
+  {
+    "binding": {
+      "cnpj": "02421421000111",
+      "cvm": "024929",
+      "document_id": "154688",
+      "reference": "2025-12-31",
+      "version": "1",
+      "statement": "DFC_MI_ind",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "scale": "MIL",
+      "currency": "REAL",
+      "column": "ULTIMO"
+    },
+    "account": "6.02.04",
+    "raw_value": "35095.0000000000",
+    "conclusion": "unresolved_no_account_review_proposed",
+    "new_attempts": [
+      "Official result-center catalogue and 4Q25 supporting workbook",
+      "Official 4Q25 conference transcript",
+      "Reinspection of SEC inline-XBRL facts"
+    ],
+    "findings": {
+      "annual_fco_mil": 13440069,
+      "identified_ppe_intangible_cash_mil": 4541495,
+      "unopened_other_investing_mil": 35095,
+      "workbook_2025_other_million": "35.094999999999999",
+      "workbook_2025_other_location": "Fluxo de Caixa!B59/AK59",
+      "workbook_other_has_formula": false,
+      "xbrl_fact": "timb:OtherInvestmentActivities",
+      "xbrl_context": "From2025-01-01to2025-12-31"
+    },
+    "rejected_inference": {
+      "hypothesis": "Other consists entirely of finance-lease receipts",
+      "opening_lease_asset_mil": 240387,
+      "annual_interest_mil": 28955,
+      "closing_lease_asset_mil": 234246,
+      "arithmetical_residual_mil": 35096,
+      "reported_other_mil": 35095,
+      "gap_mil": 1,
+      "reason": "A balance rollforward is not a complete signed breakdown of cash Other; exact annual account reconciliation and issuer identification remain absent. No tolerance, residual plug or sign-based exclusion."
+    },
+    "missing": "Issuer disclosure linking complete gross signed cash components to account 6.02.04, 2025 annual individual REAL/MIL.",
+    "proposal_compatible_with_register": []
+  },
+  {
+    "binding": {
+      "cnpj": "52017473000103",
+      "cvm": "027626",
+      "document_id": "155963",
+      "reference": "2025-12-31",
+      "version": "1",
+      "statement": "DFC_MI_con",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "scale": "MIL",
+      "currency": "REAL",
+      "column": "ULTIMO"
+    },
+    "account": "6.02.01",
+    "raw_value": "-65768.0000000000",
+    "conclusion": "unresolved_mixed_nature_and_cash_non_cash_reconciliation",
+    "new_attempts": [
+      "IPE1024867v2 obtained as a valid 59-page scanned PDF",
+      "Current issuer result center: annual full PDF, native DFP and 4Q25 presentation",
+      "Issuer legal annual publication dated 18 April 2026",
+      "RCA912824 and notice912845, 6 June 2025; homologation RCA933633, 6 August 2025"
+    ],
+    "findings": {
+      "annual_fco_mil": -37807,
+      "mixed_acquisitions_mil": -65768,
+      "ppe_accrual_additions_mil": 67496,
+      "intangible_accrual_additions_mil": 251,
+      "accrual_additions_sum_mil": 67747,
+      "accrual_cash_gap_mil": 1979,
+      "capital_in_dfc_mil": 103302,
+      "capital_cash_note20_mil": 18376,
+      "capital_credit_conversion_note20_mil": 84926,
+      "drake_debt_converted_to_capital_note19_mil": 22417,
+      "new_direct_non_cash_proof": "RCA912824 p2 / notice912845 p2: capitalized credits reduce liabilities without cash disbursement.",
+      "v2_2024_comparative_fco_mil": 28382,
+      "v2_2024_comparative_investment_mil": -223859,
+      "v2_2024_closing_cash_mil": 37,
+      "scope_note": "IPE v2 changes 2024 comparative figures relative to IPE v1. It does not replace selected DFP155963v1 or change 2025 numerator silently."
+    },
+    "rejected_inferences": [
+      {
+        "hypothesis": "Treat all balance-sheet additions as cash",
+        "unsupported_capex_mil": 67747,
+        "reason": "Accrual additions differ from signed annual cash aggregate by1979 MIL and do not explain investment/lease/noncash components."
+      },
+      {
+        "hypothesis": "Deduct remaining converted credit from mixed acquisitions",
+        "formula": "65768 - (84926 - 22417) = 3259 MIL",
+        "reason": "No issuer source allocates the remaining62509 MIL of converted liabilities to this investing line. A plausible signed identity cannot manufacture a cash acquisition amount."
+      },
+      {
+        "hypothesis": "Use concession transaction price or year-end advances as annual cash",
+        "reason": "Notes10/12 identify assets/advances and deferred Phoenix consideration, without a complete current-year cash breakdown of65768 MIL."
+      }
+    ],
+    "missing": "Complete annual cash and noncash reconciliation, split of mixed investing account by economic nature, and assignment of converted liabilities to original cash-flow lines.",
+    "proposal_compatible_with_register": []
+  }
+]

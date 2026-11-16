@@ -1,0 +1,83 @@
+{
+  "cnpj": "64904295000103",
+  "name": "CAMIL ALIMENTOS S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "64904295000103",
+    "DT_REFER": "2026-02-28",
+    "VERSAO": "1",
+    "DENOM_CIA": "CAMIL ALIMENTOS S.A.",
+    "CD_CVM": "024228",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "156875",
+    "DT_RECEB": "2026-05-07",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=156875",
+    "archive": "dfp_cia_aberta_2026.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "024228"
+    ],
+    "exercise": "2026",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:07:14.562219+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156875&numVersao=1&numProtocolo=024228DFP280220260100156875-77&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:07:14.933703+00:00",
+      "status": 200,
+      "bytes": 11469808,
+      "sha256": "bfd11ac5f6f58af640da6bcd6d5cbff929da8637309c318bad6eb8399f13aaf6",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_64904295000103_156875_attempt1_bfd11ac5f6f5.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "64904295000103",
+    "cvm": "024228",
+    "document_id": "156875",
+    "type": "DFP",
+    "reference": "2026-02-28",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjQyMjgiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_64904295000103_2026.json",
+    "sha256": "87258fa9fe8e2fbbdd506045930c03d6c22883976989a22ba1bc1121a17f4aaf"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "024228",
+      "companyName": "CAMIL ALIMENTOS S.A.",
+      "tradingName": "CAMIL"
+    },
+    "dateReference": "28/02/2026",
+    "delivery": "Apresentação",
+    "deliveryDate": "07/05/2026 18:36:16",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=156875",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156875&numVersao=1&numProtocolo=024228DFP280220260100156875-77&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-05-07T18:36:16",
+    "dateTimeReference": "2026-02-28T00:00:00",
+    "tradingName": "CAMIL ALIMENTOS S.A."
+  },
+  "members": [
+    "024228DFP28-02-2026v1.xml",
+    "156875_024228_14112026230734.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_64904295000103_156875_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=156875&numVersao=1&numProtocolo=024228DFP280220260100156875-77&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "bfd11ac5f6f58af640da6bcd6d5cbff929da8637309c318bad6eb8399f13aaf6",
+  "bytes": 11469808
+}

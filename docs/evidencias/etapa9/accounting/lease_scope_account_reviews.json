@@ -1,0 +1,180 @@
+[
+  {
+    "cnpj": "11669021000110",
+    "cvm": "022365",
+    "document_id": "134554",
+    "reference": "2023-12-31",
+    "version": "1",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.06": {
+        "decision": "include",
+        "description": "Adiantamento para aquisição de projetos",
+        "raw_value": "-87748.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "reason": "A DFC anual declara 87.748 MIL de caixa adiantado para aquisição de projetos. A nota 28 identifica os objetos físicos/operacionais: participação direta em campos de petróleo Parque das Conchas e aquisição dos campos Uruguá/Tambaú e infraestrutura de escoamento de gás. Não é participação no capital de outra sociedade nem aplicação financeira genérica. O caixa pago é o da DFP; não se inclui preço futuro, aprovação da ANP, parcelas condicionais ou plataforma cujo depósito só ocorreu em janeiro de 2024.",
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=134554",
+        "location": "PDF físico 22, DFC estruturada; 50, DFC consolidada anual; 111–112, nota 28: adiantamentos e objetos dos contratos de projetos/ativos",
+        "source_file": "docs/evidencias/etapa9/accounting/sources/11669021000110_134554_v1_872a699b4243_member0.pdf",
+        "source_sha256": "84c99584a0a082dd3405830a1fbcf524457f9f55adcb253cb35e5dd1713edd9d",
+        "supporting_sources": [
+          {
+            "file": "docs/evidencias/etapa9/accounting/sources/11669021000110_134554_v1_872a699b4243_member0.pdf",
+            "sha256": "84c99584a0a082dd3405830a1fbcf524457f9f55adcb253cb35e5dd1713edd9d",
+            "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=134554",
+            "pages": [
+              22,
+              50,
+              85,
+              86,
+              87,
+              111,
+              112
+            ],
+            "package_path": "docs/evidencias/etapa9/accounting/sources/11669021000110_134554_v1_872a699b4243.zip",
+            "package_sha256": "872a699b42432dd13c452cf8eb0dcf4d84d345e688cda38d567c6879a1d2cb56"
+          }
+        ],
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "qualquer alteração de companhia, documento, versão, exercício, escopo, descrição, valor, moeda ou unidade"
+      },
+      "6.02.09": {
+        "decision": "exclude",
+        "description": "Adição de  arrendamento",
+        "raw_value": "-51817.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "reason": "A DFC completa vincula a adição de arrendamento de 51.817 MIL exclusivamente à nota 15, Arrendamento – Direito de Uso; separa pagamentos de imobilizado e de intangível nas notas 13/14 e os pagamentos do passivo de arrendamento em financiamento. A nota 15 identifica direito de uso de FPSO, subsea, embarcações e imóvel e sua mensuração com passivo/ajustes contratuais. Mantém-se a política principal sem incorporação do custo de direito de uso, sem descartar um agregado misto de imobilizado próprio por palavra-chave. Não se usa o rollforward patrimonial como se fosse pagamento de caixa.",
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=134554",
+        "location": "PDF físico 50, linhas da DFC e referências 13/14/15; 85–87, nota 15, direito de uso e passivo, políticas e rollforwards",
+        "source_file": "docs/evidencias/etapa9/accounting/sources/11669021000110_134554_v1_872a699b4243_member0.pdf",
+        "source_sha256": "84c99584a0a082dd3405830a1fbcf524457f9f55adcb253cb35e5dd1713edd9d",
+        "supporting_sources": [
+          {
+            "file": "docs/evidencias/etapa9/accounting/sources/11669021000110_134554_v1_872a699b4243_member0.pdf",
+            "sha256": "84c99584a0a082dd3405830a1fbcf524457f9f55adcb253cb35e5dd1713edd9d",
+            "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=134554",
+            "pages": [
+              22,
+              50,
+              85,
+              86,
+              87,
+              111,
+              112
+            ],
+            "package_path": "docs/evidencias/etapa9/accounting/sources/11669021000110_134554_v1_872a699b4243.zip",
+            "package_sha256": "872a699b42432dd13c452cf8eb0dcf4d84d345e688cda38d567c6879a1d2cb56"
+          }
+        ],
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "qualquer alteração de companhia, documento, versão, exercício, escopo, descrição, valor, moeda ou unidade"
+      }
+    }
+  },
+  {
+    "cnpj": "08769451000108",
+    "cvm": "020818",
+    "document_id": "145907",
+    "reference": "2024-12-31",
+    "version": "1",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.03": {
+        "decision": "exclude",
+        "description": "Adição em contratos de arrendamento",
+        "raw_value": "-251.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "reason": "A nota 3.5 define os contratos como direito de uso de imóveis alugados e a nota 14 identifica a sede e o respectivo passivo de aluguel. A DFC consolidada separa a adição/ apropriação dos contratos de arrendamento dos 15 MIL de imobilizado próprio. A exclusão da medida principal decorre dessa natureza documental de direito de uso, e não de tratar a rubrica como compra de equipamento ou imobilizado próprio.",
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=145907",
+        "location": "PDF físico 21, DFC consolidada; 35, nota 3.5; 44, nota 14",
+        "source_file": "docs/evidencias/etapa9/accounting/sources/08769451000108_145907_v1_ad308d494046_member0.pdf",
+        "source_sha256": "977b2d27b6879f2d0f53a88182a0dfd35ae28a133ae81fedc3b3f70c307eb0ea",
+        "supporting_sources": [
+          {
+            "file": "docs/evidencias/etapa9/accounting/sources/08769451000108_145907_v1_ad308d494046_member0.pdf",
+            "sha256": "977b2d27b6879f2d0f53a88182a0dfd35ae28a133ae81fedc3b3f70c307eb0ea",
+            "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=145907",
+            "pages": [
+              21,
+              35,
+              44
+            ],
+            "package_path": "docs/evidencias/etapa9/accounting/sources/08769451000108_145907_v1_ad308d494046.zip",
+            "package_sha256": "ad308d494046c0705740a1e4905bfb5ed6f6306374a5c9fab18d4e14b7aa7bcb"
+          }
+        ],
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "qualquer alteração de companhia, documento, versão, exercício, escopo, descrição, valor, moeda ou unidade"
+      }
+    }
+  },
+  {
+    "cnpj": "01858774000110",
+    "cvm": "020133",
+    "document_id": "90807",
+    "reference": "2019-12-31",
+    "version": "2",
+    "statement": "DFC_MI_ind",
+    "accounts": {
+      "6.02.01": {
+        "decision": "exclude",
+        "description": "Alienação de Imobilizado de Arrendamento",
+        "raw_value": "253767.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "reason": "O emissor é arrendador financeiro: a nota 7(c) reconcilia o imobilizado de arrendamento aos contratos de arrendamento financeiro e outros créditos de concessão de crédito; a nota 11 abre a carteira e seu valor presente. Trata-se de originação/realização da carteira financeira sob COSIF, não compra de bem para uso operacional próprio nem passivo de leasing do arrendatário. A DFC anual de 2019 identifica separadamente alienação 253.767 MIL e aquisição 277.859 MIL. Esta prova mantém a exclusão, sem transformar ausência de CAPEX próprio em zero.",
+        "source": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/valorri-uploads/bs/2020/8/H/s23TZ1TnSnIA8sTohyVQ/bv-leasing-arrendamento-mercantil-s.a..pdf",
+        "location": "Publicação física 1: CNPJ, período, DFC e política 3(h)/(j); física 2: notas 7(c) e 11, carteira de crédito/arrendamento financeiro",
+        "source_file": "docs/evidencias/etapa9/accounting/sources/bv_leasing_2019_published_9ef61fa15cdd.pdf",
+        "source_sha256": "9ef61fa15cdd0e98ff5f40926eeea8936b2190d61e9262a1de9a47b7ad67c29f",
+        "supporting_sources": [
+          {
+            "file": "docs/evidencias/etapa9/accounting/sources/bv_leasing_2019_published_9ef61fa15cdd.pdf",
+            "sha256": "9ef61fa15cdd0e98ff5f40926eeea8936b2190d61e9262a1de9a47b7ad67c29f",
+            "url": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/valorri-uploads/bs/2020/8/H/s23TZ1TnSnIA8sTohyVQ/bv-leasing-arrendamento-mercantil-s.a..pdf",
+            "pages": [
+              1,
+              2
+            ]
+          }
+        ],
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "qualquer alteração de companhia, documento, versão, exercício, escopo, descrição, valor, moeda ou unidade"
+      },
+      "6.02.02": {
+        "decision": "exclude",
+        "description": "Aquisição de Imobilizado de Arrendamento",
+        "raw_value": "-277859.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "reason": "O emissor é arrendador financeiro: a nota 7(c) reconcilia o imobilizado de arrendamento aos contratos de arrendamento financeiro e outros créditos de concessão de crédito; a nota 11 abre a carteira e seu valor presente. Trata-se de originação/realização da carteira financeira sob COSIF, não compra de bem para uso operacional próprio nem passivo de leasing do arrendatário. A DFC anual de 2019 identifica separadamente alienação 253.767 MIL e aquisição 277.859 MIL. Esta prova mantém a exclusão, sem transformar ausência de CAPEX próprio em zero.",
+        "source": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/valorri-uploads/bs/2020/8/H/s23TZ1TnSnIA8sTohyVQ/bv-leasing-arrendamento-mercantil-s.a..pdf",
+        "location": "Publicação física 1: CNPJ, período, DFC e política 3(h)/(j); física 2: notas 7(c) e 11, carteira de crédito/arrendamento financeiro",
+        "source_file": "docs/evidencias/etapa9/accounting/sources/bv_leasing_2019_published_9ef61fa15cdd.pdf",
+        "source_sha256": "9ef61fa15cdd0e98ff5f40926eeea8936b2190d61e9262a1de9a47b7ad67c29f",
+        "supporting_sources": [
+          {
+            "file": "docs/evidencias/etapa9/accounting/sources/bv_leasing_2019_published_9ef61fa15cdd.pdf",
+            "sha256": "9ef61fa15cdd0e98ff5f40926eeea8936b2190d61e9262a1de9a47b7ad67c29f",
+            "url": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/valorri-uploads/bs/2020/8/H/s23TZ1TnSnIA8sTohyVQ/bv-leasing-arrendamento-mercantil-s.a..pdf",
+            "pages": [
+              1,
+              2
+            ]
+          }
+        ],
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "qualquer alteração de companhia, documento, versão, exercício, escopo, descrição, valor, moeda ou unidade"
+      }
+    },
+    "source_binding_note": "Publicação anual do próprio emissor no jornal Valor, CNPJ e exercício idênticos; FCO -1.571.848 MIL e as duas rubricas 253.767/-277.859 MIL coincidem com a DFP 90807 v2 selecionada. O endpoint nativo CVM retornou HTML de indisponibilidade, preservado no manifesto. Fonte complementar, sem substituição da DFP."
+  }
+]

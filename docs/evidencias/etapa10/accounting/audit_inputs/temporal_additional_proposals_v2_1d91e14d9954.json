@@ -1,0 +1,291 @@
+{
+  "events": [
+    {
+      "cnpj": "09114805000130",
+      "cvm": "025534",
+      "document_id": "155072",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "ticker": "OPCT3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155072&numVersao=1&numProtocolo=025534DFP311220250100155072-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "source_sha256": "190b0103de1b51f9bc79e8afb9f5fbeacd5086b682c05942d8f23b19468c47c0",
+      "location": "Páginas físicas 3, 13, 28, 91, 94, 95, 96 da anual, mais fontes individualizadas nos supporting_sources.",
+      "reason": "A nota24.1 identifica199.959.554ON totalmente integralizadas e a DMPL anual integral não contém emissão ou cancelamento de capital. O próprio990444v1 identifica OceanPact pelo CNPJ09.114.805/0001-30 e qualificação saldo de valores de emissão da Companhia:612.868ON no início de dezembro, somente667ON transferidas por programa de concessão no dia05/12,612.201ON no fechamento. A nota24.6 confirma612.201ON próprias e o plano na nota23 separa concessões futuras.",
+      "documentary_judgment": "A quantidade emitida provém da nota de capital lida com todas as mutações anuais. A janela30–31/12 da tesouraria é coberta pelo livro mensal próprio completo, que declara exclusivamente a transferência05/12. Não se transporta simplesmente a igualdade de saldos e não se confunde autorização de recompra5.998.787ON com compras realizadas. As753.700 ações recompradas mencionadas cumulativamente na nota24.6 não são atribuídas automaticamente ao exercício2025.",
+      "scope_limitation": "SomenteON/OPCT3, preço30/12/2025 e posição31/12/2025. O controle das transferências por remuneração usa o próprio mensal; reconhecer despesa deRSU não implica automaticamente emissão ou entrega nessa data.",
+      "supporting_sources": [
+        {
+          "file": "docs/evidencias/etapa10/coverage/pdf/09114805000130_155072_v1.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155072&numVersao=1&numProtocolo=025534DFP311220250100155072-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "sha256": "190b0103de1b51f9bc79e8afb9f5fbeacd5086b682c05942d8f23b19468c47c0",
+          "bytes": 8388608,
+          "pages": [
+            3,
+            13,
+            28,
+            91,
+            94,
+            95,
+            96
+          ],
+          "role": "primary_annual_complete"
+        },
+        {
+          "file": "docs/evidencias/etapa10/capital/sources/09114805000130_990444_v1_48f7d6c54108.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465738&numSequencia=990444&numVersao=1",
+          "sha256": "48f7d6c5410840c78ec7901857339d919314bb3f586e1d40d4db23304e8a4fd5",
+          "bytes": 79408,
+          "pages": [
+            1
+          ],
+          "role": "primary_ipe",
+          "source_document": {
+            "CNPJ_Companhia": "09.114.805/0001-30",
+            "Nome_Companhia": "OCEANPACT SERVIÇOS MARÍTIMOS S.A.",
+            "Codigo_CVM": "25534",
+            "Data_Referencia": "2025-12-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-01-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "025534IPE011220250137649683-87",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465738&numSequencia=990444&numVersao=1",
+            "cnpj": "09114805000130",
+            "index_archive": "docs/evidencias/etapa7/research/ipe_2026_recheck.zip",
+            "index_archive_sha256": "498337a805a0efb1f5856a79fa74c9507141b0b932ddf81f19a627dc46e5279e"
+          }
+        }
+      ],
+      "expected_position": {
+        "position_date": "2025-12-31",
+        "issued": 199959554,
+        "treasury": 612201
+      },
+      "reviewed_at": "2026-11-15T11:26:42.818027+00:00",
+      "method": "complete_documentary_reconciliation_scoped_to_actual_class_interval"
+    },
+    {
+      "cnpj": "82901000000127",
+      "cvm": "025453",
+      "document_id": "154903",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "ticker": "INTB3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154903&numVersao=1&numProtocolo=025453DFP311220250100154903-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "source_sha256": "870ccb8aa489d030173e3233e936097f784a3829acd366621fedea1d4f09f6c9",
+      "location": "Páginas físicas 2, 11, 24, 77, 78, 80 da anual, mais fontes individualizadas nos supporting_sources.",
+      "reason": "A nota21(a) discrimina327.611.110ON e o aumento monetário de300.000MIL em29/04 por capitalização de reservas, explicitamente sem emissão de novas ações; a DMPL anual integral reconcilia essa transferência. A nota21(d) reconcilia46.730+282.770=329.500ON próprias. O próprio989342v1 identifica o titular Intelbras/CNPJ82.901.000/0001-27 e declara somente compras17/12 e26/12 de11.750ON cada:306.000+11.750+11.750=329.500ON.",
+      "documentary_judgment": "A emissão é examinada separadamente do valor nominal do capital social; a capitalização monetária não altera a quantidade. O registro mensal próprio cobre dezembro inteiro e data ambas as compras antes30/12, sem outra operação30–31/12. A identidade decorre do nome e CNPJ do titular, embora o campo qualificação esteja vazio; não é a compra pessoal de um administrador. O saldo fecha exatamente com a nota21(d).",
+      "scope_limitation": "SomenteON/INTB3,30–31/12/2025. O programa autoriza400.000ON até30/03/2026, sem implicar que esse limite tenha sido integralmente adquirido nem cobrir cotações de2026.",
+      "supporting_sources": [
+        {
+          "file": "docs/evidencias/etapa10/coverage/pdf/82901000000127_154903_v1.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154903&numVersao=1&numProtocolo=025453DFP311220250100154903-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "sha256": "870ccb8aa489d030173e3233e936097f784a3829acd366621fedea1d4f09f6c9",
+          "bytes": 8388608,
+          "pages": [
+            2,
+            11,
+            24,
+            77,
+            78,
+            80
+          ],
+          "role": "primary_annual_complete"
+        },
+        {
+          "file": "docs/evidencias/etapa10/capital/sources/82901000000127_989342_v1_ca297ed322f3.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464636&numSequencia=989342&numVersao=1",
+          "sha256": "ca297ed322f36d46cfd2704102fe88a167361cefe56dbdd575f3452aecd580e0",
+          "bytes": 80284,
+          "pages": [
+            1
+          ],
+          "role": "primary_ipe",
+          "source_document": {
+            "CNPJ_Companhia": "82.901.000/0001-27",
+            "Nome_Companhia": "INTELBRAS S.A. IND. DE TELECOMUNICAÇÃO ELETRÔNICA BRASILEIRA",
+            "Codigo_CVM": "25453",
+            "Data_Referencia": "2025-12-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-01-07",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "025453IPE011220250110070282-24",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464636&numSequencia=989342&numVersao=1",
+            "cnpj": "82901000000127",
+            "index_archive": "docs/evidencias/etapa7/research/ipe_2026_recheck.zip",
+            "index_archive_sha256": "498337a805a0efb1f5856a79fa74c9507141b0b932ddf81f19a627dc46e5279e"
+          }
+        }
+      ],
+      "expected_position": {
+        "position_date": "2025-12-31",
+        "issued": 327611110,
+        "treasury": 329500
+      },
+      "reviewed_at": "2026-11-15T11:26:42.818027+00:00",
+      "method": "complete_documentary_reconciliation_scoped_to_actual_class_interval"
+    },
+    {
+      "cnpj": "61486650000183",
+      "cvm": "019623",
+      "document_id": "155752",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "ticker": "DASA3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155752",
+      "source_sha256": "1679d0d8ead29c00d791439a14961cd5ab042765c0b6fa3eb483da18e13f92cc",
+      "location": "Páginas físicas 3, 12, 24, 85 da anual, mais fontes individualizadas nos supporting_sources.",
+      "reason": "A nota22(a) declara1.255.007.048ON integralizadas e22(d)5.232.506ON próprias. A DMPL anual integral abre o único aumento1MIL por exercício de bônus. A RCA898206v1,30/04,p2, verifica404 exercícios pagos à vista, homologa404ON totalmente subscritas/integralizadas e diz que o capital passou de1.255.006.644 para1.255.007.048ON; o aviso898226v1 confirma o período01–15/04 e os mesmos títulos. O próprio989966v1 identifica Dasa/CNPJ61.486.650/0001-83, Companhia–Tesouraria e declara nenhuma operação durante todo dezembro, com5.232.506ON no início e fim.",
+      "documentary_judgment": "O aumento404ON já efetivado e pago em abril é separado de mera autorização até1.600.000.000ON e de eventual reforma estatutária posterior. A anual e todas as mutações reconciliam a única emissão anual, enquanto a ausência explícita de operações próprias vem do formulário mensal completo. O custo monetário79.136MIL inalterado entre anos não é usado como prova de invariância: as próprias caíram129.244ON durante2025 e a declaração mensal limita o calendário de dezembro.",
+      "scope_limitation": "SomenteON/DASA3,30–31/12/2025. A homologação é corroborada por integralização paga e pela expressão passou na própria RCA, não apenas pela data de aprovação. Despesa de remuneração reconhecida na DMPL não é tratada como entrega automática em dezembro.",
+      "supporting_sources": [
+        {
+          "file": "docs/evidencias/etapa10/coverage/pdf/61486650000183_155752_v1.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155752",
+          "sha256": "1679d0d8ead29c00d791439a14961cd5ab042765c0b6fa3eb483da18e13f92cc",
+          "bytes": 8388608,
+          "pages": [
+            3,
+            12,
+            24,
+            85
+          ],
+          "role": "primary_annual_complete"
+        },
+        {
+          "file": "docs/evidencias/etapa10/capital/sources/61486650000183_989966_v1_8bc894fbd792.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465260&numSequencia=989966&numVersao=1",
+          "sha256": "8bc894fbd7924b977b079778cb4732ca70ee5c155b4840f09942cc3e38060acc",
+          "bytes": 79342,
+          "pages": [
+            1
+          ],
+          "role": "primary_ipe",
+          "source_document": {
+            "CNPJ_Companhia": "61.486.650/0001-83",
+            "Nome_Companhia": "DIAGNOSTICOS DA AMERICA SA",
+            "Codigo_CVM": "19623",
+            "Data_Referencia": "2025-12-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-01-08",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "019623IPE011220250155324937-14",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465260&numSequencia=989966&numVersao=1",
+            "cnpj": "61486650000183",
+            "index_archive": "docs/evidencias/etapa7/research/ipe_2026_recheck.zip",
+            "index_archive_sha256": "498337a805a0efb1f5856a79fa74c9507141b0b932ddf81f19a627dc46e5279e"
+          }
+        },
+        {
+          "file": "docs/evidencias/etapa10/capital/sources/61486650000183_898206_v1_7ffb3b6c4e40.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1373494&numSequencia=898206&numVersao=1",
+          "sha256": "7ffb3b6c4e4029b01b206adc490be0e3a317ca7cd31233cae67f8fc05261749a",
+          "bytes": 151164,
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "role": "primary_ipe",
+          "source_document": {
+            "CNPJ_Companhia": "61.486.650/0001-83",
+            "Nome_Companhia": "DIAGNOSTICOS DA AMERICA SA",
+            "Codigo_CVM": "19623",
+            "Data_Referencia": "2025-04-30",
+            "Categoria": "Reunião da Administração",
+            "Tipo": "Conselho de Administração",
+            "Especie": "Ata",
+            "Assunto": "(i) reeleição para um mandato unificado de 3 anos dos Diretores elencados, bem como a consolidação e ratificação da composição da Diretoria.||(ii) aprovação do modelo do \"Contrato de Indenidade\", a ser celebrado com determinados executivos escolhidos à critério do Conselho de Administração, nos termos do Anexo I desta ata.||(iii) aprovação e a ratificação dos contratos celebrados com executivos escolhidos à critério do Conselho de Administração, bem como dos contratos celebrados com outros executivos.||(iv) verificação do exercício de 404 Bônus de Subscrição durante o Período de Exercício.||(v) considerando os Bônus de Subscrição exercidos no Período de Exercício, a homologação do Aumento de Capital, dentro do limite do capital autorizado previsto no Estatuto Social.",
+            "Data_Entrega": "2025-05-07",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "019623IPE300420250152491923-30",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1373494&numSequencia=898206&numVersao=1",
+            "cnpj": "61486650000183",
+            "index_archive": "docs/evidencias/etapa5/historical/ipe2025.zip",
+            "index_archive_sha256": "fdde2726b0986783f4a55fb7943a66d6b00a623ca443931447481c0be766d05d"
+          }
+        },
+        {
+          "file": "docs/evidencias/etapa10/capital/sources/61486650000183_898226_v1_69a9e17f0fd3.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1373514&numSequencia=898226&numVersao=1",
+          "sha256": "69a9e17f0fd349d172972844f957ed92047b6bb2863f532df4b5213d95446c34",
+          "bytes": 144745,
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "role": "primary_ipe",
+          "source_document": {
+            "CNPJ_Companhia": "61.486.650/0001-83",
+            "Nome_Companhia": "DIAGNOSTICOS DA AMERICA SA",
+            "Codigo_CVM": "19623",
+            "Data_Referencia": "2025-05-07",
+            "Categoria": "Aviso aos Acionistas",
+            "Tipo": "Outros avisos",
+            "Especie": "",
+            "Assunto": "Aumento de capital deliberado pelo Conselho de Administração",
+            "Data_Entrega": "2025-05-07",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "019623IPE070520250196864311-16",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1373514&numSequencia=898226&numVersao=1",
+            "cnpj": "61486650000183",
+            "index_archive": "docs/evidencias/etapa5/historical/ipe2025.zip",
+            "index_archive_sha256": "fdde2726b0986783f4a55fb7943a66d6b00a623ca443931447481c0be766d05d"
+          }
+        }
+      ],
+      "expected_position": {
+        "position_date": "2025-12-31",
+        "issued": 1255007048,
+        "treasury": 5232506
+      },
+      "reviewed_at": "2026-11-15T11:26:42.818027+00:00",
+      "method": "complete_documentary_reconciliation_scoped_to_actual_class_interval"
+    }
+  ],
+  "baseline_run": "20261115T033937_36481ffc",
+  "active_records_modified": false,
+  "preserves_registered_lote1": true
+}

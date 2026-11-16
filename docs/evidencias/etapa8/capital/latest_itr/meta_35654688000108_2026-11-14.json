@@ -1,0 +1,76 @@
+{
+  "cnpj": "35654688000108",
+  "name": "AUTOMOB PARTICIPAÇÕES S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "35654688000108",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "AUTOMOB PARTICIPAÇÕES S.A.",
+    "CD_CVM": "027707",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155654",
+    "DT_RECEB": "2026-03-24",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155654",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "027707"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "requested_date": "2026-11-14",
+  "collected_at": "2026-11-15T02:21:18.080591+00:00",
+  "role": "market_capital_position_only",
+  "numerator_changed": false,
+  "temporal_transport_proven": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjc3MDciLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiIzIn0=",
+    "file": "docs/evidencias/etapa8/capital/latest_itr/index_35654688000108_2026-11-14.json",
+    "sha256": "275be83e0d8ed9e7cf2f4942a39caede7992ffb553c8d6250eda29684e83088b"
+  },
+  "expected": {
+    "cnpj": "35654688000108",
+    "cvm": "027707",
+    "document_id": "161955",
+    "type": "ITR",
+    "reference": "2026-09-30",
+    "version": "1"
+  },
+  "filing": {
+    "company": {
+      "codeCVM": "027707",
+      "companyName": "Automob Participações S.A. ",
+      "tradingName": "AUTOMOB"
+    },
+    "dateReference": "30/09/2026",
+    "delivery": "Apresentação",
+    "deliveryDate": "03/11/2026 22:26:18",
+    "status": "Ativo",
+    "category": "ITR-Informações Trimestrais",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=161955",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=161955&numVersao=1&numProtocolo=027707ITR300920260100161955-72&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-11-03T22:26:18",
+    "dateTimeReference": "2026-09-30T00:00:00",
+    "tradingName": "Automob Participações S.A. "
+  },
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=161955&numVersao=1&numProtocolo=027707ITR300920260100161955-72&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+  "path": "docs/evidencias/etapa8/capital/latest_itr/itr_35654688000108_161955_v1_3d5f74402954.zip",
+  "sha256": "3d5f744029542e9a9e8311e6517fc82b5c5b5f2cc8c20e428de99c6dfed081ce",
+  "bytes": 12532243,
+  "http_status": 200,
+  "members": [
+    "027707ITR30-09-2026v1.xml",
+    "161955_027707_14112026232132.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraITR.xml"
+  ],
+  "status": "package_obtained"
+}

@@ -1,0 +1,80 @@
+{
+  "cnpj": "02351144000118",
+  "cvm": "020800",
+  "document_id": "155185",
+  "reference": "2025-12-31",
+  "version": "1",
+  "proposal_status": "quantity_point_sufficient_treasury_interval_sufficient_issued_interval_not_certified",
+  "all_classes_verified": true,
+  "classes_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487447&numSequencia=1012153&numVersao=1",
+  "capital_scale": 1,
+  "capital_scale_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487447&numSequencia=1012153&numVersao=1",
+  "exact_capital_override": {
+    "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487447&numSequencia=1012153&numVersao=1",
+    "source_sha256": "1ad808162a337b0493bf10ed4562134eb673b78a222f7ba2cd95a6b3fc16eaf9",
+    "location": "PDF fisico64-65, nota19a e19c; full annual financial statements Portuguese",
+    "reason": "Nota19 declara total exato66002915 de acoes ordinarias e65143ON em tesouraria. O CSV estruturado registra65143emPNemitidas e0tesouraria, em desacordo com a nota anual. Correcao documental de campos, sem fator de magnitude.",
+    "raw_values": {
+      "QT_ACAO_ORDIN_CAP_INTEGR": "66002915",
+      "QT_ACAO_PREF_CAP_INTEGR": "65143",
+      "QT_ACAO_TOTAL_CAP_INTEGR": "66068058",
+      "QT_ACAO_ORDIN_TESOURO": "0",
+      "QT_ACAO_PREF_TESOURO": "0",
+      "QT_ACAO_TOTAL_TESOURO": "0"
+    }
+  },
+  "capital_position": {
+    "position_date": "2025-12-31",
+    "position_basis": "end_of_day",
+    "precision": "exact_override",
+    "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487447&numSequencia=1012153&numVersao=1",
+    "source_sha256": "1ad808162a337b0493bf10ed4562134eb673b78a222f7ba2cd95a6b3fc16eaf9",
+    "quantity_document": {
+      "CNPJ_Companhia": "02.351.144/0001-18",
+      "Nome_Companhia": "TEGMA GESTÃO LOGÍSTICA SA",
+      "Codigo_CVM": "20800",
+      "Data_Referencia": "2025-12-31",
+      "Categoria": "Dados Econômico-Financeiros",
+      "Tipo": "Demonstrações Financeiras Anuais Completas",
+      "Especie": "",
+      "Assunto": "",
+      "Data_Entrega": "2026-03-09",
+      "Tipo_Apresentacao": "AP - Apresentação",
+      "Protocolo_Entrega": "020800IPE311220250176292369-80",
+      "Versao": "1",
+      "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487447&numSequencia=1012153&numVersao=1"
+    },
+    "class_id": "ON",
+    "kind": "ON",
+    "issued": "66002915",
+    "treasury": "65143",
+    "outstanding": "65937772",
+    "location": "PDF fisico64-65 nota19a/c"
+  },
+  "component_proofs": [
+    {
+      "component": "treasury",
+      "class_id": "ON",
+      "period_start": "2025-12-01",
+      "period_end": "2025-12-31",
+      "opening": "65143",
+      "closing": "65143",
+      "movements": [],
+      "scope_issuer_cnpj": "02351144000118",
+      "explicit_no_movements": true,
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1467506&numSequencia=992212&numVersao=1",
+      "source_sha256": "edb17fde48f468a580b719768d98af8c057e35d36d68da23de44d51a5d8b52ca",
+      "location": "PDF fisico1 formulario individual, propria companhia, nome/CNPJdaTegma, campo nao houve operacoes marcado"
+    }
+  ],
+  "unresolved": [
+    {
+      "component": "issued",
+      "interval": [
+        "2025-12-30",
+        "2025-12-31"
+      ],
+      "needed": "Confirmacao temporal das emitidas ate o pregao. A nota19a descreve aumento de capital de22/11/2025 sem novas acoes; o formulario individual prova apenas tesouraria e nao substitui emitidas. Nao se registra invariancia completa por esta proposta."
+    }
+  ]
+}

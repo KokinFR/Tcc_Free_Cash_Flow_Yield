@@ -1,0 +1,79 @@
+{
+  "events": [
+    {
+      "cnpj": "56720428000163",
+      "cvm": "007510",
+      "document_id": "154585",
+      "reference": "2025-12-31",
+      "version": "2",
+      "class_id": "ON",
+      "ticker": "ROMI3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+      "source_sha256": "c9e1a042fe55dd918c20819186475ac8edfdcc65c9963e56d688e704a14495f3",
+      "location": "DFP154585v2; PDF físico2 composição,23–25 DFC/DMPL completas,92–93 notas19 e lucro por ação",
+      "reason": "O instrumento anual completo de 2025 reconcilia a composição exata de 93.170.747 ON e nenhuma PN, a DMPL com transações de capital discriminadas exclusivamente em JCP e dividendos de controlada, e a DFC de financiamento com todas as entradas/saídas de empréstimos e proventos. A nota19 identifica a última bonificação em26/03/2024 e sua emissão4.436.702ON, sem transportar esse evento antigo para o intervalo2025. A nota de EPS declara inexistência de contratos ou instrumentos com potencial diluidor. A composição informa tesourariaON0, sem programa/fluxo/plano acionário ou movimento residual em ações próprias no instrumento anual completo. O intervalo30–31/12/2025 é subconjunto da cobertura conciliada do instrumento; não é inferência só por igualdade de saldos ou por ausência de eventos em API.",
+      "supporting_sources": [
+        {
+          "kind": "selected_annual_complete_dmpl_dfc_capital_and_instruments",
+          "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154585",
+          "file": "docs/evidencias/etapa9/coverage/annual/dfp_56720428000163_154585_v2.zip",
+          "sha256": "c9e1a042fe55dd918c20819186475ac8edfdcc65c9963e56d688e704a14495f3",
+          "pdf_file": "docs/evidencias/etapa9/coverage/pdf/56720428000163_154585_v2.pdf",
+          "pdf_sha256": "27a6a6d13f1b74be201a0495ac080788c5a43d4a540d7bee81aeb73443893001",
+          "pages": [
+            2,
+            23,
+            24,
+            25,
+            92,
+            93
+          ],
+          "source_document": {
+            "cnpj": "56720428000163",
+            "cvm": "007510",
+            "document_id": "154585",
+            "type": "DFP",
+            "reference": "2025-12-31",
+            "version": "2"
+          },
+          "scope": [
+            "2025-01-01",
+            "2025-12-31"
+          ]
+        }
+      ],
+      "expected_position": {
+        "issued": "93170747",
+        "treasury": "0",
+        "position_date": "2025-12-31"
+      },
+      "classification": "sufficient_complete_annual_scope_judgment",
+      "documentary_judgment": "Julgamento específico de suficiência do documento anual completo com notas/DFC/DMPL e composição exata; não existe frase literal de inexistência de operação em30–31/12. O informe990248 é de administradores e não é usado como livro de tesouraria da emissora. O registro VLMO com cargo em branco também não recebe semântica automática de ações próprias.",
+      "automatic_zero_or_missing_api_pass": false,
+      "reconciliation_arithmetic": {
+        "financing_mil_components": [
+          -57029,
+          292575,
+          -120438,
+          -28155,
+          217818,
+          -174014,
+          -23746
+        ],
+        "financing_mil_total": 107011,
+        "issued_on_units": 93170747,
+        "treasury_on_units": 0,
+        "dmpl_issuer_capital_transaction": "JCP67.089MIL; dividendo1.076MIL pertence à não controladora, não emissão de ações da Romi"
+      },
+      "financial_components_not_modified": true
+    }
+  ]
+}

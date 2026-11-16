@@ -1,0 +1,1318 @@
+{
+  "finished_at": "2026-11-13T17:12:35.260965+00:00",
+  "companies": 129,
+  "class_positions": 158,
+  "sources": [
+    {
+      "year": 2025,
+      "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+      "sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+      "path": "docs\\evidencias\\etapa2\\cvm_fre2025.zip",
+      "checked_at": "2026-11-13T17:12:32.828933+00:00"
+    },
+    {
+      "year": 2026,
+      "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2026.zip",
+      "sha256": "265910f4bda88a4fa39d54132c5848555ccabcb5d9a3cd5d4af1e7032ec81f9b",
+      "path": "docs\\evidencias\\etapa2\\cvm_fre2026.zip",
+      "checked_at": "2026-11-13T17:12:32.992223+00:00"
+    }
+  ],
+  "diagnostics": [
+    {
+      "cnpj": "00001180000126",
+      "document_id": "154939",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "00070698000111",
+      "document_id": "155793",
+      "issues": [
+        "subclasses_ou_ativos_nao_univocos:PN"
+      ]
+    },
+    {
+      "cnpj": "00194724000113",
+      "document_id": "155042",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "00776574000156",
+      "document_id": "155701",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "00938574000105",
+      "document_id": "155162",
+      "issues": [
+        "subclasses_ou_ativos_nao_univocos:ON"
+      ]
+    },
+    {
+      "cnpj": "01545826000107",
+      "document_id": "155755",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "01548981000179",
+      "document_id": "154628",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "01599101000193",
+      "document_id": "159210",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "01851771000155",
+      "document_id": "154874",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "01896779000138",
+      "document_id": "155277",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "01957772000189",
+      "document_id": "155932",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "02062747000108",
+      "document_id": "155815",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "02149205000169",
+      "document_id": "154597",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "02302101000142",
+      "document_id": "157077",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "02328280000197",
+      "document_id": "154729",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "02351877000152",
+      "document_id": "155030",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "02387241000160",
+      "document_id": "155068",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "02558157000162",
+      "document_id": "154821",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "02932074000191",
+      "document_id": "155321",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "02950811000189",
+      "document_id": "155843",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "02992449000109",
+      "document_id": "154878",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "02998611000104",
+      "document_id": "154871",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "03014553000191",
+      "document_id": "155158",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "03220438000173",
+      "document_id": "156081",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "03303999000136",
+      "document_id": "155917",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "03847461000192",
+      "document_id": "155757",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "04149454000180",
+      "document_id": "155429",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "04423567000121",
+      "document_id": "155111",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "04895728000180",
+      "document_id": "161560",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "04902979000144",
+      "document_id": "156293",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "04986320000113",
+      "document_id": "155688",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "06057223000171",
+      "document_id": "154718",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "06164253000187",
+      "document_id": "155870",
+      "issues": [
+        "subclasses_ou_ativos_nao_univocos:ON"
+      ]
+    },
+    {
+      "cnpj": "07047251000170",
+      "document_id": "154867",
+      "issues": [
+        "pn_sem_tesouraria_por_subclasse"
+      ]
+    },
+    {
+      "cnpj": "07237373000120",
+      "document_id": "155477",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "07415333000120",
+      "document_id": "155854",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "07526557000100",
+      "document_id": "154733",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "07594978000178",
+      "document_id": "155246",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "07689002000189",
+      "document_id": "155126",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "07816890000153",
+      "document_id": "154609",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "07859971000130",
+      "document_id": "155448",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "08065557000112",
+      "document_id": "155728",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "08078847000109",
+      "document_id": "155501",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "08170849000115",
+      "document_id": "155444",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "08343492000120",
+      "document_id": "155167",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "08402943000152",
+      "document_id": "154721",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "08560444000193",
+      "document_id": "155891",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "08801621000186",
+      "document_id": "155738",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "08807432000110",
+      "document_id": "155266",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "08811643000127",
+      "document_id": "155106",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "09041168000110",
+      "document_id": "154714",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "09229201000130",
+      "document_id": "155121",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "09305994000129",
+      "document_id": "155967",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "10338320000100",
+      "document_id": "154731",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "10629105000168",
+      "document_id": "155241",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "11421994000136",
+      "document_id": "155710",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "12049631000184",
+      "document_id": "155260",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "12108897000150",
+      "document_id": "155683",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "12648327000153",
+      "document_id": "154999",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "13009717000146",
+      "document_id": "154911",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "13217485000111",
+      "document_id": "155192",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "14110585000107",
+      "document_id": "155473",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "14776142000150",
+      "document_id": "155914",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "14807945000124",
+      "document_id": "154981",
+      "issues": [
+        "subclasses_ou_ativos_nao_univocos:PN"
+      ]
+    },
+    {
+      "cnpj": "15115504000124",
+      "document_id": "155343",
+      "issues": [
+        "subclasses_ou_ativos_nao_univocos:PN"
+      ]
+    },
+    {
+      "cnpj": "15139629000194",
+      "document_id": "154727",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "16670085000155",
+      "document_id": "154953",
+      "issues": [
+        "subclasses_ou_ativos_nao_univocos:PN"
+      ]
+    },
+    {
+      "cnpj": "16676520000159",
+      "document_id": "155569",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "16922038000151",
+      "document_id": "155646",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "17155730000164",
+      "document_id": "155515",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "17161241000115",
+      "document_id": "155528",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "17167396000169",
+      "document_id": "154923",
+      "issues": [
+        "subclasses_ou_ativos_nao_univocos:PN"
+      ]
+    },
+    {
+      "cnpj": "17184037000110",
+      "document_id": "155046",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "17281106000103",
+      "document_id": "154917",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "17314329000120",
+      "document_id": "155861",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "17344597000194",
+      "document_id": "154652",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "17765891000170",
+      "document_id": "154868",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "18174270000184",
+      "document_id": "155754",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "18593815000197",
+      "document_id": "155331",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "20247322000147",
+      "document_id": "155691",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "21314559000166",
+      "document_id": "155600",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "21389501000181",
+      "document_id": "155070",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "22543331000100",
+      "document_id": "154941",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "23373000000132",
+      "document_id": "155702",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "23994857000170",
+      "document_id": "154776",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "24990777000109",
+      "document_id": "155479",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "26345998000150",
+      "document_id": "155872",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "27093558000115",
+      "document_id": "155467",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "28127603000178",
+      "document_id": "158790",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "28195667000106",
+      "document_id": "154619",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "28594234000123",
+      "document_id": "155028",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "29780061000109",
+      "document_id": "155335",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "31553627000101",
+      "document_id": "158838",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "33035536000100",
+      "document_id": "155851",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "33040601000187",
+      "document_id": "155049",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "33041260065290",
+      "document_id": "155289",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "33050071000158",
+      "document_id": "154866",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "33200049000147",
+      "document_id": "155634",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "33228024000151",
+      "document_id": "155797",
+      "issues": [
+        "pn_sem_tesouraria_por_subclasse"
+      ]
+    },
+    {
+      "cnpj": "33256439000139",
+      "document_id": "155064",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "33376989000191",
+      "document_id": "155940",
+      "issues": [
+        "subclasses_ou_ativos_nao_univocos:PN"
+      ]
+    },
+    {
+      "cnpj": "33386210000119",
+      "document_id": "155846",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "33467572000134",
+      "document_id": "155760",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "33592510000154",
+      "document_id": "155313",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "33611500000119",
+      "document_id": "154830",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "33938119000169",
+      "document_id": "155814",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "33958695000178",
+      "document_id": "155510",
+      "issues": [
+        "subclasses_ou_ativos_nao_univocos:PN"
+      ]
+    },
+    {
+      "cnpj": "34169557000172",
+      "document_id": "155047",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "34274233000102",
+      "document_id": "155274",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "38456921000136",
+      "document_id": "156540",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "40159947000164",
+      "document_id": "155737",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "40337136000106",
+      "document_id": "155400",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "42150391000170",
+      "document_id": "155756",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "43776517000180",
+      "document_id": "155830",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "45365558000109",
+      "document_id": "155333",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "45453214000151",
+      "document_id": "155768",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "47508411000156",
+      "document_id": "154864",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "47960950000121",
+      "document_id": "155314",
+      "issues": [
+        "subclasses_ou_ativos_nao_univocos:ON"
+      ]
+    },
+    {
+      "cnpj": "49263189000102",
+      "document_id": "155635",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "49669856000143",
+      "document_id": "154998",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "50926955000142",
+      "document_id": "155033",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "51218147000193",
+      "document_id": "154862",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "52017473000103",
+      "document_id": "155963",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "52548435000179",
+      "document_id": "155651",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "52841191000118",
+      "document_id": "156134",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "56643018000166",
+      "document_id": "155362",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "58119199000151",
+      "document_id": "154958",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "58430828000160",
+      "document_id": "157378",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "59105999000186",
+      "document_id": "155763",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "59418806000147",
+      "document_id": "155199",
+      "issues": [
+        "subclasses_ou_ativos_nao_univocos:ON"
+      ]
+    },
+    {
+      "cnpj": "59789545000171",
+      "document_id": "155465",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "60398369000479",
+      "document_id": "155834",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "60651809000105",
+      "document_id": "155470",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "60730348000166",
+      "document_id": "155547",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "60746948000112",
+      "document_id": "155703",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "60872504000123",
+      "document_id": "154741",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "60894730000105",
+      "document_id": "154757",
+      "issues": [
+        "subclasses_ou_ativos_nao_univocos:PN"
+      ]
+    },
+    {
+      "cnpj": "61065751000180",
+      "document_id": "160970",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "61082004000150",
+      "document_id": "159207",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "61092037000181",
+      "document_id": "155704",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "61156113000175",
+      "document_id": "154907",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "61186680000174",
+      "document_id": "154932",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "61409892000173",
+      "document_id": "155063",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "61532644000115",
+      "document_id": "155399",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "62002886000160",
+      "document_id": "155795",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "62144175000120",
+      "document_id": "155965",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "64904295000103",
+      "document_id": "156875",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "67010660000124",
+      "document_id": "155472",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "67571414000141",
+      "document_id": "156045",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "67620377000114",
+      "document_id": "155476",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "71476527000135",
+      "document_id": "155118",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "71673990000177",
+      "document_id": "155385",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "73178600000118",
+      "document_id": "155491",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "76483817000120",
+      "document_id": "154946",
+      "issues": [
+        "subclasses_ou_ativos_nao_univocos:PN"
+      ]
+    },
+    {
+      "cnpj": "76535764000143",
+      "document_id": "161606",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "76627504000106",
+      "document_id": "156100",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "81243735000148",
+      "document_id": "155484",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "82640558000104",
+      "document_id": "155758",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "82643537000134",
+      "document_id": "155764",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "82982075000180",
+      "document_id": "155819",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "83475913000191",
+      "document_id": "155855",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "83878892000155",
+      "document_id": "155548",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "84683374000149",
+      "document_id": "155493",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "84683671000194",
+      "document_id": "155762",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "87456562000122",
+      "document_id": "155613",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "87762563000103",
+      "document_id": "155601",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "88610126000129",
+      "document_id": "155265",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "88611835000129",
+      "document_id": "154922",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "89086144000116",
+      "document_id": "155317",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "89463822000112",
+      "document_id": "156474",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "89850341000160",
+      "document_id": "155103",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "90076886000140",
+      "document_id": "155364",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "91333666000117",
+      "document_id": "155977",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "91983056000169",
+      "document_id": "154901",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "92012467000170",
+      "document_id": "155360",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "92693019000189",
+      "document_id": "155770",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "92702067000196",
+      "document_id": "154711",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "92749225000163",
+      "document_id": "155554",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "92754738000162",
+      "document_id": "155117",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "92791243000103",
+      "document_id": "154822",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "94813102000170",
+      "document_id": "155096",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "95426862000197",
+      "document_id": "155541",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "96418264021802",
+      "document_id": "155058",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "97191902000194",
+      "document_id": "155893",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    },
+    {
+      "cnpj": "97837181000147",
+      "document_id": "155065",
+      "issues": [
+        "emissao_dfp_fre_sem_concordancia_exata_na_data"
+      ]
+    }
+  ]
+}

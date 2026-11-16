@@ -1,0 +1,43 @@
+{
+  "cnpj": "17245234000100",
+  "ipe": {
+    "CNPJ_Companhia": "17.245.234/0001-00",
+    "Nome_Companhia": "COMPANHIA DE FIACAO E TECIDOS CEDRO E CACHOEIRA",
+    "Codigo_CVM": "3077",
+    "Data_Referencia": "2025-09-30",
+    "Categoria": "Assembleia",
+    "Tipo": "AGE",
+    "Especie": "Ata",
+    "Assunto": "Incorporação da Cedro Serviços Ltda., CNPJ 32.316.459/0001-95||Incorporação da Companhia de Fiação e Tecidos Santo Antônio||Incorporação da Mineração Cedrense Ltda., CNPJ 18.791.822/0001-01||Remuneração dos administradores",
+    "Data_Entrega": "2025-09-30",
+    "Tipo_Apresentacao": "AP - Apresentação",
+    "Protocolo_Entrega": "003077IPE300920250116007725-61",
+    "Versao": "1",
+    "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1427736&numSequencia=952448&numVersao=1",
+    "cnpj": "17245234000100",
+    "index_archive": "docs/evidencias/etapa5/historical/ipe2025.zip",
+    "index_archive_sha256": "fdde2726b0986783f4a55fb7943a66d6b00a623ca443931447481c0be766d05d"
+  },
+  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1427736&numSequencia=952448&numVersao=1",
+  "started_at": "2026-11-15T11:27:11.169803+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1427736&numSequencia=952448&numVersao=1",
+      "status": 200,
+      "bytes": 86533,
+      "sha256": "9b27fef088b8773152f1f21c31276e32674820eaa21a7690542e983f8b9a5030",
+      "file": "docs/evidencias/etapa10/capital/sources/17245234000100_952448_v1_9b27fef088b8.response",
+      "collected_at": "2026-11-15T11:27:12.097959+00:00"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1427736&numSequencia=952448&numVersao=1",
+      "status": 200,
+      "bytes": 4193,
+      "sha256": "ceb072dc0a5a217090f5b35f3b294335f0d1b95119fe438c1e30db8923a9a631",
+      "file": "docs/evidencias/etapa10/capital/sources/17245234000100_952448_v1_ceb072dc0a5a.response",
+      "collected_at": "2026-11-15T11:27:12.421619+00:00"
+    }
+  ],
+  "status": "source_unavailable",
+  "finished_at": "2026-11-15T11:27:12.421638+00:00"
+}

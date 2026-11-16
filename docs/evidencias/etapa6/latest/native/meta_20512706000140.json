@@ -1,0 +1,81 @@
+{
+  "cnpj": "20512706000140",
+  "name": "VITRU EDUCAÇÃO S.A.",
+  "index_source": {
+    "cnpj": "20512706000140",
+    "name": "VITRU EDUCAÇÃO S.A.",
+    "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjcwNTciLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiIzIn0=",
+    "collected_at": "2026-11-14T01:55:39.974349+00:00",
+    "status": 200,
+    "bytes": 2301,
+    "sha256": "7a98a91f7cd23f520bdd0e034b13a3b4806a7ebbadad5f2920ea95ea37f128f8",
+    "file": "b3_itr_index_20512706000140.json",
+    "latest": {
+      "company": {
+        "codeCVM": "027057",
+        "companyName": "VITRU EDUCAÇÃO S.A.",
+        "tradingName": "VITRUEDUCA"
+      },
+      "dateReference": "30/09/2026",
+      "delivery": "Apresentação",
+      "deliveryDate": "11/11/2026 19:59:55",
+      "status": "Ativo",
+      "category": "ITR-Informações Trimestrais",
+      "type": "",
+      "kind": "",
+      "version": "1",
+      "subject": null,
+      "dateCancel": "",
+      "publishLocations": [],
+      "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=162345",
+      "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162345&numVersao=1&numProtocolo=027057ITR300920260100162345-61&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+      "deliveryDateTime": "2026-11-11T19:59:55",
+      "dateTimeReference": "2026-09-30T00:00:00",
+      "tradingName": "VITRU EDUCAÇÃO S.A."
+    }
+  },
+  "used_for_fcf": false,
+  "file": "native\\itr_20512706000140_162345_v1.zip",
+  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162345&numVersao=1&numProtocolo=027057ITR300920260100162345-61&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+  "collected_at": "2026-11-14T01:58:07.559410+00:00",
+  "http_status": 200,
+  "bytes": 8077547,
+  "sha256": "81fde3417891088c25952fdc730947aa9cb59e209b9fb6ca51f78a659c958e89",
+  "status": "position_found_gap_open",
+  "document_id": "162345",
+  "document_type": "ITR",
+  "document_reference": "2026-09-30",
+  "document_version": "1",
+  "document_delivery": "11/11/2026 19:59:55",
+  "company": {
+    "CodigoCvm": "027057",
+    "RazaoSocialEmpresa": "VITRU EDUCAÇÃO S.A.",
+    "CnpjEmpresa": "20512706000140",
+    "TipoEmpresa": "1"
+  },
+  "xml_member": "027057ITR30-09-2026v1.xml",
+  "xml_sha256": "28a0ccdea0256ff90d86b4660ad23fecb25222333b590e2f5ec416cd6427a919",
+  "capital_xml": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>149829337</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>149829337</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>519900</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>519900</QtdeTotalAcoes>\n          </Tesouraria>\n          <ReceitaBruta>\n            <DataApuracaoReceitaBruta>30/09/2026</DataApuracaoReceitaBruta>\n            <DataApuracaoReceitaBrutaComparativo>30/09/2025</DataApuracaoReceitaBrutaComparativo>\n            <ValorReceitaBrutaConsolidada>2334035</ValorReceitaBrutaConsolidada>\n            <ValorReceitaBrutaConsolidadaComparativo>2223961</ValorReceitaBrutaConsolidadaComparativo>\n          </ReceitaBruta>\n        </ComposicaoCapital>\n      ",
+  "issued": {
+    "Ordinarias": "149829337",
+    "Preferenciais": "0",
+    "QtdeTotalAcoes": "149829337"
+  },
+  "treasury": {
+    "Ordinarias": "519900",
+    "Preferenciais": "0",
+    "QtdeTotalAcoes": "519900"
+  },
+  "pdf_members": [
+    {
+      "member": "162345_027057_13112026225842.pdf",
+      "bytes": 8388608,
+      "sha256": "3ce3a1aa1efab39a0a0926c00ed0cff8432837a484968f7af52f3935d3ab5671"
+    }
+  ],
+  "latest_validity_proven": false,
+  "required_gap": [
+    "2026-09-30",
+    "2026-11-13"
+  ]
+}

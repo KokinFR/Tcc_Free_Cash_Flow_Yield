@@ -1,0 +1,35 @@
+test_latest_only_refresh_preserves_retrospective_quotes (test_stage6_dates.SessionDateTests.test_latest_only_refresh_preserves_retrospective_quotes) ... ERROR
+test_open_ended_cache_expires_at_local_day_rollover (test_stage6_dates.SessionDateTests.test_open_ended_cache_expires_at_local_day_rollover) ... FAIL
+test_previous_session_end_does_not_approve_today_partial_bar (test_stage6_dates.SessionDateTests.test_previous_session_end_does_not_approve_today_partial_bar) ... FAIL
+test_utc_next_day_still_uses_sao_paulo_session_date (test_stage6_dates.SessionDateTests.test_utc_next_day_still_uses_sao_paulo_session_date) ... ok
+
+======================================================================
+ERROR: test_latest_only_refresh_preserves_retrospective_quotes (test_stage6_dates.SessionDateTests.test_latest_only_refresh_preserves_retrospective_quotes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage6_dates.py", line 40, in test_latest_only_refresh_preserves_retrospective_quotes
+    report=collect_yfinance(folder,[doc()],as_of='2026-11-13',provider=p,ensure_identities=False,modes=('latest',))
+TypeError: collect_yfinance() got an unexpected keyword argument 'modes'
+
+======================================================================
+FAIL: test_open_ended_cache_expires_at_local_day_rollover (test_stage6_dates.SessionDateTests.test_open_ended_cache_expires_at_local_day_rollover)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage6_dates.py", line 32, in test_open_ended_cache_expires_at_local_day_rollover
+    self.assertEqual(len(sdk.calls),2)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 2
+
+======================================================================
+FAIL: test_previous_session_end_does_not_approve_today_partial_bar (test_stage6_dates.SessionDateTests.test_previous_session_end_does_not_approve_today_partial_bar)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage6_dates.py", line 19, in test_previous_session_end_does_not_approve_today_partial_bar
+    self.assertNotIn('2026-11-13',[q['date'] for q in r['quotes']])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: '2026-11-13' unexpectedly found in ['2025-12-30', '2026-02-02', '2026-11-12', '2026-11-13']
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.054s
+
+FAILED (failures=2, errors=1)

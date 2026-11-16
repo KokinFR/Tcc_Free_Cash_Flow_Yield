@@ -1,0 +1,205 @@
+[
+  {
+    "cnpj": "09346601000125",
+    "cvm": "21610",
+    "collected_at": "2026-11-14T04:18:38.833811+00:00",
+    "index_source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjE2MTAiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiIzIn0=",
+    "cutoff": "2026-11-14",
+    "used_for_fcf": false,
+    "attempts": [
+      {
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162472&numVersao=2&numProtocolo=021610ITR300920260200162472-60&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+        "collected_at": "2026-11-14T04:18:39.322151+00:00",
+        "status": 200,
+        "bytes": 6524038,
+        "sha256": "cc33e8215ffffccfab4e9828d801b52a76f404c8536ce83dccb7b582f6e9143b",
+        "content_type": "text/html",
+        "raw_response": "quarter_09346601000125_162472_attempt1.bin",
+        "error": "Resposta não é pacote ZIP nativo"
+      },
+      {
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162472",
+        "collected_at": "2026-11-14T04:19:08.425029+00:00",
+        "status": 200,
+        "bytes": 5817475,
+        "sha256": "ec3132f0070c8593b349fbb3330af4e38556b92f9787ee7b024827aafb8c1267",
+        "content_type": "text/html",
+        "raw_response": "quarter_09346601000125_162472_attempt2.bin",
+        "error": "Pacote sem XML/PDF unívoco"
+      }
+    ],
+    "index_file": "quarter_index_09346601000125.json",
+    "index_sha256": "8729ec61f589d9a44994f04da335a32ce15e791caf6cbcdc62178e4565ca275a",
+    "index_status": 200,
+    "latest": {
+      "company": {
+        "codeCVM": "021610",
+        "companyName": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+        "tradingName": "B3"
+      },
+      "dateReference": "30/09/2026",
+      "delivery": "Reapresentação",
+      "deliveryDate": "12/11/2026 19:36:46",
+      "status": "Ativo",
+      "category": "ITR-Informações Trimestrais",
+      "type": "",
+      "kind": "",
+      "version": "2",
+      "subject": null,
+      "dateCancel": "",
+      "publishLocations": [],
+      "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=162472",
+      "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162472&numVersao=2&numProtocolo=021610ITR300920260200162472-60&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+      "deliveryDateTime": "2026-11-12T19:36:46",
+      "dateTimeReference": "2026-09-30T00:00:00",
+      "tradingName": "B3 S.A. - BRASIL, BOLSA, BALCÃO"
+    },
+    "expected": {
+      "cnpj": "09346601000125",
+      "cvm": "021610",
+      "document_id": "162472",
+      "type": "ITR",
+      "reference": "2026-09-30",
+      "version": "2"
+    },
+    "status": "native_package_obtained",
+    "previous_collection_assessment": "native_package_unavailable",
+    "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162472",
+    "package_file": "quarter_09346601000125_162472_v2.zip",
+    "sha256": "ec3132f0070c8593b349fbb3330af4e38556b92f9787ee7b024827aafb8c1267",
+    "bytes": 5817475,
+    "collector_correction": "MainXML selection restricted to numeric CVM + ITR document, excluding generic FormularioDemonstracaoFinanceiraITR.xml. Preserved response replayed; no network repeated."
+  },
+  {
+    "cnpj": "02351144000118",
+    "cvm": "20800",
+    "collected_at": "2026-11-14T04:19:24.924153+00:00",
+    "index_source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjA4MDAiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiIzIn0=",
+    "cutoff": "2026-11-14",
+    "used_for_fcf": false,
+    "attempts": [
+      {
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=161967&numVersao=1&numProtocolo=020800ITR300920260100161967-78&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+        "collected_at": "2026-11-14T04:19:25.313982+00:00",
+        "error": "(\"Connection broken: ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None)\", ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+      },
+      {
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=161967",
+        "collected_at": "2026-11-14T04:19:49.071400+00:00",
+        "status": 200,
+        "bytes": 11668028,
+        "sha256": "a1a7a26d02b0951f32298ece830af8fd478488a7276925c110d7b200fb4a20db",
+        "content_type": "text/html",
+        "raw_response": "quarter_02351144000118_161967_attempt2.bin",
+        "error": "Pacote sem XML/PDF unívoco"
+      }
+    ],
+    "index_file": "quarter_index_02351144000118.json",
+    "index_sha256": "a6d4acc35e3fe11a6c2266909235e1657aa5831f663aa7f37959b2efea1ab1c2",
+    "index_status": 200,
+    "latest": {
+      "company": {
+        "codeCVM": "020800",
+        "companyName": "TEGMA GESTAO LOGISTICA S.A.",
+        "tradingName": "TEGMA"
+      },
+      "dateReference": "30/09/2026",
+      "delivery": "Apresentação",
+      "deliveryDate": "04/11/2026 18:08:10",
+      "status": "Ativo",
+      "category": "ITR-Informações Trimestrais",
+      "type": "",
+      "kind": "",
+      "version": "1",
+      "subject": null,
+      "dateCancel": "",
+      "publishLocations": [],
+      "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=161967",
+      "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=161967&numVersao=1&numProtocolo=020800ITR300920260100161967-78&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+      "deliveryDateTime": "2026-11-04T18:08:10",
+      "dateTimeReference": "2026-09-30T00:00:00",
+      "tradingName": "TEGMA GESTAO LOGISTICA S.A."
+    },
+    "expected": {
+      "cnpj": "02351144000118",
+      "cvm": "020800",
+      "document_id": "161967",
+      "type": "ITR",
+      "reference": "2026-09-30",
+      "version": "1"
+    },
+    "status": "native_package_obtained",
+    "previous_collection_assessment": "native_package_unavailable",
+    "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=161967",
+    "package_file": "quarter_02351144000118_161967_v1.zip",
+    "sha256": "a1a7a26d02b0951f32298ece830af8fd478488a7276925c110d7b200fb4a20db",
+    "bytes": 11668028,
+    "collector_correction": "MainXML selection restricted to numeric CVM + ITR document, excluding generic FormularioDemonstracaoFinanceiraITR.xml. Preserved response replayed; no network repeated."
+  },
+  {
+    "cnpj": "52270350000171",
+    "cvm": "27634",
+    "collected_at": "2026-11-14T04:20:21.494610+00:00",
+    "index_source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjc2MzQiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiIzIn0=",
+    "cutoff": "2026-11-14",
+    "used_for_fcf": false,
+    "attempts": [
+      {
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162575&numVersao=1&numProtocolo=027634ITR300920260100162575-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+        "collected_at": "2026-11-14T04:20:21.875360+00:00",
+        "error": "(\"Connection broken: ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None)\", ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))"
+      },
+      {
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162575",
+        "collected_at": "2026-11-14T04:20:41.605126+00:00",
+        "status": 200,
+        "bytes": 5047787,
+        "sha256": "535fe9ba05dc2ea28e1601909904ef844784e94ee93e91d9b7c67d5da722179a",
+        "content_type": "text/html",
+        "raw_response": "quarter_52270350000171_162575_attempt2.bin",
+        "error": "Pacote sem XML/PDF unívoco"
+      }
+    ],
+    "index_file": "quarter_index_52270350000171.json",
+    "index_sha256": "73e84b45b419ae9d7ed0e8837aac25cfff96d8e54e7d3ff913c209b63d20bd52",
+    "index_status": 200,
+    "latest": {
+      "company": {
+        "codeCVM": "027634",
+        "companyName": "B100 S.A.",
+        "tradingName": "B100 S.A."
+      },
+      "dateReference": "30/09/2026",
+      "delivery": "Apresentação",
+      "deliveryDate": "13/11/2026 17:40:51",
+      "status": "Ativo",
+      "category": "ITR-Informações Trimestrais",
+      "type": "",
+      "kind": "",
+      "version": "1",
+      "subject": null,
+      "dateCancel": "",
+      "publishLocations": [],
+      "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=162575",
+      "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162575&numVersao=1&numProtocolo=027634ITR300920260100162575-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+      "deliveryDateTime": "2026-11-13T17:40:51",
+      "dateTimeReference": "2026-09-30T00:00:00",
+      "tradingName": "B100 S.A."
+    },
+    "expected": {
+      "cnpj": "52270350000171",
+      "cvm": "027634",
+      "document_id": "162575",
+      "type": "ITR",
+      "reference": "2026-09-30",
+      "version": "1"
+    },
+    "status": "native_package_obtained",
+    "previous_collection_assessment": "native_package_unavailable",
+    "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162575",
+    "package_file": "quarter_52270350000171_162575_v1.zip",
+    "sha256": "535fe9ba05dc2ea28e1601909904ef844784e94ee93e91d9b7c67d5da722179a",
+    "bytes": 5047787,
+    "collector_correction": "MainXML selection restricted to numeric CVM + ITR document, excluding generic FormularioDemonstracaoFinanceiraITR.xml. Preserved response replayed; no network repeated."
+  }
+]

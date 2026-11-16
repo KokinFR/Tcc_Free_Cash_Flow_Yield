@@ -1,0 +1,70 @@
+{
+  "cnpj": "82508433000117",
+  "name": "CIA CATARINENSE DE AGUAS E SANEAM.-CASAN",
+  "annual_document": {
+    "CNPJ_CIA": "82508433000117",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "2",
+    "DENOM_CIA": "CIA CATARINENSE DE AGUAS E SANEAM.-CASAN",
+    "CD_CVM": "016861",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "157963",
+    "DT_RECEB": "2026-05-26",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=157963",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "016861"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "requested_date": "2026-11-14",
+  "collected_at": "2026-11-15T02:22:54.167304+00:00",
+  "role": "market_capital_position_only",
+  "numerator_changed": false,
+  "temporal_transport_proven": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMTY4NjEiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiIzIn0=",
+    "file": "docs/evidencias/etapa8/capital/latest_itr/index_82508433000117_2026-11-14.json",
+    "sha256": "779b1d8b6eeda2322b73ab5d4ee5dde75ac61a8106374af03623d2b248ee6097"
+  },
+  "expected": {
+    "cnpj": "82508433000117",
+    "cvm": "016861",
+    "document_id": "162229",
+    "type": "ITR",
+    "reference": "2026-09-30",
+    "version": "1"
+  },
+  "filing": {
+    "company": {
+      "codeCVM": "016861",
+      "companyName": "CIA CATARINENSE DE AGUAS E SANEAM.-CASAN",
+      "tradingName": "CASAN"
+    },
+    "dateReference": "30/09/2026",
+    "delivery": "Apresentação",
+    "deliveryDate": "10/11/2026 18:17:01",
+    "status": "Ativo",
+    "category": "ITR-Informações Trimestrais",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=162229",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162229&numVersao=1&numProtocolo=016861ITR300920260100162229-78&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-11-10T18:17:01",
+    "dateTimeReference": "2026-09-30T00:00:00",
+    "tradingName": "CIA CATARINENSE DE AGUAS E SANEAM.-CASAN"
+  },
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162229&numVersao=1&numProtocolo=016861ITR300920260100162229-78&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+  "path": "docs/evidencias/etapa8/capital/latest_itr/itr_82508433000117_162229_v1_d6ae85478aaa.zip",
+  "sha256": "d6ae85478aaafa29c56418044cbee82f63ba021c1f0f269ec6e6d835ebd97258",
+  "bytes": 4247,
+  "http_status": 200,
+  "status": "source_unavailable",
+  "issue": "resposta_nao_e_pacote_nativo_zip"
+}

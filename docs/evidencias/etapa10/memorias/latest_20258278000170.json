@@ -1,0 +1,3113 @@
+{
+  "run_id": "20261115T083740_ebceb69b",
+  "scenario": "latest",
+  "company": {
+    "cnpj": "20258278000170",
+    "cvm": "023507",
+    "name": "OUROFINO S.A.",
+    "sector": "Comércio (Atacado e Varejo)",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "20258278000170",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "OUROFINO S.A.",
+      "CD_CVM": "023507",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155090",
+      "DT_RECEB": "2026-03-05",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155090",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "023507"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 99914000.0,
+      "capex": 47317000.0,
+      "fcf": 52597000.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "99914.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 99914000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-41770.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -41770000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Aplicações de recursos em ativos intangíveis",
+          "raw_value": "-18265.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -18265000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 18265000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "Compras de imobilizado",
+          "raw_value": "-29052.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -29052000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 29052000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.03",
+          "description": "Valor recebido pela venda de imobilizado e intangível",
+          "raw_value": "4658.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 4658000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.04",
+          "description": "Valor recebido pela venda de intangível",
+          "raw_value": "889.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 889000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.05",
+          "description": "Caixa recebido na aquisição de investimentos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.06",
+          "description": "Aquisição de investimentos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.03.09",
+          "description": "Pagamentos de arrendamentos",
+          "raw_value": "-8235.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -8235000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente",
+          "economic_decision": "exclude",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "observations": [
+        {
+          "code": "6.02.05",
+          "description": "Caixa recebido na aquisição de investimentos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.06",
+          "description": "Aquisição de investimentos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        }
+      ],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "20.258.278/0001-70",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "OUROFINO S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "53949006",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "53949006",
+        "QT_ACAO_ORDIN_TESOURO": "181400",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "181400"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "partial_value": 1457102143.110714,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "OFSA3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 157945, referência 2026-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": 53949006,
+          "treasury": 181400,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "quantity_location": "DFP composição de capital ID155090 e FRE ID156613 / capital ID349908",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "20.258.278/0001-70",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "OUROFINO S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "53949006",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "53949006",
+              "QT_ACAO_ORDIN_TESOURO": "181400",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "181400"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "20.258.278/0001-70",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "3",
+                "ID_Documento": "156613",
+                "Nome_Companhia": "OUROFINO S.A.",
+                "ID_Capital_Social": "349908",
+                "Tipo_Capital": "Capital Emitido",
+                "Data_Autorizacao_Aprovacao": "2024-10-29",
+                "Valor_Capital": "479823731.62",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "53949006",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "53949006"
+              },
+              {
+                "CNPJ_Companhia": "20.258.278/0001-70",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "3",
+                "ID_Documento": "156613",
+                "Nome_Companhia": "OUROFINO S.A.",
+                "ID_Capital_Social": "349910",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2024-10-29",
+                "Valor_Capital": "479823731.62",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "53949006",
+                "Quantidade_Acoes_Preferenciais": "0",
+                "Quantidade_Total_Acoes": "53949006"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "20258278000170",
+              "document_id": "155090",
+              "reference": "2025-12-31",
+              "version": "1",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": 53949006,
+              "treasury": 181400,
+              "scale": "1",
+              "precision": "exact_cross_source",
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155090 e FRE ID156613 / capital ID349908",
+              "unit_evidence": {
+                "method": "exact_cross_source_counts",
+                "dfp_raw": {
+                  "CNPJ_CIA": "20.258.278/0001-70",
+                  "DT_REFER": "2025-12-31",
+                  "VERSAO": "1",
+                  "DENOM_CIA": "OUROFINO S.A.",
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "53949006",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "53949006",
+                  "QT_ACAO_ORDIN_TESOURO": "181400",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "181400"
+                },
+                "fre_records": [
+                  {
+                    "CNPJ_Companhia": "20.258.278/0001-70",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "3",
+                    "ID_Documento": "156613",
+                    "Nome_Companhia": "OUROFINO S.A.",
+                    "ID_Capital_Social": "349908",
+                    "Tipo_Capital": "Capital Emitido",
+                    "Data_Autorizacao_Aprovacao": "2024-10-29",
+                    "Valor_Capital": "479823731.62",
+                    "Prazo_Integralizacao": "",
+                    "Quantidade_Acoes_Ordinarias": "53949006",
+                    "Quantidade_Acoes_Preferenciais": "0",
+                    "Quantidade_Total_Acoes": "53949006"
+                  },
+                  {
+                    "CNPJ_Companhia": "20.258.278/0001-70",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "3",
+                    "ID_Documento": "156613",
+                    "Nome_Companhia": "OUROFINO S.A.",
+                    "ID_Capital_Social": "349910",
+                    "Tipo_Capital": "Capital Integralizado",
+                    "Data_Autorizacao_Aprovacao": "2024-10-29",
+                    "Valor_Capital": "479823731.62",
+                    "Prazo_Integralizacao": "",
+                    "Quantidade_Acoes_Ordinarias": "53949006",
+                    "Quantidade_Acoes_Preferenciais": "0",
+                    "Quantidade_Total_Acoes": "53949006"
+                  }
+                ],
+                "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+              },
+              "ingestion_mode": "automatic_cvm_reconciliation",
+              "capital_record_id": "d169fd4fe986bf50e915d81c1954ec4a9719ca34f684e32aecd288bb2e9e726e"
+            }
+          ],
+          "position_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155090 e FRE ID156613 / capital ID349908",
+              "record_id": "d169fd4fe986bf50e915d81c1954ec4a9719ca34f684e32aecd288bb2e9e726e",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155090 e FRE ID156613 / capital ID349908",
+              "record_id": "d169fd4fe986bf50e915d81c1954ec4a9719ca34f684e32aecd288bb2e9e726e",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "price": 27.100000381469727,
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/OFSA3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "OFSA3",
+            "symbol": "OFSA3.SA",
+            "date": "2026-11-13",
+            "price": 27.100000381469727,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-15T03:03:18.443281+00:00",
+            "source": "https://finance.yahoo.com/quote/OFSA3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "27.100000381469727",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-15",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-16",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "exchange_timezone": "America/Sao_Paulo",
+            "collection_local_date": "2026-11-15",
+            "session_end_at": "2026-11-13T17:00:00-03:00",
+            "session_completed": true,
+            "library_version": "1.8.0",
+            "query_id": "5a16dfe37a7df5c2e780cc13284f2b948e9bf7cbcf592bafbee91f2528f913b7",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\5a16dfe37a7df5c2e780cc13284f2b948e9bf7cbcf592bafbee91f2528f913b7_1794711798781457000.json.gz",
+            "snapshot_sha256": "5921da66ccc4370f538d47065d7a4cb12d685d52e0a843f247d1e79be1b0b607",
+            "from_cache": true,
+            "requested_date": "2026-11-15",
+            "valuation_mode": "latest"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [
+            {
+              "ticker": "OFSA3",
+              "symbol": "OFSA3.SA",
+              "date": "2026-11-13",
+              "price": 27.100000381469727,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-14T01:58:05.544340+00:00",
+              "source": "https://finance.yahoo.com/quote/OFSA3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "27.100000381469727",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2026-10-30",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-13",
+              "session_end_at": "2026-11-13T17:00:00-03:00",
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "8a8bb8fabd6ffd22921f7384bf4c3b46fb46375f750762dc09f159da9901c334",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\8a8bb8fabd6ffd22921f7384bf4c3b46fb46375f750762dc09f159da9901c334_1794621485777801500.json.gz",
+              "snapshot_sha256": "ddde5cfa2660bb0351716b33e966a0df95220378b9ec233db1dd29eb3a5d0884",
+              "from_cache": false,
+              "requested_date": "2026-11-13",
+              "valuation_mode": "latest"
+            }
+          ],
+          "yfinance_status": "ok",
+          "outstanding": 53767606,
+          "issued_exact": "53949006",
+          "treasury_exact": "181400",
+          "outstanding_exact": "53767606",
+          "value": 1457102143.110714,
+          "value_exact": "1457102143.110713982263562"
+        }
+      ],
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "warnings": [],
+      "evidence": {
+        "cnpj": "20258278000170",
+        "document_id": "155090",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "OFSA3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 157945, referência 2026-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": 53949006,
+            "treasury": 181400,
+            "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "quantity_location": "DFP composição de capital ID155090 e FRE ID156613 / capital ID349908",
+            "precision": "exact_cross_source",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "20.258.278/0001-70",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "OUROFINO S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "53949006",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "53949006",
+                "QT_ACAO_ORDIN_TESOURO": "181400",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "181400"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "20.258.278/0001-70",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "3",
+                  "ID_Documento": "156613",
+                  "Nome_Companhia": "OUROFINO S.A.",
+                  "ID_Capital_Social": "349908",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2024-10-29",
+                  "Valor_Capital": "479823731.62",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "53949006",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "53949006"
+                },
+                {
+                  "CNPJ_Companhia": "20.258.278/0001-70",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "3",
+                  "ID_Documento": "156613",
+                  "Nome_Companhia": "OUROFINO S.A.",
+                  "ID_Capital_Social": "349910",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2024-10-29",
+                  "Valor_Capital": "479823731.62",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "53949006",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "53949006"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "position_records": [
+              {
+                "cnpj": "20258278000170",
+                "document_id": "155090",
+                "reference": "2025-12-31",
+                "version": "1",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": 53949006,
+                "treasury": 181400,
+                "scale": "1",
+                "precision": "exact_cross_source",
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155090 e FRE ID156613 / capital ID349908",
+                "unit_evidence": {
+                  "method": "exact_cross_source_counts",
+                  "dfp_raw": {
+                    "CNPJ_CIA": "20.258.278/0001-70",
+                    "DT_REFER": "2025-12-31",
+                    "VERSAO": "1",
+                    "DENOM_CIA": "OUROFINO S.A.",
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "53949006",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "53949006",
+                    "QT_ACAO_ORDIN_TESOURO": "181400",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "181400"
+                  },
+                  "fre_records": [
+                    {
+                      "CNPJ_Companhia": "20.258.278/0001-70",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "3",
+                      "ID_Documento": "156613",
+                      "Nome_Companhia": "OUROFINO S.A.",
+                      "ID_Capital_Social": "349908",
+                      "Tipo_Capital": "Capital Emitido",
+                      "Data_Autorizacao_Aprovacao": "2024-10-29",
+                      "Valor_Capital": "479823731.62",
+                      "Prazo_Integralizacao": "",
+                      "Quantidade_Acoes_Ordinarias": "53949006",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "53949006"
+                    },
+                    {
+                      "CNPJ_Companhia": "20.258.278/0001-70",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "3",
+                      "ID_Documento": "156613",
+                      "Nome_Companhia": "OUROFINO S.A.",
+                      "ID_Capital_Social": "349910",
+                      "Tipo_Capital": "Capital Integralizado",
+                      "Data_Autorizacao_Aprovacao": "2024-10-29",
+                      "Valor_Capital": "479823731.62",
+                      "Prazo_Integralizacao": "",
+                      "Quantidade_Acoes_Ordinarias": "53949006",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "53949006"
+                    }
+                  ],
+                  "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                  "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+                },
+                "ingestion_mode": "automatic_cvm_reconciliation",
+                "capital_record_id": "d169fd4fe986bf50e915d81c1954ec4a9719ca34f684e32aecd288bb2e9e726e"
+              }
+            ],
+            "position_sources": [
+              {
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155090 e FRE ID156613 / capital ID349908",
+                "record_id": "d169fd4fe986bf50e915d81c1954ec4a9719ca34f684e32aecd288bb2e9e726e",
+                "capital_document_id": null,
+                "source_reference": null
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155090 e FRE ID156613 / capital ID349908",
+                "record_id": "d169fd4fe986bf50e915d81c1954ec4a9719ca34f684e32aecd288bb2e9e726e",
+                "capital_document_id": null,
+                "source_reference": null
+              }
+            ],
+            "price": 27.100000381469727,
+            "price_date": "2026-11-13",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/OFSA3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "OFSA3",
+              "symbol": "OFSA3.SA",
+              "date": "2026-11-13",
+              "price": 27.100000381469727,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-15T03:03:18.443281+00:00",
+              "source": "https://finance.yahoo.com/quote/OFSA3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "27.100000381469727",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-15",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-16",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-15",
+              "session_end_at": "2026-11-13T17:00:00-03:00",
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "5a16dfe37a7df5c2e780cc13284f2b948e9bf7cbcf592bafbee91f2528f913b7",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\5a16dfe37a7df5c2e780cc13284f2b948e9bf7cbcf592bafbee91f2528f913b7_1794711798781457000.json.gz",
+              "snapshot_sha256": "5921da66ccc4370f538d47065d7a4cb12d685d52e0a843f247d1e79be1b0b607",
+              "from_cache": true,
+              "requested_date": "2026-11-15",
+              "valuation_mode": "latest"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [
+              {
+                "ticker": "OFSA3",
+                "symbol": "OFSA3.SA",
+                "date": "2026-11-13",
+                "price": 27.100000381469727,
+                "currency": "BRL",
+                "adjusted": "false",
+                "provider": "yfinance",
+                "collected_at": "2026-11-14T01:58:05.544340+00:00",
+                "source": "https://finance.yahoo.com/quote/OFSA3.SA/history/",
+                "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+                "yahoo_close": "27.100000381469727",
+                "split_factor_after_quote": "1",
+                "split_reconciliation_complete": true,
+                "adjustment_basis": "reconstructed_trade_date",
+                "events_observed_through": "2026-11-13",
+                "params": {
+                  "start": "2026-10-30",
+                  "end": "2026-11-14",
+                  "interval": "1d",
+                  "auto_adjust": false,
+                  "back_adjust": false,
+                  "actions": true,
+                  "repair": false,
+                  "keepna": true,
+                  "rounding": false,
+                  "prepost": false,
+                  "timeout": 15
+                },
+                "ingestion_mode": "provider",
+                "exchange_timezone": "America/Sao_Paulo",
+                "collection_local_date": "2026-11-13",
+                "session_end_at": "2026-11-13T17:00:00-03:00",
+                "session_completed": true,
+                "library_version": "1.8.0",
+                "query_id": "8a8bb8fabd6ffd22921f7384bf4c3b46fb46375f750762dc09f159da9901c334",
+                "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\8a8bb8fabd6ffd22921f7384bf4c3b46fb46375f750762dc09f159da9901c334_1794621485777801500.json.gz",
+                "snapshot_sha256": "ddde5cfa2660bb0351716b33e966a0df95220378b9ec233db1dd29eb3a5d0884",
+                "from_cache": false,
+                "requested_date": "2026-11-13",
+                "valuation_mode": "latest"
+              }
+            ],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "20258278000170",
+            "document_id": "155090",
+            "reference": "2025-12-31",
+            "version": "1",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 53949006,
+            "treasury": 181400,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155090 e FRE ID156613 / capital ID349908",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "20.258.278/0001-70",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "OUROFINO S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "53949006",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "53949006",
+                "QT_ACAO_ORDIN_TESOURO": "181400",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "181400"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "20.258.278/0001-70",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "3",
+                  "ID_Documento": "156613",
+                  "Nome_Companhia": "OUROFINO S.A.",
+                  "ID_Capital_Social": "349908",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2024-10-29",
+                  "Valor_Capital": "479823731.62",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "53949006",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "53949006"
+                },
+                {
+                  "CNPJ_Companhia": "20.258.278/0001-70",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "3",
+                  "ID_Documento": "156613",
+                  "Nome_Companhia": "OUROFINO S.A.",
+                  "ID_Capital_Social": "349910",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2024-10-29",
+                  "Valor_Capital": "479823731.62",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "53949006",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "53949006"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation",
+            "capital_record_id": "d169fd4fe986bf50e915d81c1954ec4a9719ca34f684e32aecd288bb2e9e726e"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ],
+            "records": [
+              {
+                "cnpj": "20258278000170",
+                "document_id": "155090",
+                "reference": "2025-12-31",
+                "version": "1",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": 53949006,
+                "treasury": 181400,
+                "scale": "1",
+                "precision": "exact_cross_source",
+                "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+                "location": "DFP composição de capital ID155090 e FRE ID156613 / capital ID349908",
+                "unit_evidence": {
+                  "method": "exact_cross_source_counts",
+                  "dfp_raw": {
+                    "CNPJ_CIA": "20.258.278/0001-70",
+                    "DT_REFER": "2025-12-31",
+                    "VERSAO": "1",
+                    "DENOM_CIA": "OUROFINO S.A.",
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "53949006",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "53949006",
+                    "QT_ACAO_ORDIN_TESOURO": "181400",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "181400"
+                  },
+                  "fre_records": [
+                    {
+                      "CNPJ_Companhia": "20.258.278/0001-70",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "3",
+                      "ID_Documento": "156613",
+                      "Nome_Companhia": "OUROFINO S.A.",
+                      "ID_Capital_Social": "349908",
+                      "Tipo_Capital": "Capital Emitido",
+                      "Data_Autorizacao_Aprovacao": "2024-10-29",
+                      "Valor_Capital": "479823731.62",
+                      "Prazo_Integralizacao": "",
+                      "Quantidade_Acoes_Ordinarias": "53949006",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "53949006"
+                    },
+                    {
+                      "CNPJ_Companhia": "20.258.278/0001-70",
+                      "Data_Referencia": "2025-12-31",
+                      "Versao": "3",
+                      "ID_Documento": "156613",
+                      "Nome_Companhia": "OUROFINO S.A.",
+                      "ID_Capital_Social": "349910",
+                      "Tipo_Capital": "Capital Integralizado",
+                      "Data_Autorizacao_Aprovacao": "2024-10-29",
+                      "Valor_Capital": "479823731.62",
+                      "Prazo_Integralizacao": "",
+                      "Quantidade_Acoes_Ordinarias": "53949006",
+                      "Quantidade_Acoes_Preferenciais": "0",
+                      "Quantidade_Total_Acoes": "53949006"
+                    }
+                  ],
+                  "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                  "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+                },
+                "ingestion_mode": "automatic_cvm_reconciliation",
+                "capital_record_id": "d169fd4fe986bf50e915d81c1954ec4a9719ca34f684e32aecd288bb2e9e726e"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "d169fd4fe986bf50e915d81c1954ec4a9719ca34f684e32aecd288bb2e9e726e"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "latest",
+        "valuation_date": "2026-11-15",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "capital_scale_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155090 e FRE ID156613 / capital ID349908",
+            "record_id": "d169fd4fe986bf50e915d81c1954ec4a9719ca34f684e32aecd288bb2e9e726e"
+          }
+        ],
+        "capital_scale_basis": "documented_sources_agree_on_units",
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "OFSA3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "OFSA3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price",
+            "verified": false,
+            "mode": "missing",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-31",
+          "2026-11-13"
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "valuation_state": "partial",
+      "reconstruction_state": "complete",
+      "component_coverage": {
+        "expected_classes": 1,
+        "valued_classes": 1,
+        "invalid_component": false
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "partial_value_exact": "1457102143.110713982263562",
+      "valuation_date": "2026-11-15",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2026-11-13"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "date_audit": [
+        {
+          "cnpj": "20258278000170",
+          "class_id": "ON",
+          "ticker": "OFSA3",
+          "requested_date": "2026-11-15",
+          "quote_requested_date": "2026-11-15",
+          "effective_quote_date": "2026-11-13",
+          "collected_at": "2026-11-15T03:03:18.443281+00:00",
+          "collected_at_local": "2026-11-15T00:03:18.443281-03:00",
+          "collected_after_run_started": false,
+          "provider": "yfinance",
+          "quote_from_cache": true,
+          "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\5a16dfe37a7df5c2e780cc13284f2b948e9bf7cbcf592bafbee91f2528f913b7_1794711798781457000.json.gz",
+          "snapshot_sha256": "5921da66ccc4370f538d47065d7a4cb12d685d52e0a843f247d1e79be1b0b607",
+          "requested_in_collection": true,
+          "same_collection": true,
+          "latest_attempt_status": "ok",
+          "latest_attempt_collected_at": "2026-11-15T03:03:18.443281+00:00",
+          "freshness_status": "prior_close_after_refresh",
+          "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+        }
+      ],
+      "source_research": [
+        {
+          "cnpj": "20258278000170",
+          "scenario": "latest",
+          "document_id": "155090",
+          "reference": "2025-12-31",
+          "version": "1",
+          "status": "partial",
+          "checked_at": "2026-11-15T11:28:09.046377+00:00",
+          "findings": "Revisão mensal individual: 0 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+          "missing_information": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Formulário/livro da própria emissora e quantidades exatas ON entre 2025-12-31 e 2026-11-13; os titulares diferentes e consolidado sem escopo próprio não são tesouraria da emissora."
+            }
+          ],
+          "supporting_sources": [
+            {
+              "cnpj": "20258278000170",
+              "ipe": {
+                "CNPJ_Companhia": "20.258.278/0001-70",
+                "Nome_Companhia": "OUROFINO S.A.",
+                "Codigo_CVM": "23507",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Consolidada",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-09",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "023507IPE011020260164810576-53",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586063&numSequencia=1110769&numVersao=1",
+                "cnpj": "20258278000170"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586063&numSequencia=1110769&numVersao=1",
+              "started_at": "2026-11-15T11:07:38.305550+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586063&numSequencia=1110769&numVersao=1",
+                  "status": 200,
+                  "bytes": 96435,
+                  "file": "docs/evidencias/etapa10/latest/sources/20258278000170_1110769_v1_bfc9891385f4.pdf",
+                  "sha256": "bfc9891385f44fb8adf5f910915a6396bbbc7e7589a5fe375cfb94b9847e9bf4",
+                  "collected_at": "2026-11-15T11:07:38.887429+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/20258278000170_1110769_v1_bfc9891385f4.pdf",
+              "sha256": "bfc9891385f44fb8adf5f910915a6396bbbc7e7589a5fe375cfb94b9847e9bf4",
+              "status": "retrieved",
+              "pages": 4,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/20258278000170_1110769_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:38.968303+00:00"
+            }
+          ],
+          "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+          "active_market_records_modified": false
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "OFSA3",
+            "ticker_original": "OFSA3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 157945, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2014-10-17",
+            "DT_CANCEL": "",
+            "DT_REG": "2014-10-17",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2014-10-17"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": null,
+    "valuation_mode": "latest",
+    "scenario": "latest",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [],
+    "tickers": [
+      "OFSA3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": null
+  },
+  "requirements": {
+    "cnpj": "20258278000170",
+    "cvm": "023507",
+    "name": "OUROFINO S.A.",
+    "scenario": "latest",
+    "valuation_date": "2026-11-15",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "20258278000170",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "OUROFINO S.A.",
+      "CD_CVM": "023507",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155090",
+      "DT_RECEB": "2026-03-05",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155090",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "023507"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": 99914000.0,
+    "capex": 47317000.0,
+    "fcf": 52597000.0,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": true,
+    "accounting_status": "validated",
+    "accounting_issues": [],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "99914.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 99914000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "-41770.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -41770000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Aplicações de recursos em ativos intangíveis",
+        "raw_value": "-18265.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -18265000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 18265000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.02",
+        "description": "Compras de imobilizado",
+        "raw_value": "-29052.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -29052000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 29052000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.03",
+        "description": "Valor recebido pela venda de imobilizado e intangível",
+        "raw_value": "4658.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 4658000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Receita de alienação não é desembolso de aquisição",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.04",
+        "description": "Valor recebido pela venda de intangível",
+        "raw_value": "889.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 889000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Receita de alienação não é desembolso de aquisição",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.05",
+        "description": "Caixa recebido na aquisição de investimentos",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.06",
+        "description": "Aquisição de investimentos",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.03.09",
+        "description": "Pagamentos de arrendamentos",
+        "raw_value": "-8235.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -8235000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Arrendamento não incorporado automaticamente",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "OFSA3",
+            "ticker_original": "OFSA3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 157945, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2014-10-17",
+            "DT_CANCEL": "",
+            "DT_REG": "2014-10-17",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2014-10-17"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "events",
+    "valuation_state": "partial",
+    "reconstruction_state": "complete",
+    "component_coverage": {
+      "expected_classes": 1,
+      "valued_classes": 1,
+      "invalid_component": false
+    },
+    "accounting_observations": [
+      {
+        "code": "6.02.05",
+        "description": "Caixa recebido na aquisição de investimentos",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      },
+      {
+        "code": "6.02.06",
+        "description": "Aquisição de investimentos",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      }
+    ],
+    "accounting_observation_count": 2,
+    "accounting_blocking_item_count": 0,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": true,
+      "identity": true,
+      "quantities": true,
+      "prices": true,
+      "events": false,
+      "capital_date": false
+    },
+    "scale_valid": true,
+    "capital_scale": 1.0,
+    "capital_position_date": "2025-12-31",
+    "capital_valid_to": "2025-12-31",
+    "capital_scale_sources": [
+      {
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "location": "DFP composição de capital ID155090 e FRE ID156613 / capital ID349908",
+        "record_id": "d169fd4fe986bf50e915d81c1954ec4a9719ca34f684e32aecd288bb2e9e726e"
+      }
+    ],
+    "capital_scale_basis": "documented_sources_agree_on_units",
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "20.258.278/0001-70",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "OUROFINO S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "53949006",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "53949006",
+        "QT_ACAO_ORDIN_TESOURO": "181400",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "181400"
+      }
+    ],
+    "capital_reconciliation": null,
+    "assets": [
+      {
+        "cnpj": "20258278000170",
+        "cvm": "023507",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "OFSA3",
+        "ticker_original": "OFSA3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "148466",
+        "source_reference": "2025-01-01",
+        "source_version": "1",
+        "source_trading_from": "2014-10-21",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 148466, referência 2025-01-01, versão 1",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "20258278000170",
+        "cvm": "023507",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "OFSA3",
+        "ticker_original": "OFSA3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "157945",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2014-10-21",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 157945, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "20258278000170",
+        "cvm": "023507",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "OFSA3",
+        "ticker_original": "OFSA3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "157945",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2014-10-21",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 157945, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "OFSA3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "identity_conflict": false,
+        "issued": 53949006,
+        "issued_exact": "53949006",
+        "treasury": 181400,
+        "treasury_exact": "181400",
+        "outstanding": 53767606,
+        "outstanding_exact": "53767606",
+        "precision": "exact_cross_source",
+        "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+        "quantity_location": "DFP composição de capital ID155090 e FRE ID156613 / capital ID349908",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "position_basis": null,
+        "position_time": null,
+        "position_timezone": null,
+        "price": 27.100000381469727,
+        "price_date": "2026-11-13",
+        "price_provider": "yfinance",
+        "price_source": "https://finance.yahoo.com/quote/OFSA3.SA/history/",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": "1457102143.110713982263562",
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": "2026-11-15",
+        "quote_collected_at": "2026-11-15T03:03:18.443281+00:00",
+        "adjustment_basis": "reconstructed_trade_date",
+        "unit_evidence": {
+          "method": "exact_cross_source_counts",
+          "dfp_raw": {
+            "CNPJ_CIA": "20.258.278/0001-70",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "OUROFINO S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "53949006",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "53949006",
+            "QT_ACAO_ORDIN_TESOURO": "181400",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "181400"
+          },
+          "fre_records": [
+            {
+              "CNPJ_Companhia": "20.258.278/0001-70",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "3",
+              "ID_Documento": "156613",
+              "Nome_Companhia": "OUROFINO S.A.",
+              "ID_Capital_Social": "349908",
+              "Tipo_Capital": "Capital Emitido",
+              "Data_Autorizacao_Aprovacao": "2024-10-29",
+              "Valor_Capital": "479823731.62",
+              "Prazo_Integralizacao": "",
+              "Quantidade_Acoes_Ordinarias": "53949006",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "53949006"
+            },
+            {
+              "CNPJ_Companhia": "20.258.278/0001-70",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "3",
+              "ID_Documento": "156613",
+              "Nome_Companhia": "OUROFINO S.A.",
+              "ID_Capital_Social": "349910",
+              "Tipo_Capital": "Capital Integralizado",
+              "Data_Autorizacao_Aprovacao": "2024-10-29",
+              "Valor_Capital": "479823731.62",
+              "Prazo_Integralizacao": "",
+              "Quantidade_Acoes_Ordinarias": "53949006",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "53949006"
+            }
+          ],
+          "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+          "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+        },
+        "position_records": [
+          {
+            "cnpj": "20258278000170",
+            "document_id": "155090",
+            "reference": "2025-12-31",
+            "version": "1",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": 53949006,
+            "treasury": 181400,
+            "scale": "1",
+            "precision": "exact_cross_source",
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155090 e FRE ID156613 / capital ID349908",
+            "unit_evidence": {
+              "method": "exact_cross_source_counts",
+              "dfp_raw": {
+                "CNPJ_CIA": "20.258.278/0001-70",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "OUROFINO S.A.",
+                "QT_ACAO_ORDIN_CAP_INTEGR": "53949006",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "53949006",
+                "QT_ACAO_ORDIN_TESOURO": "181400",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "181400"
+              },
+              "fre_records": [
+                {
+                  "CNPJ_Companhia": "20.258.278/0001-70",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "3",
+                  "ID_Documento": "156613",
+                  "Nome_Companhia": "OUROFINO S.A.",
+                  "ID_Capital_Social": "349908",
+                  "Tipo_Capital": "Capital Emitido",
+                  "Data_Autorizacao_Aprovacao": "2024-10-29",
+                  "Valor_Capital": "479823731.62",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "53949006",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "53949006"
+                },
+                {
+                  "CNPJ_Companhia": "20.258.278/0001-70",
+                  "Data_Referencia": "2025-12-31",
+                  "Versao": "3",
+                  "ID_Documento": "156613",
+                  "Nome_Companhia": "OUROFINO S.A.",
+                  "ID_Capital_Social": "349910",
+                  "Tipo_Capital": "Capital Integralizado",
+                  "Data_Autorizacao_Aprovacao": "2024-10-29",
+                  "Valor_Capital": "479823731.62",
+                  "Prazo_Integralizacao": "",
+                  "Quantidade_Acoes_Ordinarias": "53949006",
+                  "Quantidade_Acoes_Preferenciais": "0",
+                  "Quantidade_Total_Acoes": "53949006"
+                }
+              ],
+              "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+              "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+            },
+            "ingestion_mode": "automatic_cvm_reconciliation",
+            "capital_record_id": "d169fd4fe986bf50e915d81c1954ec4a9719ca34f684e32aecd288bb2e9e726e"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": null,
+        "capital_document_id": null,
+        "capital_document_type": null,
+        "capital_document_version": null,
+        "position_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155090 e FRE ID156613 / capital ID349908",
+            "record_id": "d169fd4fe986bf50e915d81c1954ec4a9719ca34f684e32aecd288bb2e9e726e",
+            "capital_document_id": null,
+            "source_reference": null
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+            "location": "DFP composição de capital ID155090 e FRE ID156613 / capital ID349908",
+            "record_id": "d169fd4fe986bf50e915d81c1954ec4a9719ca34f684e32aecd288bb2e9e726e",
+            "capital_document_id": null,
+            "source_reference": null
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": "ok"
+      }
+    ],
+    "quote_dates": [
+      "2026-11-13"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [],
+    "events": {
+      "verified": false,
+      "reason": null,
+      "source": null,
+      "interval": null,
+      "required_interval": [
+        "2025-12-31",
+        "2026-11-13"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "OFSA3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "OFSA3",
+          "from_date": "2025-12-31",
+          "to_date": "2026-11-13",
+          "quote_date_basis": "class_price",
+          "verified": false,
+          "mode": "missing",
+          "reviews": [],
+          "capital_invariance_verified": false,
+          "capital_invariance_reviews": []
+        }
+      ],
+      "location": null,
+      "reviews": []
+    },
+    "missing_evidence": [
+      {
+        "requirement": "events",
+        "code": "eventos_societarios_nao_verificados",
+        "class_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "OFSA3",
+            "position_date": "2025-12-31",
+            "quote_date": "2026-11-13",
+            "required_interval": [
+              "2025-12-31",
+              "2026-11-13"
+            ],
+            "direction": "forward",
+            "needs_reconciliation": true
+          }
+        ],
+        "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+      },
+      {
+        "requirement": "capital_date",
+        "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+        "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+      },
+      {
+        "requirement": "capital_date",
+        "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+        "origin": "source_research"
+      },
+      {
+        "requirement": "events",
+        "needed": "Formulário/livro da própria emissora e quantidades exatas ON entre 2025-12-31 e 2026-11-13; os titulares diferentes e consolidado sem escopo próprio não são tesouraria da emissora.",
+        "origin": "source_research"
+      }
+    ],
+    "source_research": [
+      {
+        "cnpj": "20258278000170",
+        "scenario": "latest",
+        "document_id": "155090",
+        "reference": "2025-12-31",
+        "version": "1",
+        "status": "partial",
+        "checked_at": "2026-11-15T11:28:09.046377+00:00",
+        "findings": "Revisão mensal individual: 0 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+        "missing_information": [
+          {
+            "requirement": "capital_date",
+            "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+          },
+          {
+            "requirement": "events",
+            "needed": "Formulário/livro da própria emissora e quantidades exatas ON entre 2025-12-31 e 2026-11-13; os titulares diferentes e consolidado sem escopo próprio não são tesouraria da emissora."
+          }
+        ],
+        "supporting_sources": [
+          {
+            "cnpj": "20258278000170",
+            "ipe": {
+              "CNPJ_Companhia": "20.258.278/0001-70",
+              "Nome_Companhia": "OUROFINO S.A.",
+              "Codigo_CVM": "23507",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Consolidada",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-09",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "023507IPE011020260164810576-53",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586063&numSequencia=1110769&numVersao=1",
+              "cnpj": "20258278000170"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586063&numSequencia=1110769&numVersao=1",
+            "started_at": "2026-11-15T11:07:38.305550+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586063&numSequencia=1110769&numVersao=1",
+                "status": 200,
+                "bytes": 96435,
+                "file": "docs/evidencias/etapa10/latest/sources/20258278000170_1110769_v1_bfc9891385f4.pdf",
+                "sha256": "bfc9891385f44fb8adf5f910915a6396bbbc7e7589a5fe375cfb94b9847e9bf4",
+                "collected_at": "2026-11-15T11:07:38.887429+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/20258278000170_1110769_v1_bfc9891385f4.pdf",
+            "sha256": "bfc9891385f44fb8adf5f910915a6396bbbc7e7589a5fe375cfb94b9847e9bf4",
+            "status": "retrieved",
+            "pages": 4,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/20258278000170_1110769_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:38.968303+00:00"
+          }
+        ],
+        "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+        "active_market_records_modified": false
+      }
+    ],
+    "quote_date_audit": [
+      {
+        "cnpj": "20258278000170",
+        "class_id": "ON",
+        "ticker": "OFSA3",
+        "requested_date": "2026-11-15",
+        "quote_requested_date": "2026-11-15",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-15T03:03:18.443281+00:00",
+        "collected_at_local": "2026-11-15T00:03:18.443281-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": true,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\5a16dfe37a7df5c2e780cc13284f2b948e9bf7cbcf592bafbee91f2528f913b7_1794711798781457000.json.gz",
+        "snapshot_sha256": "5921da66ccc4370f538d47065d7a4cb12d685d52e0a843f247d1e79be1b0b607",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-15T03:03:18.443281+00:00",
+        "freshness_status": "prior_close_after_refresh",
+        "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+      }
+    ],
+    "market_cap": null,
+    "partial_value": 1457102143.110714,
+    "yield_percent": null,
+    "supplier_estimates": [],
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": []
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false,
+  "stage10_supplementary_research": [
+    {
+      "cnpj": "20258278000170",
+      "name": "OUROFINO S.A.",
+      "run_id": "20261115T034006_58923370",
+      "annual_document": {
+        "CNPJ_CIA": "20258278000170",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "OUROFINO S.A.",
+        "CD_CVM": "023507",
+        "CATEG_DOC": "DFP",
+        "ID_DOC": "155090",
+        "DT_RECEB": "2026-03-05",
+        "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155090",
+        "archive": "dfp_cia_aberta_2025.zip",
+        "selection_issues": [],
+        "cvm_codes_observed": [
+          "023507"
+        ],
+        "exercise": "2025",
+        "older_reference_restatement": false
+      },
+      "fcf": 52597000.0,
+      "requested_date": "2026-11-15",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "OFSA3",
+          "issued": 53949006,
+          "treasury": 181400,
+          "position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false
+        }
+      ],
+      "position_earliest": "2025-12-31",
+      "price_latest": "2026-11-13",
+      "monthly_reference_latest": "2026-10",
+      "monthly_documents": [
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Consolidada",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-09",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE011020260164810576-53",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586063&numSequencia=1110769&numVersao=1",
+          "cnpj": "20258278000170"
+        }
+      ],
+      "event_documents": [
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-04-16",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO",
+          "Especie": "Mapa consolidado de voto a distância",
+          "Assunto": "11. Indicação de candidatos ao conselho fiscal (o acionista poderá indicar tantos candidatos quanto for o número de vagas a serem preenchidas na eleição geral)||Pauta 1- Tomar as contas dos administradores, examinar, discutir e votar as demonstrações financeiras da Companhia referentes ao exercício social encerrado em 31 de dezembro de 2025, incluindo o relat||Pauta 10. Deseja solicitar a instalação do conselho fiscal, nos termos do art. 161 da Lei nº 6.404, de 1976? (Caso o acionista opte por \"não\" ou \"abster-se\", suas ações não serão computadas para fins||Pauta 2- Aprovar o orçamento de capital da Companhia para o exercício social a ser encerrado em 31 de dezembro de 2026, nos termos da Proposta da Administração.||Pauta 3- Aprovar a proposta de destinação do lucro líquido do exercício social encerrado em 31 de dezembro de 2025, incluindo a distribuição de dividendos, nos termos da Proposta da Administração.||Pauta 4- Definir o número de membros do Conselho de Administração da Companhia, nos termos da Proposta de Administração.||Pauta 5. Indicação de todos os nomes que compõem a chapa (Os votos indicados neste campo serão desconsiderados caso o acionista detentor de ações com direito a voto também preencha os campos presentes||Pauta 6. Caso um dos candidatos que compõem a chapa escolhida deixe de integrá-la, os votos correspondentes às suas ações podem continuar sendo conferidos à chapa escolhida?||Pauta 7. Em caso de adoção do processo de eleição por voto múltiplo, os votos correspondentes às suas ações devem ser distribuídos em percentuais igualitários pelos candidatos que você escolheu? [Caso||Pauta 8. Visualização de todos os candidatos para indicação da distribuição do voto múltiplo:||Pauta 9. Deseja requerer a adoção do processo de voto múltiplo para eleição do conselho de administração, nos termos do art. 141 da Lei nº 6.404, de 1976? (Caso o acionista opte por \"não\" ou \"abster-s",
+          "Data_Entrega": "2026-04-15",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE160420260195858370-86",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1505040&numSequencia=1029746&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-04-16",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO",
+          "Especie": "Mapa final de votação detalhado",
+          "Assunto": "11. Indicação de candidatos ao conselho fiscal (o acionista poderá indicar tantos candidatos quanto for o número de vagas a serem preenchidas na eleição geral)||Pauta 1- Tomar as contas dos administradores, examinar, discutir e votar as demonstrações financeiras da Companhia referentes ao exercício social encerrado em 31 de dezembro de 2025, incluindo o relat||Pauta 10. Deseja solicitar a instalação do conselho fiscal, nos termos do art. 161 da Lei nº 6.404, de 1976? (Caso o acionista opte por \"não\" ou \"abster-se\", suas ações não serão computadas para fins||Pauta 2- Aprovar o orçamento de capital da Companhia para o exercício social a ser encerrado em 31 de dezembro de 2026, nos termos da Proposta da Administração.||Pauta 3- Aprovar a proposta de destinação do lucro líquido do exercício social encerrado em 31 de dezembro de 2025, incluindo a distribuição de dividendos, nos termos da Proposta da Administração.||Pauta 4- Definir o número de membros do Conselho de Administração da Companhia, nos termos da Proposta de Administração.||Pauta 5. Indicação de todos os nomes que compõem a chapa (Os votos indicados neste campo serão desconsiderados caso o acionista detentor de ações com direito a voto também preencha os campos presentes||Pauta 6. Caso um dos candidatos que compõem a chapa escolhida deixe de integrá-la, os votos correspondentes às suas ações podem continuar sendo conferidos à chapa escolhida?||Pauta 7. Em caso de adoção do processo de eleição por voto múltiplo, os votos correspondentes às suas ações devem ser distribuídos em percentuais igualitários pelos candidatos que você escolheu? [Caso||Pauta 8. Visualização de todos os candidatos para indicação da distribuição do voto múltiplo:||Pauta 9. Deseja requerer a adoção do processo de voto múltiplo para eleição do conselho de administração, nos termos do art. 141 da Lei nº 6.404, de 1976? (Caso o acionista opte por \"não\" ou \"abster-s",
+          "Data_Entrega": "2026-04-16",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE160420260159089136-15",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1505652&numSequencia=1030358&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-04-16",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Ata",
+          "Assunto": "aprovar a proposta de destinação do lucro líquido do exercício social encerrado em 31 de dezembro de 2025, incluindo a distribuição de dividendos||aprovar o orçamento de capital da Companhia para o exercício social a ser encerrado em 31 de dezembro de 2026||definir o número de membros do Conselho de Administração da Companhia||eleger os membros do Conselho de Administração da Companhia e||eleger os membros do Conselho Fiscal da Companhia e seus suplentes.||fixar a remuneração anual global dos administradores e dos membros do Conselho Fiscal da Companhia para o exercício social a ser encerrado em 31 de dezembro de 2026.||tomar as contas dos administradores, examinar, discutir e votar as demonstrações financeiras da Companhia referentes ao exercício social encerrado em 31 de dezembro de 2025, incluindo o relatório da a",
+          "Data_Entrega": "2026-04-16",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE160420260123770471-10",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1505651&numSequencia=1030357&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-04-16",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Ata",
+          "Assunto": "aprovar a proposta de destinação do lucro líquido do exercício social encerrado em 31 de dezembro de 2025, incluindo a distribuição de dividendos||aprovar o orçamento de capital da Companhia para o exercício social a ser encerrado em 31 de dezembro de 2026||definir o número de membros do Conselho de Administração da Companhia||eleger os membros do Conselho de Administração da Companhia e||eleger os membros do Conselho Fiscal da Companhia e seus suplentes.||fixar a remuneração anual global dos administradores e dos membros do Conselho Fiscal da Companhia para o exercício social a ser encerrado em 31 de dezembro de 2026.||tomar as contas dos administradores, examinar, discutir e votar as demonstrações financeiras da Companhia referentes ao exercício social encerrado em 31 de dezembro de 2025, incluindo o relatório da a",
+          "Data_Entrega": "2026-04-16",
+          "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+          "Protocolo_Entrega": "023507IPE160420260253791825-75",
+          "Versao": "2",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1505790&numSequencia=1030496&numVersao=2",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-04-16",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Edital de Convocação",
+          "Assunto": "aprovar a proposta de destinação do lucro líquido do exercício social encerrado em 31 de dezembro de 2025, incluindo a distribuição de dividendos||aprovar o orçamento de capital da Companhia para o exercício social a ser encerrado em 31 de dezembro de 2026||definir o número de membros do Conselho de Administração da Companhia||Eleição de Membros dos Conselhos de Administração e Fiscal||tomar as contas dos administradores, examinar, discutir e votar as demonstrações financeiras da Companhia referentes ao exercício social encerrado em 31 de dezembro de 2025, incluindo o relatório da a",
+          "Data_Entrega": "2026-03-16",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE160420260135308404-33",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1490673&numSequencia=1015379&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-04-16",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Proposta da Administração",
+          "Assunto": "aprovar a proposta de destinação do lucro líquido do exercício social encerrado em 31 de dezembro de 2025, incluindo a distribuição de dividendos||aprovar o orçamento de capital da Companhia para o exercício social a ser encerrado em 31 de dezembro de 2026||definir o número de membros do Conselho de Administração da Companhia||eleger os membros do Conselho de Administração da Companhia e eleger os membros do Conselho Fiscal da Companhia e seus suplentes.||tomar as contas dos administradores, examinar, discutir e votar as demonstrações financeiras da Companhia referentes ao exercício social encerrado em 31 de dezembro de 2025, incluindo o relatório da a",
+          "Data_Entrega": "2026-03-16",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE160420260196804287-16",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1490672&numSequencia=1015378&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-04-16",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Proposta da Administração",
+          "Assunto": "aprovar a proposta de destinação do lucro líquido do exercício social encerrado em 31 de dezembro de 2025, incluindo a distribuição de dividendos||aprovar o orçamento de capital da Companhia para o exercício social a ser encerrado em 31 de dezembro de 2026||definir o número de membros do Conselho de Administração da Companhia||eleger os membros do Conselho de Administração da Companhia e eleger os membros do Conselho Fiscal da Companhia e seus suplentes.||tomar as contas dos administradores, examinar, discutir e votar as demonstrações financeiras da Companhia referentes ao exercício social encerrado em 31 de dezembro de 2025, incluindo o relatório da a",
+          "Data_Entrega": "2026-03-19",
+          "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+          "Protocolo_Entrega": "023507IPE160420260282922175-86",
+          "Versao": "2",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492678&numSequencia=1017384&numVersao=2",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-04-16",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Proposta da Administração",
+          "Assunto": "aprovar a proposta de destinação do lucro líquido do exercício social encerrado em 31 de dezembro de 2025, incluindo a distribuição de dividendos||aprovar o orçamento de capital da Companhia para o exercício social a ser encerrado em 31 de dezembro de 2026||definir o número de membros do Conselho de Administração da Companhia||eleger os membros do Conselho de Administração da Companhia e eleger os membros do Conselho Fiscal da Companhia e seus suplentes.||tomar as contas dos administradores, examinar, discutir e votar as demonstrações financeiras da Companhia referentes ao exercício social encerrado em 31 de dezembro de 2025, incluindo o relatório da a",
+          "Data_Entrega": "2026-03-26",
+          "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+          "Protocolo_Entrega": "023507IPE160420260397731309-55",
+          "Versao": "3",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1495644&numSequencia=1020350&numVersao=3",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-04-16",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-04-16",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE160420260170238463-62",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1505650&numSequencia=1030356&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-04-16",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-04-16",
+          "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+          "Protocolo_Entrega": "023507IPE160420260259983678-23",
+          "Versao": "2",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1505784&numSequencia=1030490&numVersao=2",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2025-12-31",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Adicionais",
+          "Especie": "Demonstrações Financeiras em Padrões Internacionais",
+          "Assunto": "Demonstrações Financeiras em IFRS (Versões em ingles)",
+          "Data_Entrega": "2026-03-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE311220250150305499-64",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486082&numSequencia=1010788&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-03-31",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Adicionais",
+          "Especie": "Demonstrações Financeiras em Padrões Internacionais",
+          "Assunto": "Demonstrações Financeiras em IFRS - Versões em Inglês",
+          "Data_Entrega": "2026-05-07",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE310320260134676260-24",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1517955&numSequencia=1042661&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-06-30",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Adicionais",
+          "Especie": "Demonstrações Financeiras em Padrões Internacionais",
+          "Assunto": "Demonstrações Financeiras em IFRS - Versões em Inglês",
+          "Data_Entrega": "2026-08-06",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE300620260130293735-89",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1553689&numSequencia=1078395&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-09-30",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Adicionais",
+          "Especie": "Demonstrações Financeiras em Padrões Internacionais",
+          "Assunto": "Demonstrações Financeiras em IFRS - Versões em Inglês",
+          "Data_Entrega": "2026-11-12",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE300920260124161746-64",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588420&numSequencia=1113126&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-03-31",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Especie": "",
+          "Assunto": "Demonstrações Financeiras Intermediárias - 1T26",
+          "Data_Entrega": "2026-05-07",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE310320260100052515-07",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1517952&numSequencia=1042658&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-06-30",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Especie": "",
+          "Assunto": "Demonstrações Financeiras Intermediárias - 2T26",
+          "Data_Entrega": "2026-08-06",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE300620260140298211-96",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1553687&numSequencia=1078393&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-09-30",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Especie": "",
+          "Assunto": "Demonstrações Financeiras Intermediárias - 3T26",
+          "Data_Entrega": "2026-11-12",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE300920260112178395-35",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588421&numSequencia=1113127&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-03-31",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Press-release",
+          "Especie": "",
+          "Assunto": "Demonstrações Financeiras Intermediárias - 1T26",
+          "Data_Entrega": "2026-05-07",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE310320260135630019-66",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1517953&numSequencia=1042659&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2025-12-31",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Relatório Anual",
+          "Especie": "",
+          "Assunto": "Demonstrações Financeiras Anual 2025||Relatório Anual (Português e Ingles)",
+          "Data_Entrega": "2026-03-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE311220250153893474-22",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486085&numSequencia=1010791&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-03-03",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Deliberar sobre as Demonstrações Financeiras, contas dos administradores e o relatório da administração, todos referentes ao exercicio social findo em 31 de dezembro de 2025.",
+          "Data_Entrega": "2026-03-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE030320260189364834-40",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486062&numSequencia=1010768&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-03-16",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "(i) proposta de orçamento  de capital para o exercício social a ser encerrado em 31 de dezembro de 2026|| (v) análise e aprovação dos termos e condições  da proposta da administração da Companhia, a ser submetida à AGOE (\"Proposta da  Administração\")||(ii) proposta  de destinação do lucro líquido do exercício social encerrado em 31 de dezembro de 2025||(iii) proposta de remuneração global dos administradores e dos membros do Conselho  Fiscal da Companhia para o exercício social a ser encerrado em 31 de dezembro de 2026||(iv) convocação da Assembleia Geral Ordinária e Extraordinária da Companhia a ser  realizada em 16 de abril de 2026 (\"AGOE\")||(vi) autorização à administração da Companhia para praticar todos os  atos que se fizerem necessários à consecução das deliberações aprovadas",
+          "Data_Entrega": "2026-03-20",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE160320260175270774-67",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492940&numSequencia=1017646&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-05-05",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "(i) aprovar os montantes para fins do artigo 19, incisos XIII ao XVIII, do Estatuto Social da Companhia||(ii) as demonstrações financeiras individuais e consolidadas da Companhia relativas ao trimestre findo em 31 de março de 2026.",
+          "Data_Entrega": "2026-05-07",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE050520260132508704-69",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1517944&numSequencia=1042650&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-08-04",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "aprovar as demonstrações financeiras individuais e consolidadas da Companhia relativas ao segundo trimestre findo em 30 de junho de 2026 e (ii) as alterações do Código de Conduta da Companhia.",
+          "Data_Entrega": "2026-08-06",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE040820260106087369-59",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1553696&numSequencia=1078402&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-11-10",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "(i) renúncia de membro do Conselho de Administração da Companhia e do Comitê  de Recursos Humanos||(ii) nomeação do conselheiro substituto ao Conselho de Administração e  Comitê de Recursos Humanos e||(iii) aprovar as demonstrações financeiras individuais e  consolidadas da Companhia relativas ao segundo trimestre findo em 30 de setembro de 2026.",
+          "Data_Entrega": "2026-11-12",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE101120260155688334-95",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588480&numSequencia=1113186&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-03-04",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho Fiscal",
+          "Especie": "Ata",
+          "Assunto": "(ii) análise do Relatório da Administração 2025, (iii) apreciação dos temas de competência do Conselho Fiscal que serão deliberados na AGO 2026.||análise das Demonstrações Financeiras individuais e consolidadas relativas ao exercício social findo em 31 de dezembro de 2025 e a emissão do respectivo parecer",
+          "Data_Entrega": "2026-03-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE040320260172560703-23",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1486061&numSequencia=1010767&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-05-06",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho Fiscal",
+          "Especie": "Ata",
+          "Assunto": "(i) análise das Demonstrações Financeiras relativas ao trimestre findo em 31 de março de 2026 e a emissão do respectivo parecer||(ii) eleição do presidente do Conselho Fiscal da Companhia.",
+          "Data_Entrega": "2026-05-07",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE060520260180814661-50",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1517943&numSequencia=1042649&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-08-05",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho Fiscal",
+          "Especie": "Ata",
+          "Assunto": "análise das Demonstrações Financeiras relativas ao trimestre findo em 30 de junho de 2026 e a emissão do respectivo parecer.",
+          "Data_Entrega": "2026-08-06",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE050820260164943982-74",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1553695&numSequencia=1078401&numVersao=1",
+          "cnpj": "20258278000170"
+        },
+        {
+          "CNPJ_Companhia": "20.258.278/0001-70",
+          "Nome_Companhia": "OUROFINO S.A.",
+          "Codigo_CVM": "23507",
+          "Data_Referencia": "2026-11-11",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho Fiscal",
+          "Especie": "Ata",
+          "Assunto": "Análise das Demonstrações Financeiras relativas ao trimestre findo em 30 de  setembro de 2026 e a emissão do respectivo parecer.",
+          "Data_Entrega": "2026-11-12",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "023507IPE111120260124157504-43",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588479&numSequencia=1113185&numVersao=1",
+          "cnpj": "20258278000170"
+        }
+      ],
+      "source_limitation": "Mês do formulário, entrega e aprovação não são data da quantidade. Não se afirma invariância por índice vazio; documentos ainda exigem associação, escopo e vigência.",
+      "active_records_modified": false,
+      "class_audit": [
+        {
+          "class_id": "ON",
+          "ticker": "OFSA3",
+          "annual_selected": {
+            "CNPJ_CIA": "20258278000170",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "OUROFINO S.A.",
+            "CD_CVM": "023507",
+            "CATEG_DOC": "DFP",
+            "ID_DOC": "155090",
+            "DT_RECEB": "2026-03-05",
+            "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155090",
+            "archive": "dfp_cia_aberta_2025.zip",
+            "selection_issues": [],
+            "cvm_codes_observed": [
+              "023507"
+            ],
+            "exercise": "2025",
+            "older_reference_restatement": false
+          },
+          "baseline_issued": 53949006,
+          "baseline_treasury": 181400,
+          "baseline_position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "price": 27.100000381469727,
+          "currency": "BRL",
+          "adjusted": false,
+          "monthly_treasury": null,
+          "monthly_position_date": null,
+          "monthly_source": null,
+          "issued_supported_by_monthly": false,
+          "monthly_covers_original_interval": false,
+          "active_market_records_modified": false,
+          "needed": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Formulário/livro da própria emissora e quantidades exatas ON entre 2025-12-31 e 2026-11-13; os titulares diferentes e consolidado sem escopo próprio não são tesouraria da emissora."
+            }
+          ]
+        }
+      ],
+      "monthly_issuer_forms": 0,
+      "sources": [
+        {
+          "cnpj": "20258278000170",
+          "ipe": {
+            "CNPJ_Companhia": "20.258.278/0001-70",
+            "Nome_Companhia": "OUROFINO S.A.",
+            "Codigo_CVM": "23507",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "023507IPE011020260164810576-53",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586063&numSequencia=1110769&numVersao=1",
+            "cnpj": "20258278000170"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586063&numSequencia=1110769&numVersao=1",
+          "started_at": "2026-11-15T11:07:38.305550+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586063&numSequencia=1110769&numVersao=1",
+              "status": 200,
+              "bytes": 96435,
+              "file": "docs/evidencias/etapa10/latest/sources/20258278000170_1110769_v1_bfc9891385f4.pdf",
+              "sha256": "bfc9891385f44fb8adf5f910915a6396bbbc7e7589a5fe375cfb94b9847e9bf4",
+              "collected_at": "2026-11-15T11:07:38.887429+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/20258278000170_1110769_v1_bfc9891385f4.pdf",
+          "sha256": "bfc9891385f44fb8adf5f910915a6396bbbc7e7589a5fe375cfb94b9847e9bf4",
+          "status": "retrieved",
+          "pages": 4,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/20258278000170_1110769_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:38.968303+00:00"
+        }
+      ],
+      "recent_acts": [],
+      "specific_missing": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Formulário/livro da própria emissora e quantidades exatas ON entre 2025-12-31 e 2026-11-13; os titulares diferentes e consolidado sem escopo próprio não são tesouraria da emissora."
+        }
+      ],
+      "status": "holder_scope_or_position_not_proven",
+      "findings_limit": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "source_attempts_recorded": 1,
+      "scenario": "latest",
+      "binding": {
+        "cnpj": "20258278000170",
+        "document_id": "155090",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Formulário/livro da própria emissora e quantidades exatas ON entre 2025-12-31 e 2026-11-13; os titulares diferentes e consolidado sem escopo próprio não são tesouraria da emissora."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "20258278000170",
+          "ipe": {
+            "CNPJ_Companhia": "20.258.278/0001-70",
+            "Nome_Companhia": "OUROFINO S.A.",
+            "Codigo_CVM": "23507",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "023507IPE011020260164810576-53",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586063&numSequencia=1110769&numVersao=1",
+            "cnpj": "20258278000170"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586063&numSequencia=1110769&numVersao=1",
+          "started_at": "2026-11-15T11:07:38.305550+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586063&numSequencia=1110769&numVersao=1",
+              "status": 200,
+              "bytes": 96435,
+              "file": "docs/evidencias/etapa10/latest/sources/20258278000170_1110769_v1_bfc9891385f4.pdf",
+              "sha256": "bfc9891385f44fb8adf5f910915a6396bbbc7e7589a5fe375cfb94b9847e9bf4",
+              "collected_at": "2026-11-15T11:07:38.887429+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/20258278000170_1110769_v1_bfc9891385f4.pdf",
+          "sha256": "bfc9891385f44fb8adf5f910915a6396bbbc7e7589a5fe375cfb94b9847e9bf4",
+          "status": "retrieved",
+          "pages": 4,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/20258278000170_1110769_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:38.968303+00:00"
+        }
+      ],
+      "finding": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "report_source_sha256": "ef905ae9c57b2695ab3f63c47c1b4cb8ed09b746983fea391cc7b7302e9f6646",
+      "report_supplementary_context_only": true
+    },
+    {
+      "cnpj": "20258278000170",
+      "scenario": "latest",
+      "document_id": "155090",
+      "reference": "2025-12-31",
+      "version": "1",
+      "status": "partial",
+      "checked_at": "2026-11-15T11:28:09.046377+00:00",
+      "findings": "Revisão mensal individual: 0 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Formulário/livro da própria emissora e quantidades exatas ON entre 2025-12-31 e 2026-11-13; os titulares diferentes e consolidado sem escopo próprio não são tesouraria da emissora."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "20258278000170",
+          "ipe": {
+            "CNPJ_Companhia": "20.258.278/0001-70",
+            "Nome_Companhia": "OUROFINO S.A.",
+            "Codigo_CVM": "23507",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "023507IPE011020260164810576-53",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586063&numSequencia=1110769&numVersao=1",
+            "cnpj": "20258278000170"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586063&numSequencia=1110769&numVersao=1",
+          "started_at": "2026-11-15T11:07:38.305550+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586063&numSequencia=1110769&numVersao=1",
+              "status": 200,
+              "bytes": 96435,
+              "file": "docs/evidencias/etapa10/latest/sources/20258278000170_1110769_v1_bfc9891385f4.pdf",
+              "sha256": "bfc9891385f44fb8adf5f910915a6396bbbc7e7589a5fe375cfb94b9847e9bf4",
+              "collected_at": "2026-11-15T11:07:38.887429+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/20258278000170_1110769_v1_bfc9891385f4.pdf",
+          "sha256": "bfc9891385f44fb8adf5f910915a6396bbbc7e7589a5fe375cfb94b9847e9bf4",
+          "status": "retrieved",
+          "pages": 4,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/20258278000170_1110769_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:38.968303+00:00"
+        }
+      ],
+      "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "active_market_records_modified": false,
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json",
+      "report_source_sha256": "a02e177affbd3d402a79134dc9b955b54bb9b43d417d3d97cdad775aa981f35b",
+      "report_supplementary_context_only": true
+    }
+  ],
+  "active_information_missing": [
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Formulário/livro da própria emissora e quantidades exatas ON entre 2025-12-31 e 2026-11-13; os titulares diferentes e consolidado sem escopo próprio não são tesouraria da emissora.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Formulário/livro da própria emissora e quantidades exatas ON entre 2025-12-31 e 2026-11-13; os titulares diferentes e consolidado sem escopo próprio não são tesouraria da emissora.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "code": "eventos_societarios_nao_verificados",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "OFSA3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+    },
+    {
+      "requirement": "capital_date",
+      "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+      "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    },
+    {
+      "requirement": "events",
+      "needed": "Formulário/livro da própria emissora e quantidades exatas ON entre 2025-12-31 e 2026-11-13; os titulares diferentes e consolidado sem escopo próprio não são tesouraria da emissora.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    }
+  ]
+}

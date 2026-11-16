@@ -1,0 +1,83 @@
+{
+  "cnpj": "61088894000108",
+  "name": "CAMBUCI S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "61088894000108",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "CAMBUCI S.A.",
+    "CD_CVM": "002100",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155323",
+    "DT_RECEB": "2026-03-12",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155323",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "002100"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T10:58:55.601621+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155323&numVersao=1&numProtocolo=002100DFP311220250100155323-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T10:58:56.693334+00:00",
+      "status": 200,
+      "bytes": 7334616,
+      "sha256": "894592f3d551e4a7872b525f9eb8b4b9d4d672a22f2e80c2c7003b480b76fd08",
+      "file": "docs/evidencias/etapa10/coverage/annual/raw_61088894000108_155323_attempt1_894592f3d551.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "61088894000108",
+    "cvm": "002100",
+    "document_id": "155323",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjEwMCIsImxhbmd1YWdlIjoicHQtYnIiLCJzdGF0dXMiOnRydWUsInllYXIiOiIyMDI2IiwidHlwZVJlcG9ydCI6IjQifQ==",
+    "status": 200,
+    "file": "docs/evidencias/etapa10/coverage/annual/index_61088894000108_2026.json",
+    "sha256": "371af7f774300674da739f2743a25d5a740004c3e7e2439ed2935dc945390d43"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "002100",
+      "companyName": "CAMBUCI S.A.",
+      "tradingName": "CAMBUCI"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "12/03/2026 19:42:11",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155323",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155323&numVersao=1&numProtocolo=002100DFP311220250100155323-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-12T19:42:11",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "CAMBUCI S.A."
+  },
+  "members": [
+    "002100DFP31-12-2025v1.xml",
+    "155323_002100_15112026075913.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa10/coverage/annual/dfp_61088894000108_155323_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155323&numVersao=1&numProtocolo=002100DFP311220250100155323-62&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "894592f3d551e4a7872b525f9eb8b4b9d4d672a22f2e80c2c7003b480b76fd08",
+  "bytes": 7334616
+}

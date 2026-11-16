@@ -1,0 +1,3420 @@
+{
+  "run_id": "20261115T083740_ebceb69b",
+  "scenario": "latest",
+  "company": {
+    "cnpj": "02351877000152",
+    "cvm": "024910",
+    "name": "LWSA S/A",
+    "sector": "Comunicação e Informática",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "02351877000152",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "LWSA S/A",
+      "CD_CVM": "024910",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155030",
+      "DT_RECEB": "2026-03-03",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155030",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "024910"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 347654000.0,
+      "capex": 122855000.0,
+      "fcf": 224799000.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "347654.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 347654000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-332617.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -332617000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Aquisição de bens para o imobilizado",
+          "raw_value": "-31020.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -31020000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 31020000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "Contas a pagar por aquisição de participação societária",
+          "raw_value": "-227857.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -227857000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.03",
+          "description": "Aumento de capital em controlada",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.04",
+          "description": "Caixa proveniente de empresas incorporadas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Caixa agregado de entidade exige abertura de natureza; nome societário não comprova exclusão do CAPEX",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.05",
+          "description": "Venda de participação societária",
+          "raw_value": "20000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 20000000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.06",
+          "description": "Aquisição e desenvolvimento de ativo intangível",
+          "raw_value": "-91835.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -91835000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 91835000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.07",
+          "description": "Aquisição de controladas, líquidas do caixa adquirido",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.08",
+          "description": "Derivativos pagos e recebidos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.09",
+          "description": "Aplicação Financeira Restrita",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.10",
+          "description": "Recebimento pela venda de bens",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.11",
+          "description": "Ativos financeiros",
+          "raw_value": "-1905.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -1905000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.03.09",
+          "description": "Arrendamentos mercantis",
+          "raw_value": "-25467.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -25467000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente",
+          "economic_decision": "exclude",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "observations": [
+        {
+          "code": "6.02.03",
+          "description": "Aumento de capital em controlada",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional"
+        },
+        {
+          "code": "6.02.04",
+          "description": "Caixa proveniente de empresas incorporadas",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Caixa agregado de entidade exige abertura de natureza; nome societário não comprova exclusão do CAPEX"
+        },
+        {
+          "code": "6.02.07",
+          "description": "Aquisição de controladas, líquidas do caixa adquirido",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.08",
+          "description": "Derivativos pagos e recebidos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.09",
+          "description": "Aplicação Financeira Restrita",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        },
+        {
+          "code": "6.02.10",
+          "description": "Recebimento pela venda de bens",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Receita de alienação não é desembolso de aquisição"
+        }
+      ],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "02.351.877/0001-52",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "LWSA S/A",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "568561350",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "568561350",
+        "QT_ACAO_ORDIN_TESOURO": "18129533",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "18129533"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "partial_value": 1772390466.4879806,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "LWSA3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 158129, referência 2026-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": "568561350",
+          "treasury": "18129533",
+          "quantity_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155030&numVersao=1&numProtocolo=024910DFP311220250100155030-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "quantity_location": "dfp_02351877000152_155030_v1.zip; composição do capital, página física 2",
+          "precision": "exact_override",
+          "unit_evidence": {
+            "method": "native_cvm_xml_pdf_units",
+            "source_document": {
+              "cnpj": "02351877000152",
+              "cvm": "024910",
+              "document_id": "155030",
+              "type": "DFP",
+              "reference": "2025-12-31",
+              "version": "1"
+            },
+            "raw_values": {
+              "QT_ACAO_ORDIN_CAP_INTEGR": "568561350",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "568561350",
+              "QT_ACAO_ORDIN_TESOURO": "18129533",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "18129533"
+            },
+            "provenance": {
+              "package_sha256": "283ad09a32f8cd65b191148747784fcfb30ccad3d3b3df3e467b6faf4010be5b",
+              "xml_member": "024910DFP31-12-2025v1.xml",
+              "xml_sha256": "25ff1795e88adca72c25b854834f57a2b9457657a3fb3796286ec7829fbb5210",
+              "pdf_member": "155030_024910_14112026223823.pdf",
+              "pdf_sha256": "38c622232aa24f4bfb59fb07a79087c1f700db2549ed1bb34165d19fee183330",
+              "pdf_text_sha256": "2d1e6547c72425a5d098e90962522d41685be29fb73fb69cd8b20b1f78e06e5b",
+              "quantity_unit": "unidades",
+              "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>568561350</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>568561350</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>18129533</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>18129533</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+            },
+            "role": "market_capital_position_only",
+            "numerator_changed": false
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "02351877000152",
+              "document_id": "155030",
+              "reference": "2025-12-31",
+              "version": "1",
+              "cvm": "024910",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": "568561350",
+              "treasury": "18129533",
+              "scale": "1",
+              "precision": "exact_override",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "position_basis": "period_end",
+              "capital_document_id": "155030",
+              "capital_document_type": "DFP",
+              "capital_document_version": "1",
+              "source_reference": "2025-12-31",
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155030&numVersao=1&numProtocolo=024910DFP311220250100155030-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+              "location": "dfp_02351877000152_155030_v1.zip; composição do capital, página física 2",
+              "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+              "unit_evidence": {
+                "method": "native_cvm_xml_pdf_units",
+                "source_document": {
+                  "cnpj": "02351877000152",
+                  "cvm": "024910",
+                  "document_id": "155030",
+                  "type": "DFP",
+                  "reference": "2025-12-31",
+                  "version": "1"
+                },
+                "raw_values": {
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "568561350",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "568561350",
+                  "QT_ACAO_ORDIN_TESOURO": "18129533",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "18129533"
+                },
+                "provenance": {
+                  "package_sha256": "283ad09a32f8cd65b191148747784fcfb30ccad3d3b3df3e467b6faf4010be5b",
+                  "xml_member": "024910DFP31-12-2025v1.xml",
+                  "xml_sha256": "25ff1795e88adca72c25b854834f57a2b9457657a3fb3796286ec7829fbb5210",
+                  "pdf_member": "155030_024910_14112026223823.pdf",
+                  "pdf_sha256": "38c622232aa24f4bfb59fb07a79087c1f700db2549ed1bb34165d19fee183330",
+                  "pdf_text_sha256": "2d1e6547c72425a5d098e90962522d41685be29fb73fb69cd8b20b1f78e06e5b",
+                  "quantity_unit": "unidades",
+                  "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>568561350</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>568561350</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>18129533</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>18129533</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+                },
+                "role": "market_capital_position_only",
+                "numerator_changed": false
+              },
+              "ingestion_mode": "automatic_native_cvm_capital",
+              "capital_record_id": "64b649d2519e76570dd1c309ce761390dc016fe9959ef19590cabdffaa9dfc0f"
+            }
+          ],
+          "position_basis": "period_end",
+          "capital_document_id": "155030",
+          "capital_document_type": "DFP",
+          "capital_document_version": "1",
+          "source_reference": "2025-12-31",
+          "position_sources": [
+            {
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155030&numVersao=1&numProtocolo=024910DFP311220250100155030-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+              "location": "dfp_02351877000152_155030_v1.zip; composição do capital, página física 2",
+              "record_id": "64b649d2519e76570dd1c309ce761390dc016fe9959ef19590cabdffaa9dfc0f",
+              "capital_document_id": "155030",
+              "source_reference": "2025-12-31"
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155030&numVersao=1&numProtocolo=024910DFP311220250100155030-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+              "location": "dfp_02351877000152_155030_v1.zip; composição do capital, página física 2",
+              "record_id": "64b649d2519e76570dd1c309ce761390dc016fe9959ef19590cabdffaa9dfc0f",
+              "capital_document_id": "155030",
+              "source_reference": "2025-12-31"
+            }
+          ],
+          "price": 3.2200000286102295,
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/LWSA3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "LWSA3",
+            "symbol": "LWSA3.SA",
+            "date": "2026-11-13",
+            "price": 3.2200000286102295,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-15T03:03:08.241620+00:00",
+            "source": "https://finance.yahoo.com/quote/LWSA3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "3.2200000286102295",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-15",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-16",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "exchange_timezone": "America/Sao_Paulo",
+            "collection_local_date": "2026-11-15",
+            "session_end_at": "2026-11-13T17:00:00-03:00",
+            "session_completed": true,
+            "library_version": "1.8.0",
+            "query_id": "f55834f4f22dd1ad73173155ebee2d5e38df9fc27fab480f61d6f44577780255",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\f55834f4f22dd1ad73173155ebee2d5e38df9fc27fab480f61d6f44577780255_1794711788517388600.json.gz",
+            "snapshot_sha256": "c1a92914ec071f4a036a1ad4f6cae675116535bc083f0478f1da1ce5ecd6e93b",
+            "from_cache": true,
+            "requested_date": "2026-11-15",
+            "valuation_mode": "latest"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [
+            {
+              "ticker": "LWSA3",
+              "symbol": "LWSA3.SA",
+              "date": "2026-11-12",
+              "price": 3.2699999809265137,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:06:10.914559+00:00",
+              "source": "https://finance.yahoo.com/quote/LWSA3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "3.2699999809265137",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "2f345ecccfb8cb0caa806bd4013a435e214d6cbd40db252682c63818a57ddbfa",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\2f345ecccfb8cb0caa806bd4013a435e214d6cbd40db252682c63818a57ddbfa_1794589571381083300.json.gz",
+              "snapshot_sha256": "5ac5c671b92b160d5cf1ad3c5d3b02e022782615566292243553aa7c75bbbeab",
+              "requested_date": "2026-11-13",
+              "valuation_mode": "latest"
+            }
+          ],
+          "yfinance_status": "ok",
+          "outstanding": 550431817,
+          "issued_exact": "568561350",
+          "treasury_exact": "18129533",
+          "outstanding_exact": "550431817",
+          "value": 1772390466.4879806,
+          "value_exact": "1772390466.4879806084720015"
+        }
+      ],
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "warnings": [
+        "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+      ],
+      "evidence": {
+        "cnpj": "02351877000152",
+        "document_id": "155030",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "LWSA3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 158129, referência 2026-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": "568561350",
+            "treasury": "18129533",
+            "quantity_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155030&numVersao=1&numProtocolo=024910DFP311220250100155030-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "quantity_location": "dfp_02351877000152_155030_v1.zip; composição do capital, página física 2",
+            "precision": "exact_override",
+            "unit_evidence": {
+              "method": "native_cvm_xml_pdf_units",
+              "source_document": {
+                "cnpj": "02351877000152",
+                "cvm": "024910",
+                "document_id": "155030",
+                "type": "DFP",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "568561350",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "568561350",
+                "QT_ACAO_ORDIN_TESOURO": "18129533",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "18129533"
+              },
+              "provenance": {
+                "package_sha256": "283ad09a32f8cd65b191148747784fcfb30ccad3d3b3df3e467b6faf4010be5b",
+                "xml_member": "024910DFP31-12-2025v1.xml",
+                "xml_sha256": "25ff1795e88adca72c25b854834f57a2b9457657a3fb3796286ec7829fbb5210",
+                "pdf_member": "155030_024910_14112026223823.pdf",
+                "pdf_sha256": "38c622232aa24f4bfb59fb07a79087c1f700db2549ed1bb34165d19fee183330",
+                "pdf_text_sha256": "2d1e6547c72425a5d098e90962522d41685be29fb73fb69cd8b20b1f78e06e5b",
+                "quantity_unit": "unidades",
+                "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>568561350</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>568561350</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>18129533</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>18129533</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+              },
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "position_records": [
+              {
+                "cnpj": "02351877000152",
+                "document_id": "155030",
+                "reference": "2025-12-31",
+                "version": "1",
+                "cvm": "024910",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "568561350",
+                "treasury": "18129533",
+                "scale": "1",
+                "precision": "exact_override",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "position_basis": "period_end",
+                "capital_document_id": "155030",
+                "capital_document_type": "DFP",
+                "capital_document_version": "1",
+                "source_reference": "2025-12-31",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155030&numVersao=1&numProtocolo=024910DFP311220250100155030-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "location": "dfp_02351877000152_155030_v1.zip; composição do capital, página física 2",
+                "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+                "unit_evidence": {
+                  "method": "native_cvm_xml_pdf_units",
+                  "source_document": {
+                    "cnpj": "02351877000152",
+                    "cvm": "024910",
+                    "document_id": "155030",
+                    "type": "DFP",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "568561350",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "568561350",
+                    "QT_ACAO_ORDIN_TESOURO": "18129533",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "18129533"
+                  },
+                  "provenance": {
+                    "package_sha256": "283ad09a32f8cd65b191148747784fcfb30ccad3d3b3df3e467b6faf4010be5b",
+                    "xml_member": "024910DFP31-12-2025v1.xml",
+                    "xml_sha256": "25ff1795e88adca72c25b854834f57a2b9457657a3fb3796286ec7829fbb5210",
+                    "pdf_member": "155030_024910_14112026223823.pdf",
+                    "pdf_sha256": "38c622232aa24f4bfb59fb07a79087c1f700db2549ed1bb34165d19fee183330",
+                    "pdf_text_sha256": "2d1e6547c72425a5d098e90962522d41685be29fb73fb69cd8b20b1f78e06e5b",
+                    "quantity_unit": "unidades",
+                    "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>568561350</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>568561350</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>18129533</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>18129533</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+                  },
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "ingestion_mode": "automatic_native_cvm_capital",
+                "capital_record_id": "64b649d2519e76570dd1c309ce761390dc016fe9959ef19590cabdffaa9dfc0f"
+              }
+            ],
+            "position_basis": "period_end",
+            "capital_document_id": "155030",
+            "capital_document_type": "DFP",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "position_sources": [
+              {
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155030&numVersao=1&numProtocolo=024910DFP311220250100155030-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "location": "dfp_02351877000152_155030_v1.zip; composição do capital, página física 2",
+                "record_id": "64b649d2519e76570dd1c309ce761390dc016fe9959ef19590cabdffaa9dfc0f",
+                "capital_document_id": "155030",
+                "source_reference": "2025-12-31"
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155030&numVersao=1&numProtocolo=024910DFP311220250100155030-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "location": "dfp_02351877000152_155030_v1.zip; composição do capital, página física 2",
+                "record_id": "64b649d2519e76570dd1c309ce761390dc016fe9959ef19590cabdffaa9dfc0f",
+                "capital_document_id": "155030",
+                "source_reference": "2025-12-31"
+              }
+            ],
+            "price": 3.2200000286102295,
+            "price_date": "2026-11-13",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/LWSA3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "LWSA3",
+              "symbol": "LWSA3.SA",
+              "date": "2026-11-13",
+              "price": 3.2200000286102295,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-15T03:03:08.241620+00:00",
+              "source": "https://finance.yahoo.com/quote/LWSA3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "3.2200000286102295",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-15",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-16",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-15",
+              "session_end_at": "2026-11-13T17:00:00-03:00",
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "f55834f4f22dd1ad73173155ebee2d5e38df9fc27fab480f61d6f44577780255",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\f55834f4f22dd1ad73173155ebee2d5e38df9fc27fab480f61d6f44577780255_1794711788517388600.json.gz",
+              "snapshot_sha256": "c1a92914ec071f4a036a1ad4f6cae675116535bc083f0478f1da1ce5ecd6e93b",
+              "from_cache": true,
+              "requested_date": "2026-11-15",
+              "valuation_mode": "latest"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [
+              {
+                "ticker": "LWSA3",
+                "symbol": "LWSA3.SA",
+                "date": "2026-11-12",
+                "price": 3.2699999809265137,
+                "currency": "BRL",
+                "adjusted": "false",
+                "provider": "yfinance",
+                "collected_at": "2026-11-13T17:06:10.914559+00:00",
+                "source": "https://finance.yahoo.com/quote/LWSA3.SA/history/",
+                "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+                "yahoo_close": "3.2699999809265137",
+                "split_factor_after_quote": "1",
+                "split_reconciliation_complete": true,
+                "adjustment_basis": "reconstructed_trade_date",
+                "events_observed_through": "2026-11-13",
+                "params": {
+                  "start": "2025-12-17",
+                  "end": "2026-11-14",
+                  "interval": "1d",
+                  "auto_adjust": false,
+                  "back_adjust": false,
+                  "actions": true,
+                  "repair": false,
+                  "keepna": true,
+                  "rounding": false,
+                  "prepost": false,
+                  "timeout": 15
+                },
+                "ingestion_mode": "provider",
+                "library_version": "1.8.0",
+                "query_id": "2f345ecccfb8cb0caa806bd4013a435e214d6cbd40db252682c63818a57ddbfa",
+                "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\2f345ecccfb8cb0caa806bd4013a435e214d6cbd40db252682c63818a57ddbfa_1794589571381083300.json.gz",
+                "snapshot_sha256": "5ac5c671b92b160d5cf1ad3c5d3b02e022782615566292243553aa7c75bbbeab",
+                "requested_date": "2026-11-13",
+                "valuation_mode": "latest"
+              }
+            ],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "02351877000152",
+            "document_id": "155030",
+            "reference": "2025-12-31",
+            "version": "1",
+            "cvm": "024910",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "568561350",
+            "treasury": "18129533",
+            "scale": "1",
+            "precision": "exact_override",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "position_basis": "period_end",
+            "capital_document_id": "155030",
+            "capital_document_type": "DFP",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155030&numVersao=1&numProtocolo=024910DFP311220250100155030-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "dfp_02351877000152_155030_v1.zip; composição do capital, página física 2",
+            "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+            "unit_evidence": {
+              "method": "native_cvm_xml_pdf_units",
+              "source_document": {
+                "cnpj": "02351877000152",
+                "cvm": "024910",
+                "document_id": "155030",
+                "type": "DFP",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "568561350",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "568561350",
+                "QT_ACAO_ORDIN_TESOURO": "18129533",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "18129533"
+              },
+              "provenance": {
+                "package_sha256": "283ad09a32f8cd65b191148747784fcfb30ccad3d3b3df3e467b6faf4010be5b",
+                "xml_member": "024910DFP31-12-2025v1.xml",
+                "xml_sha256": "25ff1795e88adca72c25b854834f57a2b9457657a3fb3796286ec7829fbb5210",
+                "pdf_member": "155030_024910_14112026223823.pdf",
+                "pdf_sha256": "38c622232aa24f4bfb59fb07a79087c1f700db2549ed1bb34165d19fee183330",
+                "pdf_text_sha256": "2d1e6547c72425a5d098e90962522d41685be29fb73fb69cd8b20b1f78e06e5b",
+                "quantity_unit": "unidades",
+                "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>568561350</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>568561350</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>18129533</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>18129533</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+              },
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "ingestion_mode": "automatic_native_cvm_capital",
+            "capital_record_id": "64b649d2519e76570dd1c309ce761390dc016fe9959ef19590cabdffaa9dfc0f"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ],
+            "records": [
+              {
+                "cnpj": "02351877000152",
+                "document_id": "155030",
+                "reference": "2025-12-31",
+                "version": "1",
+                "cvm": "024910",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "568561350",
+                "treasury": "18129533",
+                "scale": "1",
+                "precision": "exact_override",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "position_basis": "period_end",
+                "capital_document_id": "155030",
+                "capital_document_type": "DFP",
+                "capital_document_version": "1",
+                "source_reference": "2025-12-31",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155030&numVersao=1&numProtocolo=024910DFP311220250100155030-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "location": "dfp_02351877000152_155030_v1.zip; composição do capital, página física 2",
+                "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+                "unit_evidence": {
+                  "method": "native_cvm_xml_pdf_units",
+                  "source_document": {
+                    "cnpj": "02351877000152",
+                    "cvm": "024910",
+                    "document_id": "155030",
+                    "type": "DFP",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "568561350",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "568561350",
+                    "QT_ACAO_ORDIN_TESOURO": "18129533",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "18129533"
+                  },
+                  "provenance": {
+                    "package_sha256": "283ad09a32f8cd65b191148747784fcfb30ccad3d3b3df3e467b6faf4010be5b",
+                    "xml_member": "024910DFP31-12-2025v1.xml",
+                    "xml_sha256": "25ff1795e88adca72c25b854834f57a2b9457657a3fb3796286ec7829fbb5210",
+                    "pdf_member": "155030_024910_14112026223823.pdf",
+                    "pdf_sha256": "38c622232aa24f4bfb59fb07a79087c1f700db2549ed1bb34165d19fee183330",
+                    "pdf_text_sha256": "2d1e6547c72425a5d098e90962522d41685be29fb73fb69cd8b20b1f78e06e5b",
+                    "quantity_unit": "unidades",
+                    "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>568561350</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>568561350</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>18129533</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>18129533</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+                  },
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "ingestion_mode": "automatic_native_cvm_capital",
+                "capital_record_id": "64b649d2519e76570dd1c309ce761390dc016fe9959ef19590cabdffaa9dfc0f"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "64b649d2519e76570dd1c309ce761390dc016fe9959ef19590cabdffaa9dfc0f"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "latest",
+        "valuation_date": "2026-11-15",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155030&numVersao=1&numProtocolo=024910DFP311220250100155030-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "capital_scale_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155030&numVersao=1&numProtocolo=024910DFP311220250100155030-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "dfp_02351877000152_155030_v1.zip; composição do capital, página física 2",
+            "record_id": "64b649d2519e76570dd1c309ce761390dc016fe9959ef19590cabdffaa9dfc0f"
+          }
+        ],
+        "capital_scale_basis": "documented_sources_agree_on_units",
+        "exact_capital_override": {
+          "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155030&numVersao=1&numProtocolo=024910DFP311220250100155030-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "location": "dfp_02351877000152_155030_v1.zip; composição do capital, página física 2",
+          "reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "568561350",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "568561350",
+            "QT_ACAO_ORDIN_TESOURO": "18129533",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "18129533"
+          }
+        },
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "LWSA3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "LWSA3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price",
+            "verified": false,
+            "mode": "missing",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-31",
+          "2026-11-13"
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "valuation_state": "partial",
+      "reconstruction_state": "complete",
+      "component_coverage": {
+        "expected_classes": 1,
+        "valued_classes": 1,
+        "invalid_component": false
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "capital_reconciliation": {
+        "raw": [
+          {
+            "CNPJ_CIA": "02.351.877/0001-52",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "LWSA S/A",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "568561350",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "568561350",
+            "QT_ACAO_ORDIN_TESOURO": "18129533",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "18129533"
+          }
+        ],
+        "exact_totals": {
+          "ON": [
+            568561350,
+            18129533
+          ],
+          "PN": [
+            0,
+            0
+          ]
+        },
+        "review": {
+          "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155030&numVersao=1&numProtocolo=024910DFP311220250100155030-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "location": "dfp_02351877000152_155030_v1.zip; composição do capital, página física 2",
+          "reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "568561350",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "568561350",
+            "QT_ACAO_ORDIN_TESOURO": "18129533",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "18129533"
+          }
+        }
+      },
+      "partial_value_exact": "1772390466.4879806084720015",
+      "valuation_date": "2026-11-15",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2026-11-13"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "date_audit": [
+        {
+          "cnpj": "02351877000152",
+          "class_id": "ON",
+          "ticker": "LWSA3",
+          "requested_date": "2026-11-15",
+          "quote_requested_date": "2026-11-15",
+          "effective_quote_date": "2026-11-13",
+          "collected_at": "2026-11-15T03:03:08.241620+00:00",
+          "collected_at_local": "2026-11-15T00:03:08.241620-03:00",
+          "collected_after_run_started": false,
+          "provider": "yfinance",
+          "quote_from_cache": true,
+          "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\f55834f4f22dd1ad73173155ebee2d5e38df9fc27fab480f61d6f44577780255_1794711788517388600.json.gz",
+          "snapshot_sha256": "c1a92914ec071f4a036a1ad4f6cae675116535bc083f0478f1da1ce5ecd6e93b",
+          "requested_in_collection": true,
+          "same_collection": true,
+          "latest_attempt_status": "ok",
+          "latest_attempt_collected_at": "2026-11-15T03:03:08.241620+00:00",
+          "freshness_status": "prior_close_after_refresh",
+          "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+        }
+      ],
+      "source_research": [
+        {
+          "cnpj": "02351877000152",
+          "scenario": "latest",
+          "document_id": "155030",
+          "reference": "2025-12-31",
+          "version": "1",
+          "status": "partial",
+          "checked_at": "2026-11-15T11:28:09.040207+00:00",
+          "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+          "missing_information": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 7394011 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ],
+          "supporting_sources": [
+            {
+              "cnpj": "02351877000152",
+              "ipe": {
+                "CNPJ_Companhia": "02.351.877/0001-52",
+                "Nome_Companhia": "LWSA S/A",
+                "Codigo_CVM": "24910",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Consolidada",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-09",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "024910IPE011020260116650567-67",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586397&numSequencia=1111103&numVersao=1",
+                "cnpj": "02351877000152"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586397&numSequencia=1111103&numVersao=1",
+              "started_at": "2026-11-15T11:07:27.296602+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586397&numSequencia=1111103&numVersao=1",
+                  "status": 200,
+                  "bytes": 76358,
+                  "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111103_v1_dd7b9f5213c8.pdf",
+                  "sha256": "dd7b9f5213c8f81ae84bdfe0d0c50cdbfffa3044d641ea99ba37fdd388b17f21",
+                  "collected_at": "2026-11-15T11:07:27.773647+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111103_v1_dd7b9f5213c8.pdf",
+              "sha256": "dd7b9f5213c8f81ae84bdfe0d0c50cdbfffa3044d641ea99ba37fdd388b17f21",
+              "status": "retrieved",
+              "pages": 3,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/02351877000152_1111103_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:27.806706+00:00"
+            },
+            {
+              "cnpj": "02351877000152",
+              "ipe": {
+                "CNPJ_Companhia": "02.351.877/0001-52",
+                "Nome_Companhia": "LWSA S/A",
+                "Codigo_CVM": "24910",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-09",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "024910IPE011020260181513358-12",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586396&numSequencia=1111102&numVersao=1",
+                "cnpj": "02351877000152"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586396&numSequencia=1111102&numVersao=1",
+              "started_at": "2026-11-15T11:07:27.369737+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586396&numSequencia=1111102&numVersao=1",
+                  "status": 200,
+                  "bytes": 93392,
+                  "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111102_v1_be09ad42be0a.pdf",
+                  "sha256": "be09ad42be0ab1a81a3627ae6ca023b74d0ae4b3e61184dffbd6b3f76e63b5a1",
+                  "collected_at": "2026-11-15T11:07:27.828495+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111102_v1_be09ad42be0a.pdf",
+              "sha256": "be09ad42be0ab1a81a3627ae6ca023b74d0ae4b3e61184dffbd6b3f76e63b5a1",
+              "status": "retrieved",
+              "pages": 4,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/02351877000152_1111102_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:27.874361+00:00"
+            }
+          ],
+          "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+          "active_market_records_modified": false
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "LWSA3",
+            "ticker_original": "LWSA3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 158129, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2020-02-04",
+            "DT_CANCEL": "",
+            "DT_REG": "2020-02-04",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2020-02-04"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": null,
+    "valuation_mode": "latest",
+    "scenario": "latest",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [
+      "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+    ],
+    "tickers": [
+      "LWSA3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": null
+  },
+  "requirements": {
+    "cnpj": "02351877000152",
+    "cvm": "024910",
+    "name": "LWSA S/A",
+    "scenario": "latest",
+    "valuation_date": "2026-11-15",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "02351877000152",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "LWSA S/A",
+      "CD_CVM": "024910",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155030",
+      "DT_RECEB": "2026-03-03",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155030",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "024910"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": 347654000.0,
+    "capex": 122855000.0,
+    "fcf": 224799000.0,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": true,
+    "accounting_status": "validated",
+    "accounting_issues": [],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "347654.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 347654000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "-332617.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -332617000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Aquisição de bens para o imobilizado",
+        "raw_value": "-31020.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -31020000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 31020000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.02",
+        "description": "Contas a pagar por aquisição de participação societária",
+        "raw_value": "-227857.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -227857000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.03",
+        "description": "Aumento de capital em controlada",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.04",
+        "description": "Caixa proveniente de empresas incorporadas",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Caixa agregado de entidade exige abertura de natureza; nome societário não comprova exclusão do CAPEX",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.05",
+        "description": "Venda de participação societária",
+        "raw_value": "20000.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 20000000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.06",
+        "description": "Aquisição e desenvolvimento de ativo intangível",
+        "raw_value": "-91835.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -91835000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 91835000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.07",
+        "description": "Aquisição de controladas, líquidas do caixa adquirido",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.08",
+        "description": "Derivativos pagos e recebidos",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.09",
+        "description": "Aplicação Financeira Restrita",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.10",
+        "description": "Recebimento pela venda de bens",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Receita de alienação não é desembolso de aquisição",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.11",
+        "description": "Ativos financeiros",
+        "raw_value": "-1905.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -1905000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.03.09",
+        "description": "Arrendamentos mercantis",
+        "raw_value": "-25467.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -25467000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Arrendamento não incorporado automaticamente",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "LWSA3",
+            "ticker_original": "LWSA3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 158129, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2020-02-04",
+            "DT_CANCEL": "",
+            "DT_REG": "2020-02-04",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2020-02-04"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "events",
+    "valuation_state": "partial",
+    "reconstruction_state": "complete",
+    "component_coverage": {
+      "expected_classes": 1,
+      "valued_classes": 1,
+      "invalid_component": false
+    },
+    "accounting_observations": [
+      {
+        "code": "6.02.03",
+        "description": "Aumento de capital em controlada",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição identifica transferência de caixa restrito ou movimento de capital societário, não aquisição operacional"
+      },
+      {
+        "code": "6.02.04",
+        "description": "Caixa proveniente de empresas incorporadas",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Caixa agregado de entidade exige abertura de natureza; nome societário não comprova exclusão do CAPEX"
+      },
+      {
+        "code": "6.02.07",
+        "description": "Aquisição de controladas, líquidas do caixa adquirido",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.08",
+        "description": "Derivativos pagos e recebidos",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      },
+      {
+        "code": "6.02.09",
+        "description": "Aplicação Financeira Restrita",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      },
+      {
+        "code": "6.02.10",
+        "description": "Recebimento pela venda de bens",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Receita de alienação não é desembolso de aquisição"
+      }
+    ],
+    "accounting_observation_count": 6,
+    "accounting_blocking_item_count": 0,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": true,
+      "identity": true,
+      "quantities": true,
+      "prices": true,
+      "events": false,
+      "capital_date": false
+    },
+    "scale_valid": true,
+    "capital_scale": 1.0,
+    "capital_position_date": "2025-12-31",
+    "capital_valid_to": "2025-12-31",
+    "capital_scale_sources": [
+      {
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155030&numVersao=1&numProtocolo=024910DFP311220250100155030-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "location": "dfp_02351877000152_155030_v1.zip; composição do capital, página física 2",
+        "record_id": "64b649d2519e76570dd1c309ce761390dc016fe9959ef19590cabdffaa9dfc0f"
+      }
+    ],
+    "capital_scale_basis": "documented_sources_agree_on_units",
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "02.351.877/0001-52",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "LWSA S/A",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "568561350",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "568561350",
+        "QT_ACAO_ORDIN_TESOURO": "18129533",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "18129533"
+      }
+    ],
+    "capital_reconciliation": {
+      "raw": [
+        {
+          "CNPJ_CIA": "02.351.877/0001-52",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "LWSA S/A",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "568561350",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "568561350",
+          "QT_ACAO_ORDIN_TESOURO": "18129533",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "18129533"
+        }
+      ],
+      "exact_totals": {
+        "ON": [
+          568561350,
+          18129533
+        ],
+        "PN": [
+          0,
+          0
+        ]
+      },
+      "review": {
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155030&numVersao=1&numProtocolo=024910DFP311220250100155030-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "location": "dfp_02351877000152_155030_v1.zip; composição do capital, página física 2",
+        "reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "568561350",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "568561350",
+          "QT_ACAO_ORDIN_TESOURO": "18129533",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "18129533"
+        }
+      }
+    },
+    "assets": [
+      {
+        "cnpj": "02351877000152",
+        "cvm": "024910",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "LWSA3",
+        "ticker_original": "LWSA3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "147625",
+        "source_reference": "2025-01-01",
+        "source_version": "1",
+        "source_trading_from": "2020-02-06",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 147625, referência 2025-01-01, versão 1",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "02351877000152",
+        "cvm": "024910",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "LWSA3",
+        "ticker_original": "LWSA3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "158129",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2020-02-06",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 158129, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "02351877000152",
+        "cvm": "024910",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "LWSA3",
+        "ticker_original": "LWSA3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "158129",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2020-02-06",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 158129, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "LWSA3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "identity_conflict": false,
+        "issued": "568561350",
+        "issued_exact": "568561350",
+        "treasury": "18129533",
+        "treasury_exact": "18129533",
+        "outstanding": 550431817,
+        "outstanding_exact": "550431817",
+        "precision": "exact_override",
+        "quantity_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155030&numVersao=1&numProtocolo=024910DFP311220250100155030-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "quantity_location": "dfp_02351877000152_155030_v1.zip; composição do capital, página física 2",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "position_basis": "period_end",
+        "position_time": null,
+        "position_timezone": null,
+        "price": 3.2200000286102295,
+        "price_date": "2026-11-13",
+        "price_provider": "yfinance",
+        "price_source": "https://finance.yahoo.com/quote/LWSA3.SA/history/",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": "1772390466.4879806084720015",
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": "2026-11-15",
+        "quote_collected_at": "2026-11-15T03:03:08.241620+00:00",
+        "adjustment_basis": "reconstructed_trade_date",
+        "unit_evidence": {
+          "method": "native_cvm_xml_pdf_units",
+          "source_document": {
+            "cnpj": "02351877000152",
+            "cvm": "024910",
+            "document_id": "155030",
+            "type": "DFP",
+            "reference": "2025-12-31",
+            "version": "1"
+          },
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "568561350",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "568561350",
+            "QT_ACAO_ORDIN_TESOURO": "18129533",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "18129533"
+          },
+          "provenance": {
+            "package_sha256": "283ad09a32f8cd65b191148747784fcfb30ccad3d3b3df3e467b6faf4010be5b",
+            "xml_member": "024910DFP31-12-2025v1.xml",
+            "xml_sha256": "25ff1795e88adca72c25b854834f57a2b9457657a3fb3796286ec7829fbb5210",
+            "pdf_member": "155030_024910_14112026223823.pdf",
+            "pdf_sha256": "38c622232aa24f4bfb59fb07a79087c1f700db2549ed1bb34165d19fee183330",
+            "pdf_text_sha256": "2d1e6547c72425a5d098e90962522d41685be29fb73fb69cd8b20b1f78e06e5b",
+            "quantity_unit": "unidades",
+            "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>568561350</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>568561350</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>18129533</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>18129533</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+          },
+          "role": "market_capital_position_only",
+          "numerator_changed": false
+        },
+        "position_records": [
+          {
+            "cnpj": "02351877000152",
+            "document_id": "155030",
+            "reference": "2025-12-31",
+            "version": "1",
+            "cvm": "024910",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "568561350",
+            "treasury": "18129533",
+            "scale": "1",
+            "precision": "exact_override",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "position_basis": "period_end",
+            "capital_document_id": "155030",
+            "capital_document_type": "DFP",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155030&numVersao=1&numProtocolo=024910DFP311220250100155030-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "dfp_02351877000152_155030_v1.zip; composição do capital, página física 2",
+            "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+            "unit_evidence": {
+              "method": "native_cvm_xml_pdf_units",
+              "source_document": {
+                "cnpj": "02351877000152",
+                "cvm": "024910",
+                "document_id": "155030",
+                "type": "DFP",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "568561350",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "568561350",
+                "QT_ACAO_ORDIN_TESOURO": "18129533",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "18129533"
+              },
+              "provenance": {
+                "package_sha256": "283ad09a32f8cd65b191148747784fcfb30ccad3d3b3df3e467b6faf4010be5b",
+                "xml_member": "024910DFP31-12-2025v1.xml",
+                "xml_sha256": "25ff1795e88adca72c25b854834f57a2b9457657a3fb3796286ec7829fbb5210",
+                "pdf_member": "155030_024910_14112026223823.pdf",
+                "pdf_sha256": "38c622232aa24f4bfb59fb07a79087c1f700db2549ed1bb34165d19fee183330",
+                "pdf_text_sha256": "2d1e6547c72425a5d098e90962522d41685be29fb73fb69cd8b20b1f78e06e5b",
+                "quantity_unit": "unidades",
+                "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>568561350</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>568561350</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>18129533</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>18129533</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+              },
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "ingestion_mode": "automatic_native_cvm_capital",
+            "capital_record_id": "64b649d2519e76570dd1c309ce761390dc016fe9959ef19590cabdffaa9dfc0f"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": "2025-12-31",
+        "capital_document_id": "155030",
+        "capital_document_type": "DFP",
+        "capital_document_version": "1",
+        "position_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155030&numVersao=1&numProtocolo=024910DFP311220250100155030-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "dfp_02351877000152_155030_v1.zip; composição do capital, página física 2",
+            "record_id": "64b649d2519e76570dd1c309ce761390dc016fe9959ef19590cabdffaa9dfc0f",
+            "capital_document_id": "155030",
+            "source_reference": "2025-12-31"
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155030&numVersao=1&numProtocolo=024910DFP311220250100155030-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "dfp_02351877000152_155030_v1.zip; composição do capital, página física 2",
+            "record_id": "64b649d2519e76570dd1c309ce761390dc016fe9959ef19590cabdffaa9dfc0f",
+            "capital_document_id": "155030",
+            "source_reference": "2025-12-31"
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": "ok"
+      }
+    ],
+    "quote_dates": [
+      "2026-11-13"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [],
+    "events": {
+      "verified": false,
+      "reason": null,
+      "source": null,
+      "interval": null,
+      "required_interval": [
+        "2025-12-31",
+        "2026-11-13"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "LWSA3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "LWSA3",
+          "from_date": "2025-12-31",
+          "to_date": "2026-11-13",
+          "quote_date_basis": "class_price",
+          "verified": false,
+          "mode": "missing",
+          "reviews": [],
+          "capital_invariance_verified": false,
+          "capital_invariance_reviews": []
+        }
+      ],
+      "location": null,
+      "reviews": []
+    },
+    "missing_evidence": [
+      {
+        "requirement": "events",
+        "code": "eventos_societarios_nao_verificados",
+        "class_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "LWSA3",
+            "position_date": "2025-12-31",
+            "quote_date": "2026-11-13",
+            "required_interval": [
+              "2025-12-31",
+              "2026-11-13"
+            ],
+            "direction": "forward",
+            "needs_reconciliation": true
+          }
+        ],
+        "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+      },
+      {
+        "requirement": "capital_date",
+        "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+        "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+      },
+      {
+        "requirement": "capital_date",
+        "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+        "origin": "source_research"
+      },
+      {
+        "requirement": "events",
+        "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 7394011 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+        "origin": "source_research"
+      }
+    ],
+    "source_research": [
+      {
+        "cnpj": "02351877000152",
+        "scenario": "latest",
+        "document_id": "155030",
+        "reference": "2025-12-31",
+        "version": "1",
+        "status": "partial",
+        "checked_at": "2026-11-15T11:28:09.040207+00:00",
+        "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+        "missing_information": [
+          {
+            "requirement": "capital_date",
+            "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+          },
+          {
+            "requirement": "events",
+            "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 7394011 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+          }
+        ],
+        "supporting_sources": [
+          {
+            "cnpj": "02351877000152",
+            "ipe": {
+              "CNPJ_Companhia": "02.351.877/0001-52",
+              "Nome_Companhia": "LWSA S/A",
+              "Codigo_CVM": "24910",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Consolidada",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-09",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "024910IPE011020260116650567-67",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586397&numSequencia=1111103&numVersao=1",
+              "cnpj": "02351877000152"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586397&numSequencia=1111103&numVersao=1",
+            "started_at": "2026-11-15T11:07:27.296602+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586397&numSequencia=1111103&numVersao=1",
+                "status": 200,
+                "bytes": 76358,
+                "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111103_v1_dd7b9f5213c8.pdf",
+                "sha256": "dd7b9f5213c8f81ae84bdfe0d0c50cdbfffa3044d641ea99ba37fdd388b17f21",
+                "collected_at": "2026-11-15T11:07:27.773647+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111103_v1_dd7b9f5213c8.pdf",
+            "sha256": "dd7b9f5213c8f81ae84bdfe0d0c50cdbfffa3044d641ea99ba37fdd388b17f21",
+            "status": "retrieved",
+            "pages": 3,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/02351877000152_1111103_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:27.806706+00:00"
+          },
+          {
+            "cnpj": "02351877000152",
+            "ipe": {
+              "CNPJ_Companhia": "02.351.877/0001-52",
+              "Nome_Companhia": "LWSA S/A",
+              "Codigo_CVM": "24910",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-09",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "024910IPE011020260181513358-12",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586396&numSequencia=1111102&numVersao=1",
+              "cnpj": "02351877000152"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586396&numSequencia=1111102&numVersao=1",
+            "started_at": "2026-11-15T11:07:27.369737+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586396&numSequencia=1111102&numVersao=1",
+                "status": 200,
+                "bytes": 93392,
+                "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111102_v1_be09ad42be0a.pdf",
+                "sha256": "be09ad42be0ab1a81a3627ae6ca023b74d0ae4b3e61184dffbd6b3f76e63b5a1",
+                "collected_at": "2026-11-15T11:07:27.828495+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111102_v1_be09ad42be0a.pdf",
+            "sha256": "be09ad42be0ab1a81a3627ae6ca023b74d0ae4b3e61184dffbd6b3f76e63b5a1",
+            "status": "retrieved",
+            "pages": 4,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/02351877000152_1111102_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:27.874361+00:00"
+          }
+        ],
+        "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+        "active_market_records_modified": false
+      }
+    ],
+    "quote_date_audit": [
+      {
+        "cnpj": "02351877000152",
+        "class_id": "ON",
+        "ticker": "LWSA3",
+        "requested_date": "2026-11-15",
+        "quote_requested_date": "2026-11-15",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-15T03:03:08.241620+00:00",
+        "collected_at_local": "2026-11-15T00:03:08.241620-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": true,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\f55834f4f22dd1ad73173155ebee2d5e38df9fc27fab480f61d6f44577780255_1794711788517388600.json.gz",
+        "snapshot_sha256": "c1a92914ec071f4a036a1ad4f6cae675116535bc083f0478f1da1ce5ecd6e93b",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-15T03:03:08.241620+00:00",
+        "freshness_status": "prior_close_after_refresh",
+        "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+      }
+    ],
+    "market_cap": null,
+    "partial_value": 1772390466.4879806,
+    "yield_percent": null,
+    "supplier_estimates": [],
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [
+      "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+    ]
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false,
+  "stage10_supplementary_research": [
+    {
+      "cnpj": "02351877000152",
+      "name": "LWSA S/A",
+      "run_id": "20261115T034006_58923370",
+      "annual_document": {
+        "CNPJ_CIA": "02351877000152",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "LWSA S/A",
+        "CD_CVM": "024910",
+        "CATEG_DOC": "DFP",
+        "ID_DOC": "155030",
+        "DT_RECEB": "2026-03-03",
+        "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155030",
+        "archive": "dfp_cia_aberta_2025.zip",
+        "selection_issues": [],
+        "cvm_codes_observed": [
+          "024910"
+        ],
+        "exercise": "2025",
+        "older_reference_restatement": false
+      },
+      "fcf": 224799000.0,
+      "requested_date": "2026-11-15",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "LWSA3",
+          "issued": "568561350",
+          "treasury": "18129533",
+          "position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false
+        }
+      ],
+      "position_earliest": "2025-12-31",
+      "price_latest": "2026-11-13",
+      "monthly_reference_latest": "2026-10",
+      "monthly_documents": [
+        {
+          "CNPJ_Companhia": "02.351.877/0001-52",
+          "Nome_Companhia": "LWSA S/A",
+          "Codigo_CVM": "24910",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Consolidada",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-09",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024910IPE011020260116650567-67",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586397&numSequencia=1111103&numVersao=1",
+          "cnpj": "02351877000152"
+        },
+        {
+          "CNPJ_Companhia": "02.351.877/0001-52",
+          "Nome_Companhia": "LWSA S/A",
+          "Codigo_CVM": "24910",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-09",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024910IPE011020260181513358-12",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586396&numSequencia=1111102&numVersao=1",
+          "cnpj": "02351877000152"
+        }
+      ],
+      "event_documents": [
+        {
+          "CNPJ_Companhia": "02.351.877/0001-52",
+          "Nome_Companhia": "LWSA S/A",
+          "Codigo_CVM": "24910",
+          "Data_Referencia": "2026-04-30",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Ata",
+          "Assunto": "Apreciação das contas da administração e das Demonstrações Financeiras da Companhia referentes ao exercício social encerrado em 31 de dezembro de 2025||Aprovação da alteração do caput do artigo 5º do Estatuto Social da Companhia e sua consolidação||Aprovação da remuneração global dos administradores para o exercício social a ser encerrado em 31 de dezembro de 2026, conforme Proposta da Administração.||Aprovação de todos e quaisquer atos necessários ao cumprimento das deliberações tomadas na AGOE.||Aprovação e consignação da destinação do resultado relativo ao exercício social encerrado em 31 de dezembro de 2025, conforme Proposta da Administração.||Deseja solicitar a instalação do conselho fiscal, nos termos do art. 161 da Lei das Sociedades por Ações?",
+          "Data_Entrega": "2026-04-30",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024910IPE300420260150634147-24",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1512818&numSequencia=1037524&numVersao=1",
+          "cnpj": "02351877000152"
+        },
+        {
+          "CNPJ_Companhia": "02.351.877/0001-52",
+          "Nome_Companhia": "LWSA S/A",
+          "Codigo_CVM": "24910",
+          "Data_Referencia": "2026-04-30",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Edital de Convocação",
+          "Assunto": "Apreciação do relatório da administração, das contas da administração e das Demonstrações  Financeiras da Companhia referentes ao exercício social encerrado em 31 de dezembro de 2025||Aprovação da alteração do caput do artigo 5º do Estatuto Social da Companhia||Aprovação da remuneração global dos administradores para o exercício social a ser encerrado  em 31 de dezembro de 2026||Aprovação de todos e quaisquer atos necessários ao cumprimento das deliberações tomadas na  AGOE.||Aprovação e consignação da destinação do resultado relativo ao exercício social encerrado  em 31 de dezembro de 2025.",
+          "Data_Entrega": "2026-03-31",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024910IPE300420260159644200-10",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1499115&numSequencia=1023821&numVersao=1",
+          "cnpj": "02351877000152"
+        },
+        {
+          "CNPJ_Companhia": "02.351.877/0001-52",
+          "Nome_Companhia": "LWSA S/A",
+          "Codigo_CVM": "24910",
+          "Data_Referencia": "2026-04-30",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Proposta da Administração",
+          "Assunto": "Apreciação das DFs referente ao exercício social de 31/12/2025||Aprovação da alteração do caput do artigo 5º do Estatuto Social da Companhia||Aprovação da remuneração global dos administradores para o exercício social a ser  encerrado em 31 de dezembro de 2026.||Aprovação de todos e quaisquer atos necessários ao cumprimento das deliberações tomadas  na AGOE.||Aprovação e consignação da destinação do resultado relativo ao exercício social encerrado  em 31 de dezembro de 2025.",
+          "Data_Entrega": "2026-03-31",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024910IPE300420260124154420-12",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1499101&numSequencia=1023807&numVersao=1",
+          "cnpj": "02351877000152"
+        },
+        {
+          "CNPJ_Companhia": "02.351.877/0001-52",
+          "Nome_Companhia": "LWSA S/A",
+          "Codigo_CVM": "24910",
+          "Data_Referencia": "2026-08-13",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-08-13",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024910IPE130820260167116018-71",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1557347&numSequencia=1082053&numVersao=1",
+          "cnpj": "02351877000152"
+        },
+        {
+          "CNPJ_Companhia": "02.351.877/0001-52",
+          "Nome_Companhia": "LWSA S/A",
+          "Codigo_CVM": "24910",
+          "Data_Referencia": "2026-08-18",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-08-18",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024910IPE180820260111334491-80",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1559107&numSequencia=1083813&numVersao=1",
+          "cnpj": "02351877000152"
+        },
+        {
+          "CNPJ_Companhia": "02.351.877/0001-52",
+          "Nome_Companhia": "LWSA S/A",
+          "Codigo_CVM": "24910",
+          "Data_Referencia": "2026-02-06",
+          "Categoria": "Fato Relevante",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "Redução de Capital - Encerramento do Prazo de Oposição de Credores",
+          "Data_Entrega": "2026-02-06",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024910IPE060220260129659525-87",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1474458&numSequencia=999164&numVersao=1",
+          "cnpj": "02351877000152"
+        },
+        {
+          "CNPJ_Companhia": "02.351.877/0001-52",
+          "Nome_Companhia": "LWSA S/A",
+          "Codigo_CVM": "24910",
+          "Data_Referencia": "2026-08-13",
+          "Categoria": "Fato Relevante",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "5 Programa de Recompra e Cancelamento de Ações em Tesouraria",
+          "Data_Entrega": "2026-08-13",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024910IPE130820260158615104-02",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1557292&numSequencia=1081998&numVersao=1",
+          "cnpj": "02351877000152"
+        },
+        {
+          "CNPJ_Companhia": "02.351.877/0001-52",
+          "Nome_Companhia": "LWSA S/A",
+          "Codigo_CVM": "24910",
+          "Data_Referencia": "2026-05-07",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Aprovação das Demonstrações Contábeis do 1T26||Autorização para divulgação do primeiro ITR/26",
+          "Data_Entrega": "2026-05-07",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024910IPE070520260177957294-46",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1518210&numSequencia=1042916&numVersao=1",
+          "cnpj": "02351877000152"
+        },
+        {
+          "CNPJ_Companhia": "02.351.877/0001-52",
+          "Nome_Companhia": "LWSA S/A",
+          "Codigo_CVM": "24910",
+          "Data_Referencia": "2026-08-13",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "5 Programa de Recompra e Cancelamento de Ações",
+          "Data_Entrega": "2026-08-13",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024910IPE130820260117834533-27",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1557294&numSequencia=1082000&numVersao=1",
+          "cnpj": "02351877000152"
+        },
+        {
+          "CNPJ_Companhia": "02.351.877/0001-52",
+          "Nome_Companhia": "LWSA S/A",
+          "Codigo_CVM": "24910",
+          "Data_Referencia": "2026-08-13",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Distribuição de Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-08-13",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024910IPE130820260128565333-46",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1557348&numSequencia=1082054&numVersao=1",
+          "cnpj": "02351877000152"
+        },
+        {
+          "CNPJ_Companhia": "02.351.877/0001-52",
+          "Nome_Companhia": "LWSA S/A",
+          "Codigo_CVM": "24910",
+          "Data_Referencia": "2026-08-18",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Distribuição de Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-08-18",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "024910IPE180820260178132478-76",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1559129&numSequencia=1083835&numVersao=1",
+          "cnpj": "02351877000152"
+        }
+      ],
+      "source_limitation": "Mês do formulário, entrega e aprovação não são data da quantidade. Não se afirma invariância por índice vazio; documentos ainda exigem associação, escopo e vigência.",
+      "active_records_modified": false,
+      "class_audit": [
+        {
+          "class_id": "ON",
+          "ticker": "LWSA3",
+          "annual_selected": {
+            "CNPJ_CIA": "02351877000152",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "LWSA S/A",
+            "CD_CVM": "024910",
+            "CATEG_DOC": "DFP",
+            "ID_DOC": "155030",
+            "DT_RECEB": "2026-03-03",
+            "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155030",
+            "archive": "dfp_cia_aberta_2025.zip",
+            "selection_issues": [],
+            "cvm_codes_observed": [
+              "024910"
+            ],
+            "exercise": "2025",
+            "older_reference_restatement": false
+          },
+          "baseline_issued": "568561350",
+          "baseline_treasury": "18129533",
+          "baseline_position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "price": 3.2200000286102295,
+          "currency": "BRL",
+          "adjusted": false,
+          "monthly_treasury": 7394011,
+          "monthly_position_date": "2026-10-31",
+          "monthly_source": {
+            "cnpj": "02351877000152",
+            "ipe": {
+              "CNPJ_Companhia": "02.351.877/0001-52",
+              "Nome_Companhia": "LWSA S/A",
+              "Codigo_CVM": "24910",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-09",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "024910IPE011020260181513358-12",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586396&numSequencia=1111102&numVersao=1",
+              "cnpj": "02351877000152"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586396&numSequencia=1111102&numVersao=1",
+            "started_at": "2026-11-15T11:07:27.369737+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586396&numSequencia=1111102&numVersao=1",
+                "status": 200,
+                "bytes": 93392,
+                "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111102_v1_be09ad42be0a.pdf",
+                "sha256": "be09ad42be0ab1a81a3627ae6ca023b74d0ae4b3e61184dffbd6b3f76e63b5a1",
+                "collected_at": "2026-11-15T11:07:27.828495+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111102_v1_be09ad42be0a.pdf",
+            "sha256": "be09ad42be0ab1a81a3627ae6ca023b74d0ae4b3e61184dffbd6b3f76e63b5a1",
+            "status": "retrieved",
+            "pages": 4,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/02351877000152_1111102_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:27.874361+00:00"
+          },
+          "issued_supported_by_monthly": false,
+          "monthly_covers_original_interval": false,
+          "active_market_records_modified": false,
+          "needed": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 7394011 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ]
+        }
+      ],
+      "monthly_issuer_forms": 1,
+      "sources": [
+        {
+          "cnpj": "02351877000152",
+          "ipe": {
+            "CNPJ_Companhia": "02.351.877/0001-52",
+            "Nome_Companhia": "LWSA S/A",
+            "Codigo_CVM": "24910",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "024910IPE011020260116650567-67",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586397&numSequencia=1111103&numVersao=1",
+            "cnpj": "02351877000152"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586397&numSequencia=1111103&numVersao=1",
+          "started_at": "2026-11-15T11:07:27.296602+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586397&numSequencia=1111103&numVersao=1",
+              "status": 200,
+              "bytes": 76358,
+              "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111103_v1_dd7b9f5213c8.pdf",
+              "sha256": "dd7b9f5213c8f81ae84bdfe0d0c50cdbfffa3044d641ea99ba37fdd388b17f21",
+              "collected_at": "2026-11-15T11:07:27.773647+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111103_v1_dd7b9f5213c8.pdf",
+          "sha256": "dd7b9f5213c8f81ae84bdfe0d0c50cdbfffa3044d641ea99ba37fdd388b17f21",
+          "status": "retrieved",
+          "pages": 3,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02351877000152_1111103_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:27.806706+00:00"
+        },
+        {
+          "cnpj": "02351877000152",
+          "ipe": {
+            "CNPJ_Companhia": "02.351.877/0001-52",
+            "Nome_Companhia": "LWSA S/A",
+            "Codigo_CVM": "24910",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "024910IPE011020260181513358-12",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586396&numSequencia=1111102&numVersao=1",
+            "cnpj": "02351877000152"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586396&numSequencia=1111102&numVersao=1",
+          "started_at": "2026-11-15T11:07:27.369737+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586396&numSequencia=1111102&numVersao=1",
+              "status": 200,
+              "bytes": 93392,
+              "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111102_v1_be09ad42be0a.pdf",
+              "sha256": "be09ad42be0ab1a81a3627ae6ca023b74d0ae4b3e61184dffbd6b3f76e63b5a1",
+              "collected_at": "2026-11-15T11:07:27.828495+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111102_v1_be09ad42be0a.pdf",
+          "sha256": "be09ad42be0ab1a81a3627ae6ca023b74d0ae4b3e61184dffbd6b3f76e63b5a1",
+          "status": "retrieved",
+          "pages": 4,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02351877000152_1111102_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:27.874361+00:00"
+        }
+      ],
+      "recent_acts": [],
+      "specific_missing": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 7394011 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "status": "partial_monthly_treasury",
+      "findings_limit": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "source_attempts_recorded": 2,
+      "scenario": "latest",
+      "binding": {
+        "cnpj": "02351877000152",
+        "document_id": "155030",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 7394011 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "02351877000152",
+          "ipe": {
+            "CNPJ_Companhia": "02.351.877/0001-52",
+            "Nome_Companhia": "LWSA S/A",
+            "Codigo_CVM": "24910",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "024910IPE011020260116650567-67",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586397&numSequencia=1111103&numVersao=1",
+            "cnpj": "02351877000152"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586397&numSequencia=1111103&numVersao=1",
+          "started_at": "2026-11-15T11:07:27.296602+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586397&numSequencia=1111103&numVersao=1",
+              "status": 200,
+              "bytes": 76358,
+              "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111103_v1_dd7b9f5213c8.pdf",
+              "sha256": "dd7b9f5213c8f81ae84bdfe0d0c50cdbfffa3044d641ea99ba37fdd388b17f21",
+              "collected_at": "2026-11-15T11:07:27.773647+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111103_v1_dd7b9f5213c8.pdf",
+          "sha256": "dd7b9f5213c8f81ae84bdfe0d0c50cdbfffa3044d641ea99ba37fdd388b17f21",
+          "status": "retrieved",
+          "pages": 3,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02351877000152_1111103_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:27.806706+00:00"
+        },
+        {
+          "cnpj": "02351877000152",
+          "ipe": {
+            "CNPJ_Companhia": "02.351.877/0001-52",
+            "Nome_Companhia": "LWSA S/A",
+            "Codigo_CVM": "24910",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "024910IPE011020260181513358-12",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586396&numSequencia=1111102&numVersao=1",
+            "cnpj": "02351877000152"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586396&numSequencia=1111102&numVersao=1",
+          "started_at": "2026-11-15T11:07:27.369737+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586396&numSequencia=1111102&numVersao=1",
+              "status": 200,
+              "bytes": 93392,
+              "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111102_v1_be09ad42be0a.pdf",
+              "sha256": "be09ad42be0ab1a81a3627ae6ca023b74d0ae4b3e61184dffbd6b3f76e63b5a1",
+              "collected_at": "2026-11-15T11:07:27.828495+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111102_v1_be09ad42be0a.pdf",
+          "sha256": "be09ad42be0ab1a81a3627ae6ca023b74d0ae4b3e61184dffbd6b3f76e63b5a1",
+          "status": "retrieved",
+          "pages": 4,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02351877000152_1111102_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:27.874361+00:00"
+        }
+      ],
+      "finding": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "report_source_sha256": "ef905ae9c57b2695ab3f63c47c1b4cb8ed09b746983fea391cc7b7302e9f6646",
+      "report_supplementary_context_only": true
+    },
+    {
+      "cnpj": "02351877000152",
+      "scenario": "latest",
+      "document_id": "155030",
+      "reference": "2025-12-31",
+      "version": "1",
+      "status": "partial",
+      "checked_at": "2026-11-15T11:28:09.040207+00:00",
+      "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 7394011 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "02351877000152",
+          "ipe": {
+            "CNPJ_Companhia": "02.351.877/0001-52",
+            "Nome_Companhia": "LWSA S/A",
+            "Codigo_CVM": "24910",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "024910IPE011020260116650567-67",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586397&numSequencia=1111103&numVersao=1",
+            "cnpj": "02351877000152"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586397&numSequencia=1111103&numVersao=1",
+          "started_at": "2026-11-15T11:07:27.296602+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586397&numSequencia=1111103&numVersao=1",
+              "status": 200,
+              "bytes": 76358,
+              "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111103_v1_dd7b9f5213c8.pdf",
+              "sha256": "dd7b9f5213c8f81ae84bdfe0d0c50cdbfffa3044d641ea99ba37fdd388b17f21",
+              "collected_at": "2026-11-15T11:07:27.773647+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111103_v1_dd7b9f5213c8.pdf",
+          "sha256": "dd7b9f5213c8f81ae84bdfe0d0c50cdbfffa3044d641ea99ba37fdd388b17f21",
+          "status": "retrieved",
+          "pages": 3,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02351877000152_1111103_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:27.806706+00:00"
+        },
+        {
+          "cnpj": "02351877000152",
+          "ipe": {
+            "CNPJ_Companhia": "02.351.877/0001-52",
+            "Nome_Companhia": "LWSA S/A",
+            "Codigo_CVM": "24910",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "024910IPE011020260181513358-12",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586396&numSequencia=1111102&numVersao=1",
+            "cnpj": "02351877000152"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586396&numSequencia=1111102&numVersao=1",
+          "started_at": "2026-11-15T11:07:27.369737+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586396&numSequencia=1111102&numVersao=1",
+              "status": 200,
+              "bytes": 93392,
+              "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111102_v1_be09ad42be0a.pdf",
+              "sha256": "be09ad42be0ab1a81a3627ae6ca023b74d0ae4b3e61184dffbd6b3f76e63b5a1",
+              "collected_at": "2026-11-15T11:07:27.828495+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02351877000152_1111102_v1_be09ad42be0a.pdf",
+          "sha256": "be09ad42be0ab1a81a3627ae6ca023b74d0ae4b3e61184dffbd6b3f76e63b5a1",
+          "status": "retrieved",
+          "pages": 4,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02351877000152_1111102_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:27.874361+00:00"
+        }
+      ],
+      "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "active_market_records_modified": false,
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json",
+      "report_source_sha256": "a02e177affbd3d402a79134dc9b955b54bb9b43d417d3d97cdad775aa981f35b",
+      "report_supplementary_context_only": true
+    }
+  ],
+  "active_information_missing": [
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 7394011 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 7394011 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "code": "eventos_societarios_nao_verificados",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "LWSA3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+    },
+    {
+      "requirement": "capital_date",
+      "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+      "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 7394011 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    }
+  ]
+}

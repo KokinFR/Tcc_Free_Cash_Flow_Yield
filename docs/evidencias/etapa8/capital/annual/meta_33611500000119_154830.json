@@ -1,0 +1,83 @@
+{
+  "cnpj": "33611500000119",
+  "name": "GERDAU S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "33611500000119",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "GERDAU S.A.",
+    "CD_CVM": "003980",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "154830",
+    "DT_RECEB": "2026-02-23",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154830",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "003980"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:11:58.313423+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154830&numVersao=1&numProtocolo=003980DFP311220250100154830-77&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:11:59.206207+00:00",
+      "status": 200,
+      "bytes": 8628231,
+      "sha256": "9531cc0ec3f1705fd670f7d2ee7876bfc03ce2f846e422bb4e4536a7cd812752",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_33611500000119_154830_attempt1_9531cc0ec3f1.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "33611500000119",
+    "cvm": "003980",
+    "document_id": "154830",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMzk4MCIsImxhbmd1YWdlIjoicHQtYnIiLCJzdGF0dXMiOnRydWUsInllYXIiOiIyMDI2IiwidHlwZVJlcG9ydCI6IjQifQ==",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_33611500000119_2026.json",
+    "sha256": "d9e4423f8e79bc3ccb6becc98e6d1afe7b2caca0f434ed47e2989113f48c9d35"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "003980",
+      "companyName": "GERDAU S.A.",
+      "tradingName": "GERDAU"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "23/02/2026 18:02:30",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=154830",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154830&numVersao=1&numProtocolo=003980DFP311220250100154830-77&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-02-23T18:02:30",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "GERDAU S.A."
+  },
+  "members": [
+    "003980DFP31-12-2025v1.xml",
+    "154830_003980_14112026231215.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_33611500000119_154830_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154830&numVersao=1&numProtocolo=003980DFP311220250100154830-77&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "9531cc0ec3f1705fd670f7d2ee7876bfc03ce2f846e422bb4e4536a7cd812752",
+  "bytes": 8628231
+}

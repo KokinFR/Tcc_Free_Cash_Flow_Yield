@@ -1,0 +1,70 @@
+{
+  "cnpj": "92665611000177",
+  "name": "DIMED S.A. DISTRIBUIDORA DE MEDICAMENTOS",
+  "annual_document": {
+    "CNPJ_CIA": "92665611000177",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "DIMED S.A. DISTRIBUIDORA DE MEDICAMENTOS",
+    "CD_CVM": "009342",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155509",
+    "DT_RECEB": "2026-03-19",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155509",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "009342"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "requested_date": "2026-11-14",
+  "collected_at": "2026-11-15T02:22:59.072269+00:00",
+  "role": "market_capital_position_only",
+  "numerator_changed": false,
+  "temporal_transport_proven": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiOTM0MiIsImxhbmd1YWdlIjoicHQtYnIiLCJzdGF0dXMiOnRydWUsInllYXIiOiIyMDI2IiwidHlwZVJlcG9ydCI6IjMifQ==",
+    "file": "docs/evidencias/etapa8/capital/latest_itr/index_92665611000177_2026-11-14.json",
+    "sha256": "71325060b50d424acc36464dc5199674a2b5fed51e18fff51a52da9611b5b624"
+  },
+  "expected": {
+    "cnpj": "92665611000177",
+    "cvm": "009342",
+    "document_id": "162073",
+    "type": "ITR",
+    "reference": "2026-09-30",
+    "version": "1"
+  },
+  "filing": {
+    "company": {
+      "codeCVM": "009342",
+      "companyName": "DIMED S.A. DISTRIBUIDORA DE MEDICAMENTOS",
+      "tradingName": "DIMED"
+    },
+    "dateReference": "30/09/2026",
+    "delivery": "Apresentação",
+    "deliveryDate": "05/11/2026 18:52:16",
+    "status": "Ativo",
+    "category": "ITR-Informações Trimestrais",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=162073",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162073&numVersao=1&numProtocolo=009342ITR300920260100162073-72&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-11-05T18:52:16",
+    "dateTimeReference": "2026-09-30T00:00:00",
+    "tradingName": "DIMED S.A. DISTRIBUIDORA DE MEDICAMENTOS"
+  },
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162073&numVersao=1&numProtocolo=009342ITR300920260100162073-72&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+  "path": "docs/evidencias/etapa8/capital/latest_itr/itr_92665611000177_162073_v1_3cfcdf299053.zip",
+  "sha256": "3cfcdf2990531d5209bec5a1a128bc2548428412c3b2c17d24165de99dbfef88",
+  "bytes": 4247,
+  "http_status": 200,
+  "status": "source_unavailable",
+  "issue": "resposta_nao_e_pacote_nativo_zip"
+}

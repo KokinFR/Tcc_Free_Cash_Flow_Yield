@@ -1,0 +1,45 @@
+{
+  "cnpj": "00336701000104",
+  "ipe": {
+    "CNPJ_Companhia": "00.336.701/0001-04",
+    "Nome_Companhia": "TELEC. BRASILEIRAS S.A. - TELEBRÁS",
+    "Codigo_CVM": "11258",
+    "Data_Referencia": "2026-11-13",
+    "Categoria": "Fato Relevante",
+    "Tipo": "",
+    "Especie": "",
+    "Assunto": "Publicação de Decreto que autoriza aumento de capital",
+    "Data_Entrega": "2026-11-13",
+    "Tipo_Apresentacao": "AP - Apresentação",
+    "Protocolo_Entrega": "011258IPE131120260120039394-76",
+    "Versao": "1",
+    "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1589338&numSequencia=1114044&numVersao=1",
+    "cnpj": "00336701000104"
+  },
+  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1589338&numSequencia=1114044&numVersao=1",
+  "started_at": "2026-11-15T11:14:53.339491+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1589338&numSequencia=1114044&numVersao=1",
+      "status": 200,
+      "bytes": 86534,
+      "file": "docs/evidencias/etapa10/latest/sources/00336701000104_1114044_v1_03a014162f88.response",
+      "sha256": "03a014162f88a8534ba3bf3848f6a69894148a5a15320bdbba3678d742c7140d",
+      "collected_at": "2026-11-15T11:14:54.581743+00:00"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1589338&numSequencia=1114044&numVersao=1",
+      "status": 200,
+      "bytes": 1743879,
+      "file": "docs/evidencias/etapa10/latest/sources/00336701000104_1114044_v1_a5ceb070105a.pdf",
+      "sha256": "a5ceb070105aa95df86100579ec5c3b72c16edd727e0361026922d9335667af1",
+      "collected_at": "2026-11-15T11:14:56.392420+00:00"
+    }
+  ],
+  "file": "docs/evidencias/etapa10/latest/sources/00336701000104_1114044_v1_a5ceb070105a.pdf",
+  "sha256": "a5ceb070105aa95df86100579ec5c3b72c16edd727e0361026922d9335667af1",
+  "status": "retrieved",
+  "pages": 1,
+  "extracted_pages": "docs/evidencias/etapa10/latest/sources/00336701000104_1114044_v1_pages.json",
+  "finished_at": "2026-11-15T11:14:56.412474+00:00"
+}

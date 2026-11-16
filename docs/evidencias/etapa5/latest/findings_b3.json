@@ -1,0 +1,4650 @@
+[
+  {
+    "cnpj": "00336701000104",
+    "name": "TELEC BRASILEIRAS S.A. TELEBRAS",
+    "cvm": "011258",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMTEyNTgiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "11258",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:51.637519+00:00",
+        "file": "b3_00336701000104_detail.json",
+        "status": 200,
+        "bytes": 782,
+        "sha256": "2a5d1fc2e9947a19c681edaac7d51ef617da4cb7fcb7cf2c95437915699f468c"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlRFTEIiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "TELB",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:52.052116+00:00",
+        "file": "b3_00336701000104_supplement.json",
+        "status": 200,
+        "bytes": 6214,
+        "sha256": "9a5c83ad47467b08aa12a830d4a0585d6d253dd5853d2aa88595a7f90edd4a54"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMTEyNTgiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "11258",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:52.260099+00:00",
+        "file": "b3_00336701000104_financial.json",
+        "status": 200,
+        "bytes": 2909,
+        "sha256": "805d90c06d3a90344f1d8a3498dd5dfc73b16b7fba487a8066c4cc03c5be66b0"
+      }
+    ],
+    "b3_issuer": "TELB",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "83.575.912",
+      "numberPreferredShares": "18.407.491",
+      "totalNumberShares": "101.983.403"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRTELBACNOR2",
+          "factor": "0,10000000000",
+          "approvedOn": "02/03/2016",
+          "isinCode": "BRTELBACNOR2",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "01/04/2016",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTELBACNPR9",
+          "factor": "0,10000000000",
+          "approvedOn": "02/03/2016",
+          "isinCode": "BRTELBACNPR9",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "01/04/2016",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTMCPACNOR4",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNOR2",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTSPPACNOR3",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNOR2",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTLPPACNOR8",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNOR2",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTELBACNOR2",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNOR2",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BREBTPACNOR3",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNOR2",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTCSLACNOR0",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNOR2",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTCOCACNOR8",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNOR2",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTCSPACNOR1",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNOR2",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTLCPACNOR6",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNOR2",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTNEPACNOR8",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNOR2",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTNCPACNOR2",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNOR2",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTNLPACNOR3",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNOR2",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTSEPACNOR7",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNOR2",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTMCPACNPR1",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNPR9",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTSPPACNPR0",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNPR9",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTLPPACNPR5",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNPR9",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTELBACNPR9",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNPR9",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BREBTPACNPR0",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNPR9",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTCSLACNPR7",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNPR9",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTCOCACNPR5",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNPR9",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTCSPACNPR8",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNPR9",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTLCPACNPR3",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNPR9",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTNEPACNPR5",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNPR9",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTNCPACNPR9",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNPR9",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTNLPACNPR0",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNPR9",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTSEPACNPR4",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/1998",
+          "isinCode": "BRTELBACNPR9",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "18/09/1998",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTELBACNOR2",
+          "factor": "100,00000000000",
+          "approvedOn": "23/03/1990",
+          "isinCode": "BRTELBACPOR7",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "11/06/1990",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTELBACNPR9",
+          "factor": "100,00000000000",
+          "approvedOn": "23/03/1990",
+          "isinCode": "BRTELBACPPR4",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "11/06/1990",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": [
+        {
+          "assetIssued": "BRTELBACNOR2",
+          "percentage": "8,95954188602",
+          "priceUnit": "15,83388257000",
+          "tradingPeriod": "14/05/2025 a 10/06/2025",
+          "subscriptionDate": "13/06/2025",
+          "approvedOn": "08/05/2025",
+          "isinCode": "BRTELBACNOR2",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "13/05/2025",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRTELBACNOR2",
+          "percentage": "8,95954188602",
+          "priceUnit": "15,83388257000",
+          "tradingPeriod": "14/05/2025 a 10/06/2025",
+          "subscriptionDate": "13/06/2025",
+          "approvedOn": "08/05/2025",
+          "isinCode": "BRTELBACNPR9",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "13/05/2025",
+          "remarks": ""
+        }
+      ]
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "25/09/2025",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "83.575.912"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "18.407.491"
+        },
+        {
+          "describle": "Total",
+          "value": "101.983.403"
+        }
+      ]
+    },
+    "shareholder_information_received": "29/09/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,00",
+        "pn": "0,00",
+        "total": "0,00"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "00864214000106",
+    "name": "ENERGISA S.A.",
+    "cvm": "015253",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMTUyNTMiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "15253",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:51.638209+00:00",
+        "file": "b3_00864214000106_detail.json",
+        "status": 200,
+        "bytes": 895,
+        "sha256": "35395ce836f585ede92da983b24588c3945d7385adae7d979499a93a873f8a4f"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkVOR0kiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "ENGI",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:52.057462+00:00",
+        "file": "b3_00864214000106_supplement.json",
+        "status": 200,
+        "bytes": 3542,
+        "sha256": "51065ee893113a78000ba31e05e3c717c942d50182bda79ca9dc136c904c4acb"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMTUyNTMiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "15253",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:52.259298+00:00",
+        "file": "b3_00864214000106_financial.json",
+        "status": 200,
+        "bytes": 6741,
+        "sha256": "229c6b7d2ef6f5c6029cdba16d27352dcf0b183b5664fb4035868b005b8900b5"
+      }
+    ],
+    "b3_issuer": "ENGI",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "975.954.372",
+      "numberPreferredShares": "1.542.412.758",
+      "totalNumberShares": "2.518.367.130"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRENGIACNOR0",
+          "factor": "10,00000000000",
+          "approvedOn": "19/11/2025",
+          "isinCode": "BRENGIACNOR0",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "27/11/2025",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRENGIACNPR7",
+          "factor": "10,00000000000",
+          "approvedOn": "19/11/2025",
+          "isinCode": "BRENGIACNPR7",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "27/11/2025",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRENGICDAM16",
+          "factor": "10,00000000000",
+          "approvedOn": "19/11/2025",
+          "isinCode": "BRENGICDAM16",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "27/11/2025",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRENGIACNOR0",
+          "factor": "400,00000000000",
+          "approvedOn": "21/10/2009",
+          "isinCode": "BRENGIACNOR0",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "21/10/2009",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRENGIACNPR7",
+          "factor": "400,00000000000",
+          "approvedOn": "21/10/2009",
+          "isinCode": "BRENGIACNPR7",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "21/10/2009",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": [
+        {
+          "assetIssued": "BRENGIACNOR0",
+          "percentage": "5,00000000000",
+          "priceUnit": "6,70000000000",
+          "tradingPeriod": "14/11/2018 a 06/12/2018",
+          "subscriptionDate": "13/12/2018",
+          "approvedOn": "08/11/2018",
+          "isinCode": "BRENGIACNOR0",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "13/11/2018",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRENGIACNPR7",
+          "percentage": "5,00000000000",
+          "priceUnit": "6,70000000000",
+          "tradingPeriod": "14/11/2018 a 06/12/2018",
+          "subscriptionDate": "13/12/2018",
+          "approvedOn": "08/11/2018",
+          "isinCode": "BRENGIACNPR7",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "13/11/2018",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRENGICDAM16",
+          "percentage": "5,00000000000",
+          "priceUnit": "33,50000000000",
+          "tradingPeriod": "14/11/2018 a 06/12/2018",
+          "subscriptionDate": "13/12/2018",
+          "approvedOn": "08/11/2018",
+          "isinCode": "BRENGICDAM16",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "13/11/2018",
+          "remarks": ""
+        }
+      ]
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "19/11/2025",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "975.954.372"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "1.542.412.758"
+        },
+        {
+          "describle": "Total",
+          "value": "2.518.367.130"
+        }
+      ]
+    },
+    "shareholder_information_received": "30/10/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,06",
+        "pn": "0,16",
+        "total": "0,12"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "02193750000152",
+    "name": "DEXXOS PARTICIPAÇÕES S.A.",
+    "cvm": "016632",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMTY2MzIiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "16632",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:51.638707+00:00",
+        "file": "b3_02193750000152_detail.json",
+        "status": 200,
+        "bytes": 748,
+        "sha256": "a6af5d1e483c88bf5feebfd0794ed746eba6bf858d9c2b53bb8360e2d41ab128"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkRFWFAiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "DEXP",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:52.057897+00:00",
+        "file": "b3_02193750000152_supplement.json",
+        "status": 200,
+        "bytes": 1601,
+        "sha256": "274807c859973b74b50e2353638f6c88578f4504e5f2144b8b941091cb13c01f"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMTY2MzIiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "16632",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:52.295566+00:00",
+        "file": "b3_02193750000152_financial.json",
+        "status": 200,
+        "bytes": 6564,
+        "sha256": "cfba9263693303ac522742b9e8bf32e16ad43abb9c1f53a8ec5b13b6ce32185e"
+      }
+    ],
+    "b3_issuer": "DEXP",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "116.481.187",
+      "numberPreferredShares": "5.933.280",
+      "totalNumberShares": "122.414.467"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRDEXPACNOR1",
+          "factor": "12,49999900000",
+          "approvedOn": "11/12/2025",
+          "isinCode": "BRDEXPACNOR1",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "19/12/2025",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRDEXPACNPR8",
+          "factor": "12,49999900000",
+          "approvedOn": "11/12/2025",
+          "isinCode": "BRDEXPACNPR8",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "19/12/2025",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRDEXPACNOR1",
+          "factor": "200,00000000000",
+          "approvedOn": "11/08/2021",
+          "isinCode": "BRDEXPACNOR1",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "11/08/2021",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRDEXPACNPR8",
+          "factor": "200,00000000000",
+          "approvedOn": "11/08/2021",
+          "isinCode": "BRDEXPACNPR8",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "11/08/2021",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": []
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "22/10/2026",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "116.481.187"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "5.933.280"
+        },
+        {
+          "describle": "Total",
+          "value": "122.414.467"
+        }
+      ]
+    },
+    "shareholder_information_received": "06/11/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "2,18",
+        "pn": "3,35",
+        "total": "2,23"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "03342704000130",
+    "name": "PETRORECÔNCAVO S.A.",
+    "cvm": "025780",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMjU3ODAiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "25780",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:51.639178+00:00",
+        "file": "b3_03342704000130_detail.json",
+        "status": 200,
+        "bytes": 742,
+        "sha256": "ca20173011b1d94353c0e8c1c610211b7aa9b059c4f3e3c6404aa82433a18673"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlJFQ1YiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "RECV",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:52.050365+00:00",
+        "file": "b3_03342704000130_supplement.json",
+        "status": 200,
+        "bytes": 1556,
+        "sha256": "bbd06b2fab7da6e3fce177439d6cff33b28b6c722a78140011acd34979adb440"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMjU3ODAiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "25780",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:52.267467+00:00",
+        "file": "b3_03342704000130_financial.json",
+        "status": 200,
+        "bytes": 5290,
+        "sha256": "816410a932ebf5b8927f7e21a6d3d4b7c129a5af908ba3bcc02a4ec591f89492"
+      }
+    ],
+    "b3_issuer": "RECV",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "293.482.126",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "293.482.126"
+    },
+    "capital_events": {
+      "stockDividends": [],
+      "subscriptions": []
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "27/05/2026",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "293.482.126"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "293.482.126"
+        }
+      ]
+    },
+    "shareholder_information_received": "11/11/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,00",
+        "pn": "0,00",
+        "total": "0,00"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "03378521000175",
+    "name": "LIGHT S.A.",
+    "cvm": "019879",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMTk4NzkiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "19879",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:52.453123+00:00",
+        "file": "b3_03378521000175_detail.json",
+        "status": 200,
+        "bytes": 704,
+        "sha256": "06d6c3cc9a8b651c02324e989bbc56636f21a0d5390e5703459e0d6e0bf66065"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkxJR1QiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "LIGT",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:52.654001+00:00",
+        "file": "b3_03378521000175_supplement.json",
+        "status": 200,
+        "bytes": 1046,
+        "sha256": "8221035b498de38d898dffaad729255d670fe1691441a1862fe1907adfb1cf58"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMTk4NzkiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "19879",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:52.872563+00:00",
+        "file": "b3_03378521000175_financial.json",
+        "status": 200,
+        "bytes": 4836,
+        "sha256": "e935d76d150b62a3ce8334e49efe70a708e57d5b729e115101bd798f1aa0666d"
+      }
+    ],
+    "b3_issuer": "LIGT",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "1.610.682.667",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "1.610.682.667"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRLIGTACNOR2",
+          "factor": "9.900,00000000000",
+          "approvedOn": "29/04/2021",
+          "isinCode": "BRLIGTACNOR2",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "25/06/2021",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRLIGTACNOR2",
+          "factor": "0,01000000000",
+          "approvedOn": "29/04/2021",
+          "isinCode": "BRLIGTACNOR2",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "25/06/2021",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": [
+        {
+          "assetIssued": "BRLIGTACNOR2",
+          "percentage": "64,01029662900",
+          "priceUnit": "6,29000000000",
+          "tradingPeriod": "20/05/2026 a 15/06/2026",
+          "subscriptionDate": "18/06/2026",
+          "approvedOn": "19/05/2026",
+          "isinCode": "BRLIGTACNOR2",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "19/05/2026",
+          "remarks": ""
+        }
+      ]
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "20/08/2026",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "1.610.682.667"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "1.610.682.667"
+        }
+      ]
+    },
+    "shareholder_information_received": "05/10/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,00",
+        "pn": "0,00",
+        "total": "0,00"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "03467321000199",
+    "name": "ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A",
+    "cvm": "014605",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMTQ2MDUiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "14605",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:52.462346+00:00",
+        "file": "b3_03467321000199_detail.json",
+        "status": 200,
+        "bytes": 771,
+        "sha256": "63194aa586b1750144efb7f448143d874bffd353bccb94c9407b734e626acefe"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkVOTVQiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "ENMT",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:52.674055+00:00",
+        "file": "b3_03467321000199_supplement.json",
+        "status": 200,
+        "bytes": 1481,
+        "sha256": "0fea019c8384f66fc68333828eb33b48517083254e5d93f56443cda141b3f985"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMTQ2MDUiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "14605",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:52.878722+00:00",
+        "file": "b3_03467321000199_financial.json",
+        "status": 200,
+        "bytes": 2928,
+        "sha256": "67803f1c0c5383c7b82e2e6ff610bd6ef2025cea63b74708b1e56065340a0639"
+      }
+    ],
+    "b3_issuer": "ENMT",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "75.529.774",
+      "numberPreferredShares": "143.412.165",
+      "totalNumberShares": "218.941.939"
+    },
+    "capital_events": {
+      "stockDividends": [],
+      "subscriptions": [
+        {
+          "assetIssued": "BRENMTACNOR5",
+          "percentage": "3,00000000000",
+          "priceUnit": "26,95000000000",
+          "tradingPeriod": "19/03/2020 a 14/04/2020",
+          "subscriptionDate": "17/04/2020",
+          "approvedOn": "12/03/2020",
+          "isinCode": "BRENMTACNOR5",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "17/03/2020",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRENMTACNPR2",
+          "percentage": "3,00000000000",
+          "priceUnit": "26,95000000000",
+          "tradingPeriod": "19/03/2020 a 14/04/2020",
+          "subscriptionDate": "17/04/2020",
+          "approvedOn": "12/03/2020",
+          "isinCode": "BRENMTACNPR2",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "17/03/2020",
+          "remarks": ""
+        }
+      ]
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "28/04/2025",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "75.529.774"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "143.412.165"
+        },
+        {
+          "describle": "Total",
+          "value": "218.941.939"
+        }
+      ]
+    },
+    "shareholder_information_received": "01/10/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,00",
+        "pn": "0,00",
+        "total": "0,00"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "04913711000108",
+    "name": "BCO ESTADO DO PARA S.A.",
+    "cvm": "001171",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMTE3MSIsImxhbmd1YWdlIjoicHQtYnIifQ==",
+        "payload": {
+          "codeCVM": "1171",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:52.478014+00:00",
+        "file": "b3_04913711000108_detail.json",
+        "status": 200,
+        "bytes": 831,
+        "sha256": "f9f6eecad388c0d5426a7875aaa676897f44be996125d2522562e3a67f9e67b5"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkJQQVIiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "BPAR",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:52.663636+00:00",
+        "file": "b3_04913711000108_supplement.json",
+        "status": 200,
+        "bytes": 1727,
+        "sha256": "dc9f4e8a690016f3c595cc1a2963e471f3920ff15899b8c15e751798b55f3447"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMTE3MSIsImxhbmd1YWdlIjoicHQtYnIifQ==",
+        "payload": {
+          "codeCVM": "1171",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:52.872156+00:00",
+        "file": "b3_04913711000108_financial.json",
+        "status": 200,
+        "bytes": 2482,
+        "sha256": "46272817e37eeb171081b87a14ab85e73cc4eaf98e6a4973c38a73a2e30f4805"
+      }
+    ],
+    "b3_issuer": "BPAR",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "9.521.649",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "9.521.649"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRBPARACNOR5",
+          "factor": "0,00100000000",
+          "approvedOn": "30/06/2008",
+          "isinCode": "BRBPARACNOR5",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "29/01/2009",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRBPARACNOR5",
+          "factor": "2.900,00000000000",
+          "approvedOn": "27/02/1987",
+          "isinCode": "BRBPARACNOR5",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "27/02/1987",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": [
+        {
+          "assetIssued": "BRBPARACNOR5",
+          "percentage": "727,58301820800",
+          "priceUnit": "28,14500000000",
+          "tradingPeriod": "04/01/1999 a 19/01/1999",
+          "subscriptionDate": "27/01/1999",
+          "approvedOn": "26/12/1998",
+          "isinCode": "BRBPARACNOR5",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "30/12/1998",
+          "remarks": ""
+        }
+      ]
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "02/12/2024",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "9.521.649"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "9.521.649"
+        }
+      ]
+    },
+    "shareholder_information_received": "16/07/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,00",
+        "pn": "0,00",
+        "total": "0,00"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "07206816000115",
+    "name": "M.DIAS BRANCO S.A. IND COM DE ALIMENTOS",
+    "cvm": "020338",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMjAzMzgiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "20338",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:52.490336+00:00",
+        "file": "b3_07206816000115_detail.json",
+        "status": 200,
+        "bytes": 906,
+        "sha256": "1c54c6074ac1ba0a54b82e81f3ff4c3b368e5b1c08a807438b2fa10ad42410e6"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6Ik1ESUEiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "MDIA",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:52.690305+00:00",
+        "file": "b3_07206816000115_supplement.json",
+        "status": 200,
+        "bytes": 3503,
+        "sha256": "22bba1b121ff7339a1806cefd56e4d11f0b121abe843baf916cef950778680ca"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMjAzMzgiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "20338",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:52.918499+00:00",
+        "file": "b3_07206816000115_financial.json",
+        "status": 200,
+        "bytes": 4756,
+        "sha256": "8ab0fb41b7467853ae909d54e83d28faf399e20b9f449466020cb6792dd48d91"
+      }
+    ],
+    "b3_issuer": "MDIA",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "339.000.000",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "339.000.000"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRMDIAACNOR7",
+          "factor": "200,00000000000",
+          "approvedOn": "17/04/2017",
+          "isinCode": "BRMDIAACNOR7",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "13/04/2017",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": []
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "26/03/2021",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "339.000.000"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "339.000.000"
+        }
+      ]
+    },
+    "shareholder_information_received": "26/06/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "1,07",
+        "pn": "0,00",
+        "total": "1,07"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "08312229000173",
+    "name": "EZ TEC EMPREEND. E PARTICIPACOES S.A.",
+    "cvm": "020770",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMjA3NzAiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "20770",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:53.068158+00:00",
+        "file": "b3_08312229000173_detail.json",
+        "status": 200,
+        "bytes": 873,
+        "sha256": "f23e75912129fc77a334f88f059b8741e56f1d902123ff20b24f4337baf496be"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkVaVEMiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "EZTC",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:53.272303+00:00",
+        "file": "b3_08312229000173_supplement.json",
+        "status": 200,
+        "bytes": 1740,
+        "sha256": "b3726cedf5832fac0f66b2064095fccea583cc7ff5821fbd814650b7d36228b2"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMjA3NzAiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "20770",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:53.488028+00:00",
+        "file": "b3_08312229000173_financial.json",
+        "status": 200,
+        "bytes": 8192,
+        "sha256": "e63c9137d3b1499fa23adfc0369e18363a09d95615da62e685c70a4b41b57e2d"
+      }
+    ],
+    "b3_issuer": "EZTC",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "277.359.027",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "277.359.027"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BREZTCACNOR0",
+          "factor": "27,15559101600",
+          "approvedOn": "04/12/2025",
+          "isinCode": "BREZTCACNOR0",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "09/12/2025",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": []
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "11/06/2026",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "277.359.027"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "277.359.027"
+        }
+      ]
+    },
+    "shareholder_information_received": "17/06/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,00",
+        "pn": "0,00",
+        "total": "0,00"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "08534605000174",
+    "name": "RENOVA ENERGIA S.A.",
+    "cvm": "021636",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMjE2MzYiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "21636",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:53.068830+00:00",
+        "file": "b3_08534605000174_detail.json",
+        "status": 200,
+        "bytes": 769,
+        "sha256": "6c0d27800714c75db549c464d77ee0b825abe09a4a90e763f3a96c3d716faaea"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlJORVciLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "RNEW",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:53.273876+00:00",
+        "file": "b3_08534605000174_supplement.json",
+        "status": 200,
+        "bytes": 1533,
+        "sha256": "f12bc373b686684b0e16f90f9cf6f9c1a154bfaad7a111a1d68ff48221105c55"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMjE2MzYiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "21636",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:53.482516+00:00",
+        "file": "b3_08534605000174_financial.json",
+        "status": 200,
+        "bytes": 5074,
+        "sha256": "85012ce1d719aad10aeb06adc33ba21b64eaaf2ccc3d60c8cacaaf1b939bb2c3"
+      }
+    ],
+    "b3_issuer": "RNEW",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "310.744.441",
+      "numberPreferredShares": "62.370.987",
+      "totalNumberShares": "373.115.428"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRRNEWACNOR8",
+          "factor": "0,50000000000",
+          "approvedOn": "30/04/2025",
+          "isinCode": "BRRNEWACNOR8",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "02/06/2025",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRRNEWACNPR5",
+          "factor": "0,50000000000",
+          "approvedOn": "30/04/2025",
+          "isinCode": "BRRNEWACNPR5",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "02/06/2025",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRRNEWCDAM15",
+          "factor": "0,50000000000",
+          "approvedOn": "30/04/2025",
+          "isinCode": "BRRNEWCDAM15",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "02/06/2025",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": [
+        {
+          "assetIssued": "BRRNEWACNOR8",
+          "percentage": "0,01240825000",
+          "priceUnit": "2,16000000000",
+          "tradingPeriod": "07/04/2026 a 30/04/2026",
+          "subscriptionDate": "06/05/2026",
+          "approvedOn": "30/03/2026",
+          "isinCode": "BRRNEWACNOR8",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "06/04/2026",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRRNEWACNOR8",
+          "percentage": "0,01240825000",
+          "priceUnit": "2,16000000000",
+          "tradingPeriod": "07/04/2026 a 30/04/2026",
+          "subscriptionDate": "06/05/2026",
+          "approvedOn": "30/03/2026",
+          "isinCode": "BRRNEWACNPR5",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "06/04/2026",
+          "remarks": ""
+        }
+      ]
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "16/07/2026",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "310.744.441"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "62.370.987"
+        },
+        {
+          "describle": "Total",
+          "value": "373.115.428"
+        }
+      ]
+    },
+    "shareholder_information_received": "06/10/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,00",
+        "pn": "0,00",
+        "total": "0,00"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "09295063000197",
+    "name": "TECHNOS S.A.",
+    "cvm": "022519",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMjI1MTkiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "22519",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:53.082331+00:00",
+        "file": "b3_09295063000197_detail.json",
+        "status": 200,
+        "bytes": 777,
+        "sha256": "6f898a9781bfb7c84a7669066c8b6aba03effe240ff5d8b7c610563f10d1148a"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlRFQ04iLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "TECN",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:53.417808+00:00",
+        "file": "b3_09295063000197_supplement.json",
+        "status": 200,
+        "bytes": 880,
+        "sha256": "aa01cf2f43c8797c61487876ebb4d7450351d81aab373e9ae80402da2bc81452"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMjI1MTkiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "22519",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:54.664292+00:00",
+        "file": "b3_09295063000197_financial.json",
+        "status": 200,
+        "bytes": 4643,
+        "sha256": "0dd65b41022e2d586a746816b76a067547709031b56f69c75699894665ecc925"
+      }
+    ],
+    "b3_issuer": "TECN",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "59.676.215",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "59.676.215"
+    },
+    "capital_events": {
+      "stockDividends": [],
+      "subscriptions": []
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "09/11/2026",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "59.676.215"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "59.676.215"
+        }
+      ]
+    },
+    "shareholder_information_received": "14/10/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "1,54",
+        "pn": "0,00",
+        "total": "1,54"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "10807374000177",
+    "name": "BOA SAFRA SEMENTES S.A.",
+    "cvm": "025704",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMjU3MDQiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "25704",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:53.114749+00:00",
+        "file": "b3_10807374000177_detail.json",
+        "status": 200,
+        "bytes": 782,
+        "sha256": "9605d2da34c46c7a3c72029600c764946a69342f126a6de55cbf2f4b48204410"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlNPSkEiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "SOJA",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:53.418287+00:00",
+        "file": "b3_10807374000177_supplement.json",
+        "status": 200,
+        "bytes": 844,
+        "sha256": "7a4eb8b3015b1f08c52359a614baa0850caaabc69363ccaa93e75674cb6c3d7b"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMjU3MDQiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "25704",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:53.667048+00:00",
+        "file": "b3_10807374000177_financial.json",
+        "status": 200,
+        "bytes": 4987,
+        "sha256": "11d313cfcd74267706615dd9bdcc3f14ed31893ff0ac72947dd3129be8402e6f"
+      }
+    ],
+    "b3_issuer": "SOJA",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "141.902.688",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "141.902.688"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRSOJAACNOR9",
+          "factor": "4,86287299700",
+          "approvedOn": "15/12/2025",
+          "isinCode": "BRSOJAACNOR9",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "18/12/2025",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": []
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "15/12/2025",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "141.902.688"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "141.902.688"
+        }
+      ]
+    },
+    "shareholder_information_received": "09/10/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,59",
+        "pn": "0,00",
+        "total": "0,59"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "12528708000107",
+    "name": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+    "cvm": "025283",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMjUyODMiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "25283",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:53.676640+00:00",
+        "file": "b3_12528708000107_detail.json",
+        "status": 200,
+        "bytes": 833,
+        "sha256": "545d26233f2d05a42bc77eccfc336be0c55f0e4ff02e7092602b506d8038b7c4"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkFFUkkiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "AERI",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:53.898063+00:00",
+        "file": "b3_12528708000107_supplement.json",
+        "status": 200,
+        "bytes": 616,
+        "sha256": "0b4737575bd9a256a33141b17994761bd4254dfa97d78c4f5649bdcda66156bc"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMjUyODMiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "25283",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:54.137392+00:00",
+        "file": "b3_12528708000107_financial.json",
+        "status": 200,
+        "bytes": 5403,
+        "sha256": "7af1acd5f4131df163e3a48b571a0e9a79fcb24a4a96aa3917f5deaf5ae1525b"
+      }
+    ],
+    "b3_issuer": "AERI",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "62.120.196",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "62.120.196"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRAERIACNOR4",
+          "factor": "0,05000000000",
+          "approvedOn": "11/04/2024",
+          "isinCode": "BRAERIACNOR4",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "13/05/2024",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": []
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "11/04/2024",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "62.120.196"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "62.120.196"
+        }
+      ]
+    },
+    "shareholder_information_received": "28/10/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "1,06",
+        "pn": "0,00",
+        "total": "1,06"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "14127813000151",
+    "name": "ARANDU INVESTIMENTOS S.A.",
+    "cvm": "025887",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMjU4ODciLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "25887",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:53.709118+00:00",
+        "file": "b3_14127813000151_detail.json",
+        "status": 200,
+        "bytes": 758,
+        "sha256": "0d5f3cb67d94c61108ee9de767ab14e0eb7cfbc055532fe93a7e3e175ae1005e"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkFSTkQiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "ARND",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:53.942804+00:00",
+        "file": "b3_14127813000151_supplement.json",
+        "status": 200,
+        "bytes": 451,
+        "sha256": "559b63f801a0a8dcf307073fcd7038f8372fedf8ff7eafd0c16cf7ff21d1f769"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMjU4ODciLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "25887",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:54.196584+00:00",
+        "file": "b3_14127813000151_financial.json",
+        "status": 200,
+        "bytes": 4590,
+        "sha256": "67edddd74067c7908ce8b06c9312db11132aac2d192a0b5374366b848bc6bf14"
+      }
+    ],
+    "b3_issuer": "ARND",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "140.991.806",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "140.991.806"
+    },
+    "capital_events": {
+      "stockDividends": [],
+      "subscriptions": []
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "09/12/2024",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "140.991.806"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "140.991.806"
+        }
+      ]
+    },
+    "shareholder_information_received": "18/08/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,14",
+        "pn": "0,00",
+        "total": "0,14"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "16590234000176",
+    "name": "AZZAS 2154 S.A.",
+    "cvm": "022349",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMjIzNDkiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "22349",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:53.897082+00:00",
+        "file": "b3_16590234000176_detail.json",
+        "status": 200,
+        "bytes": 861,
+        "sha256": "991972dd908e878b2ba2faef9e157ff8db2f3ba55592d37a3e0029aea6f06991"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkFaWkEiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "AZZA",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:54.125446+00:00",
+        "file": "b3_16590234000176_supplement.json",
+        "status": 200,
+        "bytes": 868,
+        "sha256": "893ea41b48b22b7d25c9c3151842c0564ed0419590194a2f0b544afeacb2ee98"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMjIzNDkiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "22349",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:54.360828+00:00",
+        "file": "b3_16590234000176_financial.json",
+        "status": 200,
+        "bytes": 7634,
+        "sha256": "7b55a79e183f096d30b362d8d526f5a08844b480d5dfe41bd35d9052f1696ca9"
+      }
+    ],
+    "b3_issuer": "AZZA",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "206.489.813",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "206.489.813"
+    },
+    "capital_events": {
+      "stockDividends": [],
+      "subscriptions": []
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "18/06/2024",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "206.489.813"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "206.489.813"
+        }
+      ]
+    },
+    "shareholder_information_received": "10/11/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "2,09",
+        "pn": "0,00",
+        "total": "2,09"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "20258278000170",
+    "name": "OUROFINO S.A.",
+    "cvm": "023507",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMjM1MDciLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "23507",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:54.381505+00:00",
+        "file": "b3_20258278000170_detail.json",
+        "status": 200,
+        "bytes": 736,
+        "sha256": "ba42d5dd8c30b921fcff1db9a00f9c47185c65adf46bfe63f5fa84fee3f2b38a"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6Ik9GU0EiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "OFSA",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:54.602743+00:00",
+        "file": "b3_20258278000170_supplement.json",
+        "status": 200,
+        "bytes": 1078,
+        "sha256": "e2a1e67e5997b8e0661dd5c35fddfcb1bc4d6435ee9e73e2e8bf9e000f56f10e"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMjM1MDciLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "23507",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:54.867447+00:00",
+        "file": "b3_20258278000170_financial.json",
+        "status": 200,
+        "bytes": 4701,
+        "sha256": "d6ff0fbfb6847d340e11548491f27cd4f9b818b285216dedad97b808e641026f"
+      }
+    ],
+    "b3_issuer": "OFSA",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "53.949.006",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "53.949.006"
+    },
+    "capital_events": {
+      "stockDividends": [],
+      "subscriptions": []
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "14/04/2023",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "53.949.006"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "53.949.006"
+        }
+      ]
+    },
+    "shareholder_information_received": "02/06/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,34",
+        "pn": "0,00",
+        "total": "0,34"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "20512706000140",
+    "name": "VITRU EDUCAÇÃO S.A.",
+    "cvm": "027057",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMjcwNTciLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "27057",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:54.418750+00:00",
+        "file": "b3_20512706000140_detail.json",
+        "status": 200,
+        "bytes": 888,
+        "sha256": "c0f27296f9009108e6efce8409d6773efbb2fe89fd2ac297305a3d1080cf5e89"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlZUUlUiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "VTRU",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:54.648831+00:00",
+        "file": "b3_20512706000140_supplement.json",
+        "status": 200,
+        "bytes": 669,
+        "sha256": "8ced23545e5399b59f9a8901d82728f12649c4770981d87d5809ad36b9ee5eda"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMjcwNTciLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "27057",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:55.144971+00:00",
+        "file": "b3_20512706000140_financial.json",
+        "status": 200,
+        "bytes": 5368,
+        "sha256": "1cdf956dd3eeff9076b7b467c6d1243754bab3acfc819e8c88ffdee1f7a5fe00"
+      }
+    ],
+    "b3_issuer": "VTRU",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "149.829.337",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "149.829.337"
+    },
+    "capital_events": {
+      "stockDividends": [],
+      "subscriptions": []
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "21/05/2026",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "149.829.337"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "149.829.337"
+        }
+      ]
+    },
+    "shareholder_information_received": "14/10/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,35",
+        "pn": "0,00",
+        "total": "0,35"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "26659061000159",
+    "name": "MPM CORPÓREOS S.A.",
+    "cvm": "025445",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMjU0NDUiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "25445",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:54.578910+00:00",
+        "file": "b3_26659061000159_detail.json",
+        "status": 200,
+        "bytes": 889,
+        "sha256": "5e53df765c3b73744fe1c0990d8132f564e538fc3cb8c751ea7973004af44301"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkVTUEEiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "ESPA",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:54.820498+00:00",
+        "file": "b3_26659061000159_supplement.json",
+        "status": 200,
+        "bytes": 1554,
+        "sha256": "13624cee59de0b4df14168276691144103bfe64ba974569358e62c1e739e33eb"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMjU0NDUiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "25445",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:55.142426+00:00",
+        "file": "b3_26659061000159_financial.json",
+        "status": 200,
+        "bytes": 5068,
+        "sha256": "ead9cd85da899e43fcabfde9091db0b2d983e456deb068c8a6e2c47c95303d0e"
+      }
+    ],
+    "b3_issuer": "ESPA",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "36.142.306",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "36.142.306"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRESPAACNOR7",
+          "factor": "0,10000000000",
+          "approvedOn": "28/04/2026",
+          "isinCode": "BRESPAACNOR7",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "12/06/2026",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": [
+        {
+          "assetIssued": "BRESPAACNOR7",
+          "percentage": "47,98134110000",
+          "priceUnit": "1,92000000000",
+          "tradingPeriod": "05/09/2022 a 29/09/2022",
+          "subscriptionDate": "04/10/2022",
+          "approvedOn": "30/08/2022",
+          "isinCode": "BRESPAACNOR7",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "02/09/2022",
+          "remarks": ""
+        }
+      ]
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "28/04/2026",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "36.142.306"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "36.142.306"
+        }
+      ]
+    },
+    "shareholder_information_received": "09/10/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "1,17",
+        "pn": "0,00",
+        "total": "1,17"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "33000167000101",
+    "name": "PETROLEO BRASILEIRO S.A. PETROBRAS",
+    "cvm": "009512",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiOTUxMiIsImxhbmd1YWdlIjoicHQtYnIifQ==",
+        "payload": {
+          "codeCVM": "9512",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:54.920447+00:00",
+        "file": "b3_33000167000101_detail.json",
+        "status": 200,
+        "bytes": 1000,
+        "sha256": "48dbe5f29c1fac031af1927cff88623d55cc4f298c2a89d500af50d2654a17c6"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlBFVFIiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "PETR",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:55.227359+00:00",
+        "file": "b3_33000167000101_supplement.json",
+        "status": 200,
+        "bytes": 7148,
+        "sha256": "9640204b919e1b8050e2370e4d007510b44745a43bda35b453af25c3ca3df283"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiOTUxMiIsImxhbmd1YWdlIjoicHQtYnIifQ==",
+        "payload": {
+          "codeCVM": "9512",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:55.468044+00:00",
+        "file": "b3_33000167000101_financial.json",
+        "status": 200,
+        "bytes": 5268,
+        "sha256": "f151170fefe563f33ee71e77c551d4ee5bace9ca775d298d2915748e514ca490"
+      }
+    ],
+    "b3_issuer": "PETR",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "7.442.231.382",
+      "numberPreferredShares": "5.446.501.379",
+      "totalNumberShares": "12.888.732.761"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRPETRACNOR9",
+          "factor": "100,00000000000",
+          "approvedOn": "25/04/2008",
+          "isinCode": "BRPETRACNOR9",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "25/04/2008",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRPETRACNPR6",
+          "factor": "100,00000000000",
+          "approvedOn": "25/04/2008",
+          "isinCode": "BRPETRACNPR6",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "25/04/2008",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRPETRACNOR9",
+          "factor": "0,01000000000",
+          "approvedOn": "23/05/2000",
+          "isinCode": "BRPETRACNOR9",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "21/06/2000",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRPETRACNPR6",
+          "factor": "0,01000000000",
+          "approvedOn": "23/05/2000",
+          "isinCode": "BRPETRACNPR6",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "21/06/2000",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRPETRACNOR9",
+          "factor": "33,33333333300",
+          "approvedOn": "25/03/1994",
+          "isinCode": "BRPETRACNOR9",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "25/03/1994",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRPETRACNPR6",
+          "factor": "33,33333333300",
+          "approvedOn": "25/03/1994",
+          "isinCode": "BRPETRACNPR6",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "25/03/1994",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": [
+        {
+          "assetIssued": "BRPETRACPPR1",
+          "percentage": "20,00000000000",
+          "priceUnit": "1,00000000000",
+          "tradingPeriod": "01/01/1900 a 01/01/1900",
+          "subscriptionDate": "31/12/9999",
+          "approvedOn": "15/08/1974",
+          "isinCode": "BRPETRACPPR1",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "14/11/1974",
+          "remarks": ""
+        }
+      ]
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "29/01/2025",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "7.442.231.382"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "5.446.501.379"
+        },
+        {
+          "describle": "Total",
+          "value": "12.888.732.761"
+        }
+      ]
+    },
+    "shareholder_information_received": "11/09/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,00",
+        "pn": "0,00",
+        "total": "0,00"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "35654688000108",
+    "name": "AUTOMOB PARTICIPAÇÕES S.A.",
+    "cvm": "027707",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMjc3MDciLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "27707",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:55.384084+00:00",
+        "file": "b3_35654688000108_detail.json",
+        "status": 200,
+        "bytes": 887,
+        "sha256": "28d4aa1c1789b008a2d0d18814a48066462ccc66b33c9e6703271b924255c9c7"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkFNT0IiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "AMOB",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:55.631731+00:00",
+        "file": "b3_35654688000108_supplement.json",
+        "status": 200,
+        "bytes": 585,
+        "sha256": "edeee9c3150714c0e12f36c37f0b5a50eb8112caa6da5ca04b005d7b645a62bd"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMjc3MDciLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "27707",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:55.884463+00:00",
+        "file": "b3_35654688000108_financial.json",
+        "status": 200,
+        "bytes": 4889,
+        "sha256": "b98287ada3074745a526bd5504aab4ed87f0a31da9ef3b085b44a9eb832da286"
+      }
+    ],
+    "b3_issuer": "AMOB",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "37.886.057",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "37.886.057"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRAMOBACNOR9",
+          "factor": "0,02000000000",
+          "approvedOn": "25/04/2025",
+          "isinCode": "BRAMOBACNOR9",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "28/05/2025",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": []
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "25/04/2025",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "37.886.057"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "37.886.057"
+        }
+      ]
+    },
+    "shareholder_information_received": "29/10/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,00",
+        "pn": "0,00",
+        "total": "0,00"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "42278291000124",
+    "name": "LOG-IN LOGISTICA INTERMODAL S.A.",
+    "cvm": "020710",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMjA3MTAiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "20710",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:55.401216+00:00",
+        "file": "b3_42278291000124_detail.json",
+        "status": 200,
+        "bytes": 888,
+        "sha256": "45bcfc0d581b041630431fe8291899b83a00c684b166d59e5339fb73e1a4bb55"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkxPR04iLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "LOGN",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:55.655295+00:00",
+        "file": "b3_42278291000124_supplement.json",
+        "status": 200,
+        "bytes": 906,
+        "sha256": "28d195e3fe49e033d168e6b4b8d56fed15b7733f3d046578663e90820f9f8ec8"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMjA3MTAiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "20710",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:55.901787+00:00",
+        "file": "b3_42278291000124_financial.json",
+        "status": 200,
+        "bytes": 4689,
+        "sha256": "5e119eefc42915b47d2cae61ecf37fac4f1a5a924bbd8285fb6f42002edfbaf4"
+      }
+    ],
+    "b3_issuer": "LOGN",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "107.306.486",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "107.306.486"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRLOGNACNOR3",
+          "factor": "0,20000000000",
+          "approvedOn": "28/04/2016",
+          "isinCode": "BRLOGNACNOR3",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "01/06/2016",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": [
+        {
+          "assetIssued": "BRLOGNACNOR3",
+          "percentage": "54,30025833000",
+          "priceUnit": "2,05000000000",
+          "tradingPeriod": "03/05/2018 a 24/05/2018",
+          "subscriptionDate": "01/06/2018",
+          "approvedOn": "26/04/2018",
+          "isinCode": "BRLOGNACNOR3",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "02/05/2018",
+          "remarks": ""
+        }
+      ]
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "08/05/2024",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "107.306.486"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "107.306.486"
+        }
+      ]
+    },
+    "shareholder_information_received": "01/10/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "1,14",
+        "pn": "0,00",
+        "total": "1,14"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "45987245000192",
+    "name": "BIOMA EDUCAÇÃO S.A.",
+    "cvm": "000701",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiNzAxIiwibGFuZ3VhZ2UiOiJwdC1iciJ9",
+        "payload": {
+          "codeCVM": "701",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:55.439627+00:00",
+        "file": "b3_45987245000192_detail.json",
+        "status": 200,
+        "bytes": 851,
+        "sha256": "2d29dfe5371bd40a66a463dc65097869467ebb5df34f7b44d63d81af1491bdc8"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkJJRUQiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "BIED",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:55.671158+00:00",
+        "file": "b3_45987245000192_supplement.json",
+        "status": 200,
+        "bytes": 726,
+        "sha256": "65d72872c9742752f21efd2842d0ac0b0df6e12b9b8b544cf8a305cbd11e6a5a"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiNzAxIiwibGFuZ3VhZ2UiOiJwdC1iciJ9",
+        "payload": {
+          "codeCVM": "701",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:55.929229+00:00",
+        "file": "b3_45987245000192_financial.json",
+        "status": 200,
+        "bytes": 4979,
+        "sha256": "f14cc4de246ec39a809d70cff67215ef2a5d70088b85e9c7abb3195ce39f64e6"
+      }
+    ],
+    "b3_issuer": "BIED",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "26.633.197",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "26.633.197"
+    },
+    "capital_events": {
+      "stockDividends": [],
+      "subscriptions": [
+        {
+          "assetIssued": "BRBIEDACNOR2",
+          "percentage": "0,01011258490",
+          "priceUnit": "4,35000000000",
+          "tradingPeriod": "07/07/2025 a 31/07/2025",
+          "subscriptionDate": "05/08/2025",
+          "approvedOn": "01/07/2025",
+          "isinCode": "BRBIEDACNOR2",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "04/07/2025",
+          "remarks": ""
+        }
+      ]
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "01/07/2025",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "26.633.197"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "26.633.197"
+        }
+      ]
+    },
+    "shareholder_information_received": "29/09/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,00",
+        "pn": "0,00",
+        "total": "0,00"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "56992423000190",
+    "name": "BICICLETAS MONARK S.A.",
+    "cvm": "001694",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMTY5NCIsImxhbmd1YWdlIjoicHQtYnIifQ==",
+        "payload": {
+          "codeCVM": "1694",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:55.740892+00:00",
+        "file": "b3_56992423000190_detail.json",
+        "status": 200,
+        "bytes": 680,
+        "sha256": "73f1b6042bf98078193839a28469d0cb0a54d77457cd4e9f008f2e436a62e862"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkJNS1MiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "BMKS",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:55.989924+00:00",
+        "file": "b3_56992423000190_supplement.json",
+        "status": 200,
+        "bytes": 1596,
+        "sha256": "40afad81e54dc5491e825ba555a09b10e8614ef828c71dd1c8deda880093c4a9"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMTY5NCIsImxhbmd1YWdlIjoicHQtYnIifQ==",
+        "payload": {
+          "codeCVM": "1694",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:56.247421+00:00",
+        "file": "b3_56992423000190_financial.json",
+        "status": 200,
+        "bytes": 3365,
+        "sha256": "d11fcb39968e8e2b43a5adc6dc005df82b3514e7abe1a05a6d73c4125596f666"
+      }
+    ],
+    "b3_issuer": "BMKS",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "454.750",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "454.750"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRBMKSACNOR9",
+          "factor": "1,00000000000",
+          "approvedOn": "05/05/1987",
+          "isinCode": "BRBMKSACNOR9",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "31/05/1988",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRBMKSACPOR4",
+          "factor": "10,00000000000",
+          "approvedOn": "26/12/1979",
+          "isinCode": "BRBMKSACPOR4",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "27/02/1980",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRBMKSACPOR4",
+          "factor": "20,00000000000",
+          "approvedOn": "29/01/1979",
+          "isinCode": "BRBMKSACPOR4",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "09/03/1979",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": []
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "27/04/2007",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "454.750"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "454.750"
+        }
+      ]
+    },
+    "shareholder_information_received": "01/06/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,00",
+        "pn": "0,00",
+        "total": "0,00"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "60476884000187",
+    "name": "MAHLE METAL LEVE S.A.",
+    "cvm": "008575",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiODU3NSIsImxhbmd1YWdlIjoicHQtYnIifQ==",
+        "payload": {
+          "codeCVM": "8575",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:56.093850+00:00",
+        "file": "b3_60476884000187_detail.json",
+        "status": 200,
+        "bytes": 759,
+        "sha256": "59e941871e37a98ba4de3ac30e69d35894b89f913f70fbb1f80a9affbe3d3433"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkxFVkUiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "LEVE",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:56.349138+00:00",
+        "file": "b3_60476884000187_supplement.json",
+        "status": 200,
+        "bytes": 2703,
+        "sha256": "dd382cf8272476068aa178f01eeb45dfa0b8622766c6941f49f06b35d6a562eb"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiODU3NSIsImxhbmd1YWdlIjoicHQtYnIifQ==",
+        "payload": {
+          "codeCVM": "8575",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:56.628685+00:00",
+        "file": "b3_60476884000187_financial.json",
+        "status": 200,
+        "bytes": 4737,
+        "sha256": "0711a7a83251b4d6da092ef714e8c51961496e26c18892b4ffcb37a4b0b33049"
+      }
+    ],
+    "b3_issuer": "LEVE",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "135.539.000",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "135.539.000"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRLEVEACNOR2",
+          "factor": "29.900,00000000000",
+          "approvedOn": "10/04/2012",
+          "isinCode": "BRLEVEACNOR2",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "14/05/2012",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRLEVEACNOR2",
+          "factor": "0,01000000000",
+          "approvedOn": "10/04/2012",
+          "isinCode": "BRLEVEACNOR2",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "14/05/2012",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRLEVEACNOR2",
+          "factor": "20,00000000000",
+          "approvedOn": "28/04/1992",
+          "isinCode": "BRLEVEACNOR2",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "28/04/1992",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRLEVEACNOR2",
+          "factor": "1.080,00000000000",
+          "approvedOn": "28/04/1992",
+          "isinCode": "BRLEVEACNOR2",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "28/04/1992",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRLEVEACNPR9",
+          "factor": "20,00000000000",
+          "approvedOn": "28/04/1992",
+          "isinCode": "BRLEVEACNPR9",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "28/04/1992",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRLEVEACNPR9",
+          "factor": "1.080,00000000000",
+          "approvedOn": "28/04/1992",
+          "isinCode": "BRLEVEACNPR9",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "28/04/1992",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": [
+        {
+          "assetIssued": "BRLEVEACNOR2",
+          "percentage": "40,44166250500",
+          "priceUnit": "49,81353418000",
+          "tradingPeriod": "10/01/2011 a 01/02/2011",
+          "subscriptionDate": "08/02/2011",
+          "approvedOn": "30/11/2010",
+          "isinCode": "BRLEVEACNOR2",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "07/01/2011",
+          "remarks": ""
+        }
+      ]
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "09/12/2024",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "135.539.000"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "135.539.000"
+        }
+      ]
+    },
+    "shareholder_information_received": "29/05/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,00",
+        "pn": "0,00",
+        "total": "0,00"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "60851615000153",
+    "name": "BARDELLA S.A. INDUSTRIAS MECANICAS EM RECUPERAÇÃO JUDICIAL",
+    "cvm": "001520",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMTUyMCIsImxhbmd1YWdlIjoicHQtYnIifQ==",
+        "payload": {
+          "codeCVM": "1520",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:56.137528+00:00",
+        "file": "b3_60851615000153_detail.json",
+        "status": 200,
+        "bytes": 927,
+        "sha256": "ad0e0570966c0ba8083046e7134fcaf0cb852a6247e34e630eb3c1218577e47b"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkJETEwiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "BDLL",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:56.396079+00:00",
+        "file": "b3_60851615000153_supplement.json",
+        "status": 200,
+        "bytes": 4061,
+        "sha256": "06179c79640430a73c55a9f4fcd8d439962bbcc9031ab6e79e573a92b9efa6aa"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMTUyMCIsImxhbmd1YWdlIjoicHQtYnIifQ==",
+        "payload": {
+          "codeCVM": "1520",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:56.668485+00:00",
+        "file": "b3_60851615000153_financial.json",
+        "status": 200,
+        "bytes": 5405,
+        "sha256": "a1d460593a867cbf84e27a064f7d68e00f72d316cad3c80c799a2764489fc796"
+      }
+    ],
+    "b3_issuer": "BDLL",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "607.192",
+      "numberPreferredShares": "992.808",
+      "totalNumberShares": "1.600.000"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRBDLLACNOR1",
+          "factor": "1,00000000000",
+          "approvedOn": "21/04/1987",
+          "isinCode": "BRBDLLACNOR1",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "23/05/1988",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRBDLLACNPR8",
+          "factor": "1,00000000000",
+          "approvedOn": "21/04/1987",
+          "isinCode": "BRBDLLACNPR8",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "23/05/1988",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRBDLLACPOR6",
+          "factor": "0,00100000000",
+          "approvedOn": "21/04/1987",
+          "isinCode": "BRBDLLACPOR6",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "23/05/1988",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRBDLLACPPR3",
+          "factor": "0,00100000000",
+          "approvedOn": "21/04/1987",
+          "isinCode": "BRBDLLACPPR3",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "23/05/1988",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRBDLLACPOR6",
+          "factor": "100,00000000000",
+          "approvedOn": "29/10/1981",
+          "isinCode": "BRBDLLACPOR6",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "05/02/1982",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRBDLLACPPR3",
+          "factor": "100,00000000000",
+          "approvedOn": "29/10/1981",
+          "isinCode": "BRBDLLACPPR3",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "05/02/1982",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRBDLLACNOR1",
+          "factor": "100,00000000000",
+          "approvedOn": "29/10/1981",
+          "isinCode": "BRBDLLACNOR1",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "30/12/1981",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRBDLLACNPR8",
+          "factor": "100,00000000000",
+          "approvedOn": "29/10/1981",
+          "isinCode": "BRBDLLACNPR8",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "30/12/1981",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": [
+        {
+          "assetIssued": "BRBDLLACPOR6",
+          "percentage": "68,38800000000",
+          "priceUnit": "2,00000000000",
+          "tradingPeriod": "01/01/1900 a 01/01/1900",
+          "subscriptionDate": "16/08/1977",
+          "approvedOn": "11/07/1977",
+          "isinCode": "BRBDLLACPOR6",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "16/08/1977",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRBDLLACPPR3",
+          "percentage": "68,38800000000",
+          "priceUnit": "2,00000000000",
+          "tradingPeriod": "01/01/1900 a 01/01/1900",
+          "subscriptionDate": "16/08/1977",
+          "approvedOn": "11/07/1977",
+          "isinCode": "BRBDLLACPPR3",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "16/08/1977",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRBDLLACNOR1",
+          "percentage": "68,38800000000",
+          "priceUnit": "2,00000000000",
+          "tradingPeriod": "01/01/1900 a 01/01/1900",
+          "subscriptionDate": "31/12/9999",
+          "approvedOn": "11/07/1977",
+          "isinCode": "BRBDLLACNOR1",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "14/07/1977",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRBDLLACNPR8",
+          "percentage": "68,38800000000",
+          "priceUnit": "2,00000000000",
+          "tradingPeriod": "01/01/1900 a 01/01/1900",
+          "subscriptionDate": "31/12/9999",
+          "approvedOn": "11/07/1977",
+          "isinCode": "BRBDLLACNPR8",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "14/07/1977",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRBDLLACPOR6",
+          "percentage": "20,00000000000",
+          "priceUnit": "0,30000000000",
+          "tradingPeriod": "01/01/1900 a 01/01/1900",
+          "subscriptionDate": "30/11/1976",
+          "approvedOn": "28/10/1976",
+          "isinCode": "BRBDLLACPOR6",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "30/11/1976",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRBDLLACPPR3",
+          "percentage": "20,00000000000",
+          "priceUnit": "0,30000000000",
+          "tradingPeriod": "01/01/1900 a 01/01/1900",
+          "subscriptionDate": "30/11/1976",
+          "approvedOn": "28/10/1976",
+          "isinCode": "BRBDLLACPPR3",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "30/11/1976",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRBDLLACNOR1",
+          "percentage": "20,00000000000",
+          "priceUnit": "0,30000000000",
+          "tradingPeriod": "01/01/1900 a 01/01/1900",
+          "subscriptionDate": "31/12/9999",
+          "approvedOn": "28/10/1976",
+          "isinCode": "BRBDLLACNOR1",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "29/10/1976",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRBDLLACNPR8",
+          "percentage": "20,00000000000",
+          "priceUnit": "0,30000000000",
+          "tradingPeriod": "01/01/1900 a 01/01/1900",
+          "subscriptionDate": "31/12/9999",
+          "approvedOn": "28/10/1976",
+          "isinCode": "BRBDLLACNPR8",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "29/10/1976",
+          "remarks": ""
+        }
+      ]
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "23/04/2001",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "607.192"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "992.808"
+        },
+        {
+          "describle": "Total",
+          "value": "1.600.000"
+        }
+      ]
+    },
+    "shareholder_information_received": "01/06/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,00",
+        "pn": "0,00",
+        "total": "0,00"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "61079117000105",
+    "name": "ALPARGATAS S.A.",
+    "cvm": "010456",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMTA0NTYiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "10456",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:56.176978+00:00",
+        "file": "b3_61079117000105_detail.json",
+        "status": 200,
+        "bytes": 780,
+        "sha256": "964560310c819c096ec00045116378d35a2998af9c23503d61059e9a3b94d886"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkFMUEEiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "ALPA",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:56.413933+00:00",
+        "file": "b3_61079117000105_supplement.json",
+        "status": 200,
+        "bytes": 3428,
+        "sha256": "72ae3ef16d0d0fea1fb0b3f9aa2455d3cf71350ba24971e78e9482a695a0a6ff"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMTA0NTYiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "10456",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:56.684977+00:00",
+        "file": "b3_61079117000105_financial.json",
+        "status": 200,
+        "bytes": 5153,
+        "sha256": "1ee9a099fd83aabaebbc9dc0b5c2a50b7b08394cabd72f4b9e9e397995ec6e9a"
+      }
+    ],
+    "b3_issuer": "ALPA",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "339.510.689",
+      "numberPreferredShares": "343.551.533",
+      "totalNumberShares": "683.062.222"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRALPAACNOR0",
+          "factor": "25,00000000000",
+          "approvedOn": "20/03/2019",
+          "isinCode": "BRALPAACNOR0",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "20/03/2019",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRALPAACNPR7",
+          "factor": "25,00000000000",
+          "approvedOn": "20/03/2019",
+          "isinCode": "BRALPAACNPR7",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "20/03/2019",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRALPAACNOR0",
+          "factor": "1.900,00000000000",
+          "approvedOn": "24/02/2010",
+          "isinCode": "BRALPAACNOR0",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "24/02/2010",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRALPAACNPR7",
+          "factor": "1.900,00000000000",
+          "approvedOn": "24/02/2010",
+          "isinCode": "BRALPAACNPR7",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "24/02/2010",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRALPAACNOR0",
+          "factor": "0,01000000000",
+          "approvedOn": "01/04/2005",
+          "isinCode": "BRALPAACNOR0",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "08/06/2005",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRALPAACNPR7",
+          "factor": "0,01000000000",
+          "approvedOn": "01/04/2005",
+          "isinCode": "BRALPAACNPR7",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "08/06/2005",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": [
+        {
+          "assetIssued": "BRALPAACNPR7",
+          "percentage": "143,00000000000",
+          "priceUnit": "5.102,84000000000",
+          "tradingPeriod": "01/01/1900 a 01/01/1900",
+          "subscriptionDate": "31/12/9999",
+          "approvedOn": "21/02/1990",
+          "isinCode": "BRALPAACNOR0",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "21/02/1990",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRALPAACNPR7",
+          "percentage": "143,00000000000",
+          "priceUnit": "5.102,84000000000",
+          "tradingPeriod": "01/01/1900 a 01/01/1900",
+          "subscriptionDate": "31/12/9999",
+          "approvedOn": "21/02/1990",
+          "isinCode": "BRALPAACNPR7",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "21/02/1990",
+          "remarks": ""
+        }
+      ]
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "10/09/2025",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "339.510.689"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "343.551.533"
+        },
+        {
+          "describle": "Total",
+          "value": "683.062.222"
+        }
+      ]
+    },
+    "shareholder_information_received": "09/10/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,00",
+        "pn": "1,12",
+        "total": "0,57"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "61351532000168",
+    "name": "AZEVEDO E TRAVASSOS S.A.",
+    "cvm": "011975",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMTE5NzUiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "11975",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:56.501238+00:00",
+        "file": "b3_61351532000168_detail.json",
+        "status": 200,
+        "bytes": 814,
+        "sha256": "2c35c3f557a31445e221c8fa1d446957bee1f7a5b8d165fc3a1f6a56bce9a069"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkFaRVYiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "AZEV",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:56.740045+00:00",
+        "file": "b3_61351532000168_supplement.json",
+        "status": 200,
+        "bytes": 3118,
+        "sha256": "a684b9a3bf00c7a2c18d0c0c51cdbce6f3ddfde81022632c3f636bba413b5615"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMTE5NzUiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "11975",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:57.002666+00:00",
+        "file": "b3_61351532000168_financial.json",
+        "status": 200,
+        "bytes": 5012,
+        "sha256": "b97e41dbd06c411debcfd7b20c5c52c24e8b1a37e030c796ccc011d8ddc761c9"
+      }
+    ],
+    "b3_issuer": "AZEV",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "37.899.482",
+      "numberPreferredShares": "73.325.735",
+      "totalNumberShares": "111.225.217"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRAZEVACNOR0",
+          "factor": "0,05000000000",
+          "approvedOn": "25/06/2026",
+          "isinCode": "BRAZEVACNOR0",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "25/06/2026",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRAZEVACNPR7",
+          "factor": "0,05000000000",
+          "approvedOn": "25/06/2026",
+          "isinCode": "BRAZEVACNPR7",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "25/06/2026",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRAZEVACNOR0",
+          "factor": "100,00000000000",
+          "approvedOn": "30/01/2025",
+          "isinCode": "BRAZEVACNOR0",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "13/02/2025",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRAZTEACNOR4",
+          "factor": "100,00000000000",
+          "approvedOn": "30/01/2025",
+          "isinCode": "BRAZEVACNOR0",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "13/02/2025",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRAZEVACNPR7",
+          "factor": "100,00000000000",
+          "approvedOn": "30/01/2025",
+          "isinCode": "BRAZEVACNPR7",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "13/02/2025",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRAZTEACNOR4",
+          "factor": "100,00000000000",
+          "approvedOn": "30/01/2025",
+          "isinCode": "BRAZEVACNPR7",
+          "label": "CIS RED CAP",
+          "lastDatePrior": "13/02/2025",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRAZEVACNOR0",
+          "factor": "99.900,00000000000",
+          "approvedOn": "29/04/2011",
+          "isinCode": "BRAZEVACNOR0",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "29/04/2011",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRAZEVACNPR7",
+          "factor": "99.900,00000000000",
+          "approvedOn": "29/04/2011",
+          "isinCode": "BRAZEVACNPR7",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "29/04/2011",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRAZEVACEOR9",
+          "factor": "300,00000000000",
+          "approvedOn": "30/04/1987",
+          "isinCode": "BRAZEVACEOR9",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "29/05/1987",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRAZEVACEPR6",
+          "factor": "300,00000000000",
+          "approvedOn": "30/04/1987",
+          "isinCode": "BRAZEVACEPR6",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "29/05/1987",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRAZEVACPOR5",
+          "factor": "300,00000000000",
+          "approvedOn": "30/04/1987",
+          "isinCode": "BRAZEVACPOR5",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "29/05/1987",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRAZEVACPPR2",
+          "factor": "300,00000000000",
+          "approvedOn": "30/04/1987",
+          "isinCode": "BRAZEVACPPR2",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "29/05/1987",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": [
+        {
+          "assetIssued": "BRAZEVACNOR0",
+          "percentage": "275,28136052800",
+          "priceUnit": "0,23000000000",
+          "tradingPeriod": "04/05/2026 a 28/05/2026",
+          "subscriptionDate": "02/06/2026",
+          "approvedOn": "30/04/2026",
+          "isinCode": "BRAZEVACNOR0",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "30/04/2026",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRAZEVACNPR7",
+          "percentage": "275,28136071100",
+          "priceUnit": "0,16000000000",
+          "tradingPeriod": "04/05/2026 a 28/05/2026",
+          "subscriptionDate": "02/06/2026",
+          "approvedOn": "30/04/2026",
+          "isinCode": "BRAZEVACNPR7",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "30/04/2026",
+          "remarks": ""
+        }
+      ]
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "02/10/2026",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "37.899.482"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "73.325.735"
+        },
+        {
+          "describle": "Total",
+          "value": "111.225.217"
+        }
+      ]
+    },
+    "shareholder_information_received": "10/11/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,00",
+        "pn": "0,00",
+        "total": "0,00"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "61584140000149",
+    "name": "REDE ENERGIA PARTICIPAÇÕES S.A.",
+    "cvm": "003190",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMzE5MCIsImxhbmd1YWdlIjoicHQtYnIifQ==",
+        "payload": {
+          "codeCVM": "3190",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:56.894923+00:00",
+        "file": "b3_61584140000149_detail.json",
+        "status": 200,
+        "bytes": 762,
+        "sha256": "307fa9227f98af3cdf6fc3fe21d85a86a02549ddd347e155b675409cbf23793f"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlJFREUiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "REDE",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:57.137615+00:00",
+        "file": "b3_61584140000149_supplement.json",
+        "status": 200,
+        "bytes": 1320,
+        "sha256": "020db8b7963d97cae6023b86c54ea13f070f86c7a97527caf5317da445b5b8cb"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMzE5MCIsImxhbmd1YWdlIjoicHQtYnIifQ==",
+        "payload": {
+          "codeCVM": "3190",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:57.625463+00:00",
+        "file": "b3_61584140000149_financial.json",
+        "status": 200,
+        "bytes": 4624,
+        "sha256": "1121e48307883188198dbf408dbef42abc54628a5fcfcb093cfcc489a79346e8"
+      }
+    ],
+    "b3_issuer": "REDE",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "2.568.204.239",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "2.568.204.239"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRREDEACNOR7",
+          "factor": "400,00000000000",
+          "approvedOn": "25/07/2006",
+          "isinCode": "BRREDEACNOR7",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "25/07/2006",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRREDEACNPR4",
+          "factor": "400,00000000000",
+          "approvedOn": "25/07/2006",
+          "isinCode": "BRREDEACNPR4",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "25/07/2006",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": [
+        {
+          "assetIssued": "BRREDEACNOR7",
+          "percentage": "21,69718966400",
+          "priceUnit": "5,12000000000",
+          "tradingPeriod": "22/12/2025 a 16/01/2026",
+          "subscriptionDate": "21/01/2026",
+          "approvedOn": "19/12/2025",
+          "isinCode": "BRREDEACNOR7",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "19/12/2025",
+          "remarks": ""
+        }
+      ]
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "19/12/2025",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "2.568.204.239"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "2.568.204.239"
+        }
+      ]
+    },
+    "shareholder_information_received": "01/10/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,00",
+        "pn": "0,00",
+        "total": "0,00"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "61585865000151",
+    "name": "RAIA DROGASIL S.A.",
+    "cvm": "005258",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiNTI1OCIsImxhbmd1YWdlIjoicHQtYnIifQ==",
+        "payload": {
+          "codeCVM": "5258",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:56.910620+00:00",
+        "file": "b3_61585865000151_detail.json",
+        "status": 200,
+        "bytes": 732,
+        "sha256": "1ca03856dcd9784a0aea884e9990a3e6a8904ebaffcf987a31b9154e6c89919f"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlJBREwiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "RADL",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:57.162061+00:00",
+        "file": "b3_61585865000151_supplement.json",
+        "status": 200,
+        "bytes": 2197,
+        "sha256": "585c42ecb42ca8c883197f2113620b7fa4680cb7699a6acd5d4a77227c27b166"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiNTI1OCIsImxhbmd1YWdlIjoicHQtYnIifQ==",
+        "payload": {
+          "codeCVM": "5258",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:57.682709+00:00",
+        "file": "b3_61585865000151_financial.json",
+        "status": 200,
+        "bytes": 6658,
+        "sha256": "1ce20bd4c9908cad82af12a4de424004725f712ca9aef037a7d77b24bb35d2f9"
+      }
+    ],
+    "b3_issuer": "RADL",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "1.752.367.344",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "1.752.367.344"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRRADLACNOR0",
+          "factor": "2,00000000000",
+          "approvedOn": "22/12/2025",
+          "isinCode": "BRRADLACNOR0",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "22/12/2025",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRRADLACNOR0",
+          "factor": "400,00000000000",
+          "approvedOn": "15/09/2020",
+          "isinCode": "BRRADLACNOR0",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "18/09/2020",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": []
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "22/12/2025",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "1.752.367.344"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "1.752.367.344"
+        }
+      ]
+    },
+    "shareholder_information_received": "15/10/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,22",
+        "pn": "0,00",
+        "total": "0,22"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "62984091000102",
+    "name": "CRUZEIRO DO SUL EDUCACIONAL S.A.",
+    "cvm": "025526",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMjU1MjYiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "25526",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:56.944655+00:00",
+        "file": "b3_62984091000102_detail.json",
+        "status": 200,
+        "bytes": 833,
+        "sha256": "48008f80ad40f9bae420527e90a15af699c05793b38e09c3ecffce6edf5475f5"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkNTRUQiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "CSED",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:57.192246+00:00",
+        "file": "b3_62984091000102_supplement.json",
+        "status": 200,
+        "bytes": 903,
+        "sha256": "142635d54e35bac9ee6c0f6bd86ad57b150e347cab813d8f8845e055273d8538"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMjU1MjYiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "25526",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:57.734817+00:00",
+        "file": "b3_62984091000102_financial.json",
+        "status": 200,
+        "bytes": 4994,
+        "sha256": "8370f30429968584daa6668076ca5510c06693ac6afd9611274b92746d2d25e2"
+      }
+    ],
+    "b3_issuer": "CSED",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "364.542.552",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "364.542.552"
+    },
+    "capital_events": {
+      "stockDividends": [],
+      "subscriptions": []
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "09/11/2023",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "364.542.552"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "364.542.552"
+        }
+      ]
+    },
+    "shareholder_information_received": "20/10/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,00",
+        "pn": "0,00",
+        "total": "0,00"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "76484013000145",
+    "name": "CIA SANEAMENTO DO PARANA - SANEPAR",
+    "cvm": "018627",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMTg2MjciLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "18627",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:57.279570+00:00",
+        "file": "b3_76484013000145_detail.json",
+        "status": 200,
+        "bytes": 953,
+        "sha256": "829c4f64053d511fc3d4d9591ae3d70f2818059c59198c82e34520d5e2baab6b"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlNBUFIiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "SAPR",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:57.717363+00:00",
+        "file": "b3_76484013000145_supplement.json",
+        "status": 200,
+        "bytes": 2577,
+        "sha256": "88f3085e05f9b6d2aae913569fcbb5914f89c8d5705ef8bf43c1bc80d5eec1d6"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMTg2MjciLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "18627",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:57.984055+00:00",
+        "file": "b3_76484013000145_financial.json",
+        "status": 200,
+        "bytes": 3028,
+        "sha256": "79994a7a39d9afd4a875f9a4758299c8ad242661ba862c10c9305a3ae9f3ab6e"
+      }
+    ],
+    "b3_issuer": "SAPR",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "503.735.259",
+      "numberPreferredShares": "1.007.470.260",
+      "totalNumberShares": "1.511.205.519"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRSAPRACNOR9",
+          "factor": "200,00000000000",
+          "approvedOn": "27/03/2020",
+          "isinCode": "BRSAPRACNOR9",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "27/03/2020",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRSAPRACNPR6",
+          "factor": "200,00000000000",
+          "approvedOn": "27/03/2020",
+          "isinCode": "BRSAPRACNPR6",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "27/03/2020",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRSAPRCDAM13",
+          "factor": "200,00000000000",
+          "approvedOn": "27/03/2020",
+          "isinCode": "BRSAPRCDAM13",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "27/03/2020",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRSAPRACNPR6",
+          "factor": "25,00000000000",
+          "approvedOn": "22/03/2002",
+          "isinCode": "BRSAPRACNOR9",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "22/03/2002",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRSAPRACNPR6",
+          "factor": "25,00000000000",
+          "approvedOn": "22/03/2002",
+          "isinCode": "BRSAPRACNPR6",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "22/03/2002",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": [
+        {
+          "assetIssued": "BRSAPRACNPR6",
+          "percentage": "15,10280488200",
+          "priceUnit": "12,75000000000",
+          "tradingPeriod": "21/10/2013 a 11/11/2013",
+          "subscriptionDate": "19/11/2013",
+          "approvedOn": "17/10/2013",
+          "isinCode": "BRSAPRACNOR9",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "18/10/2013",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRSAPRACNPR6",
+          "percentage": "15,10280488200",
+          "priceUnit": "12,75000000000",
+          "tradingPeriod": "21/10/2013 a 11/11/2013",
+          "subscriptionDate": "19/11/2013",
+          "approvedOn": "17/10/2013",
+          "isinCode": "BRSAPRACNPR6",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "18/10/2013",
+          "remarks": ""
+        }
+      ]
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "28/04/2023",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "503.735.259"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "1.007.470.260"
+        },
+        {
+          "describle": "Total",
+          "value": "1.511.205.519"
+        }
+      ]
+    },
+    "shareholder_information_received": "22/09/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,00",
+        "pn": "0,00",
+        "total": "0,00"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "82508433000117",
+    "name": "CIA CATARINENSE DE AGUAS E SANEAM.-CASAN",
+    "cvm": "016861",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMTY4NjEiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "16861",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:57.870763+00:00",
+        "file": "b3_82508433000117_detail.json",
+        "status": 200,
+        "bytes": 921,
+        "sha256": "12a4d32f48eed23276754c51619cb3ebac9b0220a8907d71ff4f81159eb1ae6f"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkNBU04iLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "CASN",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:58.132620+00:00",
+        "file": "b3_82508433000117_supplement.json",
+        "status": 200,
+        "bytes": 2968,
+        "sha256": "62230f8d9a9660e1dca60ba0eec35117e3a1f8b0c116afe0439f53e1a3011b32"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMTY4NjEiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "16861",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:58.410836+00:00",
+        "file": "b3_82508433000117_financial.json",
+        "status": 200,
+        "bytes": 3008,
+        "sha256": "14b0630cd57ed08469abf8f6d73379fb95581d2fd1b27351f2680bdf25d7e4bc"
+      }
+    ],
+    "b3_issuer": "CASN",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "627.717.566",
+      "numberPreferredShares": "637.714.695",
+      "totalNumberShares": "1.265.432.261"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/2020",
+          "isinCode": "BRCASNR05OR2",
+          "label": "RESG TOTAL RV",
+          "lastDatePrior": "22/05/2020",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "",
+          "factor": "100,00000000000",
+          "approvedOn": "22/05/2020",
+          "isinCode": "BRCASNR05PR9",
+          "label": "RESG TOTAL RV",
+          "lastDatePrior": "22/05/2020",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": [
+        {
+          "assetIssued": "BRCASNACNOR6",
+          "percentage": "6,46596334500",
+          "priceUnit": "1,17783973700",
+          "tradingPeriod": "17/08/2026 a 10/09/2026",
+          "subscriptionDate": "15/09/2026",
+          "approvedOn": "14/08/2026",
+          "isinCode": "BRCASNACNOR6",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "14/08/2026",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRCASNACNPR3",
+          "percentage": "0,06608462900",
+          "priceUnit": "1,17783973700",
+          "tradingPeriod": "17/08/2026 a 10/09/2026",
+          "subscriptionDate": "15/09/2026",
+          "approvedOn": "14/08/2026",
+          "isinCode": "BRCASNACNOR6",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "14/08/2026",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRCASNACNPR3",
+          "percentage": "6,53204797400",
+          "priceUnit": "1,17783973700",
+          "tradingPeriod": "17/08/2026 a 10/09/2026",
+          "subscriptionDate": "15/09/2026",
+          "approvedOn": "11/08/2026",
+          "isinCode": "BRCASNACNPR3",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "14/08/2026",
+          "remarks": ""
+        }
+      ]
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "19/10/2026",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "627.717.566"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "637.714.695"
+        },
+        {
+          "describle": "Total",
+          "value": "1.265.432.261"
+        }
+      ]
+    },
+    "shareholder_information_received": "23/10/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,00",
+        "pn": "0,00",
+        "total": "0,00"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "84429695000111",
+    "name": "WEG S.A.",
+    "cvm": "005410",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiNTQxMCIsImxhbmd1YWdlIjoicHQtYnIifQ==",
+        "payload": {
+          "codeCVM": "5410",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:57.937915+00:00",
+        "file": "b3_84429695000111_detail.json",
+        "status": 200,
+        "bytes": 760,
+        "sha256": "aa35d3ac0f4768d426efc1d3e7e84d232cb42aa1fcfc35ddc828905ca3529417"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IldFR0UiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "WEGE",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:58.178504+00:00",
+        "file": "b3_84429695000111_supplement.json",
+        "status": 200,
+        "bytes": 2631,
+        "sha256": "27aa18180c21c4a9a53dc2bcc5d9cc0ad653e2846850f3b2ddb414625eb902f7"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiNTQxMCIsImxhbmd1YWdlIjoicHQtYnIifQ==",
+        "payload": {
+          "codeCVM": "5410",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:58.449903+00:00",
+        "file": "b3_84429695000111_financial.json",
+        "status": 200,
+        "bytes": 10005,
+        "sha256": "95c33f84b98175254cd52390a52784f6ac5ad36e8e59cca263570d242403678a"
+      }
+    ],
+    "b3_issuer": "WEGE",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "4.197.317.998",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "4.197.317.998"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRWEGEACNOR0",
+          "factor": "100,00000000000",
+          "approvedOn": "27/04/2021",
+          "isinCode": "BRWEGEACNOR0",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "27/04/2021",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRWEGEACNOR0",
+          "factor": "30,00000000000",
+          "approvedOn": "24/04/2018",
+          "isinCode": "BRWEGEACNOR0",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "24/04/2018",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": []
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "29/04/2025",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "4.197.317.998"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "4.197.317.998"
+        }
+      ]
+    },
+    "shareholder_information_received": "28/10/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,04",
+        "pn": "0,00",
+        "total": "0,04"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "90441460000148",
+    "name": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+    "cvm": "022780",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMjI3ODAiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "22780",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:57.971035+00:00",
+        "file": "b3_90441460000148_detail.json",
+        "status": 200,
+        "bytes": 870,
+        "sha256": "9cb4a5f6124ef0501b14e6dcdc7d39b506fb737608f33824697d038d5a90a7ca"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlVDQVMiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "UCAS",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:58.204882+00:00",
+        "file": "b3_90441460000148_supplement.json",
+        "status": 200,
+        "bytes": 413,
+        "sha256": "95aae141bd7e682cb0691d5423eb270b7462d3667791c86dbf128f8a168fc571"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMjI3ODAiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "22780",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:58.468778+00:00",
+        "file": "b3_90441460000148_financial.json",
+        "status": 200,
+        "bytes": 5031,
+        "sha256": "8e631c83f7a84caefbc0126b08279b35f1fa82772c68a00548351bced509f667"
+      }
+    ],
+    "b3_issuer": "UCAS",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "66.086.364",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "66.086.364"
+    },
+    "capital_events": {
+      "stockDividends": [],
+      "subscriptions": []
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "03/12/2019",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "66.086.364"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "66.086.364"
+        }
+      ]
+    },
+    "shareholder_information_received": "18/08/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,00",
+        "pn": "0,00",
+        "total": "0,00"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "92665611000177",
+    "name": "DIMED S.A. DISTRIBUIDORA DE MEDICAMENTOS",
+    "cvm": "009342",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiOTM0MiIsImxhbmd1YWdlIjoicHQtYnIifQ==",
+        "payload": {
+          "codeCVM": "9342",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:58.232500+00:00",
+        "file": "b3_92665611000177_detail.json",
+        "status": 200,
+        "bytes": 733,
+        "sha256": "6e71478c6f615db0fe547c0cc1717c883ee576464e99fc2f621d6d16ad177eef"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlBOVkwiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "PNVL",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:58.492142+00:00",
+        "file": "b3_92665611000177_supplement.json",
+        "status": 200,
+        "bytes": 4783,
+        "sha256": "45da80f372075342a3cdfac774e3e44d4210f3a734505b7076ad919378c45c10"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiOTM0MiIsImxhbmd1YWdlIjoicHQtYnIifQ==",
+        "payload": {
+          "codeCVM": "9342",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:58.742003+00:00",
+        "file": "b3_92665611000177_financial.json",
+        "status": 200,
+        "bytes": 7411,
+        "sha256": "a7e5628b5b70cb6801265dbb2db717f3b341a1525ad2a316dedb052ce39f2eb2"
+      }
+    ],
+    "b3_issuer": "PNVL",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "150.377.481",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "150.377.481"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRPNVLACNOR9",
+          "factor": "2.900,00000000000",
+          "approvedOn": "20/03/2020",
+          "isinCode": "BRPNVLACNOR9",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "20/03/2020",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRPNVLACNPR6",
+          "factor": "2.900,00000000000",
+          "approvedOn": "20/03/2020",
+          "isinCode": "BRPNVLACNPR6",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "20/03/2020",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRPNVLACNOR9",
+          "factor": "28,57142857100",
+          "approvedOn": "02/04/1996",
+          "isinCode": "BRPNVLACNOR9",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "02/04/1996",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRPNVLACNPR6",
+          "factor": "28,57142857100",
+          "approvedOn": "02/04/1996",
+          "isinCode": "BRPNVLACNPR6",
+          "label": "BONIFICACAO",
+          "lastDatePrior": "02/04/1996",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRPNVLACNOR9",
+          "factor": "0,00100000000",
+          "approvedOn": "22/03/1995",
+          "isinCode": "BRPNVLACNOR9",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "22/03/1995",
+          "remarks": ""
+        },
+        {
+          "assetIssued": "BRPNVLACNPR6",
+          "factor": "0,00100000000",
+          "approvedOn": "22/03/1995",
+          "isinCode": "BRPNVLACNPR6",
+          "label": "GRUPAMENTO",
+          "lastDatePrior": "22/03/1995",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": [
+        {
+          "assetIssued": "",
+          "percentage": "47,61904761900",
+          "priceUnit": "1,00000000000",
+          "tradingPeriod": "01/01/1900 a 01/01/1900",
+          "subscriptionDate": "15/01/1985",
+          "approvedOn": "11/12/1984",
+          "isinCode": "BRPNVLACPOR4",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "15/01/1985",
+          "remarks": ""
+        }
+      ]
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "22/05/2026",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "150.377.481"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "150.377.481"
+        }
+      ]
+    },
+    "shareholder_information_received": "20/07/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,89",
+        "pn": "0,00",
+        "total": "0,89"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "02635522000195",
+    "name": "JALLES MACHADO S.A.",
+    "cvm": "025496",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMjU0OTYiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "25496",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:58.668125+00:00",
+        "file": "b3_02635522000195_detail.json",
+        "status": 200,
+        "bytes": 864,
+        "sha256": "f36f06f92e35c3e28d8d18564ac0ff29bf640fbbf909045bf95993ed08c1617a"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkpBTEwiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "JALL",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:58.925706+00:00",
+        "file": "b3_02635522000195_supplement.json",
+        "status": 200,
+        "bytes": 945,
+        "sha256": "e671b1059e051843f575167da3b4d6d55cbc83f5e98ed68784deec566a6527d1"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMjU0OTYiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "25496",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:59.212997+00:00",
+        "file": "b3_02635522000195_financial.json",
+        "status": 200,
+        "bytes": 8940,
+        "sha256": "ea70a47c0fbd29f0decd4646c4c0a9dd2237686423b85720ca47d745a1ecd302"
+      }
+    ],
+    "b3_issuer": "JALL",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "303.541.864",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "303.541.864"
+    },
+    "capital_events": {
+      "stockDividends": [],
+      "subscriptions": [
+        {
+          "assetIssued": "BRJALLACNOR0",
+          "percentage": "3,16825400000",
+          "priceUnit": "6,47000000000",
+          "tradingPeriod": "21/08/2023 a 14/09/2023",
+          "subscriptionDate": "19/09/2023",
+          "approvedOn": "15/08/2023",
+          "isinCode": "BRJALLACNOR0",
+          "label": "SUBSCRICAO",
+          "lastDatePrior": "18/08/2023",
+          "remarks": ""
+        }
+      ]
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "12/12/2025",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "303.541.864"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "303.541.864"
+        }
+      ]
+    },
+    "shareholder_information_received": "31/08/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "0,66",
+        "pn": "0,00",
+        "total": "0,66"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  },
+  {
+    "cnpj": "07628528000159",
+    "name": "BRASILAGRO - CIA BRAS DE PROP AGRICOLAS",
+    "cvm": "020036",
+    "sources": [
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetDetail/eyJjb2RlQ1ZNIjoiMjAwMzYiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "20036",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:58.709573+00:00",
+        "file": "b3_07628528000159_detail.json",
+        "status": 200,
+        "bytes": 705,
+        "sha256": "8c720fdc74f14bab4c8755d82f7cb35d93c376b41e6b388d9b060cb8392a4feb"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkFHUk8iLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "issuingCompany": "AGRO",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:58.985825+00:00",
+        "file": "b3_07628528000159_supplement.json",
+        "status": 200,
+        "bytes": 825,
+        "sha256": "4c171acee34a091bf7a1c40fda397cc063b47922e3ed280b209b151801b8b302"
+      },
+      {
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedFinancial/eyJjb2RlQ1ZNIjoiMjAwMzYiLCJsYW5ndWFnZSI6InB0LWJyIn0=",
+        "payload": {
+          "codeCVM": "20036",
+          "language": "pt-br"
+        },
+        "collected_at": "2026-11-13T19:20:59.257419+00:00",
+        "file": "b3_07628528000159_financial.json",
+        "status": 200,
+        "bytes": 4799,
+        "sha256": "adf8501f3c705865a180fc3d8d7603883c85305b7e6384fc749de04f06a227e5"
+      }
+    ],
+    "b3_issuer": "AGRO",
+    "status": "partial",
+    "issued_counts_b3": {
+      "numberCommonShares": "102.683.444",
+      "numberPreferredShares": "0",
+      "totalNumberShares": "102.683.444"
+    },
+    "capital_events": {
+      "stockDividends": [
+        {
+          "assetIssued": "BRAGROACNOR7",
+          "factor": "9.900,00000000000",
+          "approvedOn": "31/10/2007",
+          "isinCode": "BRAGROACNOR7",
+          "label": "DESDOBRAMENTO",
+          "lastDatePrior": "31/10/2007",
+          "remarks": ""
+        }
+      ],
+      "subscriptions": []
+    },
+    "capital_effective_date": null,
+    "capital_date_note": "GetListedSupplementCompany não fornece data-base própria das contagens; approvedOn não é vigência.",
+    "capital_stock_composition": {
+      "title": "19/09/2023",
+      "results": [
+        {
+          "describle": "Ordinárias",
+          "value": "102.683.444"
+        },
+        {
+          "describle": "Preferenciais",
+          "value": "0"
+        },
+        {
+          "describle": "Total",
+          "value": "102.683.444"
+        }
+      ]
+    },
+    "shareholder_information_received": "05/11/2026",
+    "treasury_percentages": [
+      {
+        "describle": "AÇÕES TESOURARIA",
+        "on": "2,99",
+        "pn": "0,00",
+        "total": "2,99"
+      }
+    ],
+    "treasury_exact_count": null,
+    "outstandingShares": null,
+    "missing": "Posição integral, exata e datada de emitidas e tesouraria por classe no pregão 12/11/2026, ou ponte documental completa até esse pregão. Percentuais arredondados e data de recebimento não substituem quantidades/data-base."
+  }
+]

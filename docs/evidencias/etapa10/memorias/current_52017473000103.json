@@ -1,0 +1,2631 @@
+{
+  "run_id": "20261115T083709_7327e5f0",
+  "scenario": "current",
+  "company": {
+    "cnpj": "52017473000103",
+    "cvm": "027626",
+    "name": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+    "sector": "Petróleo e Gás",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "52017473000103",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+      "CD_CVM": "027626",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155963",
+      "DT_RECEB": "2026-03-31",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "027626"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": -37807000.0,
+      "capex": null,
+      "fcf": null,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "-37807.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -37807000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-65768.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -65768000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Aquisições de investimentos, imobilizados e intangivel",
+          "raw_value": "-65768.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -65768000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "ambiguous",
+          "reason": "Aquisição operacional agregada a investimentos não identificados exige abertura",
+          "economic_decision": "ambiguous",
+          "capex_contribution": null,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "classification_pending",
+          "calculation_message": "Classificação pendente",
+          "blocks_fcf": true,
+          "blocking_issues": [
+            "capex_ambiguo:6.02.01"
+          ]
+        }
+      ],
+      "issues": [
+        "capex_ambiguo:6.02.01",
+        "capex_nao_identificado"
+      ],
+      "warnings": [],
+      "observations": [],
+      "provisional_fcf": null,
+      "status": "pending"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "52.017.473/0001-03",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "339094779",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "339094779",
+        "QT_ACAO_ORDIN_TESOURO": "0",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "0"
+      }
+    ],
+    "market": {
+      "market_cap": 139028856.15614018,
+      "partial_value": 139028856.15614018,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "AZTE3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 144829, referência 2025-01-01, versão 2",
+          "identity_conflict": false,
+          "issued": "339094779",
+          "treasury": "0",
+          "quantity_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+          "quantity_location": "dfp_52017473000103_155963_v1.zip; composição do capital, página física 2",
+          "precision": "exact_override",
+          "unit_evidence": {
+            "method": "native_cvm_xml_pdf_units",
+            "source_document": {
+              "cnpj": "52017473000103",
+              "cvm": "027626",
+              "document_id": "155963",
+              "type": "DFP",
+              "reference": "2025-12-31",
+              "version": "1"
+            },
+            "raw_values": {
+              "QT_ACAO_ORDIN_CAP_INTEGR": "339094779",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "339094779",
+              "QT_ACAO_ORDIN_TESOURO": "0",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "0"
+            },
+            "provenance": {
+              "package_sha256": "b48de94bd2fddca46d5f6bb647e198e01a7fe160c46d4b5bdca082df4c496481",
+              "xml_member": "027626DFP31-12-2025v1.xml",
+              "xml_sha256": "b40497898bbab2c2fc8c9ae5214e6581da74bfc551a836e0fb2e3dfd71c7287a",
+              "pdf_member": "155963_027626_14112026230628.pdf",
+              "pdf_sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+              "pdf_text_sha256": "377686ac921cffda503c511fb9fbe3b55dffefb4385159eb86abeecf6835826e",
+              "quantity_unit": "unidades",
+              "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>339094779</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>339094779</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+            },
+            "role": "market_capital_position_only",
+            "numerator_changed": false
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "52017473000103",
+              "document_id": "155963",
+              "reference": "2025-12-31",
+              "version": "1",
+              "cvm": "027626",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": "339094779",
+              "treasury": "0",
+              "scale": "1",
+              "precision": "exact_override",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "position_basis": "period_end",
+              "capital_document_id": "155963",
+              "capital_document_type": "DFP",
+              "capital_document_version": "1",
+              "source_reference": "2025-12-31",
+              "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+              "location": "dfp_52017473000103_155963_v1.zip; composição do capital, página física 2",
+              "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+              "unit_evidence": {
+                "method": "native_cvm_xml_pdf_units",
+                "source_document": {
+                  "cnpj": "52017473000103",
+                  "cvm": "027626",
+                  "document_id": "155963",
+                  "type": "DFP",
+                  "reference": "2025-12-31",
+                  "version": "1"
+                },
+                "raw_values": {
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "339094779",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "339094779",
+                  "QT_ACAO_ORDIN_TESOURO": "0",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "0"
+                },
+                "provenance": {
+                  "package_sha256": "b48de94bd2fddca46d5f6bb647e198e01a7fe160c46d4b5bdca082df4c496481",
+                  "xml_member": "027626DFP31-12-2025v1.xml",
+                  "xml_sha256": "b40497898bbab2c2fc8c9ae5214e6581da74bfc551a836e0fb2e3dfd71c7287a",
+                  "pdf_member": "155963_027626_14112026230628.pdf",
+                  "pdf_sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+                  "pdf_text_sha256": "377686ac921cffda503c511fb9fbe3b55dffefb4385159eb86abeecf6835826e",
+                  "quantity_unit": "unidades",
+                  "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>339094779</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>339094779</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+                },
+                "role": "market_capital_position_only",
+                "numerator_changed": false
+              },
+              "ingestion_mode": "automatic_native_cvm_capital",
+              "capital_record_id": "aa5f2e4c2b357fa764583376b733ab7096f4b56ee941dab407f12d3ef1e29aa7"
+            }
+          ],
+          "position_basis": "period_end",
+          "capital_document_id": "155963",
+          "capital_document_type": "DFP",
+          "capital_document_version": "1",
+          "source_reference": "2025-12-31",
+          "position_sources": [
+            {
+              "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+              "location": "dfp_52017473000103_155963_v1.zip; composição do capital, página física 2",
+              "record_id": "aa5f2e4c2b357fa764583376b733ab7096f4b56ee941dab407f12d3ef1e29aa7",
+              "capital_document_id": "155963",
+              "source_reference": "2025-12-31"
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+              "location": "dfp_52017473000103_155963_v1.zip; composição do capital, página física 2",
+              "record_id": "aa5f2e4c2b357fa764583376b733ab7096f4b56ee941dab407f12d3ef1e29aa7",
+              "capital_document_id": "155963",
+              "source_reference": "2025-12-31"
+            }
+          ],
+          "price": 0.4099999904632568,
+          "price_date": "2025-12-30",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/AZTE3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "AZTE3",
+            "symbol": "AZTE3.SA",
+            "date": "2025-12-30",
+            "price": 0.4099999904632568,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-15T03:01:57.992586+00:00",
+            "source": "https://finance.yahoo.com/quote/AZTE3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "4.099999904632568",
+            "split_factor_after_quote": "0.1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-15",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-16",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "exchange_timezone": "America/Sao_Paulo",
+            "collection_local_date": "2026-11-15",
+            "session_end_at": null,
+            "session_completed": true,
+            "library_version": "1.8.0",
+            "query_id": "89edf7bdcd95d969024ecbae954cbf00f2d52a0d56b0868d3e74a965c29dc3ee",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\89edf7bdcd95d969024ecbae954cbf00f2d52a0d56b0868d3e74a965c29dc3ee_1794711718254012900.json.gz",
+            "snapshot_sha256": "40aa8020ffb86b32076704046e1977b1cf5cadd512e61fe7c1fd628d43dd7969",
+            "from_cache": true,
+            "requested_date": "2025-12-31",
+            "valuation_mode": "retrospective"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [],
+          "yfinance_status": "ok",
+          "outstanding": 339094779,
+          "issued_exact": "339094779",
+          "treasury_exact": "0",
+          "outstanding_exact": "339094779",
+          "value": 139028856.15614018,
+          "value_exact": "139028856.1561401722162472"
+        }
+      ],
+      "issues": [],
+      "warnings": [
+        "quantidades_exatas_substituem_csv_com_perda_de_precisao",
+        "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+      ],
+      "evidence": {
+        "cnpj": "52017473000103",
+        "document_id": "155963",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "AZTE3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 144829, referência 2025-01-01, versão 2",
+            "identity_conflict": false,
+            "issued": "339094779",
+            "treasury": "0",
+            "quantity_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+            "quantity_location": "dfp_52017473000103_155963_v1.zip; composição do capital, página física 2",
+            "precision": "exact_override",
+            "unit_evidence": {
+              "method": "native_cvm_xml_pdf_units",
+              "source_document": {
+                "cnpj": "52017473000103",
+                "cvm": "027626",
+                "document_id": "155963",
+                "type": "DFP",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "339094779",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "339094779",
+                "QT_ACAO_ORDIN_TESOURO": "0",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "0"
+              },
+              "provenance": {
+                "package_sha256": "b48de94bd2fddca46d5f6bb647e198e01a7fe160c46d4b5bdca082df4c496481",
+                "xml_member": "027626DFP31-12-2025v1.xml",
+                "xml_sha256": "b40497898bbab2c2fc8c9ae5214e6581da74bfc551a836e0fb2e3dfd71c7287a",
+                "pdf_member": "155963_027626_14112026230628.pdf",
+                "pdf_sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+                "pdf_text_sha256": "377686ac921cffda503c511fb9fbe3b55dffefb4385159eb86abeecf6835826e",
+                "quantity_unit": "unidades",
+                "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>339094779</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>339094779</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+              },
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "position_records": [
+              {
+                "cnpj": "52017473000103",
+                "document_id": "155963",
+                "reference": "2025-12-31",
+                "version": "1",
+                "cvm": "027626",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "339094779",
+                "treasury": "0",
+                "scale": "1",
+                "precision": "exact_override",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "position_basis": "period_end",
+                "capital_document_id": "155963",
+                "capital_document_type": "DFP",
+                "capital_document_version": "1",
+                "source_reference": "2025-12-31",
+                "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+                "location": "dfp_52017473000103_155963_v1.zip; composição do capital, página física 2",
+                "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+                "unit_evidence": {
+                  "method": "native_cvm_xml_pdf_units",
+                  "source_document": {
+                    "cnpj": "52017473000103",
+                    "cvm": "027626",
+                    "document_id": "155963",
+                    "type": "DFP",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "339094779",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "339094779",
+                    "QT_ACAO_ORDIN_TESOURO": "0",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "0"
+                  },
+                  "provenance": {
+                    "package_sha256": "b48de94bd2fddca46d5f6bb647e198e01a7fe160c46d4b5bdca082df4c496481",
+                    "xml_member": "027626DFP31-12-2025v1.xml",
+                    "xml_sha256": "b40497898bbab2c2fc8c9ae5214e6581da74bfc551a836e0fb2e3dfd71c7287a",
+                    "pdf_member": "155963_027626_14112026230628.pdf",
+                    "pdf_sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+                    "pdf_text_sha256": "377686ac921cffda503c511fb9fbe3b55dffefb4385159eb86abeecf6835826e",
+                    "quantity_unit": "unidades",
+                    "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>339094779</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>339094779</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+                  },
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "ingestion_mode": "automatic_native_cvm_capital",
+                "capital_record_id": "aa5f2e4c2b357fa764583376b733ab7096f4b56ee941dab407f12d3ef1e29aa7"
+              }
+            ],
+            "position_basis": "period_end",
+            "capital_document_id": "155963",
+            "capital_document_type": "DFP",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "position_sources": [
+              {
+                "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+                "location": "dfp_52017473000103_155963_v1.zip; composição do capital, página física 2",
+                "record_id": "aa5f2e4c2b357fa764583376b733ab7096f4b56ee941dab407f12d3ef1e29aa7",
+                "capital_document_id": "155963",
+                "source_reference": "2025-12-31"
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+                "location": "dfp_52017473000103_155963_v1.zip; composição do capital, página física 2",
+                "record_id": "aa5f2e4c2b357fa764583376b733ab7096f4b56ee941dab407f12d3ef1e29aa7",
+                "capital_document_id": "155963",
+                "source_reference": "2025-12-31"
+              }
+            ],
+            "price": 0.4099999904632568,
+            "price_date": "2025-12-30",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/AZTE3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "AZTE3",
+              "symbol": "AZTE3.SA",
+              "date": "2025-12-30",
+              "price": 0.4099999904632568,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-15T03:01:57.992586+00:00",
+              "source": "https://finance.yahoo.com/quote/AZTE3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "4.099999904632568",
+              "split_factor_after_quote": "0.1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-15",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-16",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-15",
+              "session_end_at": null,
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "89edf7bdcd95d969024ecbae954cbf00f2d52a0d56b0868d3e74a965c29dc3ee",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\89edf7bdcd95d969024ecbae954cbf00f2d52a0d56b0868d3e74a965c29dc3ee_1794711718254012900.json.gz",
+              "snapshot_sha256": "40aa8020ffb86b32076704046e1977b1cf5cadd512e61fe7c1fd628d43dd7969",
+              "from_cache": true,
+              "requested_date": "2025-12-31",
+              "valuation_mode": "retrospective"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "52017473000103",
+            "document_id": "155963",
+            "reference": "2025-12-31",
+            "version": "1",
+            "cvm": "027626",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "339094779",
+            "treasury": "0",
+            "scale": "1",
+            "precision": "exact_override",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "position_basis": "period_end",
+            "capital_document_id": "155963",
+            "capital_document_type": "DFP",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+            "location": "dfp_52017473000103_155963_v1.zip; composição do capital, página física 2",
+            "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+            "unit_evidence": {
+              "method": "native_cvm_xml_pdf_units",
+              "source_document": {
+                "cnpj": "52017473000103",
+                "cvm": "027626",
+                "document_id": "155963",
+                "type": "DFP",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "339094779",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "339094779",
+                "QT_ACAO_ORDIN_TESOURO": "0",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "0"
+              },
+              "provenance": {
+                "package_sha256": "b48de94bd2fddca46d5f6bb647e198e01a7fe160c46d4b5bdca082df4c496481",
+                "xml_member": "027626DFP31-12-2025v1.xml",
+                "xml_sha256": "b40497898bbab2c2fc8c9ae5214e6581da74bfc551a836e0fb2e3dfd71c7287a",
+                "pdf_member": "155963_027626_14112026230628.pdf",
+                "pdf_sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+                "pdf_text_sha256": "377686ac921cffda503c511fb9fbe3b55dffefb4385159eb86abeecf6835826e",
+                "quantity_unit": "unidades",
+                "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>339094779</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>339094779</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+              },
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "ingestion_mode": "automatic_native_cvm_capital",
+            "capital_record_id": "aa5f2e4c2b357fa764583376b733ab7096f4b56ee941dab407f12d3ef1e29aa7"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ],
+            "records": [
+              {
+                "cnpj": "52017473000103",
+                "document_id": "155963",
+                "reference": "2025-12-31",
+                "version": "1",
+                "cvm": "027626",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "339094779",
+                "treasury": "0",
+                "scale": "1",
+                "precision": "exact_override",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "position_basis": "period_end",
+                "capital_document_id": "155963",
+                "capital_document_type": "DFP",
+                "capital_document_version": "1",
+                "source_reference": "2025-12-31",
+                "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+                "location": "dfp_52017473000103_155963_v1.zip; composição do capital, página física 2",
+                "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+                "unit_evidence": {
+                  "method": "native_cvm_xml_pdf_units",
+                  "source_document": {
+                    "cnpj": "52017473000103",
+                    "cvm": "027626",
+                    "document_id": "155963",
+                    "type": "DFP",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "339094779",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "339094779",
+                    "QT_ACAO_ORDIN_TESOURO": "0",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "0"
+                  },
+                  "provenance": {
+                    "package_sha256": "b48de94bd2fddca46d5f6bb647e198e01a7fe160c46d4b5bdca082df4c496481",
+                    "xml_member": "027626DFP31-12-2025v1.xml",
+                    "xml_sha256": "b40497898bbab2c2fc8c9ae5214e6581da74bfc551a836e0fb2e3dfd71c7287a",
+                    "pdf_member": "155963_027626_14112026230628.pdf",
+                    "pdf_sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+                    "pdf_text_sha256": "377686ac921cffda503c511fb9fbe3b55dffefb4385159eb86abeecf6835826e",
+                    "quantity_unit": "unidades",
+                    "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>339094779</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>339094779</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+                  },
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "ingestion_mode": "automatic_native_cvm_capital",
+                "capital_record_id": "aa5f2e4c2b357fa764583376b733ab7096f4b56ee941dab407f12d3ef1e29aa7"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "aa5f2e4c2b357fa764583376b733ab7096f4b56ee941dab407f12d3ef1e29aa7"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "retrospective",
+        "valuation_date": "2025-12-31",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+        "capital_scale_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+            "location": "dfp_52017473000103_155963_v1.zip; composição do capital, página física 2",
+            "record_id": "aa5f2e4c2b357fa764583376b733ab7096f4b56ee941dab407f12d3ef1e29aa7"
+          }
+        ],
+        "capital_scale_basis": "documented_sources_agree_on_units",
+        "exact_capital_override": {
+          "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+          "location": "dfp_52017473000103_155963_v1.zip; composição do capital, página física 2",
+          "reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "339094779",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "339094779",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          }
+        },
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "AZTE3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "AZTE3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "quote_date_basis": "class_price",
+            "verified": true,
+            "mode": "documented_review",
+            "reviews": [
+              {
+                "cnpj": "52017473000103",
+                "cvm": "027626",
+                "document_id": "155963",
+                "reference": "2025-12-31",
+                "version": "1",
+                "class_id": "ON",
+                "ticker": "AZTE3",
+                "from_date": "2025-12-30",
+                "to_date": "2025-12-31",
+                "status": "verified",
+                "evidence_kind": "capital_invariance",
+                "quantities": [
+                  "issued",
+                  "treasury"
+                ],
+                "source": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+                "source_sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+                "location": "Páginas físicas 2, 8, 18, 20, 61, 62 da anual e fontes complementares individualizadas.",
+                "reason": "A ata933633 de06/08/2025 registra aumento já totalmente subscrito e integralizado, passando197.585.471+141.509.308=339.094.779ON. A nota20 anual confirma esse único aumento; a nota19 data a conversão dos créditos no3ºtrimestre. DMPL2025 discrimina aumento103.302MIL e AFAC−70, sem outras alterações de ações ou tesouraria; quadro primário em unidades informa próprias0. O conjunto documental cobre30–31/12, sem usar o livro de administradores como prova da companhia.",
+                "documentary_judgment": "Suficiência do instrumento anual completo, com cronologia legal externa e escopo de ações efetivamente emitidas/pagas, não inferência de vigência a partir de uma aprovação. As reservas e notas restantes não mostram plano/entrega própria ou emissão adicional no exercício. O ponto exato continua o quadro anual, não se cria posição em agosto para a seleção.",
+                "scope_limitation": "A DFC reporta103.302MIL de capital, enquanto a nota separa dinheiro18.376MIL e créditos84.926MIL. Não se usa essa CFF como prova de que todo o capital foi em caixa nem como fundamento único de invariância; a revisão trata somente de quantidade e vigência. A conta6.02.01 deve manter sua revisão contábil independente antes de liberar yield.",
+                "supporting_sources": [
+                  {
+                    "file": "docs/evidencias/etapa9/capital/52017473000103_dfp_155963_v1.pdf",
+                    "sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+                    "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+                    "pages": [
+                      2,
+                      8,
+                      18,
+                      20,
+                      61,
+                      62
+                    ],
+                    "role": "complete_primary_annual_with_selected_document_binding"
+                  },
+                  {
+                    "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933633_v1_4dcf2d06229f.pdf",
+                    "sha256": "4dcf2d06229fd6b4c3698b63025d67250ebd5e1d3083bc3f31d7e558cc758043",
+                    "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1",
+                    "pages": [
+                      1,
+                      2
+                    ],
+                    "source_document": {
+                      "cnpj": "52017473000103",
+                      "index_archive": "docs/evidencias/etapa8/accounting/extra_events/ipe_cia_aberta_2025.zip",
+                      "CNPJ_Companhia": "52.017.473/0001-03",
+                      "Nome_Companhia": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+                      "Codigo_CVM": "27626",
+                      "Data_Referencia": "2025-08-06",
+                      "Categoria": "Reunião da Administração",
+                      "Tipo": "Conselho de Administração",
+                      "Especie": "Ata",
+                      "Assunto": "(i) Homologação parcial do aumento do capital social (ii) Aprovação da emissão e entrega de Bônus de Subscrição.",
+                      "Data_Entrega": "2025-08-06",
+                      "Tipo_Apresentacao": "AP - Apresentação",
+                      "Protocolo_Entrega": "027626IPE060820250189677546-62",
+                      "Versao": "1",
+                      "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1"
+                    }
+                  }
+                ],
+                "expected_position": {
+                  "position_date": "2025-12-31",
+                  "issued": "339094779",
+                  "treasury": "0"
+                },
+                "reviewed_at": "2026-11-15T05:45:53.688513+00:00",
+                "method": "complete_documentary_reconciliation_scoped_to_actual_class_interval"
+              }
+            ],
+            "capital_invariance_verified": true,
+            "capital_invariance_reviews": [
+              {
+                "cnpj": "52017473000103",
+                "cvm": "027626",
+                "document_id": "155963",
+                "reference": "2025-12-31",
+                "version": "1",
+                "class_id": "ON",
+                "ticker": "AZTE3",
+                "from_date": "2025-12-30",
+                "to_date": "2025-12-31",
+                "status": "verified",
+                "evidence_kind": "capital_invariance",
+                "quantities": [
+                  "issued",
+                  "treasury"
+                ],
+                "source": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+                "source_sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+                "location": "Páginas físicas 2, 8, 18, 20, 61, 62 da anual e fontes complementares individualizadas.",
+                "reason": "A ata933633 de06/08/2025 registra aumento já totalmente subscrito e integralizado, passando197.585.471+141.509.308=339.094.779ON. A nota20 anual confirma esse único aumento; a nota19 data a conversão dos créditos no3ºtrimestre. DMPL2025 discrimina aumento103.302MIL e AFAC−70, sem outras alterações de ações ou tesouraria; quadro primário em unidades informa próprias0. O conjunto documental cobre30–31/12, sem usar o livro de administradores como prova da companhia.",
+                "documentary_judgment": "Suficiência do instrumento anual completo, com cronologia legal externa e escopo de ações efetivamente emitidas/pagas, não inferência de vigência a partir de uma aprovação. As reservas e notas restantes não mostram plano/entrega própria ou emissão adicional no exercício. O ponto exato continua o quadro anual, não se cria posição em agosto para a seleção.",
+                "scope_limitation": "A DFC reporta103.302MIL de capital, enquanto a nota separa dinheiro18.376MIL e créditos84.926MIL. Não se usa essa CFF como prova de que todo o capital foi em caixa nem como fundamento único de invariância; a revisão trata somente de quantidade e vigência. A conta6.02.01 deve manter sua revisão contábil independente antes de liberar yield.",
+                "supporting_sources": [
+                  {
+                    "file": "docs/evidencias/etapa9/capital/52017473000103_dfp_155963_v1.pdf",
+                    "sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+                    "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+                    "pages": [
+                      2,
+                      8,
+                      18,
+                      20,
+                      61,
+                      62
+                    ],
+                    "role": "complete_primary_annual_with_selected_document_binding"
+                  },
+                  {
+                    "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933633_v1_4dcf2d06229f.pdf",
+                    "sha256": "4dcf2d06229fd6b4c3698b63025d67250ebd5e1d3083bc3f31d7e558cc758043",
+                    "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1",
+                    "pages": [
+                      1,
+                      2
+                    ],
+                    "source_document": {
+                      "cnpj": "52017473000103",
+                      "index_archive": "docs/evidencias/etapa8/accounting/extra_events/ipe_cia_aberta_2025.zip",
+                      "CNPJ_Companhia": "52.017.473/0001-03",
+                      "Nome_Companhia": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+                      "Codigo_CVM": "27626",
+                      "Data_Referencia": "2025-08-06",
+                      "Categoria": "Reunião da Administração",
+                      "Tipo": "Conselho de Administração",
+                      "Especie": "Ata",
+                      "Assunto": "(i) Homologação parcial do aumento do capital social (ii) Aprovação da emissão e entrega de Bônus de Subscrição.",
+                      "Data_Entrega": "2025-08-06",
+                      "Tipo_Apresentacao": "AP - Apresentação",
+                      "Protocolo_Entrega": "027626IPE060820250189677546-62",
+                      "Versao": "1",
+                      "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1"
+                    }
+                  }
+                ],
+                "expected_position": {
+                  "position_date": "2025-12-31",
+                  "issued": "339094779",
+                  "treasury": "0"
+                },
+                "reviewed_at": "2026-11-15T05:45:53.688513+00:00",
+                "method": "complete_documentary_reconciliation_scoped_to_actual_class_interval"
+              }
+            ]
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-30",
+          "2025-12-31"
+        ],
+        "events_review": "Cobertura documental completa dos intervalos efetivos por classe.",
+        "events_review_source": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+        "events_location": "Páginas físicas 2, 8, 18, 20, 61, 62 da anual e fontes complementares individualizadas.",
+        "events_interval": [
+          "2025-12-30",
+          "2025-12-31"
+        ],
+        "events_reviews_applicable": [
+          {
+            "cnpj": "52017473000103",
+            "cvm": "027626",
+            "document_id": "155963",
+            "reference": "2025-12-31",
+            "version": "1",
+            "class_id": "ON",
+            "ticker": "AZTE3",
+            "from_date": "2025-12-30",
+            "to_date": "2025-12-31",
+            "status": "verified",
+            "evidence_kind": "capital_invariance",
+            "quantities": [
+              "issued",
+              "treasury"
+            ],
+            "source": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+            "source_sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+            "location": "Páginas físicas 2, 8, 18, 20, 61, 62 da anual e fontes complementares individualizadas.",
+            "reason": "A ata933633 de06/08/2025 registra aumento já totalmente subscrito e integralizado, passando197.585.471+141.509.308=339.094.779ON. A nota20 anual confirma esse único aumento; a nota19 data a conversão dos créditos no3ºtrimestre. DMPL2025 discrimina aumento103.302MIL e AFAC−70, sem outras alterações de ações ou tesouraria; quadro primário em unidades informa próprias0. O conjunto documental cobre30–31/12, sem usar o livro de administradores como prova da companhia.",
+            "documentary_judgment": "Suficiência do instrumento anual completo, com cronologia legal externa e escopo de ações efetivamente emitidas/pagas, não inferência de vigência a partir de uma aprovação. As reservas e notas restantes não mostram plano/entrega própria ou emissão adicional no exercício. O ponto exato continua o quadro anual, não se cria posição em agosto para a seleção.",
+            "scope_limitation": "A DFC reporta103.302MIL de capital, enquanto a nota separa dinheiro18.376MIL e créditos84.926MIL. Não se usa essa CFF como prova de que todo o capital foi em caixa nem como fundamento único de invariância; a revisão trata somente de quantidade e vigência. A conta6.02.01 deve manter sua revisão contábil independente antes de liberar yield.",
+            "supporting_sources": [
+              {
+                "file": "docs/evidencias/etapa9/capital/52017473000103_dfp_155963_v1.pdf",
+                "sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+                "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+                "pages": [
+                  2,
+                  8,
+                  18,
+                  20,
+                  61,
+                  62
+                ],
+                "role": "complete_primary_annual_with_selected_document_binding"
+              },
+              {
+                "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933633_v1_4dcf2d06229f.pdf",
+                "sha256": "4dcf2d06229fd6b4c3698b63025d67250ebd5e1d3083bc3f31d7e558cc758043",
+                "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1",
+                "pages": [
+                  1,
+                  2
+                ],
+                "source_document": {
+                  "cnpj": "52017473000103",
+                  "index_archive": "docs/evidencias/etapa8/accounting/extra_events/ipe_cia_aberta_2025.zip",
+                  "CNPJ_Companhia": "52.017.473/0001-03",
+                  "Nome_Companhia": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+                  "Codigo_CVM": "27626",
+                  "Data_Referencia": "2025-08-06",
+                  "Categoria": "Reunião da Administração",
+                  "Tipo": "Conselho de Administração",
+                  "Especie": "Ata",
+                  "Assunto": "(i) Homologação parcial do aumento do capital social (ii) Aprovação da emissão e entrega de Bônus de Subscrição.",
+                  "Data_Entrega": "2025-08-06",
+                  "Tipo_Apresentacao": "AP - Apresentação",
+                  "Protocolo_Entrega": "027626IPE060820250189677546-62",
+                  "Versao": "1",
+                  "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1"
+                }
+              }
+            ],
+            "expected_position": {
+              "position_date": "2025-12-31",
+              "issued": "339094779",
+              "treasury": "0"
+            },
+            "reviewed_at": "2026-11-15T05:45:53.688513+00:00",
+            "method": "complete_documentary_reconciliation_scoped_to_actual_class_interval"
+          }
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": true,
+        "capital_date": true
+      },
+      "valuation_state": "complete",
+      "reconstruction_state": "complete",
+      "component_coverage": {
+        "expected_classes": 1,
+        "valued_classes": 1,
+        "invalid_component": false
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "capital_reconciliation": {
+        "raw": [
+          {
+            "CNPJ_CIA": "52.017.473/0001-03",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "339094779",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "339094779",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          }
+        ],
+        "exact_totals": {
+          "ON": [
+            339094779,
+            0
+          ],
+          "PN": [
+            0,
+            0
+          ]
+        },
+        "review": {
+          "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+          "location": "dfp_52017473000103_155963_v1.zip; composição do capital, página física 2",
+          "reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "339094779",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "339094779",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          }
+        }
+      },
+      "partial_value_exact": "139028856.1561401722162472",
+      "market_cap_exact": "139028856.1561401722162472",
+      "valuation_date": "2025-12-31",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2025-12-30"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "source_research": [
+        {
+          "cnpj": "52017473000103",
+          "name": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+          "scenario": "current",
+          "cvm": "027626",
+          "document_id": "155963",
+          "reference": "2025-12-31",
+          "version": "1",
+          "baseline_run": "20261115T012614_c081c348",
+          "status": "partial",
+          "classification": "proposed_temporal_accounting_independent",
+          "required_interval": [
+            "2025-12-30",
+            "2025-12-31"
+          ],
+          "class_intervals": [
+            {
+              "class_id": "ON",
+              "ticker": "AZTE3",
+              "issued": "339094779",
+              "treasury": "0",
+              "outstanding": "339094779",
+              "position_date": "2025-12-31",
+              "price_date": "2025-12-30",
+              "reconciliation_interval": [
+                "2025-12-30",
+                "2025-12-31"
+              ]
+            }
+          ],
+          "expected_quantities": [
+            {
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": "339094779",
+              "treasury": "0"
+            }
+          ],
+          "finding": "Ata nova933633v1p2 declara aumento de06/08 já totalmente subscrito/integralizado:197.585.471+141.509.308=339.094.779ON. Nota20p61 confirma esse aumento; nota19 situa conversão de créditos no3ºtrimestre. DMPL anual completa/quadro em unidades sustentam o intervalo30–31/12 com próprias0. Não se cria ponto em agosto nem se usa aprovação como vigência. A DFC capital103.302MIL inclui84.926MIL em créditos, de modo que não se usa aCFF como prova exclusiva de caixa/invariância.",
+          "missing_information": [
+            {
+              "requirement": "fcf_accounting",
+              "needed": "A rubrica6.02.01 agrega investimentos, imobilizado e intangível65.768MIL e requer revisão contábil independente; ponte de capital não libera por si só oFCF/yield. Aviso933641 teve duas respostas nãoPDF, preservadas."
+            }
+          ],
+          "conflicts": [],
+          "supporting_sources": [
+            {
+              "file": "docs/evidencias/etapa9/capital/52017473000103_dfp_155963_v1.pdf",
+              "sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+              "pages": 72,
+              "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+              "source_document": {
+                "CNPJ_CIA": "52017473000103",
+                "DT_REFER": "2025-12-31",
+                "VERSAO": "1",
+                "DENOM_CIA": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+                "CD_CVM": "027626",
+                "CATEG_DOC": "DFP",
+                "ID_DOC": "155963",
+                "DT_RECEB": "2026-03-31",
+                "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+                "archive": "dfp_cia_aberta_2025.zip",
+                "selection_issues": [],
+                "cvm_codes_observed": [
+                  "027626"
+                ],
+                "exercise": "2025",
+                "older_reference_restatement": false
+              }
+            },
+            {
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1",
+              "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933633_v1_4dcf2d06229f.pdf",
+              "sha256": "4dcf2d06229fd6b4c3698b63025d67250ebd5e1d3083bc3f31d7e558cc758043",
+              "pages": 2
+            },
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1",
+              "sha256": "dd8c7518167621a8385f61cec6509e15961a652dac442f3ad794c8b4daf13403",
+              "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933633_v1_dd8c75181676.response"
+            },
+            {
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1",
+              "sha256": "4dcf2d06229fd6b4c3698b63025d67250ebd5e1d3083bc3f31d7e558cc758043",
+              "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933633_v1_4dcf2d06229f.pdf"
+            },
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408929&numSequencia=933641&numVersao=1",
+              "sha256": "c067bc190ec2cc1a2845cda80546d0d60a0249b2dcec15e8e73234cc0569bc0b",
+              "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933641_v1_c067bc190ec2.response"
+            },
+            {
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408929&numSequencia=933641&numVersao=1",
+              "sha256": "737cb8ed6b7fd32a0587cf4c973cf35a88c2f9fe3ee8dff3da7f9936d5bd32c7",
+              "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933641_v1_737cb8ed6b7f.response"
+            },
+            {
+              "file": "docs/evidencias/etapa9/capital/52017473000103_dfp_155963_v1.pdf",
+              "sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+              "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+              "pages": [
+                2,
+                8,
+                18,
+                20,
+                61,
+                62
+              ],
+              "role": "complete_primary_annual_with_selected_document_binding"
+            },
+            {
+              "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933633_v1_4dcf2d06229f.pdf",
+              "sha256": "4dcf2d06229fd6b4c3698b63025d67250ebd5e1d3083bc3f31d7e558cc758043",
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1",
+              "pages": [
+                1,
+                2
+              ],
+              "source_document": {
+                "cnpj": "52017473000103",
+                "index_archive": "docs/evidencias/etapa8/accounting/extra_events/ipe_cia_aberta_2025.zip",
+                "CNPJ_Companhia": "52.017.473/0001-03",
+                "Nome_Companhia": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+                "Codigo_CVM": "27626",
+                "Data_Referencia": "2025-08-06",
+                "Categoria": "Reunião da Administração",
+                "Tipo": "Conselho de Administração",
+                "Especie": "Ata",
+                "Assunto": "(i) Homologação parcial do aumento do capital social (ii) Aprovação da emissão e entrega de Bônus de Subscrição.",
+                "Data_Entrega": "2025-08-06",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "027626IPE060820250189677546-62",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1"
+              }
+            }
+          ],
+          "source_attempts": [
+            {
+              "metadata_file": "docs/evidencias/etapa9/capital/sources/52017473000103_933633_v1.json",
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1",
+              "status": "retrieved",
+              "reference": "2025-08-06",
+              "disclosed_at": "2025-08-06",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1",
+                  "status": 200,
+                  "bytes": 86534,
+                  "sha256": "dd8c7518167621a8385f61cec6509e15961a652dac442f3ad794c8b4daf13403",
+                  "collected_at": "2026-11-15T05:23:28.130811+00:00",
+                  "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933633_v1_dd8c75181676.response"
+                },
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1",
+                  "status": 200,
+                  "bytes": 266582,
+                  "sha256": "4dcf2d06229fd6b4c3698b63025d67250ebd5e1d3083bc3f31d7e558cc758043",
+                  "collected_at": "2026-11-15T05:23:29.893509+00:00",
+                  "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933633_v1_4dcf2d06229f.pdf"
+                }
+              ]
+            },
+            {
+              "metadata_file": "docs/evidencias/etapa9/capital/sources/52017473000103_933641_v1.json",
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408929&numSequencia=933641&numVersao=1",
+              "status": "source_unavailable",
+              "reference": "2025-08-06",
+              "disclosed_at": "2025-08-06",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408929&numSequencia=933641&numVersao=1",
+                  "status": 200,
+                  "bytes": 86534,
+                  "sha256": "c067bc190ec2cc1a2845cda80546d0d60a0249b2dcec15e8e73234cc0569bc0b",
+                  "collected_at": "2026-11-15T05:23:29.445958+00:00",
+                  "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933641_v1_c067bc190ec2.response"
+                },
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408929&numSequencia=933641&numVersao=1",
+                  "status": 200,
+                  "bytes": 4194,
+                  "sha256": "737cb8ed6b7fd32a0587cf4c973cf35a88c2f9fe3ee8dff3da7f9936d5bd32c7",
+                  "collected_at": "2026-11-15T05:23:29.735412+00:00",
+                  "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933641_v1_737cb8ed6b7f.response"
+                }
+              ]
+            }
+          ],
+          "proposal_files": [
+            "temporal_original_proposals.json"
+          ],
+          "reviewed_at": "2026-11-15T06:08:17.792891+00:00",
+          "stage": "9",
+          "financial_values_changed_by_annotation": false,
+          "preserve_prior_research": true,
+          "registered_temporal_evidence_count": 1,
+          "registration_note": "Capital e eventos deste intervalo já foram conciliados na execução identificada; pendências remanescentes têm seu próprio requisito.",
+          "registered_temporal_evidence_status": "applied_and_verified_in_identified_run",
+          "registered_temporal_evidence_run": "20261115T032712_c7be2bd5"
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "current",
+      "requested_date": "2025-12-31",
+      "assessment_date": "2025-12-31",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2025-12-31",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "source_reference": "2025-01-01",
+            "valid_from": "2025-02-17",
+            "valid_to": "2025-12-31",
+            "ticker": "AZTE3",
+            "ticker_original": "AZTE3",
+            "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+            "location": "valor_mobiliario + geral; FCA ID 144829, referência 2025-01-01, versão 2"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2025-12-31",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2024-09-06",
+            "DT_CANCEL": "",
+            "DT_REG": "2024-09-06",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2025-01-15"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": null,
+    "valuation_mode": "retrospective",
+    "scenario": "current",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "capex_ambiguo:6.02.01",
+      "capex_nao_identificado"
+    ],
+    "warnings": [
+      "quantidades_exatas_substituem_csv_com_perda_de_precisao",
+      "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+    ],
+    "tickers": [
+      "AZTE3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "fcf",
+        "label": "FCO e CAPEX anuais",
+        "codes": [
+          "capex_ambiguo:6.02.01",
+          "capex_nao_identificado"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "fcf",
+          "label": "FCO e CAPEX anuais",
+          "codes": [
+            "capex_ambiguo:6.02.01",
+            "capex_nao_identificado"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "capex_ambiguo:6.02.01",
+        "capex_nao_identificado"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": null
+  },
+  "requirements": {
+    "cnpj": "52017473000103",
+    "cvm": "027626",
+    "name": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+    "scenario": "current",
+    "valuation_date": "2025-12-31",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "52017473000103",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+      "CD_CVM": "027626",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155963",
+      "DT_RECEB": "2026-03-31",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "027626"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": -37807000.0,
+    "capex": null,
+    "fcf": null,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": false,
+    "accounting_status": "pending",
+    "accounting_issues": [
+      "capex_ambiguo:6.02.01",
+      "capex_nao_identificado"
+    ],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "-37807.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -37807000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "-65768.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -65768000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Aquisições de investimentos, imobilizados e intangivel",
+        "raw_value": "-65768.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -65768000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "classification_pending",
+        "calculation_message": "Classificação pendente",
+        "blocks_fcf": true,
+        "blocking_issues": [
+          "capex_ambiguo:6.02.01"
+        ],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição operacional agregada a investimentos não identificados exige abertura",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "current",
+      "requested_date": "2025-12-31",
+      "assessment_date": "2025-12-31",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2025-12-31",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+            "source_reference": "2025-01-01",
+            "valid_from": "2025-02-17",
+            "valid_to": "2025-12-31",
+            "ticker": "AZTE3",
+            "ticker_original": "AZTE3",
+            "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+            "location": "valor_mobiliario + geral; FCA ID 144829, referência 2025-01-01, versão 2"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2025-12-31",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2024-09-06",
+            "DT_CANCEL": "",
+            "DT_REG": "2024-09-06",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2025-01-15"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "fcf",
+        "label": "FCO e CAPEX anuais",
+        "codes": [
+          "capex_ambiguo:6.02.01",
+          "capex_nao_identificado"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "fcf",
+          "label": "FCO e CAPEX anuais",
+          "codes": [
+            "capex_ambiguo:6.02.01",
+            "capex_nao_identificado"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "capex_ambiguo:6.02.01",
+        "capex_nao_identificado"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "fcf",
+    "valuation_state": "complete",
+    "reconstruction_state": "complete",
+    "component_coverage": {
+      "expected_classes": 1,
+      "valued_classes": 1,
+      "invalid_component": false
+    },
+    "accounting_observations": [],
+    "accounting_observation_count": 0,
+    "accounting_blocking_item_count": 1,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": false,
+      "identity": true,
+      "quantities": true,
+      "prices": true,
+      "events": true,
+      "capital_date": true
+    },
+    "scale_valid": true,
+    "capital_scale": 1.0,
+    "capital_position_date": "2025-12-31",
+    "capital_valid_to": "2025-12-31",
+    "capital_scale_sources": [
+      {
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+        "location": "dfp_52017473000103_155963_v1.zip; composição do capital, página física 2",
+        "record_id": "aa5f2e4c2b357fa764583376b733ab7096f4b56ee941dab407f12d3ef1e29aa7"
+      }
+    ],
+    "capital_scale_basis": "documented_sources_agree_on_units",
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "52.017.473/0001-03",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "339094779",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "339094779",
+        "QT_ACAO_ORDIN_TESOURO": "0",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "0"
+      }
+    ],
+    "capital_reconciliation": {
+      "raw": [
+        {
+          "CNPJ_CIA": "52.017.473/0001-03",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "339094779",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "339094779",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        }
+      ],
+      "exact_totals": {
+        "ON": [
+          339094779,
+          0
+        ],
+        "PN": [
+          0,
+          0
+        ]
+      },
+      "review": {
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+        "location": "dfp_52017473000103_155963_v1.zip; composição do capital, página física 2",
+        "reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "339094779",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "339094779",
+          "QT_ACAO_ORDIN_TESOURO": "0",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "0"
+        }
+      }
+    },
+    "assets": [
+      {
+        "cnpj": "52017473000103",
+        "cvm": "027626",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "AZTE3",
+        "ticker_original": "AZTE3",
+        "valid_from": "2025-02-17",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "144829",
+        "source_reference": "2025-01-01",
+        "source_version": "2",
+        "source_trading_from": "2025-02-17",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 144829, referência 2025-01-01, versão 2",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "52017473000103",
+        "cvm": "027626",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "AZTE3",
+        "ticker_original": "AZTE3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "158804",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2025-02-17",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 158804, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "52017473000103",
+        "cvm": "027626",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "AZTE3",
+        "ticker_original": "AZTE3",
+        "valid_from": "2025-02-17",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "144829",
+        "source_reference": "2025-01-01",
+        "source_version": "2",
+        "source_trading_from": "2025-02-17",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 144829, referência 2025-01-01, versão 2",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "AZTE3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "identity_conflict": false,
+        "issued": "339094779",
+        "issued_exact": "339094779",
+        "treasury": "0",
+        "treasury_exact": "0",
+        "outstanding": 339094779,
+        "outstanding_exact": "339094779",
+        "precision": "exact_override",
+        "quantity_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+        "quantity_location": "dfp_52017473000103_155963_v1.zip; composição do capital, página física 2",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "position_basis": "period_end",
+        "position_time": null,
+        "position_timezone": null,
+        "price": 0.4099999904632568,
+        "price_date": "2025-12-30",
+        "price_provider": "yfinance",
+        "price_source": "https://finance.yahoo.com/quote/AZTE3.SA/history/",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": "139028856.1561401722162472",
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": "2025-12-31",
+        "quote_collected_at": "2026-11-15T03:01:57.992586+00:00",
+        "adjustment_basis": "reconstructed_trade_date",
+        "unit_evidence": {
+          "method": "native_cvm_xml_pdf_units",
+          "source_document": {
+            "cnpj": "52017473000103",
+            "cvm": "027626",
+            "document_id": "155963",
+            "type": "DFP",
+            "reference": "2025-12-31",
+            "version": "1"
+          },
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "339094779",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "339094779",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          },
+          "provenance": {
+            "package_sha256": "b48de94bd2fddca46d5f6bb647e198e01a7fe160c46d4b5bdca082df4c496481",
+            "xml_member": "027626DFP31-12-2025v1.xml",
+            "xml_sha256": "b40497898bbab2c2fc8c9ae5214e6581da74bfc551a836e0fb2e3dfd71c7287a",
+            "pdf_member": "155963_027626_14112026230628.pdf",
+            "pdf_sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+            "pdf_text_sha256": "377686ac921cffda503c511fb9fbe3b55dffefb4385159eb86abeecf6835826e",
+            "quantity_unit": "unidades",
+            "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>339094779</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>339094779</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+          },
+          "role": "market_capital_position_only",
+          "numerator_changed": false
+        },
+        "position_records": [
+          {
+            "cnpj": "52017473000103",
+            "document_id": "155963",
+            "reference": "2025-12-31",
+            "version": "1",
+            "cvm": "027626",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "339094779",
+            "treasury": "0",
+            "scale": "1",
+            "precision": "exact_override",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "position_basis": "period_end",
+            "capital_document_id": "155963",
+            "capital_document_type": "DFP",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+            "location": "dfp_52017473000103_155963_v1.zip; composição do capital, página física 2",
+            "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+            "unit_evidence": {
+              "method": "native_cvm_xml_pdf_units",
+              "source_document": {
+                "cnpj": "52017473000103",
+                "cvm": "027626",
+                "document_id": "155963",
+                "type": "DFP",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "339094779",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "339094779",
+                "QT_ACAO_ORDIN_TESOURO": "0",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "0"
+              },
+              "provenance": {
+                "package_sha256": "b48de94bd2fddca46d5f6bb647e198e01a7fe160c46d4b5bdca082df4c496481",
+                "xml_member": "027626DFP31-12-2025v1.xml",
+                "xml_sha256": "b40497898bbab2c2fc8c9ae5214e6581da74bfc551a836e0fb2e3dfd71c7287a",
+                "pdf_member": "155963_027626_14112026230628.pdf",
+                "pdf_sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+                "pdf_text_sha256": "377686ac921cffda503c511fb9fbe3b55dffefb4385159eb86abeecf6835826e",
+                "quantity_unit": "unidades",
+                "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>339094779</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>339094779</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>0</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>0</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+              },
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "ingestion_mode": "automatic_native_cvm_capital",
+            "capital_record_id": "aa5f2e4c2b357fa764583376b733ab7096f4b56ee941dab407f12d3ef1e29aa7"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": "2025-12-31",
+        "capital_document_id": "155963",
+        "capital_document_type": "DFP",
+        "capital_document_version": "1",
+        "position_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+            "location": "dfp_52017473000103_155963_v1.zip; composição do capital, página física 2",
+            "record_id": "aa5f2e4c2b357fa764583376b733ab7096f4b56ee941dab407f12d3ef1e29aa7",
+            "capital_document_id": "155963",
+            "source_reference": "2025-12-31"
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+            "location": "dfp_52017473000103_155963_v1.zip; composição do capital, página física 2",
+            "record_id": "aa5f2e4c2b357fa764583376b733ab7096f4b56ee941dab407f12d3ef1e29aa7",
+            "capital_document_id": "155963",
+            "source_reference": "2025-12-31"
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": "ok"
+      }
+    ],
+    "quote_dates": [
+      "2025-12-30"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [],
+    "events": {
+      "verified": true,
+      "reason": "Cobertura documental completa dos intervalos efetivos por classe.",
+      "source": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+      "interval": [
+        "2025-12-30",
+        "2025-12-31"
+      ],
+      "required_interval": [
+        "2025-12-30",
+        "2025-12-31"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "AZTE3",
+          "position_date": "2025-12-31",
+          "quote_date": "2025-12-30",
+          "required_interval": [
+            "2025-12-30",
+            "2025-12-31"
+          ],
+          "direction": "backward",
+          "needs_reconciliation": true
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "AZTE3",
+          "from_date": "2025-12-30",
+          "to_date": "2025-12-31",
+          "quote_date_basis": "class_price",
+          "verified": true,
+          "mode": "documented_review",
+          "reviews": [
+            {
+              "cnpj": "52017473000103",
+              "cvm": "027626",
+              "document_id": "155963",
+              "reference": "2025-12-31",
+              "version": "1",
+              "class_id": "ON",
+              "ticker": "AZTE3",
+              "from_date": "2025-12-30",
+              "to_date": "2025-12-31",
+              "status": "verified",
+              "evidence_kind": "capital_invariance",
+              "quantities": [
+                "issued",
+                "treasury"
+              ],
+              "source": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+              "source_sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+              "location": "Páginas físicas 2, 8, 18, 20, 61, 62 da anual e fontes complementares individualizadas.",
+              "reason": "A ata933633 de06/08/2025 registra aumento já totalmente subscrito e integralizado, passando197.585.471+141.509.308=339.094.779ON. A nota20 anual confirma esse único aumento; a nota19 data a conversão dos créditos no3ºtrimestre. DMPL2025 discrimina aumento103.302MIL e AFAC−70, sem outras alterações de ações ou tesouraria; quadro primário em unidades informa próprias0. O conjunto documental cobre30–31/12, sem usar o livro de administradores como prova da companhia.",
+              "documentary_judgment": "Suficiência do instrumento anual completo, com cronologia legal externa e escopo de ações efetivamente emitidas/pagas, não inferência de vigência a partir de uma aprovação. As reservas e notas restantes não mostram plano/entrega própria ou emissão adicional no exercício. O ponto exato continua o quadro anual, não se cria posição em agosto para a seleção.",
+              "scope_limitation": "A DFC reporta103.302MIL de capital, enquanto a nota separa dinheiro18.376MIL e créditos84.926MIL. Não se usa essa CFF como prova de que todo o capital foi em caixa nem como fundamento único de invariância; a revisão trata somente de quantidade e vigência. A conta6.02.01 deve manter sua revisão contábil independente antes de liberar yield.",
+              "supporting_sources": [
+                {
+                  "file": "docs/evidencias/etapa9/capital/52017473000103_dfp_155963_v1.pdf",
+                  "sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+                  "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+                  "pages": [
+                    2,
+                    8,
+                    18,
+                    20,
+                    61,
+                    62
+                  ],
+                  "role": "complete_primary_annual_with_selected_document_binding"
+                },
+                {
+                  "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933633_v1_4dcf2d06229f.pdf",
+                  "sha256": "4dcf2d06229fd6b4c3698b63025d67250ebd5e1d3083bc3f31d7e558cc758043",
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1",
+                  "pages": [
+                    1,
+                    2
+                  ],
+                  "source_document": {
+                    "cnpj": "52017473000103",
+                    "index_archive": "docs/evidencias/etapa8/accounting/extra_events/ipe_cia_aberta_2025.zip",
+                    "CNPJ_Companhia": "52.017.473/0001-03",
+                    "Nome_Companhia": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+                    "Codigo_CVM": "27626",
+                    "Data_Referencia": "2025-08-06",
+                    "Categoria": "Reunião da Administração",
+                    "Tipo": "Conselho de Administração",
+                    "Especie": "Ata",
+                    "Assunto": "(i) Homologação parcial do aumento do capital social (ii) Aprovação da emissão e entrega de Bônus de Subscrição.",
+                    "Data_Entrega": "2025-08-06",
+                    "Tipo_Apresentacao": "AP - Apresentação",
+                    "Protocolo_Entrega": "027626IPE060820250189677546-62",
+                    "Versao": "1",
+                    "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1"
+                  }
+                }
+              ],
+              "expected_position": {
+                "position_date": "2025-12-31",
+                "issued": "339094779",
+                "treasury": "0"
+              },
+              "reviewed_at": "2026-11-15T05:45:53.688513+00:00",
+              "method": "complete_documentary_reconciliation_scoped_to_actual_class_interval"
+            }
+          ],
+          "capital_invariance_verified": true,
+          "capital_invariance_reviews": [
+            {
+              "cnpj": "52017473000103",
+              "cvm": "027626",
+              "document_id": "155963",
+              "reference": "2025-12-31",
+              "version": "1",
+              "class_id": "ON",
+              "ticker": "AZTE3",
+              "from_date": "2025-12-30",
+              "to_date": "2025-12-31",
+              "status": "verified",
+              "evidence_kind": "capital_invariance",
+              "quantities": [
+                "issued",
+                "treasury"
+              ],
+              "source": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+              "source_sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+              "location": "Páginas físicas 2, 8, 18, 20, 61, 62 da anual e fontes complementares individualizadas.",
+              "reason": "A ata933633 de06/08/2025 registra aumento já totalmente subscrito e integralizado, passando197.585.471+141.509.308=339.094.779ON. A nota20 anual confirma esse único aumento; a nota19 data a conversão dos créditos no3ºtrimestre. DMPL2025 discrimina aumento103.302MIL e AFAC−70, sem outras alterações de ações ou tesouraria; quadro primário em unidades informa próprias0. O conjunto documental cobre30–31/12, sem usar o livro de administradores como prova da companhia.",
+              "documentary_judgment": "Suficiência do instrumento anual completo, com cronologia legal externa e escopo de ações efetivamente emitidas/pagas, não inferência de vigência a partir de uma aprovação. As reservas e notas restantes não mostram plano/entrega própria ou emissão adicional no exercício. O ponto exato continua o quadro anual, não se cria posição em agosto para a seleção.",
+              "scope_limitation": "A DFC reporta103.302MIL de capital, enquanto a nota separa dinheiro18.376MIL e créditos84.926MIL. Não se usa essa CFF como prova de que todo o capital foi em caixa nem como fundamento único de invariância; a revisão trata somente de quantidade e vigência. A conta6.02.01 deve manter sua revisão contábil independente antes de liberar yield.",
+              "supporting_sources": [
+                {
+                  "file": "docs/evidencias/etapa9/capital/52017473000103_dfp_155963_v1.pdf",
+                  "sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+                  "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+                  "pages": [
+                    2,
+                    8,
+                    18,
+                    20,
+                    61,
+                    62
+                  ],
+                  "role": "complete_primary_annual_with_selected_document_binding"
+                },
+                {
+                  "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933633_v1_4dcf2d06229f.pdf",
+                  "sha256": "4dcf2d06229fd6b4c3698b63025d67250ebd5e1d3083bc3f31d7e558cc758043",
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1",
+                  "pages": [
+                    1,
+                    2
+                  ],
+                  "source_document": {
+                    "cnpj": "52017473000103",
+                    "index_archive": "docs/evidencias/etapa8/accounting/extra_events/ipe_cia_aberta_2025.zip",
+                    "CNPJ_Companhia": "52.017.473/0001-03",
+                    "Nome_Companhia": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+                    "Codigo_CVM": "27626",
+                    "Data_Referencia": "2025-08-06",
+                    "Categoria": "Reunião da Administração",
+                    "Tipo": "Conselho de Administração",
+                    "Especie": "Ata",
+                    "Assunto": "(i) Homologação parcial do aumento do capital social (ii) Aprovação da emissão e entrega de Bônus de Subscrição.",
+                    "Data_Entrega": "2025-08-06",
+                    "Tipo_Apresentacao": "AP - Apresentação",
+                    "Protocolo_Entrega": "027626IPE060820250189677546-62",
+                    "Versao": "1",
+                    "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1"
+                  }
+                }
+              ],
+              "expected_position": {
+                "position_date": "2025-12-31",
+                "issued": "339094779",
+                "treasury": "0"
+              },
+              "reviewed_at": "2026-11-15T05:45:53.688513+00:00",
+              "method": "complete_documentary_reconciliation_scoped_to_actual_class_interval"
+            }
+          ]
+        }
+      ],
+      "location": "Páginas físicas 2, 8, 18, 20, 61, 62 da anual e fontes complementares individualizadas.",
+      "reviews": [
+        {
+          "cnpj": "52017473000103",
+          "cvm": "027626",
+          "document_id": "155963",
+          "reference": "2025-12-31",
+          "version": "1",
+          "class_id": "ON",
+          "ticker": "AZTE3",
+          "from_date": "2025-12-30",
+          "to_date": "2025-12-31",
+          "status": "verified",
+          "evidence_kind": "capital_invariance",
+          "quantities": [
+            "issued",
+            "treasury"
+          ],
+          "source": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+          "source_sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+          "location": "Páginas físicas 2, 8, 18, 20, 61, 62 da anual e fontes complementares individualizadas.",
+          "reason": "A ata933633 de06/08/2025 registra aumento já totalmente subscrito e integralizado, passando197.585.471+141.509.308=339.094.779ON. A nota20 anual confirma esse único aumento; a nota19 data a conversão dos créditos no3ºtrimestre. DMPL2025 discrimina aumento103.302MIL e AFAC−70, sem outras alterações de ações ou tesouraria; quadro primário em unidades informa próprias0. O conjunto documental cobre30–31/12, sem usar o livro de administradores como prova da companhia.",
+          "documentary_judgment": "Suficiência do instrumento anual completo, com cronologia legal externa e escopo de ações efetivamente emitidas/pagas, não inferência de vigência a partir de uma aprovação. As reservas e notas restantes não mostram plano/entrega própria ou emissão adicional no exercício. O ponto exato continua o quadro anual, não se cria posição em agosto para a seleção.",
+          "scope_limitation": "A DFC reporta103.302MIL de capital, enquanto a nota separa dinheiro18.376MIL e créditos84.926MIL. Não se usa essa CFF como prova de que todo o capital foi em caixa nem como fundamento único de invariância; a revisão trata somente de quantidade e vigência. A conta6.02.01 deve manter sua revisão contábil independente antes de liberar yield.",
+          "supporting_sources": [
+            {
+              "file": "docs/evidencias/etapa9/capital/52017473000103_dfp_155963_v1.pdf",
+              "sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+              "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+              "pages": [
+                2,
+                8,
+                18,
+                20,
+                61,
+                62
+              ],
+              "role": "complete_primary_annual_with_selected_document_binding"
+            },
+            {
+              "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933633_v1_4dcf2d06229f.pdf",
+              "sha256": "4dcf2d06229fd6b4c3698b63025d67250ebd5e1d3083bc3f31d7e558cc758043",
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1",
+              "pages": [
+                1,
+                2
+              ],
+              "source_document": {
+                "cnpj": "52017473000103",
+                "index_archive": "docs/evidencias/etapa8/accounting/extra_events/ipe_cia_aberta_2025.zip",
+                "CNPJ_Companhia": "52.017.473/0001-03",
+                "Nome_Companhia": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+                "Codigo_CVM": "27626",
+                "Data_Referencia": "2025-08-06",
+                "Categoria": "Reunião da Administração",
+                "Tipo": "Conselho de Administração",
+                "Especie": "Ata",
+                "Assunto": "(i) Homologação parcial do aumento do capital social (ii) Aprovação da emissão e entrega de Bônus de Subscrição.",
+                "Data_Entrega": "2025-08-06",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "027626IPE060820250189677546-62",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1"
+              }
+            }
+          ],
+          "expected_position": {
+            "position_date": "2025-12-31",
+            "issued": "339094779",
+            "treasury": "0"
+          },
+          "reviewed_at": "2026-11-15T05:45:53.688513+00:00",
+          "method": "complete_documentary_reconciliation_scoped_to_actual_class_interval"
+        }
+      ]
+    },
+    "missing_evidence": [
+      {
+        "requirement": "fcf_accounting",
+        "needed": "A rubrica6.02.01 agrega investimentos, imobilizado e intangível65.768MIL e requer revisão contábil independente; ponte de capital não libera por si só oFCF/yield. Aviso933641 teve duas respostas nãoPDF, preservadas.",
+        "origin": "source_research"
+      }
+    ],
+    "source_research": [
+      {
+        "cnpj": "52017473000103",
+        "name": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+        "scenario": "current",
+        "cvm": "027626",
+        "document_id": "155963",
+        "reference": "2025-12-31",
+        "version": "1",
+        "baseline_run": "20261115T012614_c081c348",
+        "status": "partial",
+        "classification": "proposed_temporal_accounting_independent",
+        "required_interval": [
+          "2025-12-30",
+          "2025-12-31"
+        ],
+        "class_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "AZTE3",
+            "issued": "339094779",
+            "treasury": "0",
+            "outstanding": "339094779",
+            "position_date": "2025-12-31",
+            "price_date": "2025-12-30",
+            "reconciliation_interval": [
+              "2025-12-30",
+              "2025-12-31"
+            ]
+          }
+        ],
+        "expected_quantities": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "339094779",
+            "treasury": "0"
+          }
+        ],
+        "finding": "Ata nova933633v1p2 declara aumento de06/08 já totalmente subscrito/integralizado:197.585.471+141.509.308=339.094.779ON. Nota20p61 confirma esse aumento; nota19 situa conversão de créditos no3ºtrimestre. DMPL anual completa/quadro em unidades sustentam o intervalo30–31/12 com próprias0. Não se cria ponto em agosto nem se usa aprovação como vigência. A DFC capital103.302MIL inclui84.926MIL em créditos, de modo que não se usa aCFF como prova exclusiva de caixa/invariância.",
+        "missing_information": [
+          {
+            "requirement": "fcf_accounting",
+            "needed": "A rubrica6.02.01 agrega investimentos, imobilizado e intangível65.768MIL e requer revisão contábil independente; ponte de capital não libera por si só oFCF/yield. Aviso933641 teve duas respostas nãoPDF, preservadas."
+          }
+        ],
+        "conflicts": [],
+        "supporting_sources": [
+          {
+            "file": "docs/evidencias/etapa9/capital/52017473000103_dfp_155963_v1.pdf",
+            "sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+            "pages": 72,
+            "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+            "source_document": {
+              "CNPJ_CIA": "52017473000103",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+              "CD_CVM": "027626",
+              "CATEG_DOC": "DFP",
+              "ID_DOC": "155963",
+              "DT_RECEB": "2026-03-31",
+              "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+              "archive": "dfp_cia_aberta_2025.zip",
+              "selection_issues": [],
+              "cvm_codes_observed": [
+                "027626"
+              ],
+              "exercise": "2025",
+              "older_reference_restatement": false
+            }
+          },
+          {
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1",
+            "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933633_v1_4dcf2d06229f.pdf",
+            "sha256": "4dcf2d06229fd6b4c3698b63025d67250ebd5e1d3083bc3f31d7e558cc758043",
+            "pages": 2
+          },
+          {
+            "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1",
+            "sha256": "dd8c7518167621a8385f61cec6509e15961a652dac442f3ad794c8b4daf13403",
+            "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933633_v1_dd8c75181676.response"
+          },
+          {
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1",
+            "sha256": "4dcf2d06229fd6b4c3698b63025d67250ebd5e1d3083bc3f31d7e558cc758043",
+            "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933633_v1_4dcf2d06229f.pdf"
+          },
+          {
+            "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408929&numSequencia=933641&numVersao=1",
+            "sha256": "c067bc190ec2cc1a2845cda80546d0d60a0249b2dcec15e8e73234cc0569bc0b",
+            "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933641_v1_c067bc190ec2.response"
+          },
+          {
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408929&numSequencia=933641&numVersao=1",
+            "sha256": "737cb8ed6b7fd32a0587cf4c973cf35a88c2f9fe3ee8dff3da7f9936d5bd32c7",
+            "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933641_v1_737cb8ed6b7f.response"
+          },
+          {
+            "file": "docs/evidencias/etapa9/capital/52017473000103_dfp_155963_v1.pdf",
+            "sha256": "032a44019ec83ac12d5c932544bdee029903d80fc08e84541f40d48888d1deb5",
+            "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155963",
+            "pages": [
+              2,
+              8,
+              18,
+              20,
+              61,
+              62
+            ],
+            "role": "complete_primary_annual_with_selected_document_binding"
+          },
+          {
+            "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933633_v1_4dcf2d06229f.pdf",
+            "sha256": "4dcf2d06229fd6b4c3698b63025d67250ebd5e1d3083bc3f31d7e558cc758043",
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1",
+            "pages": [
+              1,
+              2
+            ],
+            "source_document": {
+              "cnpj": "52017473000103",
+              "index_archive": "docs/evidencias/etapa8/accounting/extra_events/ipe_cia_aberta_2025.zip",
+              "CNPJ_Companhia": "52.017.473/0001-03",
+              "Nome_Companhia": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+              "Codigo_CVM": "27626",
+              "Data_Referencia": "2025-08-06",
+              "Categoria": "Reunião da Administração",
+              "Tipo": "Conselho de Administração",
+              "Especie": "Ata",
+              "Assunto": "(i) Homologação parcial do aumento do capital social (ii) Aprovação da emissão e entrega de Bônus de Subscrição.",
+              "Data_Entrega": "2025-08-06",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "027626IPE060820250189677546-62",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1"
+            }
+          }
+        ],
+        "source_attempts": [
+          {
+            "metadata_file": "docs/evidencias/etapa9/capital/sources/52017473000103_933633_v1.json",
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1",
+            "status": "retrieved",
+            "reference": "2025-08-06",
+            "disclosed_at": "2025-08-06",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1",
+                "status": 200,
+                "bytes": 86534,
+                "sha256": "dd8c7518167621a8385f61cec6509e15961a652dac442f3ad794c8b4daf13403",
+                "collected_at": "2026-11-15T05:23:28.130811+00:00",
+                "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933633_v1_dd8c75181676.response"
+              },
+              {
+                "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408921&numSequencia=933633&numVersao=1",
+                "status": 200,
+                "bytes": 266582,
+                "sha256": "4dcf2d06229fd6b4c3698b63025d67250ebd5e1d3083bc3f31d7e558cc758043",
+                "collected_at": "2026-11-15T05:23:29.893509+00:00",
+                "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933633_v1_4dcf2d06229f.pdf"
+              }
+            ]
+          },
+          {
+            "metadata_file": "docs/evidencias/etapa9/capital/sources/52017473000103_933641_v1.json",
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408929&numSequencia=933641&numVersao=1",
+            "status": "source_unavailable",
+            "reference": "2025-08-06",
+            "disclosed_at": "2025-08-06",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408929&numSequencia=933641&numVersao=1",
+                "status": 200,
+                "bytes": 86534,
+                "sha256": "c067bc190ec2cc1a2845cda80546d0d60a0249b2dcec15e8e73234cc0569bc0b",
+                "collected_at": "2026-11-15T05:23:29.445958+00:00",
+                "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933641_v1_c067bc190ec2.response"
+              },
+              {
+                "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1408929&numSequencia=933641&numVersao=1",
+                "status": 200,
+                "bytes": 4194,
+                "sha256": "737cb8ed6b7fd32a0587cf4c973cf35a88c2f9fe3ee8dff3da7f9936d5bd32c7",
+                "collected_at": "2026-11-15T05:23:29.735412+00:00",
+                "file": "docs/evidencias/etapa9/capital/sources/52017473000103_933641_v1_737cb8ed6b7f.response"
+              }
+            ]
+          }
+        ],
+        "proposal_files": [
+          "temporal_original_proposals.json"
+        ],
+        "reviewed_at": "2026-11-15T06:08:17.792891+00:00",
+        "stage": "9",
+        "financial_values_changed_by_annotation": false,
+        "preserve_prior_research": true,
+        "registered_temporal_evidence_count": 1,
+        "registration_note": "Capital e eventos deste intervalo já foram conciliados na execução identificada; pendências remanescentes têm seu próprio requisito.",
+        "registered_temporal_evidence_status": "applied_and_verified_in_identified_run",
+        "registered_temporal_evidence_run": "20261115T032712_c7be2bd5"
+      }
+    ],
+    "quote_date_audit": [],
+    "market_cap": 139028856.15614018,
+    "partial_value": 139028856.15614018,
+    "yield_percent": null,
+    "supplier_estimates": [],
+    "issues": [
+      "capex_ambiguo:6.02.01",
+      "capex_nao_identificado"
+    ],
+    "warnings": [
+      "quantidades_exatas_substituem_csv_com_perda_de_precisao",
+      "valoracao_retrospectiva_na_data_do_balanco_nao_backtest"
+    ]
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false,
+  "stage10_supplementary_research": [
+    {
+      "binding": {
+        "cnpj": "52017473000103",
+        "cvm": "027626",
+        "document_id": "155963",
+        "reference": "2025-12-31",
+        "version": "1",
+        "statement": "DFC_MI_con",
+        "period_start": "2025-01-01",
+        "period_end": "2025-12-31",
+        "scale": "MIL",
+        "currency": "REAL",
+        "column": "ULTIMO"
+      },
+      "account": "6.02.01",
+      "raw_value": "-65768.0000000000",
+      "conclusion": "unresolved_mixed_nature_and_cash_non_cash_reconciliation",
+      "new_attempts": [
+        "IPE1024867v2 obtained as a valid 59-page scanned PDF",
+        "Current issuer result center: annual full PDF, native DFP and 4Q25 presentation",
+        "Issuer legal annual publication dated 18 April 2026",
+        "RCA912824 and notice912845, 6 June 2025; homologation RCA933633, 6 August 2025"
+      ],
+      "findings": {
+        "annual_fco_mil": -37807,
+        "mixed_acquisitions_mil": -65768,
+        "ppe_accrual_additions_mil": 67496,
+        "intangible_accrual_additions_mil": 251,
+        "accrual_additions_sum_mil": 67747,
+        "accrual_cash_gap_mil": 1979,
+        "capital_in_dfc_mil": 103302,
+        "capital_cash_note20_mil": 18376,
+        "capital_credit_conversion_note20_mil": 84926,
+        "drake_debt_converted_to_capital_note19_mil": 22417,
+        "new_direct_non_cash_proof": "RCA912824 p2 / notice912845 p2: capitalized credits reduce liabilities without cash disbursement.",
+        "v2_2024_comparative_fco_mil": 28382,
+        "v2_2024_comparative_investment_mil": -223859,
+        "v2_2024_closing_cash_mil": 37,
+        "scope_note": "IPE v2 changes 2024 comparative figures relative to IPE v1. It does not replace selected DFP155963v1 or change 2025 numerator silently."
+      },
+      "rejected_inferences": [
+        {
+          "hypothesis": "Treat all balance-sheet additions as cash",
+          "unsupported_capex_mil": 67747,
+          "reason": "Accrual additions differ from signed annual cash aggregate by1979 MIL and do not explain investment/lease/noncash components."
+        },
+        {
+          "hypothesis": "Deduct remaining converted credit from mixed acquisitions",
+          "formula": "65768 - (84926 - 22417) = 3259 MIL",
+          "reason": "No issuer source allocates the remaining62509 MIL of converted liabilities to this investing line. A plausible signed identity cannot manufacture a cash acquisition amount."
+        },
+        {
+          "hypothesis": "Use concession transaction price or year-end advances as annual cash",
+          "reason": "Notes10/12 identify assets/advances and deferred Phoenix consideration, without a complete current-year cash breakdown of65768 MIL."
+        }
+      ],
+      "missing": "Complete annual cash and noncash reconciliation, split of mixed investing account by economic nature, and assignment of converted liabilities to original cash-flow lines.",
+      "proposal_compatible_with_register": [],
+      "cnpj": "52017473000103",
+      "report_source_file": "docs/evidencias/etapa10/accounting/case_dossiers.json",
+      "report_source_sha256": "61f1fd5fe400fa5dcbc9ad8a6c3d1d8fc8905551b00bc31a56ec0295486c7c2e",
+      "report_supplementary_context_only": true
+    }
+  ],
+  "active_information_missing": [
+    {
+      "requirement": "fcf",
+      "account": "6.02.01",
+      "needed": "Complete annual cash and noncash reconciliation, split of mixed investing account by economic nature, and assignment of converted liabilities to original cash-flow lines.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/accounting/case_dossiers.json"
+    },
+    {
+      "requirement": "fcf_accounting",
+      "needed": "A rubrica6.02.01 agrega investimentos, imobilizado e intangível65.768MIL e requer revisão contábil independente; ponte de capital não libera por si só oFCF/yield. Aviso933641 teve duas respostas nãoPDF, preservadas.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": "2026-11-15T06:08:17.792891+00:00"
+    },
+    {
+      "requirement": "fcf",
+      "account": "6.02.01",
+      "description": "Aquisições de investimentos, imobilizados e intangivel",
+      "raw_value": "-65768.0000000000",
+      "scale": "MIL",
+      "currency": "REAL",
+      "needed": "Obter abertura documental de natureza e caixa da rubrica anual, com coluna, período e unidade compatíveis.",
+      "reason": "Aquisição operacional agregada a investimentos não identificados exige abertura",
+      "counterevidence": null
+    }
+  ]
+}

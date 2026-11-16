@@ -1,0 +1,92 @@
+{
+  "cnpj": "14110585000107",
+  "name": "MÉLIUZ S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "14110585000107",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "MÉLIUZ S.A.",
+    "CD_CVM": "025232",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155473",
+    "DT_RECEB": "2026-03-18",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155473",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "025232"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:02:35.245522+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155473&numVersao=1&numProtocolo=025232DFP311220250100155473-60&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:02:35.619395+00:00",
+      "status": 200,
+      "bytes": 4262,
+      "sha256": "b3cb5991e05f3ac22a8a62b14c07b1815b3f3f355da9f08b2b1db1c837d33e43",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_14110585000107_155473_attempt1_b3cb5991e05f.bin",
+      "issue": "resposta_nao_e_pacote_nativo_zip"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155473",
+      "collected_at": "2026-11-15T02:02:35.958415+00:00",
+      "status": 200,
+      "bytes": 33747328,
+      "sha256": "3fd90cb793edbd44b4f5ed5286f2ff84bd7ca05afc5ea7ae3a43a5001ed72c68",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_14110585000107_155473_attempt2_3fd90cb793ed.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "14110585000107",
+    "cvm": "025232",
+    "document_id": "155473",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjUyMzIiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_14110585000107_2026.json",
+    "sha256": "155e3aa9f50759810dc35c1f4aa7b598f9e65e4262e8ba3267fad9f570df1ec6"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "025232",
+      "companyName": "MÉLIUZ S.A.",
+      "tradingName": "MELIUZ"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "18/03/2026 19:23:35",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155473",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155473&numVersao=1&numProtocolo=025232DFP311220250100155473-60&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-18T19:23:35",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "MÉLIUZ S.A."
+  },
+  "members": [
+    "025232DFP31-12-2025v1.xml",
+    "155473_025232_14112026230251.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_14110585000107_155473_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155473",
+  "sha256": "3fd90cb793edbd44b4f5ed5286f2ff84bd7ca05afc5ea7ae3a43a5001ed72c68",
+  "bytes": 33747328
+}

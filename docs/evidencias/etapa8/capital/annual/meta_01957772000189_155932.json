@@ -1,0 +1,83 @@
+{
+  "cnpj": "01957772000189",
+  "name": "SUL 116 PARTICIPAÇÕES S.A. - EM LIQUIDAÇÃO",
+  "annual_document": {
+    "CNPJ_CIA": "01957772000189",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "SUL 116 PARTICIPAÇÕES S.A. - EM LIQUIDAÇÃO",
+    "CD_CVM": "016438",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155932",
+    "DT_RECEB": "2026-03-31",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155932",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "016438"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:10:09.227647+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155932&numVersao=1&numProtocolo=016438DFP311220250100155932-65&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:10:10.191424+00:00",
+      "status": 200,
+      "bytes": 5721269,
+      "sha256": "f08877c560a88d90050438dcb650f906efa7153e94829d8e26fb097ad30a439e",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_01957772000189_155932_attempt1_f08877c560a8.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "01957772000189",
+    "cvm": "016438",
+    "document_id": "155932",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMTY0MzgiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_01957772000189_2026.json",
+    "sha256": "72e3e222524ae8034c67144a78955df42f322e1f899bfc468bd4d0b6a5fe8bd7"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "016438",
+      "companyName": "SUL 116 PARTICIPAÇÕES S.A. - Em liquidação",
+      "tradingName": "SUL 116 PART"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "31/03/2026 18:56:35",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155932",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155932&numVersao=1&numProtocolo=016438DFP311220250100155932-65&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-31T18:56:35",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "SUL 116 PARTICIPAÇÕES S.A. - Em liquidação"
+  },
+  "members": [
+    "016438DFP31-12-2025v1.xml",
+    "155932_016438_14112026231030.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_01957772000189_155932_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155932&numVersao=1&numProtocolo=016438DFP311220250100155932-65&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "f08877c560a88d90050438dcb650f906efa7153e94829d8e26fb097ad30a439e",
+  "bytes": 5721269
+}

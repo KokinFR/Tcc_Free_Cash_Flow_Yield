@@ -1,0 +1,83 @@
+{
+  "cnpj": "27093558000115",
+  "name": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "27093558000115",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+    "CD_CVM": "022012",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155467",
+    "DT_RECEB": "2026-03-18",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155467",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "022012"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:04:35.286557+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155467&numVersao=1&numProtocolo=022012DFP311220250100155467-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:04:35.659233+00:00",
+      "status": 200,
+      "bytes": 9376672,
+      "sha256": "2431a82c70b3369768fbafbdc5c6f79041045f80a9a12dd020707320a76e69cc",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_27093558000115_155467_attempt1_2431a82c70b3.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "27093558000115",
+    "cvm": "022012",
+    "document_id": "155467",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjIwMTIiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_27093558000115_2026.json",
+    "sha256": "4bb45361af9318636a9700fa5e5bf85ad1fcc2e577da15e7f1c2b6279387194a"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "022012",
+      "companyName": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+      "tradingName": "MILLS"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "18/03/2026 18:36:57",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155467",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155467&numVersao=1&numProtocolo=022012DFP311220250100155467-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-18T18:36:57",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A."
+  },
+  "members": [
+    "022012DFP31-12-2025v1.xml",
+    "155467_022012_14112026230450.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_27093558000115_155467_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155467&numVersao=1&numProtocolo=022012DFP311220250100155467-74&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "2431a82c70b3369768fbafbdc5c6f79041045f80a9a12dd020707320a76e69cc",
+  "bytes": 9376672
+}

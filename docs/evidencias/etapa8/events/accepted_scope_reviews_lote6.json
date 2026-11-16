@@ -1,0 +1,827 @@
+[
+  {
+    "cnpj": "16590234000176",
+    "cvm": "022349",
+    "document_id": "155271",
+    "reference": "2025-12-31",
+    "version": "1",
+    "class_id": "ON",
+    "ticker": "AZZA3",
+    "from_date": "2025-12-30",
+    "to_date": "2025-12-31",
+    "status": "verified",
+    "evidence_kind": "capital_invariance",
+    "quantities": [
+      "issued",
+      "treasury"
+    ],
+    "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489224&numSequencia=1013930&numVersao=1",
+    "source_sha256": "74bf7923f196418bbe752e44db6128fa55846922f18d7748139ae48fc282f357",
+    "location": "DMPL física59, nota23.1 física113, nota23.5 física115; informe próprio IPE990583v1p1.",
+    "expected_position": {
+      "issued": "206489813",
+      "treasury": "4564391",
+      "position_date": "2025-12-31"
+    },
+    "reason": "A revisão combina a DMPL anual completa, sem movimento2025 na coluna capital, a evolução de emitidas/capital da nota23.1 e o livro mensal próprio. A emissão de95.500.607ON pertence a2024. O total exato206.489.813ON continua sendo o fato comprovado no quadroCVM; os206.489MIL impressos na nota não são transformados em206.489.000 unidades. As únicas entregas próprias de dezembro são3.309ON em09/12 e885ON em11/12:4.568.585−3.309−885=4.564.391. Ambas precedem30/12. O conjunto comprova emitidas e tesouraria na passagem30–31/12/2025. A suficiência do instrumento completo é julgamento documental explícito, não uma frase literal inventada de movimento zero.",
+    "scope_limitation": "A nota de ações está emMIL e não contém uma linha explícita movimento2025=0. As células com traços pertencem à coluna monetária capital da DMPL completa. Não se usa arredondamento sozinho, ausênciaAPI, data de aprovação ou identidade atual para transportar capital. Revisão exclusiva desta versão, classe e intervalo.",
+    "annual_quantity_rollforward": {
+      "quantity_unit": "MIL as printed, not converted to exact units",
+      "rows": [
+        {
+          "label": "Saldo em31/12/2023",
+          "shares_mil": "110989",
+          "capital_mil": "1738229"
+        },
+        {
+          "label": "Emiss?o de novas a??es(i)",
+          "shares_mil": "95500",
+          "exact_shares_in_footnote": "95500607",
+          "capital_mil": "578954",
+          "exercise": "2024"
+        },
+        {
+          "label": "Saldo em31/12/2024",
+          "shares_mil": "206489",
+          "capital_mil": "2317183"
+        },
+        {
+          "label": "Saldo em31/12/2025",
+          "shares_mil": "206489",
+          "capital_mil": "2317183"
+        }
+      ],
+      "explicit_2025_quantity_movement_row": false
+    },
+    "annual_dmpl_2025": {
+      "capital_opening_mil": "2317183",
+      "capital_closing_mil": "2317183",
+      "capital_cells_all_movements": "dashes",
+      "movements": [
+        "Mudan?a na participa??o societ?ria de n?o controladores",
+        "Lucro l?quido do per?odo",
+        "Diferen?as cambiais",
+        "Outros resultados abrangentes",
+        "A??es restritas e op??es outorgadas reconhecidas",
+        "A??es restritas distribu?das",
+        "Reserva de reten??o de lucros",
+        "A??es pr?prias adquiridas",
+        "Dividendos intermedi?rios"
+      ]
+    },
+    "supporting_sources": [
+      {
+        "file": "docs/evidencias/etapa5/historical/annual_16590234000176_202512.pdf",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1489224&numSequencia=1013930&numVersao=1",
+        "sha256": "74bf7923f196418bbe752e44db6128fa55846922f18d7748139ae48fc282f357",
+        "pages": [
+          59,
+          113,
+          115
+        ]
+      },
+      {
+        "file": "docs/evidencias/etapa5/historical/individual_16590234000176_202512.pdf",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465877&numSequencia=990583&numVersao=1",
+        "sha256": "9f06b2d146093c589a6538ab8450dd74ebf2d317d9f4b52ff78e67919fa8bad6",
+        "pages": [
+          1
+        ],
+        "ipe": {
+          "CNPJ_Companhia": "16.590.234/0001-76",
+          "Nome_Companhia": "AZZAS 2154 S.A.",
+          "Codigo_CVM": "22349",
+          "Data_Referencia": "2025-12-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-01-09",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022349IPE011220250123639344-98",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465877&numSequencia=990583&numVersao=1"
+        },
+        "opening": "4568585",
+        "closing": "4564391",
+        "movements": [
+          {
+            "date": "2025-12-09",
+            "quantity": "-3309",
+            "kind": "remuneration_transfer"
+          },
+          {
+            "date": "2025-12-11",
+            "quantity": "-885",
+            "kind": "remuneration_transfer"
+          }
+        ],
+        "scope": [
+          "2025-12-01",
+          "2025-12-31"
+        ]
+      },
+      {
+        "kind": "existing_exact_annual_quantity_fact",
+        "source_document": {
+          "CNPJ_CIA": "16590234000176",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "AZZAS 2154 S.A.",
+          "CD_CVM": "022349",
+          "CATEG_DOC": "DFP",
+          "ID_DOC": "155271",
+          "DT_RECEB": "2026-03-11",
+          "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155271",
+          "archive": "dfp_cia_aberta_2025.zip",
+          "selection_issues": [],
+          "cvm_codes_observed": [
+            "022349"
+          ],
+          "exercise": "2025",
+          "older_reference_restatement": false
+        },
+        "raw_capital": [
+          {
+            "CNPJ_CIA": "16.590.234/0001-76",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "AZZAS 2154 S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "206489813",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "206489813",
+            "QT_ACAO_ORDIN_TESOURO": "4564391",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "4564391"
+          }
+        ],
+        "class_units_evidence": {
+          "method": "exact_cross_source_counts",
+          "dfp_raw": {
+            "CNPJ_CIA": "16.590.234/0001-76",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "AZZAS 2154 S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "206489813",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "206489813",
+            "QT_ACAO_ORDIN_TESOURO": "4564391",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "4564391"
+          },
+          "fre_records": [
+            {
+              "CNPJ_Companhia": "16.590.234/0001-76",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "27",
+              "ID_Documento": "157959",
+              "Nome_Companhia": "AZZAS 2154 S.A.",
+              "ID_Capital_Social": "351852",
+              "Tipo_Capital": "Capital Emitido",
+              "Data_Autorizacao_Aprovacao": "2024-07-31",
+              "Valor_Capital": "2317182381.79",
+              "Prazo_Integralizacao": "",
+              "Quantidade_Acoes_Ordinarias": "206489813",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "206489813"
+            },
+            {
+              "CNPJ_Companhia": "16.590.234/0001-76",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "27",
+              "ID_Documento": "157959",
+              "Nome_Companhia": "AZZAS 2154 S.A.",
+              "ID_Capital_Social": "351854",
+              "Tipo_Capital": "Capital Integralizado",
+              "Data_Autorizacao_Aprovacao": "2024-07-31",
+              "Valor_Capital": "2317182381.79",
+              "Prazo_Integralizacao": "",
+              "Quantidade_Acoes_Ordinarias": "206489813",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "206489813"
+            }
+          ],
+          "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+          "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+        }
+      }
+    ],
+    "financial_components_not_modified": true,
+    "reviewed_at": "2026-11-15T02:55:14.928627+00:00",
+    "review_basis": "complete_primary_annual_capital_reconciliation_and_own_monthly_ledger",
+    "original_proposal": "docs/evidencias/etapa8/events/azzas_scope_review_proposal.json",
+    "original_proposal_sha256": "692fd7473426731cd5db3488bc88495049d716a02825cc450226e2d6e0c7f225",
+    "documentary_judgment": "A DMPL completa foi conferida visualmente: todas as transações de2025 têm traço na coluna capital; aquisições e entregas próprias estão separadas. A nota23.1 apresenta a evolução de ações e capital, incluindo a emissão de2024, e nenhuma emissão de2025. Esse instrumento completo, com o livro mensal próprio que data as duas transferências de dezembro antes do pregão30/12, comprova o intervalo específico. Os saldos arredondados da nota não são usados isoladamente nem convertidos em unidades. Não há conflito positivo conhecido.",
+    "automatic_zero_or_missing_api_pass": false,
+    "source_files_verified": [
+      {
+        "file": "docs/evidencias/etapa5/historical/annual_16590234000176_202512.pdf",
+        "sha256": "74bf7923f196418bbe752e44db6128fa55846922f18d7748139ae48fc282f357"
+      },
+      {
+        "file": "docs/evidencias/etapa5/historical/individual_16590234000176_202512.pdf",
+        "sha256": "9f06b2d146093c589a6538ab8450dd74ebf2d317d9f4b52ff78e67919fa8bad6"
+      }
+    ]
+  },
+  {
+    "cnpj": "62984091000102",
+    "cvm": "025526",
+    "document_id": "155694",
+    "reference": "2025-12-31",
+    "version": "1",
+    "class_id": "ON",
+    "ticker": "CSED3",
+    "from_date": "2025-12-30",
+    "to_date": "2025-12-31",
+    "status": "verified",
+    "evidence_kind": "capital_invariance",
+    "quantities": [
+      "issued",
+      "treasury"
+    ],
+    "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1495255&numSequencia=1019961&numVersao=1",
+    "source_sha256": "14c0bb586fcc3ef57b4e9dac042a2aaf7530710d160f7da4c036299e0177fc77",
+    "location": "Anual completa, páginas físicas 50,51,108,109; quadroCVM exato daDFP selecionada preservado.",
+    "reason": "Nota23.1 afirma expressamente não terem ocorrido alterações no capital no exercício2025; total364542552ON e composição integral dos titulares. DMPL completa física50:nenhuma emissão ou movimento de próprias; todas as mudanças são lucro/reservas/dividendos. Não se encontrou plano de ações da emissora no instrumento anual. DFC física51 discrimina integralmente os fluxos financeiros; não há linha ambígua Outros no financiamento. Os fluxos de dividendos,debêntures/juros e arrendamentos conciliam o subtotal sem resíduo. O fechamento próprio zero é lido em conjunto com todas as mutações patrimoniais e fluxos de financiamento, não isoladamente. A proposta pede julgamento explícito de completude do instrumento anual para a ponte30–31/12 e dispensa somente a exigência genérica de um segundo livro quando esse conjunto for aceito como suficiente.",
+    "scope_limitation": "Não há declaração literal de nenhuma operação30–31/12 nem livro mensal próprio neste lote. Não se converte ausência de respostaAPI em negativa. A ausência de linha em uma representação anual completa é um julgamento de alcance documental; dados brutos/escalaMIL permanecem, sem alegar que uma tabela monetária arredondada sozinha comprova cada unidade. Qualquer conflito positivo conhecido ou fluxo próprio ambíguo impede a aplicação.",
+    "facts": [
+      "Nota23.1 afirma expressamente não terem ocorrido alterações no capital no exercício2025; total364542552ON e composição integral dos titulares.",
+      "DMPL completa física50:nenhuma emissão ou movimento de próprias; todas as mudanças são lucro/reservas/dividendos. Não se encontrou plano de ações da emissora no instrumento anual.",
+      "DFC física51 discrimina integralmente os fluxos financeiros; não há linha ambígua Outros no financiamento. Os fluxos de dividendos,debêntures/juros e arrendamentos conciliam o subtotal sem resíduo."
+    ],
+    "expected_position": {
+      "issued": "364542552",
+      "treasury": "0",
+      "position_date": "2025-12-31"
+    },
+    "financial_components_not_modified": true,
+    "supporting_sources": [
+      {
+        "kind": "complete_annual_primary_equity_and_cash_reconciliation",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1495255&numSequencia=1019961&numVersao=1",
+        "file": "docs/evidencias/etapa5/historical/annual_62984091000102_202512.pdf",
+        "sha256": "14c0bb586fcc3ef57b4e9dac042a2aaf7530710d160f7da4c036299e0177fc77",
+        "pages": [
+          50,
+          51,
+          108,
+          109
+        ],
+        "financing_cash_mil": [
+          -177000,
+          846251,
+          -953,
+          -523375,
+          -169207,
+          -227771
+        ],
+        "financing_total_mil": -252055,
+        "residual_mil": 0,
+        "capital_mil": "1203576"
+      },
+      {
+        "kind": "preserved_exact_capital_fact",
+        "document": {
+          "CNPJ_CIA": "62984091000102",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "CRUZEIRO DO SUL EDUCACIONAL S.A.",
+          "CD_CVM": "025526",
+          "CATEG_DOC": "DFP",
+          "ID_DOC": "155694",
+          "DT_RECEB": "2026-03-25",
+          "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155694",
+          "archive": "dfp_cia_aberta_2025.zip",
+          "selection_issues": [],
+          "cvm_codes_observed": [
+            "025526"
+          ],
+          "exercise": "2025",
+          "older_reference_restatement": false
+        },
+        "raw_capital": [
+          {
+            "CNPJ_CIA": "62.984.091/0001-02",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "CRUZEIRO DO SUL EDUCACIONAL S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "364542552",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "364542552",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          }
+        ],
+        "unit_evidence": {
+          "method": "exact_cross_source_counts",
+          "dfp_raw": {
+            "CNPJ_CIA": "62.984.091/0001-02",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "CRUZEIRO DO SUL EDUCACIONAL S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "364542552",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "364542552",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          },
+          "fre_records": [
+            {
+              "CNPJ_Companhia": "62.984.091/0001-02",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "12",
+              "ID_Documento": "157387",
+              "Nome_Companhia": "CRUZEIRO DO SUL EDUCACIONAL S.A.",
+              "ID_Capital_Social": "351052",
+              "Tipo_Capital": "Capital Emitido",
+              "Data_Autorizacao_Aprovacao": "2024-04-30",
+              "Valor_Capital": "1264189728.70",
+              "Prazo_Integralizacao": "N/A",
+              "Quantidade_Acoes_Ordinarias": "364542552",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "364542552"
+            },
+            {
+              "CNPJ_Companhia": "62.984.091/0001-02",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "12",
+              "ID_Documento": "157387",
+              "Nome_Companhia": "CRUZEIRO DO SUL EDUCACIONAL S.A.",
+              "ID_Capital_Social": "351054",
+              "Tipo_Capital": "Capital Integralizado",
+              "Data_Autorizacao_Aprovacao": "2024-04-30",
+              "Valor_Capital": "1264189728.70",
+              "Prazo_Integralizacao": "N/A",
+              "Quantidade_Acoes_Ordinarias": "364542552",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "364542552"
+            }
+          ],
+          "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+          "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+        }
+      }
+    ],
+    "reviewed_at": "2026-11-15T02:55:14.946627+00:00",
+    "review_basis": "complete_primary_annual_equity_cash_and_capital_reconciliation",
+    "original_proposal": "docs/evidencias/etapa8/events/proposals_old_zero_scope.json",
+    "original_proposal_sha256": "6c333988e6ee2382ab28fd55b64ac95e1b40d29d835e0d35041a9fcfebe764e8",
+    "documentary_judgment": "A nota explicita capital sem alteração no exercício. A DMPL completa foi conferida visualmente, sem emissão ou movimento próprio; DFC e notas discriminam e conciliam todos os fluxos financeiros sem resíduo nem Outros ambíguo. O zero próprio é uma das evidências, acompanhado da representação anual completa, suficiente para30–31/12. Não há conflito positivo conhecido; não se exige mensal adicional por rotina.",
+    "automatic_zero_or_missing_api_pass": false,
+    "source_files_verified": [
+      {
+        "file": "docs/evidencias/etapa5/historical/annual_62984091000102_202512.pdf",
+        "sha256": "14c0bb586fcc3ef57b4e9dac042a2aaf7530710d160f7da4c036299e0177fc77"
+      }
+    ]
+  },
+  {
+    "cnpj": "56992423000190",
+    "cvm": "001694",
+    "document_id": "155759",
+    "reference": "2025-12-31",
+    "version": "1",
+    "class_id": "ON",
+    "ticker": "BMKS3",
+    "from_date": "2025-12-30",
+    "to_date": "2025-12-31",
+    "status": "verified",
+    "evidence_kind": "capital_invariance",
+    "quantities": [
+      "issued",
+      "treasury"
+    ],
+    "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1496503&numSequencia=1021209&numVersao=1",
+    "source_sha256": "2a7b9d2100339261fbc8d927f907b89ba84d38e160e3e91ecf56bf02864608b9",
+    "location": "Anual completa, páginas físicas 4,5,15,16; quadroCVM exato daDFP selecionada preservado.",
+    "reason": "Nota11a física15 fixa454750ON integralizadas; a constituição da reserva legal e dividendos não altera a quantidade. DMPL completa física4 mantém capital133010MIL; movimentos2025 são reversões de dividendos, dividendos, lucro e ajuste de avaliação patrimonial, sem operação de próprias ou plano de emissão. DFC física5 apresenta somente arrendamento e dividendos no financiamento, com subtotal exatamente conciliado e sem Outros. O fechamento próprio zero é lido em conjunto com todas as mutações patrimoniais e fluxos de financiamento, não isoladamente. A proposta pede julgamento explícito de completude do instrumento anual para a ponte30–31/12 e dispensa somente a exigência genérica de um segundo livro quando esse conjunto for aceito como suficiente.",
+    "scope_limitation": "Não há declaração literal de nenhuma operação30–31/12 nem livro mensal próprio neste lote. Não se converte ausência de respostaAPI em negativa. A ausência de linha em uma representação anual completa é um julgamento de alcance documental; dados brutos/escalaMIL permanecem, sem alegar que uma tabela monetária arredondada sozinha comprova cada unidade. Qualquer conflito positivo conhecido ou fluxo próprio ambíguo impede a aplicação.",
+    "facts": [
+      "Nota11a física15 fixa454750ON integralizadas; a constituição da reserva legal e dividendos não altera a quantidade.",
+      "DMPL completa física4 mantém capital133010MIL; movimentos2025 são reversões de dividendos, dividendos, lucro e ajuste de avaliação patrimonial, sem operação de próprias ou plano de emissão.",
+      "DFC física5 apresenta somente arrendamento e dividendos no financiamento, com subtotal exatamente conciliado e sem Outros."
+    ],
+    "expected_position": {
+      "issued": "454750",
+      "treasury": "0",
+      "position_date": "2025-12-31"
+    },
+    "financial_components_not_modified": true,
+    "supporting_sources": [
+      {
+        "kind": "complete_annual_primary_equity_and_cash_reconciliation",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1496503&numSequencia=1021209&numVersao=1",
+        "file": "docs/evidencias/etapa5/historical/annual_56992423000190_202512.pdf",
+        "sha256": "2a7b9d2100339261fbc8d927f907b89ba84d38e160e3e91ecf56bf02864608b9",
+        "pages": [
+          4,
+          5,
+          15,
+          16
+        ],
+        "financing_cash_mil": [
+          -1886,
+          -60055
+        ],
+        "financing_total_mil": -61941,
+        "residual_mil": 0,
+        "capital_mil": "133010"
+      },
+      {
+        "kind": "preserved_exact_capital_fact",
+        "document": {
+          "CNPJ_CIA": "56992423000190",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "BICICLETAS MONARK S.A.",
+          "CD_CVM": "001694",
+          "CATEG_DOC": "DFP",
+          "ID_DOC": "155759",
+          "DT_RECEB": "2026-03-27",
+          "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155759",
+          "archive": "dfp_cia_aberta_2025.zip",
+          "selection_issues": [],
+          "cvm_codes_observed": [
+            "001694"
+          ],
+          "exercise": "2025",
+          "older_reference_restatement": false
+        },
+        "raw_capital": [
+          {
+            "CNPJ_CIA": "56.992.423/0001-90",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "BICICLETAS MONARK S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "454750",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "454750",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          }
+        ],
+        "unit_evidence": {
+          "method": "exact_cross_source_counts",
+          "dfp_raw": {
+            "CNPJ_CIA": "56.992.423/0001-90",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "BICICLETAS MONARK S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "454750",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "454750",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          },
+          "fre_records": [
+            {
+              "CNPJ_Companhia": "56.992.423/0001-90",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "2",
+              "ID_Documento": "156809",
+              "Nome_Companhia": "BICICLETAS MONARK S.A.",
+              "ID_Capital_Social": "350201",
+              "Tipo_Capital": "Capital Integralizado",
+              "Data_Autorizacao_Aprovacao": "2008-04-29",
+              "Valor_Capital": "133009849.12",
+              "Prazo_Integralizacao": "",
+              "Quantidade_Acoes_Ordinarias": "454750",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "454750"
+            }
+          ],
+          "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+          "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+        }
+      }
+    ],
+    "reviewed_at": "2026-11-15T02:55:14.955806+00:00",
+    "review_basis": "complete_primary_annual_equity_cash_and_capital_reconciliation",
+    "original_proposal": "docs/evidencias/etapa8/events/proposals_old_zero_scope.json",
+    "original_proposal_sha256": "6c333988e6ee2382ab28fd55b64ac95e1b40d29d835e0d35041a9fcfebe764e8",
+    "documentary_judgment": "Nota11a, DMPL completa conferida visualmente e DFC sem fluxo financeiro residual ou Outros ambíguo sustentam a passagem30–31/12:454.750ON, próprias0. Dividendos e reservas não alteram o número de ações. A aceitação depende da representação completa das mutações e notas, não só da igualdade das pontas ou de tesouraria zero. Não há conflito positivo conhecido.",
+    "automatic_zero_or_missing_api_pass": false,
+    "source_files_verified": [
+      {
+        "file": "docs/evidencias/etapa5/historical/annual_56992423000190_202512.pdf",
+        "sha256": "2a7b9d2100339261fbc8d927f907b89ba84d38e160e3e91ecf56bf02864608b9"
+      }
+    ]
+  },
+  {
+    "cnpj": "60476884000187",
+    "cvm": "008575",
+    "document_id": "155377",
+    "reference": "2025-12-31",
+    "version": "1",
+    "class_id": "ON",
+    "ticker": "LEVE3",
+    "from_date": "2025-12-30",
+    "to_date": "2025-12-31",
+    "status": "verified",
+    "evidence_kind": "capital_invariance",
+    "quantities": [
+      "issued",
+      "treasury"
+    ],
+    "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1490762&numSequencia=1015468&numVersao=1",
+    "source_sha256": "e7f658931cde170dae89e570a957804f400e698b7be03614988044f1ffb33152",
+    "location": "Anual completa, páginas físicas 40,41,116,117,118; quadroCVM exato daDFP selecionada preservado.",
+    "reason": "Nota23a física116 apresenta135539000ON e capital2025/2024; limite estatutário autorizado não é tratado como emissão. DMPL completa física40:capital bruto1399372MIL e custos6535MIL permanecem; a integralização de reservas230663MIL pertence a2024, não a2025. Os movimentos2025 são resultado/reservas/dividendos/ajustes; não se encontrou movimento de próprias. DFC física41 concilia integralmente financiamentos/juros,arrendamentos,dividendos e mútuos; sem Outros que pudesse ocultar requisito próprio. A ocorrência de texto operaçõespróprias na física111 trata de áreas ambientais/passivos, não de ações da emissora; não foi usada como evidência de tesouraria. O fechamento próprio zero é lido em conjunto com todas as mutações patrimoniais e fluxos de financiamento, não isoladamente. A proposta pede julgamento explícito de completude do instrumento anual para a ponte30–31/12 e dispensa somente a exigência genérica de um segundo livro quando esse conjunto for aceito como suficiente.",
+    "scope_limitation": "Não há declaração literal de nenhuma operação30–31/12 nem livro mensal próprio neste lote. Não se converte ausência de respostaAPI em negativa. A ausência de linha em uma representação anual completa é um julgamento de alcance documental; dados brutos/escalaMIL permanecem, sem alegar que uma tabela monetária arredondada sozinha comprova cada unidade. Qualquer conflito positivo conhecido ou fluxo próprio ambíguo impede a aplicação.",
+    "facts": [
+      "Nota23a física116 apresenta135539000ON e capital2025/2024; limite estatutário autorizado não é tratado como emissão.",
+      "DMPL completa física40:capital bruto1399372MIL e custos6535MIL permanecem; a integralização de reservas230663MIL pertence a2024, não a2025. Os movimentos2025 são resultado/reservas/dividendos/ajustes; não se encontrou movimento de próprias.",
+      "DFC física41 concilia integralmente financiamentos/juros,arrendamentos,dividendos e mútuos; sem Outros que pudesse ocultar requisito próprio.",
+      "A ocorrência de texto operaçõespróprias na física111 trata de áreas ambientais/passivos, não de ações da emissora; não foi usada como evidência de tesouraria."
+    ],
+    "expected_position": {
+      "issued": "135539000",
+      "treasury": "0",
+      "position_date": "2025-12-31"
+    },
+    "financial_components_not_modified": true,
+    "supporting_sources": [
+      {
+        "kind": "complete_annual_primary_equity_and_cash_reconciliation",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1490762&numSequencia=1015468&numVersao=1",
+        "file": "docs/evidencias/etapa5/historical/annual_60476884000187_202512.pdf",
+        "sha256": "e7f658931cde170dae89e570a957804f400e698b7be03614988044f1ffb33152",
+        "pages": [
+          40,
+          41,
+          116,
+          117,
+          118
+        ],
+        "financing_cash_mil": [
+          594369,
+          -17212,
+          -41382,
+          -23523,
+          -366906,
+          348676,
+          -306720
+        ],
+        "financing_total_mil": 187302,
+        "residual_mil": 0,
+        "capital_mil": "1399372"
+      },
+      {
+        "kind": "preserved_exact_capital_fact",
+        "document": {
+          "CNPJ_CIA": "60476884000187",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "MAHLE METAL LEVE S.A.",
+          "CD_CVM": "008575",
+          "CATEG_DOC": "DFP",
+          "ID_DOC": "155377",
+          "DT_RECEB": "2026-03-16",
+          "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155377",
+          "archive": "dfp_cia_aberta_2025.zip",
+          "selection_issues": [],
+          "cvm_codes_observed": [
+            "008575"
+          ],
+          "exercise": "2025",
+          "older_reference_restatement": false
+        },
+        "raw_capital": [
+          {
+            "CNPJ_CIA": "60.476.884/0001-87",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "MAHLE METAL LEVE S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "135539000",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "135539000",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          }
+        ],
+        "unit_evidence": {
+          "method": "exact_cross_source_counts",
+          "dfp_raw": {
+            "CNPJ_CIA": "60.476.884/0001-87",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "MAHLE METAL LEVE S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "135539000",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "135539000",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          },
+          "fre_records": [
+            {
+              "CNPJ_Companhia": "60.476.884/0001-87",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "4",
+              "ID_Documento": "156938",
+              "Nome_Companhia": "MAHLE METAL LEVE S.A.",
+              "ID_Capital_Social": "350380",
+              "Tipo_Capital": "Capital Emitido",
+              "Data_Autorizacao_Aprovacao": "2024-12-09",
+              "Valor_Capital": "1399371860.12",
+              "Prazo_Integralizacao": "",
+              "Quantidade_Acoes_Ordinarias": "135539000",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "135539000"
+            },
+            {
+              "CNPJ_Companhia": "60.476.884/0001-87",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "4",
+              "ID_Documento": "156938",
+              "Nome_Companhia": "MAHLE METAL LEVE S.A.",
+              "ID_Capital_Social": "350382",
+              "Tipo_Capital": "Capital Integralizado",
+              "Data_Autorizacao_Aprovacao": "2024-12-09",
+              "Valor_Capital": "1399371860.12",
+              "Prazo_Integralizacao": "",
+              "Quantidade_Acoes_Ordinarias": "135539000",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "135539000"
+            }
+          ],
+          "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+          "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+        }
+      }
+    ],
+    "reviewed_at": "2026-11-15T02:55:14.972875+00:00",
+    "review_basis": "complete_primary_annual_equity_cash_and_capital_reconciliation",
+    "original_proposal": "docs/evidencias/etapa8/events/proposals_old_zero_scope.json",
+    "original_proposal_sha256": "6c333988e6ee2382ab28fd55b64ac95e1b40d29d835e0d35041a9fcfebe764e8",
+    "documentary_judgment": "DMPL completa conferida visualmente separa2024 e2025; a capitalização de reservas pertence a2024. Capital/custos de emissão não mudam em2025; notas e fluxos financeiros completos conciliam sem resíduo e sem Outros ambíguo. O conjunto sustenta135.539.000ON/próprias0 na passagem30–31/12. Não se lê texto ambiental sobre operações próprias como operação com ações nem se usa capital monetário como quantidade. Não há conflito positivo conhecido.",
+    "automatic_zero_or_missing_api_pass": false,
+    "source_files_verified": [
+      {
+        "file": "docs/evidencias/etapa5/historical/annual_60476884000187_202512.pdf",
+        "sha256": "e7f658931cde170dae89e570a957804f400e698b7be03614988044f1ffb33152"
+      }
+    ]
+  },
+  {
+    "cnpj": "90441460000148",
+    "cvm": "022780",
+    "document_id": "155736",
+    "reference": "2025-12-31",
+    "version": "1",
+    "class_id": "ON",
+    "ticker": "UCAS3",
+    "from_date": "2025-12-30",
+    "to_date": "2025-12-31",
+    "status": "verified",
+    "evidence_kind": "capital_invariance",
+    "quantities": [
+      "issued",
+      "treasury"
+    ],
+    "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1496186&numSequencia=1020892&numVersao=1",
+    "source_sha256": "b5f58233de2fd37a27bec6a8831f29c8cf1a4d4b361ac722a1899ff258b6619c",
+    "location": "Anual completa, páginas físicas 26,27,45,46; quadroCVM exato daDFP selecionada preservado.",
+    "reason": "Nota20a física45 mantém66086364ON e apresenta linha própria de tesouraria zerada para2025/2024;0do quadroCVM confirma a leitura de traços dessa linha. DMPL completa física26 mantém capital147000MIL; movimentos2025 são prejuízo,retenção e ajustes de conversão, sem aquisição/entrega/cancelamento de próprias ou opção da emissora. DFC física27 concilia integralmente empréstimos/juros,JCP e arrendamentos com o subtotal; não há Outros no financiamento. O fechamento próprio zero é lido em conjunto com todas as mutações patrimoniais e fluxos de financiamento, não isoladamente. A proposta pede julgamento explícito de completude do instrumento anual para a ponte30–31/12 e dispensa somente a exigência genérica de um segundo livro quando esse conjunto for aceito como suficiente.",
+    "scope_limitation": "Não há declaração literal de nenhuma operação30–31/12 nem livro mensal próprio neste lote. Não se converte ausência de respostaAPI em negativa. A ausência de linha em uma representação anual completa é um julgamento de alcance documental; dados brutos/escalaMIL permanecem, sem alegar que uma tabela monetária arredondada sozinha comprova cada unidade. Qualquer conflito positivo conhecido ou fluxo próprio ambíguo impede a aplicação.",
+    "facts": [
+      "Nota20a física45 mantém66086364ON e apresenta linha própria de tesouraria zerada para2025/2024;0do quadroCVM confirma a leitura de traços dessa linha.",
+      "DMPL completa física26 mantém capital147000MIL; movimentos2025 são prejuízo,retenção e ajustes de conversão, sem aquisição/entrega/cancelamento de próprias ou opção da emissora.",
+      "DFC física27 concilia integralmente empréstimos/juros,JCP e arrendamentos com o subtotal; não há Outros no financiamento."
+    ],
+    "expected_position": {
+      "issued": "66086364",
+      "treasury": "0",
+      "position_date": "2025-12-31"
+    },
+    "financial_components_not_modified": true,
+    "supporting_sources": [
+      {
+        "kind": "complete_annual_primary_equity_and_cash_reconciliation",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1496186&numSequencia=1020892&numVersao=1",
+        "file": "docs/evidencias/etapa5/historical/annual_90441460000148_202512.pdf",
+        "sha256": "b5f58233de2fd37a27bec6a8831f29c8cf1a4d4b361ac722a1899ff258b6619c",
+        "pages": [
+          26,
+          27,
+          45,
+          46
+        ],
+        "financing_cash_mil": [
+          61682,
+          -2334,
+          -4328,
+          -10546,
+          -2140,
+          -1028
+        ],
+        "financing_total_mil": 41306,
+        "residual_mil": 0,
+        "capital_mil": "147000"
+      },
+      {
+        "kind": "preserved_exact_capital_fact",
+        "document": {
+          "CNPJ_CIA": "90441460000148",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+          "CD_CVM": "022780",
+          "CATEG_DOC": "DFP",
+          "ID_DOC": "155736",
+          "DT_RECEB": "2026-03-26",
+          "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155736",
+          "archive": "dfp_cia_aberta_2025.zip",
+          "selection_issues": [],
+          "cvm_codes_observed": [
+            "022780"
+          ],
+          "exercise": "2025",
+          "older_reference_restatement": false
+        },
+        "raw_capital": [
+          {
+            "CNPJ_CIA": "90.441.460/0001-48",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "66086364",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "66086364",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          }
+        ],
+        "unit_evidence": {
+          "method": "exact_cross_source_counts",
+          "dfp_raw": {
+            "CNPJ_CIA": "90.441.460/0001-48",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "66086364",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "66086364",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          },
+          "fre_records": [
+            {
+              "CNPJ_Companhia": "90.441.460/0001-48",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "4",
+              "ID_Documento": "157324",
+              "Nome_Companhia": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+              "ID_Capital_Social": "350995",
+              "Tipo_Capital": "Capital Emitido",
+              "Data_Autorizacao_Aprovacao": "2012-04-25",
+              "Valor_Capital": "187708920.96",
+              "Prazo_Integralizacao": "",
+              "Quantidade_Acoes_Ordinarias": "66086364",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "66086364"
+            },
+            {
+              "CNPJ_Companhia": "90.441.460/0001-48",
+              "Data_Referencia": "2025-12-31",
+              "Versao": "4",
+              "ID_Documento": "157324",
+              "Nome_Companhia": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+              "ID_Capital_Social": "350997",
+              "Tipo_Capital": "Capital Integralizado",
+              "Data_Autorizacao_Aprovacao": "2012-04-25",
+              "Valor_Capital": "187708920.96",
+              "Prazo_Integralizacao": "",
+              "Quantidade_Acoes_Ordinarias": "66086364",
+              "Quantidade_Acoes_Preferenciais": "0",
+              "Quantidade_Total_Acoes": "66086364"
+            }
+          ],
+          "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+          "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+        }
+      }
+    ],
+    "reviewed_at": "2026-11-15T02:55:14.979124+00:00",
+    "review_basis": "complete_primary_annual_equity_cash_and_capital_reconciliation",
+    "original_proposal": "docs/evidencias/etapa8/events/proposals_old_zero_scope.json",
+    "original_proposal_sha256": "6c333988e6ee2382ab28fd55b64ac95e1b40d29d835e0d35041a9fcfebe764e8",
+    "documentary_judgment": "A nota apresenta linha específica de tesouraria com traços e o quadroCVM informa0. A DMPL completa conferida visualmente e todos os fluxos financeiros reconciliados, sem movimento próprio/plano nem resíduo, sustentam66.086.364ON/próprias0 na passagem30–31/12. O zero não é aceito isoladamente; o alcance da representação anual é a base desta decisão específica, sem conflito positivo conhecido.",
+    "automatic_zero_or_missing_api_pass": false,
+    "source_files_verified": [
+      {
+        "file": "docs/evidencias/etapa5/historical/annual_90441460000148_202512.pdf",
+        "sha256": "b5f58233de2fd37a27bec6a8831f29c8cf1a4d4b361ac722a1899ff258b6619c"
+      }
+    ]
+  }
+]

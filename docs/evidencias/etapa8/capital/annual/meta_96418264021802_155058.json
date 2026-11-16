@@ -1,0 +1,83 @@
+{
+  "cnpj": "96418264021802",
+  "name": "LOJAS QUERO QUERO S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "96418264021802",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "LOJAS QUERO QUERO S.A.",
+    "CD_CVM": "025038",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155058",
+    "DT_RECEB": "2026-03-04",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155058",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "025038"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:09:38.588039+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155058&numVersao=1&numProtocolo=025038DFP311220250100155058-76&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:09:41.311597+00:00",
+      "status": 200,
+      "bytes": 7055203,
+      "sha256": "4ed62fa1c9f73341b6e8b756a8491236688284358652d1a6bf89427618a6e166",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_96418264021802_155058_attempt1_4ed62fa1c9f7.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "96418264021802",
+    "cvm": "025038",
+    "document_id": "155058",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjUwMzgiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_96418264021802_2026.json",
+    "sha256": "cc488b4976791a510d9c5b39a83d3154b2d2317698f686d837440d5a8782fdf9"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "025038",
+      "companyName": "Lojas Quero Quero S.A.",
+      "tradingName": "QUERO-QUERO"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "04/03/2026 18:02:20",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155058",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155058&numVersao=1&numProtocolo=025038DFP311220250100155058-76&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-04T18:02:20",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "Lojas Quero Quero S.A."
+  },
+  "members": [
+    "025038DFP31-12-2025v1.xml",
+    "155058_025038_14112026231004.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_96418264021802_155058_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155058&numVersao=1&numProtocolo=025038DFP311220250100155058-76&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "4ed62fa1c9f73341b6e8b756a8491236688284358652d1a6bf89427618a6e166",
+  "bytes": 7055203
+}

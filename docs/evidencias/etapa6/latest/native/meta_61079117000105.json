@@ -1,0 +1,81 @@
+{
+  "cnpj": "61079117000105",
+  "name": "ALPARGATAS S.A.",
+  "index_source": {
+    "cnpj": "61079117000105",
+    "name": "ALPARGATAS S.A.",
+    "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMTA0NTYiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiIzIn0=",
+    "collected_at": "2026-11-14T01:55:40.751830+00:00",
+    "status": 200,
+    "bytes": 2265,
+    "sha256": "a134a1bf557a7c4c97f12e57199f4d7597c69de725c0d316dd5664b6e2adc7ea",
+    "file": "b3_itr_index_61079117000105.json",
+    "latest": {
+      "company": {
+        "codeCVM": "010456",
+        "companyName": "ALPARGATAS S.A.",
+        "tradingName": "ALPARGATAS"
+      },
+      "dateReference": "30/09/2026",
+      "delivery": "Apresentação",
+      "deliveryDate": "06/11/2026 18:03:58",
+      "status": "Ativo",
+      "category": "ITR-Informações Trimestrais",
+      "type": "",
+      "kind": "",
+      "version": "1",
+      "subject": null,
+      "dateCancel": "",
+      "publishLocations": [],
+      "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=162098",
+      "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162098&numVersao=1&numProtocolo=010456ITR300920260100162098-77&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+      "deliveryDateTime": "2026-11-06T18:03:58",
+      "dateTimeReference": "2026-09-30T00:00:00",
+      "tradingName": "ALPARGATAS S.A."
+    }
+  },
+  "used_for_fcf": false,
+  "file": "native\\itr_61079117000105_162098_v1.zip",
+  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162098&numVersao=1&numProtocolo=010456ITR300920260100162098-77&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+  "collected_at": "2026-11-14T01:58:47.886530+00:00",
+  "http_status": 200,
+  "bytes": 11236891,
+  "sha256": "fb2150e054f0c135238795173a3873247e740e4384e45dc72a14bda179a4cae1",
+  "status": "position_found_gap_open",
+  "document_id": "162098",
+  "document_type": "ITR",
+  "document_reference": "2026-09-30",
+  "document_version": "1",
+  "document_delivery": "06/11/2026 18:03:58",
+  "company": {
+    "CodigoCvm": "010456",
+    "RazaoSocialEmpresa": "ALPARGATAS S.A.",
+    "CnpjEmpresa": "61079117000105",
+    "TipoEmpresa": "1"
+  },
+  "xml_member": "010456ITR30-09-2026v1.xml",
+  "xml_sha256": "cb148713efa4ab093d04c0210a98e9a6a315ee33dc9bd603fa17cb9727a9e16c",
+  "capital_xml": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>339510689</Ordinarias>\n            <Preferenciais>343551533</Preferenciais>\n            <QtdeTotalAcoes>683062222</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>32</Ordinarias>\n            <Preferenciais>3730690</Preferenciais>\n            <QtdeTotalAcoes>3730722</QtdeTotalAcoes>\n          </Tesouraria>\n          <ReceitaBruta>\n            <DataApuracaoReceitaBruta />\n            <DataApuracaoReceitaBrutaComparativo />\n            <ValorReceitaBrutaConsolidada>0</ValorReceitaBrutaConsolidada>\n            <ValorReceitaBrutaConsolidadaComparativo>0</ValorReceitaBrutaConsolidadaComparativo>\n          </ReceitaBruta>\n        </ComposicaoCapital>\n      ",
+  "issued": {
+    "Ordinarias": "339510689",
+    "Preferenciais": "343551533",
+    "QtdeTotalAcoes": "683062222"
+  },
+  "treasury": {
+    "Ordinarias": "32",
+    "Preferenciais": "3730690",
+    "QtdeTotalAcoes": "3730722"
+  },
+  "pdf_members": [
+    {
+      "member": "162098_010456_13112026225928.pdf",
+      "bytes": 8388608,
+      "sha256": "4a27bc0808a53c9f29d68e034d1ded0c79e0f271b10e6abc02478620be609407"
+    }
+  ],
+  "latest_validity_proven": false,
+  "required_gap": [
+    "2026-09-30",
+    "2026-11-13"
+  ]
+}

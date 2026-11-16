@@ -1,0 +1,827 @@
+////////// Companies / API
+
+// Base URL
+var BASE_API_URL = fmBase;
+// Base API URL for CMS API
+var BASE_API_CMS_URL = BASE_API_URL + "/api";
+
+//TODO: Vai virar um array com IDs e Nome de compania
+var COMPANIES = [
+    {
+        id: fmId,
+        name: fmName,
+    },
+];
+
+/// Returns selected company
+var getSelectedCompany = function () {
+    return COMPANIES[0].id;
+};
+
+//////////////////#########################################//////////////////
+
+////////// Page Events
+
+/// Shows Loading - Might be site global
+var startLoading = function () {
+    $("#data").hide();
+    $("#loading").show();
+};
+
+/// Hides Loading - Might be site global
+var stopLoading = function () {
+    $("#data").show();
+    $("#loading").hide();
+};
+
+//////////////////#########################################//////////////////
+
+////////// Utils
+
+// Get Files grouped by Category
+var CMS_GET_FILES =
+    BASE_API_CMS_URL +
+    "/c/" +
+    getSelectedCompany() +
+    "/c/{0}/year/{1}/lang/{2}";
+var getFilesGroupedByCategoryUrl = function (
+    companyId,
+    categoryId,
+    year,
+    lang,
+    groupByQuarter,
+    groupByYear
+) {
+    var targetUrl =
+        BASE_API_CMS_URL +
+        "/c/" +
+        companyId +
+        "/c/" +
+        categoryId +
+        "/year/" +
+        year +
+        "/lang/" +
+        lang;
+
+    if (groupByQuarter === true) targetUrl += "?byQuarter=true";
+    if (groupByYear === true) targetUrl += "?byYear=true";
+
+    return targetUrl;
+};
+
+/// Clear the tables
+var clearTables = function () {
+    var index = 1;
+    var tableId = "#tabela_";
+    while ($(tableId + index).length >= 1) {
+        // $(tableId + index + " thead, tbody").remove();
+        $(tableId + index + " tr, td").remove();
+        $("#table" + index).hide();
+        index++;
+    }
+};
+
+var clearTablesDividendos = function () {
+    // var index = 1;
+    // var tableId = "#tabela_";
+    // while ($(tableId + index).length >= 1) {
+    //     // $(tableId + index + " thead, tbody").remove();
+    //     $(tableId + index + " tr, td").remove();
+    //     $("#table" + index).hide();
+    //     index++;
+    // }
+};
+/// Clear the tables <ul> <li>
+var clearTablesList = function () {
+    var index = 1;
+    var tableId = "#tabela_";
+    while ($(tableId + index).length >= 1) {
+        $(tableId + index + " .arquivos__list--item").remove();
+        $("#table" + index).hide();
+        index++;
+    }
+};
+
+var clearTablesListFaq = function () {
+    var index = 1;
+    var tableId = "#fmFile_";
+    while ($(tableId + index).length >= 1) {
+        $(tableId + index + " .arquivos__list--item").remove();
+        $("#table" + index).hide();
+        index++;
+    }
+};
+
+var formatShortDate = function (item, language) {
+    var formatedDate = moment(item.file_published_date, "YYYYMMDD");
+    if (language === "pt_BR") {
+        return formatedDate.format("DD.MM.YYYY");
+    } else {
+        return formatedDate.format("MM.DD.YYYY");
+    }
+};
+
+var formatAbbrDate = function (item, language) {
+    var formatedDate = new String(item.file_published_date);
+    if (language === "pt_BR") {
+        var month = [
+            "Jan",
+            "Fev",
+            "Mar",
+            "Abr",
+            "Mai",
+            "Jun",
+            "Jul",
+            "Ago",
+            "Set",
+            "Out",
+            "Nov",
+            "Dez",
+        ];
+    } else {
+        var month = [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec",
+        ];
+    }
+    return (
+        "<time data-time=" +
+        formatedDate +
+        "><span>" +
+        formatedDate.substring(8, 10) +
+        "</span>" +
+        month[formatedDate.substring(5, 7) - 1] +
+        "</time>"
+    );
+};
+
+var formatAbbrDateHome = function (item, language) {
+    var formatedDate = new String(item.file_published_date);
+    var month = [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+    ];
+    if (language === "pt_BR") {
+        return (
+            formatedDate.substring(8, 10) +
+            "/" +
+            month[formatedDate.substring(5, 7) - 1] +
+            "/" +
+            formatedDate.substring(0, 4)
+        );
+    } else {
+        return (
+            month[formatedDate.substring(5, 7) - 1] +
+            "/" +
+            formatedDate.substring(8, 10) +
+            "/" +
+            formatedDate.substring(0, 4)
+        );
+    }
+};
+
+var orderPublishedDate = function (array) {
+    return array.sort(function (a, b) {
+        return (
+            new Date(b.file_published_date) - new Date(a.file_published_date)
+        );
+    });
+};
+
+var loadCategories = function (infoCategories) {
+    internalNames = [];
+    infoCategories.forEach(function (info) {
+        internalNames.push(info.internal_name);
+    });
+
+    return internalNames;
+};
+
+/// Return the Url to Retrieve years given a set of subcategories
+var getCategoryYearsURL = function (companyId) {
+    return (
+        BASE_API_URL +
+        "/company/" +
+        companyId +
+        "/categoryInternalName/document/language/years"
+    );
+};
+
+var getFilesByCategoriesUrl = function (companyId) {
+    var targetUrl =
+        BASE_API_URL + "/company/" + companyId + "/filter/categories/year/meta";
+
+    return targetUrl;
+};
+
+var getFilesByCategoriesAllYearsUrl = function (companyId) {
+    var targetUrl =
+        BASE_API_URL + "/company/" + companyId + "/filter/categories/meta";
+
+    return targetUrl;
+};
+
+//////////////////#########################################//////////////////
+
+////////// Load Html Files
+var fillHome = function (categories, documents, language, year, baseUrl, mount) {
+    if (categories[0].orderByPublished != undefined) {
+        if (categories[0].orderByPublished) {
+            documents = orderPublishedDate(documents)
+        }
+    }
+    documents.slice(0, mount).forEach(function (document) {
+        var str = document.file_title;
+        if (str.length >= 50) {
+            var fileName = str.substring(0, 50) + " ...";
+        } else {
+            var fileName = str;
+        }
+        $("<li>").append(
+            $('<span class="date">').html(formatAbbrDate(document, language)),
+            $('<a target="_blank" href="' + (document.link_url || document.permalink) + '" title="' + str + '">').html(fileName),
+        ).appendTo('#newsContainer');
+    });
+};
+
+var fillInternal = function (categories, documents, language, year, baseUrl, mount) {
+    var i = 0;
+
+    console.log("language:: ", language);
+
+    if (language === "pt_BR") {
+        var copied = "Link copiado!";
+    } else {
+        var copied = "URL copied!";
+    }
+
+    categories.forEach(function (category) {
+        if (category.orderByPublished != undefined) {
+            if (category.orderByPublished) {
+                documents = orderPublishedDate(documents)
+            }
+        }
+        i++
+
+        documents.forEach(function (document) {
+            if (document.internal_name === category.internal_name) {
+                $('<tr>').append(
+                    $('<td class="data">').text(formatShortDate(document, language)),
+                    $('<td class="icone">').append('<a href=\'' + (document.link_url || document.permalink) + '\' target=\'_blank\'><img src="' + category.icon + '" alt="' + document.file_title + '"/></a>'),
+                    $('<td class="link">').append('<a href=\'' + (document.link_url || document.permalink) + '\' target=\'_blank\'>' + document.file_title + '</a>'),
+                    $('<td class="icons">').append('<div tooltip="' + copied + '" class="ico-link" data-url="' + (document.link_url || document.permalink) + '"><img src="/wp-content/themes/mziq_tim-redesign_ri/img/icons/link.png"></div> <img class="ico-download" data-url="' + (document.link_url || document.permalink) + '" src="/wp-content/themes/mziq_tim-redesign_ri/img/icons/download.png">')
+                ).appendTo('#tabela_' + i);
+                $('#table' + i).show();
+            }
+        });
+    });
+
+    function copyToClipboard(text) {
+        var $temp = $("<input>");
+        $("body").append($temp);
+        $temp.val(text).select();
+        document.execCommand("copy");
+        $temp.remove();
+    }
+
+    $('.ico-link').click(function () {
+        $(this).addClass('active');
+        copyToClipboard($(this).attr("data-url"));
+        setTimeout(() => {
+            $(this).removeClass('active');
+        }, 3000);
+    });
+    $('.ico-download').click(function () { window.open($(this).attr("data-url"), '_blank'); });
+};
+
+var fillInternalSecCvm = function (categories, documents, language, year, baseUrl, mount) {
+    var i = 0;
+    categories.forEach(function (category) {
+        if (category.orderByPublished != undefined) {
+            if (category.orderByPublished) {
+                documents = orderPublishedDate(documents)
+            }
+        }
+        i++
+
+        documents.forEach(function (document) {
+            if (document.internal_name === category.internal_name) {
+                $('<tr>').append(
+                    $('<td class="data">').text(formatShortDate(document, language)),
+                    $('<td class="icone">').append('<a href=\'' + (document.link_url || document.permalink) + '\' target=\'_blank\'><img src="' + category.icon + '" alt="' + document.file_title + '"/></a>'),
+                    $('<td class="link">').append('<a href=\'' + (document.link_url || document.permalink) + '\' target=\'_blank\'>' + document.file_title + '</a>'),
+                    $('<td class="icons">').append('<div tooltip="Link copiado!" class="ico-link" data-url="' + (document.link_url || document.permalink) + '"><img src="/wp-content/themes/mziq_tim-redesign_ri/img/icons/link.png"></div> <img class="ico-download" data-url="' + (document.link_url || document.permalink) + '" src="/wp-content/themes/mziq_tim-redesign_ri/img/icons/download.png">')
+                ).appendTo('#tabela_' + i);
+                $('#table' + i).attr("style", "display: block !important");
+            }
+        });
+    });
+
+    function copyToClipboard(text) {
+        var $temp = $("<input>");
+        $("body").append($temp);
+        $temp.val(text).select();
+        document.execCommand("copy");
+        $temp.remove();
+    }
+
+    $('.ico-link').click(function () {
+        $(this).addClass('active');
+        copyToClipboard($(this).attr("data-url"));
+        setTimeout(() => {
+            $(this).removeClass('active');
+        }, 3000);
+    });
+
+    $('.ico-download').click(function () { window.open($(this).attr("data-url"), '_blank'); });
+
+    // Init scripts
+    if ($('body').hasClass('page-id-563')) {
+        $('.cvmSecFilter select').val('sec');
+        $('.cvmSecFilter select').trigger('change');
+
+        document.querySelectorAll(".sec table").forEach(function (item) {
+            if (item.rows.length == 0) {
+                var tableId = "#table" + item.id.split("_").pop();
+                $(tableId).attr('style', '');
+            }
+        });
+
+        $('.cvm').attr('style', '');
+    } else {
+        $('.cvmSecFilter select').val('cvm');
+
+        document.querySelectorAll(".cvm table").forEach(function (item) {
+            if (item.rows.length == 0) {
+                var tableId = "#table" + item.id.split("_").pop();
+                $(tableId).attr('style', '');
+            }
+        });
+
+        $('.sec').attr('style', '');
+    }
+
+    // Filter
+    $('.cvmSecFilter select').change(function () {
+        $('.cvm, .sec').attr('style', '');
+
+        var className = "." + $(this).val();
+        $(className).attr("style", "display: block !important");
+
+        document.querySelectorAll(className + " table").forEach(function (item) {
+            console.log("item.rows.length >> ", item.rows.length, item);
+            if (item.rows.length == 0) {
+                var tableId = "#table" + item.id.split("_").pop();
+                $(tableId).attr('style', '');
+            }
+        });
+    });
+};
+
+var fillNoYear = function (categories, documents, language) {
+    var i = 0;
+    var index = 1
+    _(categories).forEach(function (category) {
+        if (category.orderBy != undefined) {
+            if (category.orderBy) {
+                documents = orderPublishedDate(documents)
+            }
+        }
+        i++
+
+        $('<table id="tabela_' + index + '" class="table-arquivos"></table>').appendTo('#table' + index)
+        documents.forEach(function (document) {
+            if ((document.category_internal_name === category.internal_name) || (document.internal_name === category.internal_name)) {
+                $('<tr>').append(
+                    $('<td class="data">').text(formatShortDate(document, language)),
+                    $('<td class="icone">').append('<a href=\'' + (document.link_url || document.permalink) + '\' target=\'_blank\'><img src="' + category.icon + '" alt="' + document.file_title + '"/></a>'),
+                    $('<td class="link">').append('<a href=\'' + (document.link_url || document.permalink) + '\' target=\'_blank\'>' + document.file_title + '</a>'),
+                    $('<td class="icons">').append('<div tooltip="Link copiado!" class="ico-link" data-url="' + (document.link_url || document.permalink) + '"><img src="/wp-content/themes/mziq_tim-redesign_ri/img/icons/link.png"></div> <img class="ico-download" data-url="' + (document.link_url || document.permalink) + '" src="/wp-content/themes/mziq_tim-redesign_ri/img/icons/download.png">')
+                ).appendTo('#tabela_' + i);
+                $('#table' + i).show();
+            }
+        });
+
+        index += 1
+    });
+
+    function copyToClipboard(text) {
+        var $temp = $("<input>");
+        $("body").append($temp);
+        $temp.val(text).select();
+        document.execCommand("copy");
+        $temp.remove();
+    }
+
+    $('.ico-link').click(function () {
+        $(this).addClass('active');
+        copyToClipboard($(this).attr("data-url"));
+        setTimeout(() => {
+            $(this).removeClass('active');
+        }, 3000);
+    });
+    $('.ico-download').click(function () { window.open($(this).attr("data-url"), '_blank'); });
+}
+
+var fillDividendos = function (categories, documents, language,year) {
+    $('.files').html('')
+    var i = 0;
+    var index = 1
+    _(categories).forEach(function (category) {
+        if (category.orderBy != undefined) {
+            if (category.orderBy) {
+                documents = orderPublishedDate(documents)
+            }
+        }
+        i++;
+
+        console.log(year);
+
+        $('<table id="tabela_' + index + '" class="table-arquivos"><thead><tr><th>'+year+'</th><th></th></tr></thead></table>').appendTo('.files')
+        $('#tabela')
+        documents.forEach(function (document) {
+            if ((document.category_internal_name === category.internal_name) || (document.internal_name === category.internal_name)) {
+                console.log("document.category_internal_name >> ", document.category_internal_name);
+                $('<tr>').append(
+                    // $('<td class="data">').text(formatShortDate(document, language)),
+                    // $('<td class="icone">').append('<a href=\'' + (document.link_url || document.permalink) + '\' target=\'_blank\'><img src="' + category.icon + '" alt="' + document.file_title + '"/></a>'),
+                    $('<td class="link">').append('<a href=\'' + (document.link_url || document.permalink) + '\' target=\'_blank\'>' + document.file_title + '</a>'),
+                    $('<td class="icons">').append('<div tooltip="Link copiado!" class="ico-link" data-url="' + (document.link_url || document.permalink) + '"></div> <img class="ico-download" data-url="' + (document.link_url || document.permalink) + '" src="/wp-content/themes/mziq_tim-redesign_ri/img/icons/download.png">')
+
+                    // $('<td class="icons">').append('<div tooltip="Link copiado!" class="ico-link" data-url="' + (document.link_url || document.permalink) + '"><img src="/wp-content/themes/mziq_tim-redesign_ri/img/icons/link.png"></div> <img class="ico-download" data-url="' + (document.link_url || document.permalink) + '" src="/wp-content/themes/mziq_tim-redesign_ri/img/icons/download.png">')
+                ).appendTo('#tabela_' + i);
+            }
+        });
+
+        index += 1
+    });
+
+    function copyToClipboard(text) {
+        var $temp = $("<input>");
+        $("body").append($temp);
+        $temp.val(text).select();
+        document.execCommand("copy");
+        $temp.remove();
+    }
+
+    $('.ico-link').click(function () {
+        $(this).addClass('active');
+        copyToClipboard($(this).attr("data-url"));
+        setTimeout(() => {
+            $(this).removeClass('active');
+        }, 3000);
+    });
+    $('.ico-download').click(function () { window.open($(this).attr("data-url"), '_blank'); });
+}
+
+var fillDividendos2 = function (categories, documents, language,year) {
+    $('.files2').html('')
+    var i = 0;
+    var index = 1
+    _(categories).forEach(function (category) {
+        if (category.orderBy != undefined) {
+            if (category.orderBy) {
+                documents = orderPublishedDate(documents)
+            }
+        }
+        i++;
+
+        console.log(year);
+
+        $('<table id="2tabela_' + index + '" class="table-arquivos"><thead><tr><th>'+year+'</th><th></th></tr></thead></table>').appendTo('.files2')
+        $('#2tabela')
+        documents.forEach(function (document) {
+            if ((document.category_internal_name === category.internal_name) || (document.internal_name === category.internal_name)) {
+                console.log("document.category_internal_name >> ", document.category_internal_name);
+                $('<tr>').append(
+                    // $('<td class="data">').text(formatShortDate(document, language)),
+                    // $('<td class="icone">').append('<a href=\'' + (document.link_url || document.permalink) + '\' target=\'_blank\'><img src="' + category.icon + '" alt="' + document.file_title + '"/></a>'),
+                    $('<td class="link">').append('<a href=\'' + (document.link_url || document.permalink) + '\' target=\'_blank\'>' + document.file_title + '</a>'),
+                    $('<td class="icons">').append('<div tooltip="Link copiado!" class="ico-link" data-url="' + (document.link_url || document.permalink) + '"></div> <img class="ico-download" data-url="' + (document.link_url || document.permalink) + '" src="/wp-content/themes/mziq_tim-redesign_ri/img/icons/download.png">')
+
+                    // $('<td class="icons">').append('<div tooltip="Link copiado!" class="ico-link" data-url="' + (document.link_url || document.permalink) + '"><img src="/wp-content/themes/mziq_tim-redesign_ri/img/icons/link.png"></div> <img class="ico-download" data-url="' + (document.link_url || document.permalink) + '" src="/wp-content/themes/mziq_tim-redesign_ri/img/icons/download.png">')
+                ).appendTo('#2tabela_' + i);
+            }
+        });
+
+        index += 1
+    });
+
+    function copyToClipboard(text) {
+        var $temp = $("<input>");
+        $("body").append($temp);
+        $temp.val(text).select();
+        document.execCommand("copy");
+        $temp.remove();
+    }
+
+    $('.ico-link').click(function () {
+        $(this).addClass('active');
+        copyToClipboard($(this).attr("data-url"));
+        setTimeout(() => {
+            $(this).removeClass('active');
+        }, 3000);
+    });
+    $('.ico-download').click(function () { window.open($(this).attr("data-url"), '_blank'); });
+}
+
+
+
+var fillResultsCenter = function (categories, documents, language, year, baseUrl) {
+    tableId = "#tabela_1";
+
+    var yearDigitsWithQuarter = i18nShortQuarter + year.substring(2, 4);
+    var headerQuarter = [
+        '<th class="tabelatt ano">' + year + "</th>",
+        '<th class="tabelatt icone">1' + yearDigitsWithQuarter + "</th>",
+        '<th class="tabelatt icone">2' + yearDigitsWithQuarter + "</th>",
+        '<th class="tabelatt icone">3' + yearDigitsWithQuarter + "</th>",
+        '<th class="tabelatt icone">4' + yearDigitsWithQuarter + "</th>",
+    ];
+
+    $("<thead>").prepend("<tr> " + headerQuarter.join("")).appendTo(tableId);
+
+    _(categories).forEach(function (category) {
+        var allQuarters = [];
+
+        allQuarters.push('<td class="first titulo">' + category.title + "</td>");
+
+        for (var quarter = 1; quarter <= 4; quarter++) {
+            var hasFind = false;
+            documents.forEach(function (document) {
+                if (document.internal_name === category.internal_name && parseInt(document.file_quarter) === quarter) {
+                    hasFind = true;
+                    allQuarters.push(
+                        '<td class="icone"><a href=\'' + (document.link_url || document.permalink) + "' target='_blank'><img src=\"" + category.icon + '" alt="' + document.file_title + '"/></a></td>'
+                    );
+                }
+            });
+
+            if (!hasFind) {
+                allQuarters.push('<td class="icone off"><img src="' + category.icon + '" alt="' + document.file_title + '"/></td>');
+            }
+        }
+
+        $("<tr> " + allQuarters.join("")).appendTo(tableId);
+    });
+
+    $('table.tb-central > tr').each(function () {
+        if ($(this).children('.off').length == 4) {
+            $(this).remove();
+        }
+    });
+
+    $("#table1").show();
+};
+
+var fillResultsCenterCustom = function (categories, documents, language, year, baseUrl) {
+    tableId = "#tabela_1.tb-central";
+
+    var yearDigitsWithQuarter = i18nShortQuarter + year.substring(2, 4);
+    var headerQuarter = [
+        '<th class="tabelatt ano">' + year + "</th>",
+        '<th class="tabelatt icone">1' + yearDigitsWithQuarter + "</th>",
+        '<th class="tabelatt icone">2' + yearDigitsWithQuarter + "</th>",
+        '<th class="tabelatt icone">3' + yearDigitsWithQuarter + "</th>",
+        '<th class="tabelatt icone">4' + yearDigitsWithQuarter + "</th>",
+    ];
+
+    $("<thead>").prepend("<tr> " + headerQuarter.join("")).appendTo(tableId);
+
+    _(categories).forEach(function (category) {
+        var allQuarters = [];
+
+        allQuarters.push('<td class="first titulo">' + category.title + "</td>");
+
+        for (var quarter = 1; quarter <= 4; quarter++) {
+            var hasFind = false;
+            documents.forEach(function (document) {
+                if (document.internal_name === category.internal_name && parseInt(document.file_quarter) === quarter) {
+                    hasFind = true;
+                    allQuarters.push(
+                        '<td class="icone"><a href=\'' + (document.link_url || document.permalink) + "' target='_blank'><img src=\"" + category.icon + '" alt="' + document.file_title + '"/></a></td>'
+                    );
+                }
+            });
+
+            if (!hasFind) {
+                allQuarters.push('<td class="icone off"><img src="' + category.icon + '" alt="' + document.file_title + '"/></td>');
+            }
+        }
+
+        $("<tr> " + allQuarters.join("")).appendTo(tableId);
+    });
+
+    $('table.tb-central > tr').each(function () {
+        if ($(this).children('.off').length == 4) {
+            $(this).remove();
+        }
+    });
+
+    $("#table1").show();
+};
+
+
+
+///////////////////////////////////////////////////////////////
+/// Retrieve documents from the CMS
+///////////////////////////////////////////////////////////////
+var mzcms = function (config) {
+    var _this = this;
+    this.config = config;
+
+    //Fill the companies dropdown and fill table on the change
+    this.fillCompanies = function () {
+        $(this.config.companiesFieldId).change(function () {
+            var selectedCompany = $(this).val();
+
+            if (_this.config.enableDebug) {
+                console.log(
+                    "Selected Company " +
+                    $(
+                        _this.config.companiesFieldId + " option:selected"
+                    ).text() +
+                    " - " +
+                    selectedCompany
+                );
+                console.log("Selected Category Id: " + _this.config.category);
+            }
+            _this.config.clearCallback(false);
+            _this.fillYears(selectedCompany);
+        });
+
+        for (var i = 0; i < COMPANIES.length; i++) {
+            $(_this.config.companiesFieldId).append(
+                $("<option>", {
+                    value: COMPANIES[i].id,
+                    text: COMPANIES[i].name,
+                })
+            );
+            if (i === 0)
+                $(_this.config.companiesFieldId)
+                    .val(COMPANIES[i].id)
+                    .trigger("change");
+        }
+    };
+
+    /// Fills the Years dropdown and maps the change in selected year
+    this.fillYears = function (companyId) {
+        var getYearsUrl = getCategoryYearsURL(companyId);
+        $.ajax({
+            type: "POST",
+            url: getYearsUrl,
+            data: JSON.stringify({
+                categoryInternalNames: loadCategories(_this.config.categories),
+                language_code: _this.config.language,
+            }), // data
+            success: function (response) {
+                if (response.success) {
+                    _this.formatYearsField(response.data);
+                } else {
+                    //TO-DO: Implement Error Handler
+                }
+            }, //success
+            error: function (err) {
+                //TO-DO: Implement Error Handler
+            }, //error
+            contentType: "application/json",
+            dataType: "json",
+        }); //ajax
+    };
+
+    //Get files on API by config options
+    this.getFiles = function () {
+        var url = "";
+        var data = null;
+
+        if (_this.config.groupByYear) {
+            alert("NAO IMPLEMENTADO PARA LINX!!");
+        } else if (_this.config.groupByQuarter) {
+            url = getFilesGroupedByCategoryUrl(
+                getSelectedCompany(),
+                loadCategories(_this.config.categories),
+                this.getSelectedYear(),
+                _this.config.language,
+                true,
+                false
+            );
+        } else if (_this.config.getAllYears) {
+            url = getFilesByCategoriesAllYearsUrl(getSelectedCompany());
+            var data = {
+                categoryInternalNames: loadCategories(_this.config.categories),
+                language: _this.config.language,
+                published: true,
+            };
+        } else {
+            url = getFilesByCategoriesUrl(getSelectedCompany());
+        }
+
+        _this.config.loadingCallback();
+        var year = _this.getSelectedYear();
+
+        if (data == null) {
+            var data = {
+                year: year,
+                categories: loadCategories(_this.config.categories),
+                language: _this.config.language,
+                published: true,
+            };
+        }
+
+        $.ajax({
+            type: "POST",
+            url: url,
+            data: JSON.stringify(data), //data
+            success: function (res) {
+                if (res.success) {
+                    _this.config.fillCallback(
+                        _this.config.categories,
+                        res.data.document_metas,
+                        _this.config.language,
+                        year,
+                        _this.config.baseUrl,
+                        _this.config.mount,
+                        _this.config.tableIdPrefix
+                    );
+                    _this.config.loadedCallback();
+                } else {
+                    _this.config.loadedCallback();
+                    //TO-DO: Handle Error
+                }
+            }, //success
+            contentType: "application/json",
+            dataType: "json"
+        }); //ajax
+    };
+
+    /// Formats the Years Field and trigger the change to the first year to load the documentation
+    this.formatYearsField = function (years) {
+        if (years.length <= 0) {
+            $(_this.config.yearsFieldId).hide();
+            //_this.config.emptyFilesCallback();
+        } else {
+            $(_this.config.yearsFieldId).show();
+        }
+
+        for (var i = 0; i < years.length; i++) {
+            $(_this.config.yearsFieldId).append(
+                $("<option>", {
+                    value: years[i],
+                    text: years[i],
+                })
+            );
+            if (i === 0)
+                $(_this.config.yearsFieldId).val(years[i]).trigger("change");
+        }
+    };
+
+    /// Returns selected year
+    this.getSelectedYear = function () {
+        if (_this.config.getAllYears) {
+            return -1;
+        } else {
+            return $(_this.config.yearsFieldId).val();
+        }
+    };
+
+    //Event change on dropdown year
+    $(this.config.yearsFieldId).change(function () {
+        var selectedYear = $(this).val();
+        if (!selectedYear) {
+            return;
+        }
+        _this.config.clearCallback(true);
+        _this.getFiles();
+    });
+
+    /// Initializes the component
+    this.init = function () {
+        if (_this.config.getAllYears) {
+            _this.getFiles();
+        } else if (!_this.config.getByCompanies) {
+            _this.fillYears(getSelectedCompany());
+        } else {
+            _this.fillCompanies();
+        }
+    };
+};

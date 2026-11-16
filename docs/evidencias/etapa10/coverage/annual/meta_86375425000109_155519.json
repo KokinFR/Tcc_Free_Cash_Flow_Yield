@@ -1,0 +1,83 @@
+{
+  "cnpj": "86375425000109",
+  "name": "METISA METALURGICA TIMBOENSE S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "86375425000109",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "METISA METALURGICA TIMBOENSE S.A.",
+    "CD_CVM": "008753",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155519",
+    "DT_RECEB": "2026-03-20",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155519",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "008753"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T11:02:21.704967+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155519&numVersao=1&numProtocolo=008753DFP311220250100155519-70&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T11:02:40.006650+00:00",
+      "status": 200,
+      "bytes": 5203448,
+      "sha256": "611f07fcbde385d72f4caf07db597d67759114441edbd65ce17a473207b160b3",
+      "file": "docs/evidencias/etapa10/coverage/annual/raw_86375425000109_155519_attempt1_611f07fcbde3.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "86375425000109",
+    "cvm": "008753",
+    "document_id": "155519",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiODc1MyIsImxhbmd1YWdlIjoicHQtYnIiLCJzdGF0dXMiOnRydWUsInllYXIiOiIyMDI2IiwidHlwZVJlcG9ydCI6IjQifQ==",
+    "status": 200,
+    "file": "docs/evidencias/etapa10/coverage/annual/index_86375425000109_2026.json",
+    "sha256": "45e1c1ea489f1e677486582ceba85e96ee463159175bba5995c17e7b49275ff6"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "008753",
+      "companyName": "METISA METALURGICA TIMBOENSE S.A.",
+      "tradingName": "METISA"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "20/03/2026 08:19:25",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155519",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155519&numVersao=1&numProtocolo=008753DFP311220250100155519-70&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-20T08:19:25",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "METISA METALURGICA TIMBOENSE S.A."
+  },
+  "members": [
+    "008753DFP31-12-2025v1.xml",
+    "155519_008753_15112026080309.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa10/coverage/annual/dfp_86375425000109_155519_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155519&numVersao=1&numProtocolo=008753DFP311220250100155519-70&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "611f07fcbde385d72f4caf07db597d67759114441edbd65ce17a473207b160b3",
+  "bytes": 5203448
+}

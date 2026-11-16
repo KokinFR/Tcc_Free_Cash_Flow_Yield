@@ -1,0 +1,83 @@
+{
+  "cnpj": "07689002000189",
+  "name": "EMBRAER S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "07689002000189",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "EMBRAER S.A.",
+    "CD_CVM": "020087",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155126",
+    "DT_RECEB": "2026-03-06",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155126",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "020087"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:00:51.676825+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155126&numVersao=1&numProtocolo=020087DFP311220250100155126-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:00:52.104342+00:00",
+      "status": 200,
+      "bytes": 44116986,
+      "sha256": "7c1292aca573b995a23da768fe5f4052a6d5894b895addb52bb1609644a2442a",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_07689002000189_155126_attempt1_7c1292aca573.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "07689002000189",
+    "cvm": "020087",
+    "document_id": "155126",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjAwODciLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_07689002000189_2026.json",
+    "sha256": "c573eaa4bdcafe4f667b7ad6061284a0d169bd3ee0f95cdb11abdfe269004d4f"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "020087",
+      "companyName": "EMBRAER S.A.",
+      "tradingName": "EMBRAER"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "06/03/2026 06:52:10",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155126",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155126&numVersao=1&numProtocolo=020087DFP311220250100155126-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-06T06:52:10",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "EMBRAER S.A."
+  },
+  "members": [
+    "020087DFP31-12-2025v1.xml",
+    "155126_020087_14112026230121.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_07689002000189_155126_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155126&numVersao=1&numProtocolo=020087DFP311220250100155126-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "7c1292aca573b995a23da768fe5f4052a6d5894b895addb52bb1609644a2442a",
+  "bytes": 44116986
+}

@@ -1,0 +1,3446 @@
+{
+  "run_id": "20261115T083740_ebceb69b",
+  "scenario": "latest",
+  "company": {
+    "cnpj": "27093558000115",
+    "cvm": "022012",
+    "name": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+    "sector": "Serviços Transporte e Logística",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "27093558000115",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+      "CD_CVM": "022012",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155467",
+      "DT_RECEB": "2026-03-18",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155467",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "022012"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 305942000.0,
+      "capex": 52359000.0,
+      "fcf": 253583000.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "305942.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 305942000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-161076.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -161076000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Aplicações financeiras",
+          "raw_value": "70533.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 70533000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "Aquisição de bens do ativo imobilizado e do intangível",
+          "raw_value": "-52359.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -52359000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 52359000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.07",
+          "description": "Aquisição de controlada líquido de caixa adquirido",
+          "raw_value": "-179250.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -179250000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.03.08",
+          "description": "Arrendamentos pagos",
+          "raw_value": "-55114.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -55114000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente",
+          "economic_decision": "exclude",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "observations": [],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "27.093.558/0001-15",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "234178",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "234178",
+        "QT_ACAO_ORDIN_TESOURO": "7502",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "7502"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "partial_value": 3717480753.9300976,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "MILS3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 154415, referência 2026-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": "234178207",
+          "treasury": "7502546",
+          "quantity_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+          "quantity_location": "PDF fisico[21, 98, 99];nota anual e fontes complementares preservadas",
+          "precision": "exact_override",
+          "unit_evidence": {
+            "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+            "source_document": {
+              "cnpj": "27093558000115",
+              "cvm": "022012",
+              "document_id": "1025282",
+              "type": "IPE",
+              "reference": "2025-12-31",
+              "version": "2"
+            },
+            "raw_values": {
+              "QT_ACAO_ORDIN_CAP_INTEGR": "234178",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "234178",
+              "QT_ACAO_ORDIN_TESOURO": "7502",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "7502"
+            },
+            "physical_pages": [
+              21,
+              98,
+              99
+            ],
+            "proof": "Relatorio de administracao da anualIPE1025282v2 p21 informa234.178.207ON exatas em31Dec2025. Proprio988772 declara7.502.546ON emtesouraria, inicial/final, semoperacoesDez. Nota22 arredonda7.503MIL enquanto quadroDFP7502MIL, portanto nenhum fator homogeneo a inferir; ambos inteiros independentes sao documentados.",
+            "supporting_sources": [
+              {
+                "kind": "primary_complete_annual_notes",
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+                "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/27093558000115_ipev2.pdf",
+                "sha256": "b663de99eca241af04af34cee7f7012f960486f52c83ae3c80833d2cb7ddbac5",
+                "pages": [
+                  21,
+                  98,
+                  99
+                ],
+                "source_document": {
+                  "cnpj": "27093558000115",
+                  "cvm": "022012",
+                  "document_id": "1025282",
+                  "type": "IPE",
+                  "reference": "2025-12-31",
+                  "version": "2"
+                },
+                "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/27093558000115_ipev2.txt",
+                "scope": [
+                  "2025-01-01",
+                  "2025-12-31"
+                ]
+              },
+              {
+                "kind": "own_company_december_securities_report",
+                "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464066&numSequencia=988772&numVersao=1",
+                "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/27093558000115_monthly_988772_v1.pdf",
+                "sha256": "647b54c77579ac6bee7c4093030c4aeb56c610e982779787a37cc114ef8a96a9",
+                "pages": [
+                  1
+                ],
+                "source_document": {
+                  "cnpj": "27093558000115",
+                  "cvm": "022012",
+                  "document_id": "988772",
+                  "type": "IPE",
+                  "reference": "2025-12-01",
+                  "version": "1"
+                },
+                "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/27093558000115_monthly_988772_v1.txt",
+                "scope": [
+                  "2025-12-01",
+                  "2025-12-31"
+                ]
+              }
+            ],
+            "quantity_unit": "unidades",
+            "package_sha256": "2431a82c70b3369768fbafbdc5c6f79041045f80a9a12dd020707320a76e69cc",
+            "pdf_sha256": "b663de99eca241af04af34cee7f7012f960486f52c83ae3c80833d2cb7ddbac5",
+            "role": "market_capital_position_only",
+            "numerator_changed": false
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "27093558000115",
+              "cvm": "022012",
+              "document_id": "155467",
+              "reference": "2025-12-31",
+              "version": "1",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": "234178207",
+              "treasury": "7502546",
+              "scale": "1",
+              "precision": "exact_override",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "position_basis": "period_end",
+              "capital_document_id": "1025282",
+              "capital_document_type": "IPE",
+              "capital_document_version": "2",
+              "source_reference": "2025-12-31",
+              "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+              "location": "PDF fisico[21, 98, 99];nota anual e fontes complementares preservadas",
+              "reconciliation_reason": "Relatorio de administracao da anualIPE1025282v2 p21 informa234.178.207ON exatas em31Dec2025. Proprio988772 declara7.502.546ON emtesouraria, inicial/final, semoperacoesDez. Nota22 arredonda7.503MIL enquanto quadroDFP7502MIL, portanto nenhum fator homogeneo a inferir; ambos inteiros independentes sao documentados.",
+              "ingestion_mode": "documented_primary_annual_note",
+              "unit_evidence": {
+                "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+                "source_document": {
+                  "cnpj": "27093558000115",
+                  "cvm": "022012",
+                  "document_id": "1025282",
+                  "type": "IPE",
+                  "reference": "2025-12-31",
+                  "version": "2"
+                },
+                "raw_values": {
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "234178",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "234178",
+                  "QT_ACAO_ORDIN_TESOURO": "7502",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "7502"
+                },
+                "physical_pages": [
+                  21,
+                  98,
+                  99
+                ],
+                "proof": "Relatorio de administracao da anualIPE1025282v2 p21 informa234.178.207ON exatas em31Dec2025. Proprio988772 declara7.502.546ON emtesouraria, inicial/final, semoperacoesDez. Nota22 arredonda7.503MIL enquanto quadroDFP7502MIL, portanto nenhum fator homogeneo a inferir; ambos inteiros independentes sao documentados.",
+                "supporting_sources": [
+                  {
+                    "kind": "primary_complete_annual_notes",
+                    "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+                    "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/27093558000115_ipev2.pdf",
+                    "sha256": "b663de99eca241af04af34cee7f7012f960486f52c83ae3c80833d2cb7ddbac5",
+                    "pages": [
+                      21,
+                      98,
+                      99
+                    ],
+                    "source_document": {
+                      "cnpj": "27093558000115",
+                      "cvm": "022012",
+                      "document_id": "1025282",
+                      "type": "IPE",
+                      "reference": "2025-12-31",
+                      "version": "2"
+                    },
+                    "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/27093558000115_ipev2.txt",
+                    "scope": [
+                      "2025-01-01",
+                      "2025-12-31"
+                    ]
+                  },
+                  {
+                    "kind": "own_company_december_securities_report",
+                    "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464066&numSequencia=988772&numVersao=1",
+                    "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/27093558000115_monthly_988772_v1.pdf",
+                    "sha256": "647b54c77579ac6bee7c4093030c4aeb56c610e982779787a37cc114ef8a96a9",
+                    "pages": [
+                      1
+                    ],
+                    "source_document": {
+                      "cnpj": "27093558000115",
+                      "cvm": "022012",
+                      "document_id": "988772",
+                      "type": "IPE",
+                      "reference": "2025-12-01",
+                      "version": "1"
+                    },
+                    "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/27093558000115_monthly_988772_v1.txt",
+                    "scope": [
+                      "2025-12-01",
+                      "2025-12-31"
+                    ]
+                  }
+                ],
+                "quantity_unit": "unidades",
+                "package_sha256": "2431a82c70b3369768fbafbdc5c6f79041045f80a9a12dd020707320a76e69cc",
+                "pdf_sha256": "b663de99eca241af04af34cee7f7012f960486f52c83ae3c80833d2cb7ddbac5",
+                "role": "market_capital_position_only",
+                "numerator_changed": false
+              },
+              "capital_record_id": "eb0681bb3cd31277f54f30c4228fa1b5e80a44eb2bf4ce81d808f2ea1dfac9b8"
+            }
+          ],
+          "position_basis": "period_end",
+          "capital_document_id": "1025282",
+          "capital_document_type": "IPE",
+          "capital_document_version": "2",
+          "source_reference": "2025-12-31",
+          "position_sources": [
+            {
+              "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+              "location": "PDF fisico[21, 98, 99];nota anual e fontes complementares preservadas",
+              "record_id": "eb0681bb3cd31277f54f30c4228fa1b5e80a44eb2bf4ce81d808f2ea1dfac9b8",
+              "capital_document_id": "1025282",
+              "source_reference": "2025-12-31"
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+              "location": "PDF fisico[21, 98, 99];nota anual e fontes complementares preservadas",
+              "record_id": "eb0681bb3cd31277f54f30c4228fa1b5e80a44eb2bf4ce81d808f2ea1dfac9b8",
+              "capital_document_id": "1025282",
+              "source_reference": "2025-12-31"
+            }
+          ],
+          "price": 16.399999618530273,
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/MILS3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "MILS3",
+            "symbol": "MILS3.SA",
+            "date": "2026-11-13",
+            "price": 16.399999618530273,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-15T03:03:12.115627+00:00",
+            "source": "https://finance.yahoo.com/quote/MILS3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "16.399999618530273",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-15",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-16",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "exchange_timezone": "America/Sao_Paulo",
+            "collection_local_date": "2026-11-15",
+            "session_end_at": "2026-11-13T17:00:00-03:00",
+            "session_completed": true,
+            "library_version": "1.8.0",
+            "query_id": "0ac6d51aad4aac7023ff2028c910e67d31afa6d3b0da02e825299feaed435b9a",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\0ac6d51aad4aac7023ff2028c910e67d31afa6d3b0da02e825299feaed435b9a_1794711792403585300.json.gz",
+            "snapshot_sha256": "b404ac671265c031c63dac4f2182d67891c92b0841d4b190535d65a79217124a",
+            "from_cache": true,
+            "requested_date": "2026-11-15",
+            "valuation_mode": "latest"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [
+            {
+              "ticker": "MILS3",
+              "symbol": "MILS3.SA",
+              "date": "2026-11-12",
+              "price": 16.40999984741211,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:06:22.709149+00:00",
+              "source": "https://finance.yahoo.com/quote/MILS3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "16.40999984741211",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "897bddda3afff782cdf3615531ebc75e7fb87193efc25246081c81f75a6add0a",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\897bddda3afff782cdf3615531ebc75e7fb87193efc25246081c81f75a6add0a_1794589583174708900.json.gz",
+              "snapshot_sha256": "072ba70701dc4cd8aa0b465fb8a629e1af50a8f294f3bf2cbe9203cfe81810f3",
+              "requested_date": "2026-11-13",
+              "valuation_mode": "latest"
+            }
+          ],
+          "yfinance_status": "ok",
+          "outstanding": 226675661,
+          "issued_exact": "234178207",
+          "treasury_exact": "7502546",
+          "outstanding_exact": "226675661",
+          "value": 3717480753.9300976,
+          "value_exact": "3717480753.930097480785453"
+        }
+      ],
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "warnings": [
+        "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+      ],
+      "evidence": {
+        "cnpj": "27093558000115",
+        "document_id": "155467",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "MILS3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 154415, referência 2026-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": "234178207",
+            "treasury": "7502546",
+            "quantity_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+            "quantity_location": "PDF fisico[21, 98, 99];nota anual e fontes complementares preservadas",
+            "precision": "exact_override",
+            "unit_evidence": {
+              "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+              "source_document": {
+                "cnpj": "27093558000115",
+                "cvm": "022012",
+                "document_id": "1025282",
+                "type": "IPE",
+                "reference": "2025-12-31",
+                "version": "2"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "234178",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "234178",
+                "QT_ACAO_ORDIN_TESOURO": "7502",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "7502"
+              },
+              "physical_pages": [
+                21,
+                98,
+                99
+              ],
+              "proof": "Relatorio de administracao da anualIPE1025282v2 p21 informa234.178.207ON exatas em31Dec2025. Proprio988772 declara7.502.546ON emtesouraria, inicial/final, semoperacoesDez. Nota22 arredonda7.503MIL enquanto quadroDFP7502MIL, portanto nenhum fator homogeneo a inferir; ambos inteiros independentes sao documentados.",
+              "supporting_sources": [
+                {
+                  "kind": "primary_complete_annual_notes",
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/27093558000115_ipev2.pdf",
+                  "sha256": "b663de99eca241af04af34cee7f7012f960486f52c83ae3c80833d2cb7ddbac5",
+                  "pages": [
+                    21,
+                    98,
+                    99
+                  ],
+                  "source_document": {
+                    "cnpj": "27093558000115",
+                    "cvm": "022012",
+                    "document_id": "1025282",
+                    "type": "IPE",
+                    "reference": "2025-12-31",
+                    "version": "2"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/27093558000115_ipev2.txt",
+                  "scope": [
+                    "2025-01-01",
+                    "2025-12-31"
+                  ]
+                },
+                {
+                  "kind": "own_company_december_securities_report",
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464066&numSequencia=988772&numVersao=1",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/27093558000115_monthly_988772_v1.pdf",
+                  "sha256": "647b54c77579ac6bee7c4093030c4aeb56c610e982779787a37cc114ef8a96a9",
+                  "pages": [
+                    1
+                  ],
+                  "source_document": {
+                    "cnpj": "27093558000115",
+                    "cvm": "022012",
+                    "document_id": "988772",
+                    "type": "IPE",
+                    "reference": "2025-12-01",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/27093558000115_monthly_988772_v1.txt",
+                  "scope": [
+                    "2025-12-01",
+                    "2025-12-31"
+                  ]
+                }
+              ],
+              "quantity_unit": "unidades",
+              "package_sha256": "2431a82c70b3369768fbafbdc5c6f79041045f80a9a12dd020707320a76e69cc",
+              "pdf_sha256": "b663de99eca241af04af34cee7f7012f960486f52c83ae3c80833d2cb7ddbac5",
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "position_records": [
+              {
+                "cnpj": "27093558000115",
+                "cvm": "022012",
+                "document_id": "155467",
+                "reference": "2025-12-31",
+                "version": "1",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "234178207",
+                "treasury": "7502546",
+                "scale": "1",
+                "precision": "exact_override",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "position_basis": "period_end",
+                "capital_document_id": "1025282",
+                "capital_document_type": "IPE",
+                "capital_document_version": "2",
+                "source_reference": "2025-12-31",
+                "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+                "location": "PDF fisico[21, 98, 99];nota anual e fontes complementares preservadas",
+                "reconciliation_reason": "Relatorio de administracao da anualIPE1025282v2 p21 informa234.178.207ON exatas em31Dec2025. Proprio988772 declara7.502.546ON emtesouraria, inicial/final, semoperacoesDez. Nota22 arredonda7.503MIL enquanto quadroDFP7502MIL, portanto nenhum fator homogeneo a inferir; ambos inteiros independentes sao documentados.",
+                "ingestion_mode": "documented_primary_annual_note",
+                "unit_evidence": {
+                  "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+                  "source_document": {
+                    "cnpj": "27093558000115",
+                    "cvm": "022012",
+                    "document_id": "1025282",
+                    "type": "IPE",
+                    "reference": "2025-12-31",
+                    "version": "2"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "234178",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "234178",
+                    "QT_ACAO_ORDIN_TESOURO": "7502",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "7502"
+                  },
+                  "physical_pages": [
+                    21,
+                    98,
+                    99
+                  ],
+                  "proof": "Relatorio de administracao da anualIPE1025282v2 p21 informa234.178.207ON exatas em31Dec2025. Proprio988772 declara7.502.546ON emtesouraria, inicial/final, semoperacoesDez. Nota22 arredonda7.503MIL enquanto quadroDFP7502MIL, portanto nenhum fator homogeneo a inferir; ambos inteiros independentes sao documentados.",
+                  "supporting_sources": [
+                    {
+                      "kind": "primary_complete_annual_notes",
+                      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+                      "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/27093558000115_ipev2.pdf",
+                      "sha256": "b663de99eca241af04af34cee7f7012f960486f52c83ae3c80833d2cb7ddbac5",
+                      "pages": [
+                        21,
+                        98,
+                        99
+                      ],
+                      "source_document": {
+                        "cnpj": "27093558000115",
+                        "cvm": "022012",
+                        "document_id": "1025282",
+                        "type": "IPE",
+                        "reference": "2025-12-31",
+                        "version": "2"
+                      },
+                      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/27093558000115_ipev2.txt",
+                      "scope": [
+                        "2025-01-01",
+                        "2025-12-31"
+                      ]
+                    },
+                    {
+                      "kind": "own_company_december_securities_report",
+                      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464066&numSequencia=988772&numVersao=1",
+                      "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/27093558000115_monthly_988772_v1.pdf",
+                      "sha256": "647b54c77579ac6bee7c4093030c4aeb56c610e982779787a37cc114ef8a96a9",
+                      "pages": [
+                        1
+                      ],
+                      "source_document": {
+                        "cnpj": "27093558000115",
+                        "cvm": "022012",
+                        "document_id": "988772",
+                        "type": "IPE",
+                        "reference": "2025-12-01",
+                        "version": "1"
+                      },
+                      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/27093558000115_monthly_988772_v1.txt",
+                      "scope": [
+                        "2025-12-01",
+                        "2025-12-31"
+                      ]
+                    }
+                  ],
+                  "quantity_unit": "unidades",
+                  "package_sha256": "2431a82c70b3369768fbafbdc5c6f79041045f80a9a12dd020707320a76e69cc",
+                  "pdf_sha256": "b663de99eca241af04af34cee7f7012f960486f52c83ae3c80833d2cb7ddbac5",
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "capital_record_id": "eb0681bb3cd31277f54f30c4228fa1b5e80a44eb2bf4ce81d808f2ea1dfac9b8"
+              }
+            ],
+            "position_basis": "period_end",
+            "capital_document_id": "1025282",
+            "capital_document_type": "IPE",
+            "capital_document_version": "2",
+            "source_reference": "2025-12-31",
+            "position_sources": [
+              {
+                "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+                "location": "PDF fisico[21, 98, 99];nota anual e fontes complementares preservadas",
+                "record_id": "eb0681bb3cd31277f54f30c4228fa1b5e80a44eb2bf4ce81d808f2ea1dfac9b8",
+                "capital_document_id": "1025282",
+                "source_reference": "2025-12-31"
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+                "location": "PDF fisico[21, 98, 99];nota anual e fontes complementares preservadas",
+                "record_id": "eb0681bb3cd31277f54f30c4228fa1b5e80a44eb2bf4ce81d808f2ea1dfac9b8",
+                "capital_document_id": "1025282",
+                "source_reference": "2025-12-31"
+              }
+            ],
+            "price": 16.399999618530273,
+            "price_date": "2026-11-13",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/MILS3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "MILS3",
+              "symbol": "MILS3.SA",
+              "date": "2026-11-13",
+              "price": 16.399999618530273,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-15T03:03:12.115627+00:00",
+              "source": "https://finance.yahoo.com/quote/MILS3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "16.399999618530273",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-15",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-16",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-15",
+              "session_end_at": "2026-11-13T17:00:00-03:00",
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "0ac6d51aad4aac7023ff2028c910e67d31afa6d3b0da02e825299feaed435b9a",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\0ac6d51aad4aac7023ff2028c910e67d31afa6d3b0da02e825299feaed435b9a_1794711792403585300.json.gz",
+              "snapshot_sha256": "b404ac671265c031c63dac4f2182d67891c92b0841d4b190535d65a79217124a",
+              "from_cache": true,
+              "requested_date": "2026-11-15",
+              "valuation_mode": "latest"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [
+              {
+                "ticker": "MILS3",
+                "symbol": "MILS3.SA",
+                "date": "2026-11-12",
+                "price": 16.40999984741211,
+                "currency": "BRL",
+                "adjusted": "false",
+                "provider": "yfinance",
+                "collected_at": "2026-11-13T17:06:22.709149+00:00",
+                "source": "https://finance.yahoo.com/quote/MILS3.SA/history/",
+                "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+                "yahoo_close": "16.40999984741211",
+                "split_factor_after_quote": "1",
+                "split_reconciliation_complete": true,
+                "adjustment_basis": "reconstructed_trade_date",
+                "events_observed_through": "2026-11-13",
+                "params": {
+                  "start": "2025-12-17",
+                  "end": "2026-11-14",
+                  "interval": "1d",
+                  "auto_adjust": false,
+                  "back_adjust": false,
+                  "actions": true,
+                  "repair": false,
+                  "keepna": true,
+                  "rounding": false,
+                  "prepost": false,
+                  "timeout": 15
+                },
+                "ingestion_mode": "provider",
+                "library_version": "1.8.0",
+                "query_id": "897bddda3afff782cdf3615531ebc75e7fb87193efc25246081c81f75a6add0a",
+                "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\897bddda3afff782cdf3615531ebc75e7fb87193efc25246081c81f75a6add0a_1794589583174708900.json.gz",
+                "snapshot_sha256": "072ba70701dc4cd8aa0b465fb8a629e1af50a8f294f3bf2cbe9203cfe81810f3",
+                "requested_date": "2026-11-13",
+                "valuation_mode": "latest"
+              }
+            ],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "27093558000115",
+            "cvm": "022012",
+            "document_id": "155467",
+            "reference": "2025-12-31",
+            "version": "1",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "234178207",
+            "treasury": "7502546",
+            "scale": "1",
+            "precision": "exact_override",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "position_basis": "period_end",
+            "capital_document_id": "1025282",
+            "capital_document_type": "IPE",
+            "capital_document_version": "2",
+            "source_reference": "2025-12-31",
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+            "location": "PDF fisico[21, 98, 99];nota anual e fontes complementares preservadas",
+            "reconciliation_reason": "Relatorio de administracao da anualIPE1025282v2 p21 informa234.178.207ON exatas em31Dec2025. Proprio988772 declara7.502.546ON emtesouraria, inicial/final, semoperacoesDez. Nota22 arredonda7.503MIL enquanto quadroDFP7502MIL, portanto nenhum fator homogeneo a inferir; ambos inteiros independentes sao documentados.",
+            "ingestion_mode": "documented_primary_annual_note",
+            "unit_evidence": {
+              "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+              "source_document": {
+                "cnpj": "27093558000115",
+                "cvm": "022012",
+                "document_id": "1025282",
+                "type": "IPE",
+                "reference": "2025-12-31",
+                "version": "2"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "234178",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "234178",
+                "QT_ACAO_ORDIN_TESOURO": "7502",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "7502"
+              },
+              "physical_pages": [
+                21,
+                98,
+                99
+              ],
+              "proof": "Relatorio de administracao da anualIPE1025282v2 p21 informa234.178.207ON exatas em31Dec2025. Proprio988772 declara7.502.546ON emtesouraria, inicial/final, semoperacoesDez. Nota22 arredonda7.503MIL enquanto quadroDFP7502MIL, portanto nenhum fator homogeneo a inferir; ambos inteiros independentes sao documentados.",
+              "supporting_sources": [
+                {
+                  "kind": "primary_complete_annual_notes",
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/27093558000115_ipev2.pdf",
+                  "sha256": "b663de99eca241af04af34cee7f7012f960486f52c83ae3c80833d2cb7ddbac5",
+                  "pages": [
+                    21,
+                    98,
+                    99
+                  ],
+                  "source_document": {
+                    "cnpj": "27093558000115",
+                    "cvm": "022012",
+                    "document_id": "1025282",
+                    "type": "IPE",
+                    "reference": "2025-12-31",
+                    "version": "2"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/27093558000115_ipev2.txt",
+                  "scope": [
+                    "2025-01-01",
+                    "2025-12-31"
+                  ]
+                },
+                {
+                  "kind": "own_company_december_securities_report",
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464066&numSequencia=988772&numVersao=1",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/27093558000115_monthly_988772_v1.pdf",
+                  "sha256": "647b54c77579ac6bee7c4093030c4aeb56c610e982779787a37cc114ef8a96a9",
+                  "pages": [
+                    1
+                  ],
+                  "source_document": {
+                    "cnpj": "27093558000115",
+                    "cvm": "022012",
+                    "document_id": "988772",
+                    "type": "IPE",
+                    "reference": "2025-12-01",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/27093558000115_monthly_988772_v1.txt",
+                  "scope": [
+                    "2025-12-01",
+                    "2025-12-31"
+                  ]
+                }
+              ],
+              "quantity_unit": "unidades",
+              "package_sha256": "2431a82c70b3369768fbafbdc5c6f79041045f80a9a12dd020707320a76e69cc",
+              "pdf_sha256": "b663de99eca241af04af34cee7f7012f960486f52c83ae3c80833d2cb7ddbac5",
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "capital_record_id": "eb0681bb3cd31277f54f30c4228fa1b5e80a44eb2bf4ce81d808f2ea1dfac9b8"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ],
+            "records": [
+              {
+                "cnpj": "27093558000115",
+                "cvm": "022012",
+                "document_id": "155467",
+                "reference": "2025-12-31",
+                "version": "1",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "234178207",
+                "treasury": "7502546",
+                "scale": "1",
+                "precision": "exact_override",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "position_basis": "period_end",
+                "capital_document_id": "1025282",
+                "capital_document_type": "IPE",
+                "capital_document_version": "2",
+                "source_reference": "2025-12-31",
+                "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+                "location": "PDF fisico[21, 98, 99];nota anual e fontes complementares preservadas",
+                "reconciliation_reason": "Relatorio de administracao da anualIPE1025282v2 p21 informa234.178.207ON exatas em31Dec2025. Proprio988772 declara7.502.546ON emtesouraria, inicial/final, semoperacoesDez. Nota22 arredonda7.503MIL enquanto quadroDFP7502MIL, portanto nenhum fator homogeneo a inferir; ambos inteiros independentes sao documentados.",
+                "ingestion_mode": "documented_primary_annual_note",
+                "unit_evidence": {
+                  "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+                  "source_document": {
+                    "cnpj": "27093558000115",
+                    "cvm": "022012",
+                    "document_id": "1025282",
+                    "type": "IPE",
+                    "reference": "2025-12-31",
+                    "version": "2"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "234178",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "234178",
+                    "QT_ACAO_ORDIN_TESOURO": "7502",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "7502"
+                  },
+                  "physical_pages": [
+                    21,
+                    98,
+                    99
+                  ],
+                  "proof": "Relatorio de administracao da anualIPE1025282v2 p21 informa234.178.207ON exatas em31Dec2025. Proprio988772 declara7.502.546ON emtesouraria, inicial/final, semoperacoesDez. Nota22 arredonda7.503MIL enquanto quadroDFP7502MIL, portanto nenhum fator homogeneo a inferir; ambos inteiros independentes sao documentados.",
+                  "supporting_sources": [
+                    {
+                      "kind": "primary_complete_annual_notes",
+                      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+                      "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/27093558000115_ipev2.pdf",
+                      "sha256": "b663de99eca241af04af34cee7f7012f960486f52c83ae3c80833d2cb7ddbac5",
+                      "pages": [
+                        21,
+                        98,
+                        99
+                      ],
+                      "source_document": {
+                        "cnpj": "27093558000115",
+                        "cvm": "022012",
+                        "document_id": "1025282",
+                        "type": "IPE",
+                        "reference": "2025-12-31",
+                        "version": "2"
+                      },
+                      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/27093558000115_ipev2.txt",
+                      "scope": [
+                        "2025-01-01",
+                        "2025-12-31"
+                      ]
+                    },
+                    {
+                      "kind": "own_company_december_securities_report",
+                      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464066&numSequencia=988772&numVersao=1",
+                      "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/27093558000115_monthly_988772_v1.pdf",
+                      "sha256": "647b54c77579ac6bee7c4093030c4aeb56c610e982779787a37cc114ef8a96a9",
+                      "pages": [
+                        1
+                      ],
+                      "source_document": {
+                        "cnpj": "27093558000115",
+                        "cvm": "022012",
+                        "document_id": "988772",
+                        "type": "IPE",
+                        "reference": "2025-12-01",
+                        "version": "1"
+                      },
+                      "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/27093558000115_monthly_988772_v1.txt",
+                      "scope": [
+                        "2025-12-01",
+                        "2025-12-31"
+                      ]
+                    }
+                  ],
+                  "quantity_unit": "unidades",
+                  "package_sha256": "2431a82c70b3369768fbafbdc5c6f79041045f80a9a12dd020707320a76e69cc",
+                  "pdf_sha256": "b663de99eca241af04af34cee7f7012f960486f52c83ae3c80833d2cb7ddbac5",
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "capital_record_id": "eb0681bb3cd31277f54f30c4228fa1b5e80a44eb2bf4ce81d808f2ea1dfac9b8"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "eb0681bb3cd31277f54f30c4228fa1b5e80a44eb2bf4ce81d808f2ea1dfac9b8"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "latest",
+        "valuation_date": "2026-11-15",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+        "capital_scale_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+            "location": "PDF fisico[21, 98, 99];nota anual e fontes complementares preservadas",
+            "record_id": "eb0681bb3cd31277f54f30c4228fa1b5e80a44eb2bf4ce81d808f2ea1dfac9b8"
+          }
+        ],
+        "capital_scale_basis": "documented_sources_agree_on_units",
+        "exact_capital_override": {
+          "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+          "location": "PDF fisico[21, 98, 99];nota anual e fontes complementares preservadas",
+          "reason": "Relatorio de administracao da anualIPE1025282v2 p21 informa234.178.207ON exatas em31Dec2025. Proprio988772 declara7.502.546ON emtesouraria, inicial/final, semoperacoesDez. Nota22 arredonda7.503MIL enquanto quadroDFP7502MIL, portanto nenhum fator homogeneo a inferir; ambos inteiros independentes sao documentados.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "234178",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "234178",
+            "QT_ACAO_ORDIN_TESOURO": "7502",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "7502"
+          }
+        },
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "MILS3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "MILS3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price",
+            "verified": false,
+            "mode": "missing",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-31",
+          "2026-11-13"
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "valuation_state": "partial",
+      "reconstruction_state": "complete",
+      "component_coverage": {
+        "expected_classes": 1,
+        "valued_classes": 1,
+        "invalid_component": false
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "capital_reconciliation": {
+        "raw": [
+          {
+            "CNPJ_CIA": "27.093.558/0001-15",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "234178",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "234178",
+            "QT_ACAO_ORDIN_TESOURO": "7502",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "7502"
+          }
+        ],
+        "exact_totals": {
+          "ON": [
+            234178207,
+            7502546
+          ],
+          "PN": [
+            0,
+            0
+          ]
+        },
+        "review": {
+          "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+          "location": "PDF fisico[21, 98, 99];nota anual e fontes complementares preservadas",
+          "reason": "Relatorio de administracao da anualIPE1025282v2 p21 informa234.178.207ON exatas em31Dec2025. Proprio988772 declara7.502.546ON emtesouraria, inicial/final, semoperacoesDez. Nota22 arredonda7.503MIL enquanto quadroDFP7502MIL, portanto nenhum fator homogeneo a inferir; ambos inteiros independentes sao documentados.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "234178",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "234178",
+            "QT_ACAO_ORDIN_TESOURO": "7502",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "7502"
+          }
+        }
+      },
+      "partial_value_exact": "3717480753.930097480785453",
+      "valuation_date": "2026-11-15",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2026-11-13"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "date_audit": [
+        {
+          "cnpj": "27093558000115",
+          "class_id": "ON",
+          "ticker": "MILS3",
+          "requested_date": "2026-11-15",
+          "quote_requested_date": "2026-11-15",
+          "effective_quote_date": "2026-11-13",
+          "collected_at": "2026-11-15T03:03:12.115627+00:00",
+          "collected_at_local": "2026-11-15T00:03:12.115627-03:00",
+          "collected_after_run_started": false,
+          "provider": "yfinance",
+          "quote_from_cache": true,
+          "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\0ac6d51aad4aac7023ff2028c910e67d31afa6d3b0da02e825299feaed435b9a_1794711792403585300.json.gz",
+          "snapshot_sha256": "b404ac671265c031c63dac4f2182d67891c92b0841d4b190535d65a79217124a",
+          "requested_in_collection": true,
+          "same_collection": true,
+          "latest_attempt_status": "ok",
+          "latest_attempt_collected_at": "2026-11-15T03:03:12.115627+00:00",
+          "freshness_status": "prior_close_after_refresh",
+          "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+        }
+      ],
+      "source_research": [
+        {
+          "cnpj": "27093558000115",
+          "scenario": "latest",
+          "document_id": "155467",
+          "reference": "2025-12-31",
+          "version": "1",
+          "status": "partial",
+          "checked_at": "2026-11-15T11:28:09.046438+00:00",
+          "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+          "missing_information": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 6405920 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ],
+          "supporting_sources": [
+            {
+              "cnpj": "27093558000115",
+              "ipe": {
+                "CNPJ_Companhia": "27.093.558/0001-15",
+                "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+                "Codigo_CVM": "22012",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Consolidada",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-04",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "022012IPE011020260142754475-93",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583709&numSequencia=1108415&numVersao=1",
+                "cnpj": "27093558000115"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583709&numSequencia=1108415&numVersao=1",
+              "started_at": "2026-11-15T11:07:38.972261+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583709&numSequencia=1108415&numVersao=1",
+                  "status": 200,
+                  "bytes": 100078,
+                  "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108415_v1_495ef7593d3d.pdf",
+                  "sha256": "495ef7593d3d7431f39c3ba27e3576a4d078c2eee34c4587177781c3a6ddf640",
+                  "collected_at": "2026-11-15T11:07:39.801106+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108415_v1_495ef7593d3d.pdf",
+              "sha256": "495ef7593d3d7431f39c3ba27e3576a4d078c2eee34c4587177781c3a6ddf640",
+              "status": "retrieved",
+              "pages": 4,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/27093558000115_1108415_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:39.854998+00:00"
+            },
+            {
+              "cnpj": "27093558000115",
+              "ipe": {
+                "CNPJ_Companhia": "27.093.558/0001-15",
+                "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+                "Codigo_CVM": "22012",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-04",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "022012IPE011020260102522495-62",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583708&numSequencia=1108414&numVersao=1",
+                "cnpj": "27093558000115"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583708&numSequencia=1108414&numVersao=1",
+              "started_at": "2026-11-15T11:07:39.194953+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583708&numSequencia=1108414&numVersao=1",
+                  "status": 200,
+                  "bytes": 27853,
+                  "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108414_v1_a7cf367be32b.pdf",
+                  "sha256": "a7cf367be32ba7d119605c7bed7eb956c2e1c02e19ab42f049d8882edff8d325",
+                  "collected_at": "2026-11-15T11:07:39.593154+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108414_v1_a7cf367be32b.pdf",
+              "sha256": "a7cf367be32ba7d119605c7bed7eb956c2e1c02e19ab42f049d8882edff8d325",
+              "status": "retrieved",
+              "pages": 1,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/27093558000115_1108414_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:39.610960+00:00"
+            }
+          ],
+          "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+          "active_market_records_modified": false
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "MILS3",
+            "ticker_original": "MILS3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 154415, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2010-04-14",
+            "DT_CANCEL": "",
+            "DT_REG": "2010-04-14",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-04-14"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": null,
+    "valuation_mode": "latest",
+    "scenario": "latest",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [
+      "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+    ],
+    "tickers": [
+      "MILS3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": null
+  },
+  "requirements": {
+    "cnpj": "27093558000115",
+    "cvm": "022012",
+    "name": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+    "scenario": "latest",
+    "valuation_date": "2026-11-15",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "27093558000115",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+      "CD_CVM": "022012",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155467",
+      "DT_RECEB": "2026-03-18",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155467",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "022012"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": 305942000.0,
+    "capex": 52359000.0,
+    "fcf": 253583000.0,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": true,
+    "accounting_status": "validated",
+    "accounting_issues": [],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "305942.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 305942000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "-161076.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -161076000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Aplicações financeiras",
+        "raw_value": "70533.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 70533000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.02",
+        "description": "Aquisição de bens do ativo imobilizado e do intangível",
+        "raw_value": "-52359.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -52359000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 52359000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.07",
+        "description": "Aquisição de controlada líquido de caixa adquirido",
+        "raw_value": "-179250.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -179250000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.03.08",
+        "description": "Arrendamentos pagos",
+        "raw_value": "-55114.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -55114000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Arrendamento não incorporado automaticamente",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "MILS3",
+            "ticker_original": "MILS3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 154415, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2010-04-14",
+            "DT_CANCEL": "",
+            "DT_REG": "2010-04-14",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-04-14"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "events",
+    "valuation_state": "partial",
+    "reconstruction_state": "complete",
+    "component_coverage": {
+      "expected_classes": 1,
+      "valued_classes": 1,
+      "invalid_component": false
+    },
+    "accounting_observations": [],
+    "accounting_observation_count": 0,
+    "accounting_blocking_item_count": 0,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": true,
+      "identity": true,
+      "quantities": true,
+      "prices": true,
+      "events": false,
+      "capital_date": false
+    },
+    "scale_valid": true,
+    "capital_scale": 1.0,
+    "capital_position_date": "2025-12-31",
+    "capital_valid_to": "2025-12-31",
+    "capital_scale_sources": [
+      {
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+        "location": "PDF fisico[21, 98, 99];nota anual e fontes complementares preservadas",
+        "record_id": "eb0681bb3cd31277f54f30c4228fa1b5e80a44eb2bf4ce81d808f2ea1dfac9b8"
+      }
+    ],
+    "capital_scale_basis": "documented_sources_agree_on_units",
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "27.093.558/0001-15",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "234178",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "234178",
+        "QT_ACAO_ORDIN_TESOURO": "7502",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "7502"
+      }
+    ],
+    "capital_reconciliation": {
+      "raw": [
+        {
+          "CNPJ_CIA": "27.093.558/0001-15",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "234178",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "234178",
+          "QT_ACAO_ORDIN_TESOURO": "7502",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "7502"
+        }
+      ],
+      "exact_totals": {
+        "ON": [
+          234178207,
+          7502546
+        ],
+        "PN": [
+          0,
+          0
+        ]
+      },
+      "review": {
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+        "location": "PDF fisico[21, 98, 99];nota anual e fontes complementares preservadas",
+        "reason": "Relatorio de administracao da anualIPE1025282v2 p21 informa234.178.207ON exatas em31Dec2025. Proprio988772 declara7.502.546ON emtesouraria, inicial/final, semoperacoesDez. Nota22 arredonda7.503MIL enquanto quadroDFP7502MIL, portanto nenhum fator homogeneo a inferir; ambos inteiros independentes sao documentados.",
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "234178",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "234178",
+          "QT_ACAO_ORDIN_TESOURO": "7502",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "7502"
+        }
+      }
+    },
+    "assets": [
+      {
+        "cnpj": "27093558000115",
+        "cvm": "022012",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "MILS3",
+        "ticker_original": "MILS3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "153901",
+        "source_reference": "2025-01-01",
+        "source_version": "2",
+        "source_trading_from": "2010-04-14",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 153901, referência 2025-01-01, versão 2",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "27093558000115",
+        "cvm": "022012",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "MILS3",
+        "ticker_original": "MILS3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "154415",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2010-04-14",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 154415, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "27093558000115",
+        "cvm": "022012",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "MILS3",
+        "ticker_original": "MILS3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "154415",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2010-04-14",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 154415, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "MILS3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "identity_conflict": false,
+        "issued": "234178207",
+        "issued_exact": "234178207",
+        "treasury": "7502546",
+        "treasury_exact": "7502546",
+        "outstanding": 226675661,
+        "outstanding_exact": "226675661",
+        "precision": "exact_override",
+        "quantity_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+        "quantity_location": "PDF fisico[21, 98, 99];nota anual e fontes complementares preservadas",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "position_basis": "period_end",
+        "position_time": null,
+        "position_timezone": null,
+        "price": 16.399999618530273,
+        "price_date": "2026-11-13",
+        "price_provider": "yfinance",
+        "price_source": "https://finance.yahoo.com/quote/MILS3.SA/history/",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": "3717480753.930097480785453",
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": "2026-11-15",
+        "quote_collected_at": "2026-11-15T03:03:12.115627+00:00",
+        "adjustment_basis": "reconstructed_trade_date",
+        "unit_evidence": {
+          "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+          "source_document": {
+            "cnpj": "27093558000115",
+            "cvm": "022012",
+            "document_id": "1025282",
+            "type": "IPE",
+            "reference": "2025-12-31",
+            "version": "2"
+          },
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "234178",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "234178",
+            "QT_ACAO_ORDIN_TESOURO": "7502",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "7502"
+          },
+          "physical_pages": [
+            21,
+            98,
+            99
+          ],
+          "proof": "Relatorio de administracao da anualIPE1025282v2 p21 informa234.178.207ON exatas em31Dec2025. Proprio988772 declara7.502.546ON emtesouraria, inicial/final, semoperacoesDez. Nota22 arredonda7.503MIL enquanto quadroDFP7502MIL, portanto nenhum fator homogeneo a inferir; ambos inteiros independentes sao documentados.",
+          "supporting_sources": [
+            {
+              "kind": "primary_complete_annual_notes",
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+              "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/27093558000115_ipev2.pdf",
+              "sha256": "b663de99eca241af04af34cee7f7012f960486f52c83ae3c80833d2cb7ddbac5",
+              "pages": [
+                21,
+                98,
+                99
+              ],
+              "source_document": {
+                "cnpj": "27093558000115",
+                "cvm": "022012",
+                "document_id": "1025282",
+                "type": "IPE",
+                "reference": "2025-12-31",
+                "version": "2"
+              },
+              "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/27093558000115_ipev2.txt",
+              "scope": [
+                "2025-01-01",
+                "2025-12-31"
+              ]
+            },
+            {
+              "kind": "own_company_december_securities_report",
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464066&numSequencia=988772&numVersao=1",
+              "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/27093558000115_monthly_988772_v1.pdf",
+              "sha256": "647b54c77579ac6bee7c4093030c4aeb56c610e982779787a37cc114ef8a96a9",
+              "pages": [
+                1
+              ],
+              "source_document": {
+                "cnpj": "27093558000115",
+                "cvm": "022012",
+                "document_id": "988772",
+                "type": "IPE",
+                "reference": "2025-12-01",
+                "version": "1"
+              },
+              "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/27093558000115_monthly_988772_v1.txt",
+              "scope": [
+                "2025-12-01",
+                "2025-12-31"
+              ]
+            }
+          ],
+          "quantity_unit": "unidades",
+          "package_sha256": "2431a82c70b3369768fbafbdc5c6f79041045f80a9a12dd020707320a76e69cc",
+          "pdf_sha256": "b663de99eca241af04af34cee7f7012f960486f52c83ae3c80833d2cb7ddbac5",
+          "role": "market_capital_position_only",
+          "numerator_changed": false
+        },
+        "position_records": [
+          {
+            "cnpj": "27093558000115",
+            "cvm": "022012",
+            "document_id": "155467",
+            "reference": "2025-12-31",
+            "version": "1",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "234178207",
+            "treasury": "7502546",
+            "scale": "1",
+            "precision": "exact_override",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "position_basis": "period_end",
+            "capital_document_id": "1025282",
+            "capital_document_type": "IPE",
+            "capital_document_version": "2",
+            "source_reference": "2025-12-31",
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+            "location": "PDF fisico[21, 98, 99];nota anual e fontes complementares preservadas",
+            "reconciliation_reason": "Relatorio de administracao da anualIPE1025282v2 p21 informa234.178.207ON exatas em31Dec2025. Proprio988772 declara7.502.546ON emtesouraria, inicial/final, semoperacoesDez. Nota22 arredonda7.503MIL enquanto quadroDFP7502MIL, portanto nenhum fator homogeneo a inferir; ambos inteiros independentes sao documentados.",
+            "ingestion_mode": "documented_primary_annual_note",
+            "unit_evidence": {
+              "method": "primary_annual_exact_note_and_own_stock_scope_reconciliation",
+              "source_document": {
+                "cnpj": "27093558000115",
+                "cvm": "022012",
+                "document_id": "1025282",
+                "type": "IPE",
+                "reference": "2025-12-31",
+                "version": "2"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "234178",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "234178",
+                "QT_ACAO_ORDIN_TESOURO": "7502",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "7502"
+              },
+              "physical_pages": [
+                21,
+                98,
+                99
+              ],
+              "proof": "Relatorio de administracao da anualIPE1025282v2 p21 informa234.178.207ON exatas em31Dec2025. Proprio988772 declara7.502.546ON emtesouraria, inicial/final, semoperacoesDez. Nota22 arredonda7.503MIL enquanto quadroDFP7502MIL, portanto nenhum fator homogeneo a inferir; ambos inteiros independentes sao documentados.",
+              "supporting_sources": [
+                {
+                  "kind": "primary_complete_annual_notes",
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/27093558000115_ipev2.pdf",
+                  "sha256": "b663de99eca241af04af34cee7f7012f960486f52c83ae3c80833d2cb7ddbac5",
+                  "pages": [
+                    21,
+                    98,
+                    99
+                  ],
+                  "source_document": {
+                    "cnpj": "27093558000115",
+                    "cvm": "022012",
+                    "document_id": "1025282",
+                    "type": "IPE",
+                    "reference": "2025-12-31",
+                    "version": "2"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/ipe/27093558000115_ipev2.txt",
+                  "scope": [
+                    "2025-01-01",
+                    "2025-12-31"
+                  ]
+                },
+                {
+                  "kind": "own_company_december_securities_report",
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1464066&numSequencia=988772&numVersao=1",
+                  "file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/27093558000115_monthly_988772_v1.pdf",
+                  "sha256": "647b54c77579ac6bee7c4093030c4aeb56c610e982779787a37cc114ef8a96a9",
+                  "pages": [
+                    1
+                  ],
+                  "source_document": {
+                    "cnpj": "27093558000115",
+                    "cvm": "022012",
+                    "document_id": "988772",
+                    "type": "IPE",
+                    "reference": "2025-12-01",
+                    "version": "1"
+                  },
+                  "text_file": "docs/evidencias/etapa8/accounting/capital_notes/monthly/27093558000115_monthly_988772_v1.txt",
+                  "scope": [
+                    "2025-12-01",
+                    "2025-12-31"
+                  ]
+                }
+              ],
+              "quantity_unit": "unidades",
+              "package_sha256": "2431a82c70b3369768fbafbdc5c6f79041045f80a9a12dd020707320a76e69cc",
+              "pdf_sha256": "b663de99eca241af04af34cee7f7012f960486f52c83ae3c80833d2cb7ddbac5",
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "capital_record_id": "eb0681bb3cd31277f54f30c4228fa1b5e80a44eb2bf4ce81d808f2ea1dfac9b8"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": "2025-12-31",
+        "capital_document_id": "1025282",
+        "capital_document_type": "IPE",
+        "capital_document_version": "2",
+        "position_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+            "location": "PDF fisico[21, 98, 99];nota anual e fontes complementares preservadas",
+            "record_id": "eb0681bb3cd31277f54f30c4228fa1b5e80a44eb2bf4ce81d808f2ea1dfac9b8",
+            "capital_document_id": "1025282",
+            "source_reference": "2025-12-31"
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500576&numSequencia=1025282&numVersao=2",
+            "location": "PDF fisico[21, 98, 99];nota anual e fontes complementares preservadas",
+            "record_id": "eb0681bb3cd31277f54f30c4228fa1b5e80a44eb2bf4ce81d808f2ea1dfac9b8",
+            "capital_document_id": "1025282",
+            "source_reference": "2025-12-31"
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": "ok"
+      }
+    ],
+    "quote_dates": [
+      "2026-11-13"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [],
+    "events": {
+      "verified": false,
+      "reason": null,
+      "source": null,
+      "interval": null,
+      "required_interval": [
+        "2025-12-31",
+        "2026-11-13"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "MILS3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "MILS3",
+          "from_date": "2025-12-31",
+          "to_date": "2026-11-13",
+          "quote_date_basis": "class_price",
+          "verified": false,
+          "mode": "missing",
+          "reviews": [],
+          "capital_invariance_verified": false,
+          "capital_invariance_reviews": []
+        }
+      ],
+      "location": null,
+      "reviews": []
+    },
+    "missing_evidence": [
+      {
+        "requirement": "events",
+        "code": "eventos_societarios_nao_verificados",
+        "class_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "MILS3",
+            "position_date": "2025-12-31",
+            "quote_date": "2026-11-13",
+            "required_interval": [
+              "2025-12-31",
+              "2026-11-13"
+            ],
+            "direction": "forward",
+            "needs_reconciliation": true
+          }
+        ],
+        "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+      },
+      {
+        "requirement": "capital_date",
+        "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+        "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+      },
+      {
+        "requirement": "capital_date",
+        "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+        "origin": "source_research"
+      },
+      {
+        "requirement": "events",
+        "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 6405920 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+        "origin": "source_research"
+      }
+    ],
+    "source_research": [
+      {
+        "cnpj": "27093558000115",
+        "scenario": "latest",
+        "document_id": "155467",
+        "reference": "2025-12-31",
+        "version": "1",
+        "status": "partial",
+        "checked_at": "2026-11-15T11:28:09.046438+00:00",
+        "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+        "missing_information": [
+          {
+            "requirement": "capital_date",
+            "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+          },
+          {
+            "requirement": "events",
+            "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 6405920 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+          }
+        ],
+        "supporting_sources": [
+          {
+            "cnpj": "27093558000115",
+            "ipe": {
+              "CNPJ_Companhia": "27.093.558/0001-15",
+              "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+              "Codigo_CVM": "22012",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Consolidada",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-04",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "022012IPE011020260142754475-93",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583709&numSequencia=1108415&numVersao=1",
+              "cnpj": "27093558000115"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583709&numSequencia=1108415&numVersao=1",
+            "started_at": "2026-11-15T11:07:38.972261+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583709&numSequencia=1108415&numVersao=1",
+                "status": 200,
+                "bytes": 100078,
+                "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108415_v1_495ef7593d3d.pdf",
+                "sha256": "495ef7593d3d7431f39c3ba27e3576a4d078c2eee34c4587177781c3a6ddf640",
+                "collected_at": "2026-11-15T11:07:39.801106+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108415_v1_495ef7593d3d.pdf",
+            "sha256": "495ef7593d3d7431f39c3ba27e3576a4d078c2eee34c4587177781c3a6ddf640",
+            "status": "retrieved",
+            "pages": 4,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/27093558000115_1108415_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:39.854998+00:00"
+          },
+          {
+            "cnpj": "27093558000115",
+            "ipe": {
+              "CNPJ_Companhia": "27.093.558/0001-15",
+              "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+              "Codigo_CVM": "22012",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-04",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "022012IPE011020260102522495-62",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583708&numSequencia=1108414&numVersao=1",
+              "cnpj": "27093558000115"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583708&numSequencia=1108414&numVersao=1",
+            "started_at": "2026-11-15T11:07:39.194953+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583708&numSequencia=1108414&numVersao=1",
+                "status": 200,
+                "bytes": 27853,
+                "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108414_v1_a7cf367be32b.pdf",
+                "sha256": "a7cf367be32ba7d119605c7bed7eb956c2e1c02e19ab42f049d8882edff8d325",
+                "collected_at": "2026-11-15T11:07:39.593154+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108414_v1_a7cf367be32b.pdf",
+            "sha256": "a7cf367be32ba7d119605c7bed7eb956c2e1c02e19ab42f049d8882edff8d325",
+            "status": "retrieved",
+            "pages": 1,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/27093558000115_1108414_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:39.610960+00:00"
+          }
+        ],
+        "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+        "active_market_records_modified": false
+      }
+    ],
+    "quote_date_audit": [
+      {
+        "cnpj": "27093558000115",
+        "class_id": "ON",
+        "ticker": "MILS3",
+        "requested_date": "2026-11-15",
+        "quote_requested_date": "2026-11-15",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-15T03:03:12.115627+00:00",
+        "collected_at_local": "2026-11-15T00:03:12.115627-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": true,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\0ac6d51aad4aac7023ff2028c910e67d31afa6d3b0da02e825299feaed435b9a_1794711792403585300.json.gz",
+        "snapshot_sha256": "b404ac671265c031c63dac4f2182d67891c92b0841d4b190535d65a79217124a",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-15T03:03:12.115627+00:00",
+        "freshness_status": "prior_close_after_refresh",
+        "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+      }
+    ],
+    "market_cap": null,
+    "partial_value": 3717480753.9300976,
+    "yield_percent": null,
+    "supplier_estimates": [],
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [
+      "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+    ]
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false,
+  "stage10_supplementary_research": [
+    {
+      "cnpj": "27093558000115",
+      "name": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+      "run_id": "20261115T034006_58923370",
+      "annual_document": {
+        "CNPJ_CIA": "27093558000115",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+        "CD_CVM": "022012",
+        "CATEG_DOC": "DFP",
+        "ID_DOC": "155467",
+        "DT_RECEB": "2026-03-18",
+        "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155467",
+        "archive": "dfp_cia_aberta_2025.zip",
+        "selection_issues": [],
+        "cvm_codes_observed": [
+          "022012"
+        ],
+        "exercise": "2025",
+        "older_reference_restatement": false
+      },
+      "fcf": 253583000.0,
+      "requested_date": "2026-11-15",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "MILS3",
+          "issued": "234178207",
+          "treasury": "7502546",
+          "position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false
+        }
+      ],
+      "position_earliest": "2025-12-31",
+      "price_latest": "2026-11-13",
+      "monthly_reference_latest": "2026-10",
+      "monthly_documents": [
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Consolidada",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-04",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE011020260142754475-93",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583709&numSequencia=1108415&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-04",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE011020260102522495-62",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583708&numSequencia=1108414&numVersao=1",
+          "cnpj": "27093558000115"
+        }
+      ],
+      "event_documents": [
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-08-24",
+          "Categoria": "Assembleia",
+          "Tipo": "AGE",
+          "Especie": "Ata",
+          "Assunto": "Alteração de Membros do Conselho de Administração Aprovar a liquidação do ILP no contexto da Operação, e autorizar o aumento do número de ações do ILP de 8.779.322 ações para até 9.242.519 ações, de",
+          "Data_Entrega": "2026-08-24",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE240820260171601308-31",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1560647&numSequencia=1085353&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-08-24",
+          "Categoria": "Assembleia",
+          "Tipo": "AGE",
+          "Especie": "Edital de Convocação",
+          "Assunto": "Alteração de Membros do Conselho de Administração||Aprovar a liquidação do ILP no contexto da Operação, e autorizar o aumento do número de  ações do ILP de 8.779.322 ações para até 9.242.519 ações, de modo que até 4.458.424 ações  sejam entregues aos||Dispensa do requisito previsto no artigo 147, parágrafo 3º, inciso I, da Lei das Sociedades por  Ações, em relação aos candidatos aos cargos de membros do Conselho de Administração, Sr.  Gérard George||Eleger o Presidente do Conselho de Administração e o Vice-Presidente do Conselho de  Administração, com eficácia condicionada ao Fechamento da Operação||Rerratificar e confirmar a remuneração global dos membros do Conselho de Administração e  da Diretoria da Companhia aprovada na Assembleia Geral Ordinária realizada em 24 de abril  de 2026",
+          "Data_Entrega": "2026-07-24",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE240820260190318478-78",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1548025&numSequencia=1072731&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-08-24",
+          "Categoria": "Assembleia",
+          "Tipo": "AGE",
+          "Especie": "Edital de Convocação",
+          "Assunto": "Alteração de Membros do Conselho de Administração||Aprovar a liquidação do ILP no contexto da Operação, e autorizar o aumento do número de  ações do ILP de 8.779.322 ações para até 9.242.519 ações, de modo que até 4.458.424 ações  sejam entregues aos||Dispensa do requisito previsto no artigo 147, parágrafo 3º, inciso I, da Lei das Sociedades por  Ações, em relação aos candidatos aos cargos de membros do Conselho de Administração, Sr.  Gérard George||Eleger o Presidente do Conselho de Administração e o Vice-Presidente do Conselho de  Administração, com eficácia condicionada ao Fechamento da Operação||Rerratificar e confirmar a remuneração global dos membros do Conselho de Administração e  da Diretoria da Companhia aprovada na Assembleia Geral Ordinária realizada em 24 de abril  de 2026",
+          "Data_Entrega": "2026-07-30",
+          "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+          "Protocolo_Entrega": "022012IPE240820260297124418-62",
+          "Versao": "2",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1549732&numSequencia=1074438&numVersao=2",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-08-24",
+          "Categoria": "Assembleia",
+          "Tipo": "AGE",
+          "Especie": "Mapa final de votação detalhado",
+          "Assunto": "Alteração de Membros do Conselho de Administração Aprovar a liquidação do ILP no contexto da Operação, e autorizar o aumento do número de ações do ILP de 8.779.322 ações para até 9.242.519 ações, de",
+          "Data_Entrega": "2026-08-24",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE240820260135591335-15",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1560650&numSequencia=1085356&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-08-24",
+          "Categoria": "Assembleia",
+          "Tipo": "AGE",
+          "Especie": "Mapa Final de Votação Resumido",
+          "Assunto": "Alteração de Membros do Conselho de Administração Aprovar a liquidação do ILP no contexto da Operação, e autorizar o aumento do número de ações do ILP de 8.779.322 ações para até 9.242.519 ações, de",
+          "Data_Entrega": "2026-08-24",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE240820260190447845-12",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1560648&numSequencia=1085354&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-08-24",
+          "Categoria": "Assembleia",
+          "Tipo": "AGE",
+          "Especie": "Proposta da Administração",
+          "Assunto": "Alteração de Membros do Conselho de Administração||Aprovar a liquidação do ILP no contexto da Operação, e autorizar o aumento do número de ações do ILP de 8.779.322 ações para até 9.242.519 ações||Dispensa do requisito previsto no artigo 147, parágrafo 3º, inciso I, da Lei das Sociedades por Ações, em relação aos candidatos aos cargos de membros do Conselho de Administração, Sr. Gérard Georg||Eleger o Presidente do Conselho de Administração e o Vice-Presidente do Conselho de Administração||Fixar o número de membros do Conselho de Administração||Rerratificar e confirmar a remuneração global dos membros do Conselho de Administração e da Diretoria da Companhia aprovada na Assembleia Geral Ordinária realizada em 24 de abril de 2026",
+          "Data_Entrega": "2026-07-24",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE240820260160234891-85",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1548028&numSequencia=1072734&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-04-24",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO",
+          "Especie": "Ata",
+          "Assunto": "Destinação dos Resultados||Eleição de Membros dos Conselhos de Administração e Fiscal||Remuneração dos Administradores e Conselheiros||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-04-24",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE240420260108847948-35",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1508580&numSequencia=1033286&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-04-26",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO",
+          "Especie": "Edital de Convocação",
+          "Assunto": "Destinação dos Resultados||Distribuição de Dividendos/Juros sobre Capital Próprio||Eleição de Membros dos Conselhos de Administração e Fiscal||Remuneração dos Administradores e Conselheiros||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-03-24",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE260420260156091931-69",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1494608&numSequencia=1019314&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-04-24",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO",
+          "Especie": "Edital de Convocação",
+          "Assunto": "Destinação dos Resultados||Eleição de Membros dos Conselhos de Administração e Fiscal||Remuneração dos Administradores e Conselheiros||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-04-02",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE240420260158914556-74",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1501046&numSequencia=1025752&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-04-24",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO",
+          "Especie": "Edital de Convocação",
+          "Assunto": "Destinação dos Resultados||Eleição de Membros dos Conselhos de Administração e Fiscal||Remuneração dos Administradores e Conselheiros||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-04-15",
+          "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+          "Protocolo_Entrega": "022012IPE240420260268576681-38",
+          "Versao": "2",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1505036&numSequencia=1029742&numVersao=2",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-04-24",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO",
+          "Especie": "Proposta da Administração",
+          "Assunto": "Comentário dos administradores sobre a situação financeira da companhia||Destinação dos Resultados||Distribuição de Dividendos/Juros sobre Capital Próprio||Eleição de Membros dos Conselhos de Administração e Fiscal||Remuneração dos Administradores e Conselheiros||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-03-24",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE240420260193078656-53",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1494587&numSequencia=1019293&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-04-24",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO",
+          "Especie": "Proposta da Administração",
+          "Assunto": "Comentário dos administradores sobre a situação financeira da companhia||Destinação dos Resultados||Distribuição de Dividendos/Juros sobre Capital Próprio||Eleição de Membros dos Conselhos de Administração e Fiscal||Remuneração dos Administradores e Conselheiros||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-04-02",
+          "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+          "Protocolo_Entrega": "022012IPE240420260200146310-13",
+          "Versao": "2",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1500768&numSequencia=1025474&numVersao=2",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-04-20",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-04-20",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE200420260124559719-87",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1506580&numSequencia=1031286&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-05-28",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Aumento de Capital resultado do programa de ILP da Companhia",
+          "Data_Entrega": "2026-05-28",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE280520260155044759-46",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1528250&numSequencia=1052956&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-08-28",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Aumento de Capital resultado do programa de ILP da Companhia",
+          "Data_Entrega": "2026-08-28",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE280820260191009082-60",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1562281&numSequencia=1086987&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-03-18",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Apreciação do  Relatório da Administração, das contas da Diretoria e das Demonstrações Financeiras da Companhia  relativas ao exercício social encerrado em 31 de dezembro de 2025, acompanhadas do pare",
+          "Data_Entrega": "2026-03-18",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE180320260103623067-48",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492073&numSequencia=1016779&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-05-26",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Aprovação do aumento do capital social da Companhia, dentro do limite do capital autorizado, em razão do exercício, pelos beneficiários, de opções de compra de ações da Companhia.",
+          "Data_Entrega": "2026-05-28",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE260520260128972504-86",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1527771&numSequencia=1052477&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-05-24",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Deliberar sobre a autorização para que a Companhia celebre Contrato de Compra e Venda de Ações entre os seus acionistas controlador e a Loxam SAS",
+          "Data_Entrega": "2026-05-29",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE240520260130300936-96",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1528315&numSequencia=1053021&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-07-24",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Alteração de Membros do Conselho de Administração||Aprovar a liquidação do ILP no contexto da Operação, e autorizar o aumento do número de  ações do ILP de 8.779.322 ações para até 9.242.519 ações||Dispensa do requisito previsto no artigo 147, parágrafo 3º, inciso I, da Lei nº 6.404/76 em  relação aos candidatos aos cargos de membros do Conselho de Administração, Sr. Gérard  Georges Déprez e Sr.||Eleger o Presidente do Conselho de Administração e o Vice-Presidente do Conselho de  Administração||Eleger os membros efetivos do Conselho de Administração da Companhia para o mandato de  2 (dois) anos, com eficácia condicionada ao Fechamento da Operação||Fixar o número de membros do Conselho de Administração,||Rerratificar e confirmar a remuneração global dos membros do Conselho de Administração e  da Diretoria da Companhia aprovada na Assembleia Geral Ordinária realizada em 24 de abril  de 2026",
+          "Data_Entrega": "2026-07-24",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE240720260193923643-68",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1548029&numSequencia=1072735&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-08-27",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Aumento de capital devido ao programa de outorga de opções",
+          "Data_Entrega": "2026-08-28",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE270820260144166278-74",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1562252&numSequencia=1086958&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-11-13",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Eleição do Diretor de Relações com Investidores",
+          "Data_Entrega": "2026-11-13",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE131120260117771462-56",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1589329&numSequencia=1114035&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-03-18",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho Fiscal",
+          "Especie": "Ata",
+          "Assunto": "Parecer acerca das Demonstrações Financeiras",
+          "Data_Entrega": "2026-03-18",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE180320260175982844-40",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492079&numSequencia=1016785&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-07-30",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho Fiscal",
+          "Especie": "Ata",
+          "Assunto": "Parecer acerca das Demonstrações Financeiras",
+          "Data_Entrega": "2026-08-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE300720260171003656-38",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1552787&numSequencia=1077493&numVersao=1",
+          "cnpj": "27093558000115"
+        },
+        {
+          "CNPJ_Companhia": "27.093.558/0001-15",
+          "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+          "Codigo_CVM": "22012",
+          "Data_Referencia": "2026-10-29",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho Fiscal",
+          "Especie": "Ata",
+          "Assunto": "Parecer acerca das Demonstrações Financeiras",
+          "Data_Entrega": "2026-11-04",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "022012IPE291020260195797734-33",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584242&numSequencia=1108948&numVersao=1",
+          "cnpj": "27093558000115"
+        }
+      ],
+      "source_limitation": "Mês do formulário, entrega e aprovação não são data da quantidade. Não se afirma invariância por índice vazio; documentos ainda exigem associação, escopo e vigência.",
+      "active_records_modified": false,
+      "class_audit": [
+        {
+          "class_id": "ON",
+          "ticker": "MILS3",
+          "annual_selected": {
+            "CNPJ_CIA": "27093558000115",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+            "CD_CVM": "022012",
+            "CATEG_DOC": "DFP",
+            "ID_DOC": "155467",
+            "DT_RECEB": "2026-03-18",
+            "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155467",
+            "archive": "dfp_cia_aberta_2025.zip",
+            "selection_issues": [],
+            "cvm_codes_observed": [
+              "022012"
+            ],
+            "exercise": "2025",
+            "older_reference_restatement": false
+          },
+          "baseline_issued": "234178207",
+          "baseline_treasury": "7502546",
+          "baseline_position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "price": 16.399999618530273,
+          "currency": "BRL",
+          "adjusted": false,
+          "monthly_treasury": 6405920,
+          "monthly_position_date": "2026-10-31",
+          "monthly_source": {
+            "cnpj": "27093558000115",
+            "ipe": {
+              "CNPJ_Companhia": "27.093.558/0001-15",
+              "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+              "Codigo_CVM": "22012",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-04",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "022012IPE011020260102522495-62",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583708&numSequencia=1108414&numVersao=1",
+              "cnpj": "27093558000115"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583708&numSequencia=1108414&numVersao=1",
+            "started_at": "2026-11-15T11:07:39.194953+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583708&numSequencia=1108414&numVersao=1",
+                "status": 200,
+                "bytes": 27853,
+                "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108414_v1_a7cf367be32b.pdf",
+                "sha256": "a7cf367be32ba7d119605c7bed7eb956c2e1c02e19ab42f049d8882edff8d325",
+                "collected_at": "2026-11-15T11:07:39.593154+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108414_v1_a7cf367be32b.pdf",
+            "sha256": "a7cf367be32ba7d119605c7bed7eb956c2e1c02e19ab42f049d8882edff8d325",
+            "status": "retrieved",
+            "pages": 1,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/27093558000115_1108414_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:39.610960+00:00"
+          },
+          "issued_supported_by_monthly": false,
+          "monthly_covers_original_interval": false,
+          "active_market_records_modified": false,
+          "needed": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 6405920 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ]
+        }
+      ],
+      "monthly_issuer_forms": 1,
+      "sources": [
+        {
+          "cnpj": "27093558000115",
+          "ipe": {
+            "CNPJ_Companhia": "27.093.558/0001-15",
+            "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+            "Codigo_CVM": "22012",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-04",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022012IPE011020260142754475-93",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583709&numSequencia=1108415&numVersao=1",
+            "cnpj": "27093558000115"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583709&numSequencia=1108415&numVersao=1",
+          "started_at": "2026-11-15T11:07:38.972261+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583709&numSequencia=1108415&numVersao=1",
+              "status": 200,
+              "bytes": 100078,
+              "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108415_v1_495ef7593d3d.pdf",
+              "sha256": "495ef7593d3d7431f39c3ba27e3576a4d078c2eee34c4587177781c3a6ddf640",
+              "collected_at": "2026-11-15T11:07:39.801106+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108415_v1_495ef7593d3d.pdf",
+          "sha256": "495ef7593d3d7431f39c3ba27e3576a4d078c2eee34c4587177781c3a6ddf640",
+          "status": "retrieved",
+          "pages": 4,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/27093558000115_1108415_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:39.854998+00:00"
+        },
+        {
+          "cnpj": "27093558000115",
+          "ipe": {
+            "CNPJ_Companhia": "27.093.558/0001-15",
+            "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+            "Codigo_CVM": "22012",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-04",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022012IPE011020260102522495-62",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583708&numSequencia=1108414&numVersao=1",
+            "cnpj": "27093558000115"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583708&numSequencia=1108414&numVersao=1",
+          "started_at": "2026-11-15T11:07:39.194953+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583708&numSequencia=1108414&numVersao=1",
+              "status": 200,
+              "bytes": 27853,
+              "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108414_v1_a7cf367be32b.pdf",
+              "sha256": "a7cf367be32ba7d119605c7bed7eb956c2e1c02e19ab42f049d8882edff8d325",
+              "collected_at": "2026-11-15T11:07:39.593154+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108414_v1_a7cf367be32b.pdf",
+          "sha256": "a7cf367be32ba7d119605c7bed7eb956c2e1c02e19ab42f049d8882edff8d325",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/27093558000115_1108414_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:39.610960+00:00"
+        }
+      ],
+      "recent_acts": [],
+      "specific_missing": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 6405920 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "status": "partial_monthly_treasury",
+      "findings_limit": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "source_attempts_recorded": 2,
+      "scenario": "latest",
+      "binding": {
+        "cnpj": "27093558000115",
+        "document_id": "155467",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 6405920 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "27093558000115",
+          "ipe": {
+            "CNPJ_Companhia": "27.093.558/0001-15",
+            "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+            "Codigo_CVM": "22012",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-04",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022012IPE011020260142754475-93",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583709&numSequencia=1108415&numVersao=1",
+            "cnpj": "27093558000115"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583709&numSequencia=1108415&numVersao=1",
+          "started_at": "2026-11-15T11:07:38.972261+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583709&numSequencia=1108415&numVersao=1",
+              "status": 200,
+              "bytes": 100078,
+              "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108415_v1_495ef7593d3d.pdf",
+              "sha256": "495ef7593d3d7431f39c3ba27e3576a4d078c2eee34c4587177781c3a6ddf640",
+              "collected_at": "2026-11-15T11:07:39.801106+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108415_v1_495ef7593d3d.pdf",
+          "sha256": "495ef7593d3d7431f39c3ba27e3576a4d078c2eee34c4587177781c3a6ddf640",
+          "status": "retrieved",
+          "pages": 4,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/27093558000115_1108415_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:39.854998+00:00"
+        },
+        {
+          "cnpj": "27093558000115",
+          "ipe": {
+            "CNPJ_Companhia": "27.093.558/0001-15",
+            "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+            "Codigo_CVM": "22012",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-04",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022012IPE011020260102522495-62",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583708&numSequencia=1108414&numVersao=1",
+            "cnpj": "27093558000115"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583708&numSequencia=1108414&numVersao=1",
+          "started_at": "2026-11-15T11:07:39.194953+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583708&numSequencia=1108414&numVersao=1",
+              "status": 200,
+              "bytes": 27853,
+              "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108414_v1_a7cf367be32b.pdf",
+              "sha256": "a7cf367be32ba7d119605c7bed7eb956c2e1c02e19ab42f049d8882edff8d325",
+              "collected_at": "2026-11-15T11:07:39.593154+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108414_v1_a7cf367be32b.pdf",
+          "sha256": "a7cf367be32ba7d119605c7bed7eb956c2e1c02e19ab42f049d8882edff8d325",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/27093558000115_1108414_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:39.610960+00:00"
+        }
+      ],
+      "finding": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "report_source_sha256": "ef905ae9c57b2695ab3f63c47c1b4cb8ed09b746983fea391cc7b7302e9f6646",
+      "report_supplementary_context_only": true
+    },
+    {
+      "cnpj": "27093558000115",
+      "scenario": "latest",
+      "document_id": "155467",
+      "reference": "2025-12-31",
+      "version": "1",
+      "status": "partial",
+      "checked_at": "2026-11-15T11:28:09.046438+00:00",
+      "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 6405920 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "27093558000115",
+          "ipe": {
+            "CNPJ_Companhia": "27.093.558/0001-15",
+            "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+            "Codigo_CVM": "22012",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-04",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022012IPE011020260142754475-93",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583709&numSequencia=1108415&numVersao=1",
+            "cnpj": "27093558000115"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583709&numSequencia=1108415&numVersao=1",
+          "started_at": "2026-11-15T11:07:38.972261+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583709&numSequencia=1108415&numVersao=1",
+              "status": 200,
+              "bytes": 100078,
+              "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108415_v1_495ef7593d3d.pdf",
+              "sha256": "495ef7593d3d7431f39c3ba27e3576a4d078c2eee34c4587177781c3a6ddf640",
+              "collected_at": "2026-11-15T11:07:39.801106+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108415_v1_495ef7593d3d.pdf",
+          "sha256": "495ef7593d3d7431f39c3ba27e3576a4d078c2eee34c4587177781c3a6ddf640",
+          "status": "retrieved",
+          "pages": 4,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/27093558000115_1108415_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:39.854998+00:00"
+        },
+        {
+          "cnpj": "27093558000115",
+          "ipe": {
+            "CNPJ_Companhia": "27.093.558/0001-15",
+            "Nome_Companhia": "MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A.",
+            "Codigo_CVM": "22012",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-04",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "022012IPE011020260102522495-62",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583708&numSequencia=1108414&numVersao=1",
+            "cnpj": "27093558000115"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583708&numSequencia=1108414&numVersao=1",
+          "started_at": "2026-11-15T11:07:39.194953+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583708&numSequencia=1108414&numVersao=1",
+              "status": 200,
+              "bytes": 27853,
+              "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108414_v1_a7cf367be32b.pdf",
+              "sha256": "a7cf367be32ba7d119605c7bed7eb956c2e1c02e19ab42f049d8882edff8d325",
+              "collected_at": "2026-11-15T11:07:39.593154+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/27093558000115_1108414_v1_a7cf367be32b.pdf",
+          "sha256": "a7cf367be32ba7d119605c7bed7eb956c2e1c02e19ab42f049d8882edff8d325",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/27093558000115_1108414_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:39.610960+00:00"
+        }
+      ],
+      "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "active_market_records_modified": false,
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json",
+      "report_source_sha256": "a02e177affbd3d402a79134dc9b955b54bb9b43d417d3d97cdad775aa981f35b",
+      "report_supplementary_context_only": true
+    }
+  ],
+  "active_information_missing": [
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 6405920 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 6405920 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "code": "eventos_societarios_nao_verificados",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "MILS3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+    },
+    {
+      "requirement": "capital_date",
+      "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+      "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 6405920 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    }
+  ]
+}

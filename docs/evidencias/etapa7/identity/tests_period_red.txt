@@ -1,0 +1,87 @@
+test_approval_is_not_a_fallback_for_missing_effective_date (test_identity7.IdentityPeriodReviewTests.test_approval_is_not_a_fallback_for_missing_effective_date) ... FAIL
+test_cache_reprocessing_keeps_the_explicit_identity_period_review (test_identity7.IdentityPeriodReviewTests.test_cache_reprocessing_keeps_the_explicit_identity_period_review) ... FAIL
+test_conflicting_official_periods_do_not_use_last_record_wins (test_identity7.IdentityPeriodReviewTests.test_conflicting_official_periods_do_not_use_last_record_wins) ... FAIL
+test_effective_date_limits_ticker_without_inventing_former_symbol (test_identity7.IdentityPeriodReviewTests.test_effective_date_limits_ticker_without_inventing_former_symbol) ... FAIL
+test_explicit_former_period_uses_its_own_documentary_basis_and_preserves_kind (test_identity7.IdentityPeriodReviewTests.test_explicit_former_period_uses_its_own_documentary_basis_and_preserves_kind) ... FAIL
+
+======================================================================
+FAIL: test_approval_is_not_a_fallback_for_missing_effective_date (test_identity7.IdentityPeriodReviewTests.test_approval_is_not_a_fallback_for_missing_effective_date)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_identity7.py", line 259, in test_approval_is_not_a_fallback_for_missing_effective_date
+    self.assertTrue(selected[0]['identity_conflict'])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_cache_reprocessing_keeps_the_explicit_identity_period_review (test_identity7.IdentityPeriodReviewTests.test_cache_reprocessing_keeps_the_explicit_identity_period_review)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_identity7.py", line 281, in test_cache_reprocessing_keeps_the_explicit_identity_period_review
+    self.assertEqual(assets_at(after, d, '2026-04-07'), [])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [{'cnpj': '12345678000001', 'cvm': '000001[806 chars]lse}] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+{'cnpj': '12345678000001', 'cvm': '000001', 'class_id': 'ON', 'kind': 'ON', 'ticker': 'B3SA3', 'ticker_original': 'B3SA3', 'valid_from': '2026-01-01', 'valid_to': '2026-12-31', 'source': 'https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip', 'source_instrument': 'Ações Ordinárias', 'source_document_id': '1001', 'source_reference': '2026-01-01', 'source_version': '2', 'source_trading_from': '2020-06-01', 'source_trading_to': None, 'identity_source_year': 2026, 'identity_parser_version': 'fca-identity-v3', 'ingestion_mode': 'automatic_cvm_fca', 'validity_policy': 'source_year_intersected_with_declared_trading_dates', 'location': 'valor_mobiliario + geral; FCA ID 1001, referência 2026-01-01, versão 2', 'identity_sha256': '9f98290514cc30f43edc8aa77662174077f35f85949e05eaec6a09bb9eb5992d', 'identity_conflict': False}
+
+Diff is 964 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_conflicting_official_periods_do_not_use_last_record_wins (test_identity7.IdentityPeriodReviewTests.test_conflicting_official_periods_do_not_use_last_record_wins)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_identity7.py", line 267, in test_conflicting_official_periods_do_not_use_last_record_wins
+    self.assertTrue(selected[0]['identity_conflict'])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_effective_date_limits_ticker_without_inventing_former_symbol (test_identity7.IdentityPeriodReviewTests.test_effective_date_limits_ticker_without_inventing_former_symbol)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_identity7.py", line 237, in test_effective_date_limits_ticker_without_inventing_former_symbol
+    self.assertEqual(assets_at(bundle, document, '2026-04-07'), [])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [{'cnpj': '52270350000171', 'cvm': '027634[345 chars]lse}] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+{'cnpj': '52270350000171', 'cvm': '027634', 'class_id': 'ON', 'kind': 'ON', 'ticker': 'B1003', 'ticker_original': 'B1003', 'valid_from': '2026-01-01', 'valid_to': '2026-12-31', 'source': 'https://dados.cvm.gov.br/fca2026.zip', 'source_reference': '2026-01-01', 'identity_source_year': 2026, 'location': 'FCA nominal com data de listagem anterior ao novo ticker', 'identity_conflict': False}
+
++ []
+- [{'class_id': 'ON',
+-   'cnpj': '52270350000171',
+-   'cvm': '027634',
+-   'identity_conflict': False,
+-   'identity_source_year': 2026,
+-   'kind': 'ON',
+-   'location': 'FCA nominal com data de listagem anterior ao novo ticker',
+-   'source': 'https://dados.cvm.gov.br/fca2026.zip',
+-   'source_reference': '2026-01-01',
+-   'ticker': 'B1003',
+-   'ticker_original': 'B1003',
+-   'valid_from': '2026-01-01',
+-   'valid_to': '2026-12-31'}]
+
+======================================================================
+FAIL: test_explicit_former_period_uses_its_own_documentary_basis_and_preserves_kind (test_identity7.IdentityPeriodReviewTests.test_explicit_former_period_uses_its_own_documentary_basis_and_preserves_kind)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_identity7.py", line 252, in test_explicit_former_period_uses_its_own_documentary_basis_and_preserves_kind
+    self.assertEqual([a['ticker'] for a in assets_at(bundle, document, '2026-04-07')], ['ADMF3'])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['B1003'] != ['ADMF3']
+
+First differing element 0:
+'B1003'
+'ADMF3'
+
+- ['B1003']
++ ['ADMF3']
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.429s
+
+FAILED (failures=5)

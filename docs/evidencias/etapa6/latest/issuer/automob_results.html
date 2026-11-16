@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]><html lang="pt-br" class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]><html lang="pt-br" class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]><html lang="pt-br" class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html lang="pt-br" class="no-js pt-br">
+<!--<![endif]-->
+<!-- script_path: header.php -->
+
+<head>
+    <title>Central de Resultados - Automob RI</title>
+
+    <script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  ad_storage: 'denied',
+  analytics_storage: 'denied',
+  ad_user_data: 'denied',
+  ad_personalization: 'denied',
+  functionality_storage: 'denied',
+  security_storage: 'granted',
+  wait_for_update: 500
+});
+(function () {
+  var cookieName = 'cc_cookie';
+  var parts = document.cookie ? document.cookie.split(';') : [];
+  var raw = '';
+  for (var i = 0; i < parts.length; i++) {
+    var part = parts[i].replace(/^\s+/, '');
+    var eq = part.indexOf('=');
+    if (eq <= 0) continue;
+    if (part.slice(0, eq) !== cookieName) continue;
+    raw = part.slice(eq + 1);
+    break;
+  }
+  if (!raw) return;
+  var parsed;
+  try {
+    parsed = JSON.parse(decodeURIComponent(raw));
+  } catch (e) {
+    return;
+  }
+  if (!parsed || typeof parsed !== 'object' || !Array.isArray(parsed.categories)) return;
+  var valid = /^[a-z0-9_-]{1,64}$/;
+  var accepted = [];
+  for (var j = 0; j < parsed.categories.length; j++) {
+    var category = parsed.categories[j];
+    if (typeof category === 'string' && valid.test(category)) accepted.push(category);
+  }
+  function has(cat) {
+    for (var k = 0; k < accepted.length; k++) {
+      if (accepted[k] === cat) return true;
+    }
+    return false;
+  }
+  var marketing = has('marketing') ? 'granted' : 'denied';
+  var consent = {
+    analytics_storage: has('analytics') ? 'granted' : 'denied',
+    ad_storage: marketing,
+    ad_user_data: marketing,
+    ad_personalization: marketing,
+    functionality_storage: has('functional') ? 'granted' : 'denied',
+    security_storage: 'granted'
+  };
+  try {
+    if (navigator.globalPrivacyControl === true) {
+      consent.ad_storage = 'denied';
+      consent.ad_user_data = 'denied';
+      consent.ad_personalization = 'denied';
+    }
+  } catch (e) {}
+  gtag('consent', 'update', consent);
+  window.dataLayer.push({ event: 'cmp_consent_update', consent: consent });
+})();
+</script>
+
+<link rel="stylesheet" href="https://consent.simpar.com.br/style.css">
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta http-equiv="Content-Language" content="pt-br">
+
+    <link rel="icon" href="https://cdn-sites-assets.mziq.com/wp-content/themes/mziq_automob_ri/assets/img/favicon/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="https://cdn-sites-assets.mziq.com/wp-content/themes/mziq_automob_ri/assets/img/favicon/180x180_favicon.png">
+    <link rel="icon" type="image/png" sizes="144x144"
+        href="https://cdn-sites-assets.mziq.com/wp-content/themes/mziq_automob_ri/assets/img/favicon/144x144_favicon.png">
+    <link rel="icon" type="image/png" sizes="96x96"
+        href="https://cdn-sites-assets.mziq.com/wp-content/themes/mziq_automob_ri/assets/img/favicon/96x96_favicon.png">
+    <link rel="icon" type="image/png" sizes="48x48"
+        href="https://cdn-sites-assets.mziq.com/wp-content/themes/mziq_automob_ri/assets/img/favicon/48x48_favicon.png">
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="https://cdn-sites-assets.mziq.com/wp-content/themes/mziq_automob_ri/assets/img/favicon/32x32_favicon.png">
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="https://cdn-sites-assets.mziq.com/wp-content/themes/mziq_automob_ri/assets/img/favicon/16x16_favicon.png">
+
+    <script>
+        const BASE_URL = 'https://api.mziq.com/mzfilemanager';
+        const COMPANIES = [
+                            {
+                    id: "05362303-62dd-426f-99c4-549327edb689",
+                    name: "Automob",
+                },
+                            {
+                    id: "321db3f6-80e8-420b-b033-c38b44905f07",
+                    name: "Vamos Concessionárias",
+                },
+                    ];
+        const language = 'pt-BR';
+    </script>
+
+    <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<link rel="alternate" hreflang="en" href="https://ri.automob.com.br/en/disclosures-and-documents/results-center/" />
+<link rel="alternate" hreflang="pt-br" href="https://ri.automob.com.br/divulgacoes-e-documentos/central-de-resultados/" />
+<link rel="alternate" hreflang="x-default" href="https://ri.automob.com.br/divulgacoes-e-documentos/central-de-resultados/" />
+
+	<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<meta name="description" content="Acesse os resultados trimestrais, demonstrações financeiras, apresentações e informações operacionais" />
+	<link rel="canonical" href="https://ri.automob.com.br/divulgacoes-e-documentos/central-de-resultados/" />
+	<meta property="og:locale" content="pt_BR" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Central de Resultados - Automob RI" />
+	<meta property="og:description" content="Acesse os resultados trimestrais, demonstrações financeiras, apresentações e informações operacionais" />
+	<meta property="og:url" content="https://ri.automob.com.br/divulgacoes-e-documentos/central-de-resultados/" />
+	<meta property="og:site_name" content="Automob RI" />
+	<meta property="article:modified_time" content="2026-09-30T13:16:26+00:00" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/ri.automob.com.br\/divulgacoes-e-documentos\/central-de-resultados\/","url":"https:\/\/ri.automob.com.br\/divulgacoes-e-documentos\/central-de-resultados\/","name":"Central de Resultados - Automob RI","isPartOf":{"@id":"https:\/\/ri.automob.com.br\/#website"},"datePublished":"2024-03-07T15:42:53+00:00","dateModified":"2026-09-30T13:16:26+00:00","description":"Acesse os resultados trimestrais, demonstrações financeiras, apresentações e informações operacionais","breadcrumb":{"@id":"https:\/\/ri.automob.com.br\/divulgacoes-e-documentos\/central-de-resultados\/#breadcrumb"},"inLanguage":"pt-BR","potentialAction":[{"@type":"ReadAction","target":["https:\/\/ri.automob.com.br\/divulgacoes-e-documentos\/central-de-resultados\/"]}]},{"@type":"BreadcrumbList","@id":"https:\/\/ri.automob.com.br\/divulgacoes-e-documentos\/central-de-resultados\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https:\/\/ri.automob.com.br\/"},{"@type":"ListItem","position":2,"name":"Divulgações e Documentos","item":"https:\/\/ri.automob.com.br\/divulgacoes-e-documentos\/"},{"@type":"ListItem","position":3,"name":"Central de Resultados"}]},{"@type":"WebSite","@id":"https:\/\/ri.automob.com.br\/#website","url":"https:\/\/ri.automob.com.br\/","name":"Automob RI","description":"Relações com Investidores","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/ri.automob.com.br\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"pt-BR"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//cdnjs.cloudflare.com' />
+<link rel='dns-prefetch' href='//cdn.mziq.com' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://ri.automob.com.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fri.automob.com.br%2Fdivulgacoes-e-documentos%2Fcentral-de-resultados%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://ri.automob.com.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fri.automob.com.br%2Fdivulgacoes-e-documentos%2Fcentral-de-resultados%2F&#038;format=xml" />
+		<!-- This site uses the Google Analytics by MonsterInsights plugin v11.3.0 - Using Analytics tracking - https://www.monsterinsights.com/ -->
+							<script src="//www.googletagmanager.com/gtag/js?id=G-GBNNE153K3"  data-cfasync="false" data-wpfc-render="false" type="text/javascript" async></script>
+			<script data-cfasync="false" data-wpfc-render="false" type="text/javascript">
+				var mi_version = '11.3.0';
+				var mi_track_user = true;
+				var mi_no_track_reason = '';
+								var MonsterInsightsDefaultLocations = {"page_location":"https:\/\/ri.automob.com.br\/divulgacoes-e-documentos\/central-de-resultados\/"};
+								if ( typeof MonsterInsightsPrivacyGuardFilter === 'function' ) {
+					var MonsterInsightsLocations = (typeof MonsterInsightsExcludeQuery === 'object') ? MonsterInsightsPrivacyGuardFilter( MonsterInsightsExcludeQuery ) : MonsterInsightsPrivacyGuardFilter( MonsterInsightsDefaultLocations );
+				} else {
+					var MonsterInsightsLocations = (typeof MonsterInsightsExcludeQuery === 'object') ? MonsterInsightsExcludeQuery : MonsterInsightsDefaultLocations;
+				}
+
+								var disableStrs = [
+										'ga-disable-G-GBNNE153K3',
+									];
+
+				/* Function to detect opted out users */
+				function __gtagTrackerIsOptedOut() {
+					for (var index = 0; index < disableStrs.length; index++) {
+						if (document.cookie.indexOf(disableStrs[index] + '=true') > -1) {
+							return true;
+						}
+					}
+
+					return false;
+				}
+
+				/* Disable tracking if the opt-out cookie exists. */
+				if (__gtagTrackerIsOptedOut()) {
+					for (var index = 0; index < disableStrs.length; index++) {
+						window[disableStrs[index]] = true;
+					}
+				}
+
+				/* Opt-out function */
+				function __gtagTrackerOptout() {
+					for (var index = 0; index < disableStrs.length; index++) {
+						document.cookie = disableStrs[index] + '=true; expires=Thu, 31 Dec 2099 23:59:59 UTC; path=/';
+						window[disableStrs[index]] = true;
+					}
+				}
+
+				if ('undefined' === typeof gaOptout) {
+					function gaOptout() {
+						__gtagTrackerOptout();
+					}
+				}
+								window.dataLayer = window.dataLayer || [];
+
+				window.MonsterInsightsDualTracker = {
+					helpers: {},
+					trackers: {},
+				};
+				if (mi_track_user) {
+					function __gtagDataLayer() {
+						dataLayer.push(arguments);
+					}
+
+					function __gtagTracker(type, name, parameters) {
+						if (!parameters) {
+							parameters = {};
+						}
+
+						if (parameters.send_to) {
+							__gtagDataLayer.apply(null, arguments);
+							return;
+						}
+
+						if (type === 'event') {
+														parameters.send_to = monsterinsights_frontend.v4_id;
+							var hookName = name;
+							if (typeof parameters['event_category'] !== 'undefined') {
+								hookName = parameters['event_category'] + ':' + name;
+							}
+
+							if (typeof MonsterInsightsDualTracker.trackers[hookName] !== 'undefined') {
+								MonsterInsightsDualTracker.trackers[hookName](parameters);
+							} else {
+								__gtagDataLayer('event', name, parameters);
+							}
+							
+						} else {
+							__gtagDataLayer.apply(null, arguments);
+						}
+					}
+
+					__gtagTracker('js', new Date());
+					__gtagTracker('set', {
+						'developer_id.dZGIzZG': true,
+											});
+					if ( MonsterInsightsLocations.page_location ) {
+						__gtagTracker('set', MonsterInsightsLocations);
+					}
+										__gtagTracker('config', 'G-GBNNE153K3', {"forceSSL":"true","link_attribution":"true"} );
+										window.gtag = __gtagTracker;										(function () {
+						/* https://developers.google.com/analytics/devguides/collection/analyticsjs/ */
+						/* ga and __gaTracker compatibility shim. */
+						var noopfn = function () {
+							return null;
+						};
+						var newtracker = function () {
+							return new Tracker();
+						};
+						var Tracker = function () {
+							return null;
+						};
+						var p = Tracker.prototype;
+						p.get = noopfn;
+						p.set = noopfn;
+						p.send = function () {
+							var args = Array.prototype.slice.call(arguments);
+							args.unshift('send');
+							__gaTracker.apply(null, args);
+						};
+						var __gaTracker = function () {
+							var len = arguments.length;
+							if (len === 0) {
+								return;
+							}
+							var f = arguments[len - 1];
+							if (typeof f !== 'object' || f === null || typeof f.hitCallback !== 'function') {
+								if ('send' === arguments[0]) {
+									var hitConverted, hitObject = false, action;
+									if ('event' === arguments[1]) {
+										if ('undefined' !== typeof arguments[3]) {
+											hitObject = {
+												'eventAction': arguments[3],
+												'eventCategory': arguments[2],
+												'eventLabel': arguments[4],
+												'value': arguments[5] ? arguments[5] : 1,
+											}
+										}
+									}
+									if ('pageview' === arguments[1]) {
+										if ('undefined' !== typeof arguments[2]) {
+											hitObject = {
+												'eventAction': 'page_view',
+												'page_path': arguments[2],
+											}
+										}
+									}
+									if (typeof arguments[2] === 'object') {
+										hitObject = arguments[2];
+									}
+									if (typeof arguments[5] === 'object') {
+										Object.assign(hitObject, arguments[5]);
+									}
+									if ('undefined' !== typeof arguments[1].hitType) {
+										hitObject = arguments[1];
+										if ('pageview' === hitObject.hitType) {
+											hitObject.eventAction = 'page_view';
+										}
+									}
+									if (hitObject) {
+										action = 'timing' === arguments[1].hitType ? 'timing_complete' : hitObject.eventAction;
+										hitConverted = mapArgs(hitObject);
+										__gtagTracker('event', action, hitConverted);
+									}
+								}
+								return;
+							}
+
+							function mapArgs(args) {
+								var arg, hit = {};
+								var gaMap = {
+									'eventCategory': 'event_category',
+									'eventAction': 'event_action',
+									'eventLabel': 'event_label',
+									'eventValue': 'event_value',
+									'nonInteraction': 'non_interaction',
+									'timingCategory': 'event_category',
+									'timingVar': 'name',
+									'timingValue': 'value',
+									'timingLabel': 'event_label',
+									'page': 'page_path',
+									'location': 'page_location',
+									'title': 'page_title',
+									'referrer' : 'page_referrer',
+								};
+								for (arg in args) {
+																		if (!(!args.hasOwnProperty(arg) || !gaMap.hasOwnProperty(arg))) {
+										hit[gaMap[arg]] = args[arg];
+									} else {
+										hit[arg] = args[arg];
+									}
+								}
+								return hit;
+							}
+
+							try {
+								f.hitCallback();
+							} catch (ex) {
+							}
+						};
+						__gaTracker.create = newtracker;
+						__gaTracker.getByName = newtracker;
+						__gaTracker.getAll = function () {
+							return [];
+						};
+						__gaTracker.remove = noopfn;
+						__gaTracker.loaded = true;
+						window['__gaTracker'] = __gaTracker;
+					})();
+									} else {
+										console.log("");
+					(function () {
+						function __gtagTracker() {
+							return null;
+						}
+
+						window['__gtagTracker'] = __gtagTracker;
+						window['gtag'] = __gtagTracker;
+					})();
+									}
+			</script>
+							<!-- / Google Analytics by MonsterInsights -->
+		<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=https://cdn-sites-assets.mziq.com/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=https://cdn-sites-assets.mziq.com/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='wpml-legacy-horizontal-list-0-css' href='https://cdn-sites-assets.mziq.com/wp-content/plugins/sitepress-multilingual-cms/templates/language-switchers/legacy-list-horizontal/style.min.css' media='all' />
+<style id="wpml-legacy-horizontal-list-0-inline-css">
+.wpml-ls-statics-footer a, .wpml-ls-statics-footer .wpml-ls-sub-menu a, .wpml-ls-statics-footer .wpml-ls-sub-menu a:link, .wpml-ls-statics-footer li:not(.wpml-ls-current-language) .wpml-ls-link, .wpml-ls-statics-footer li:not(.wpml-ls-current-language) .wpml-ls-link:link {color:#444444;background-color:#ffffff;}.wpml-ls-statics-footer .wpml-ls-sub-menu a:hover,.wpml-ls-statics-footer .wpml-ls-sub-menu a:focus, .wpml-ls-statics-footer .wpml-ls-sub-menu a:link:hover, .wpml-ls-statics-footer .wpml-ls-sub-menu a:link:focus {color:#000000;background-color:#eeeeee;}.wpml-ls-statics-footer .wpml-ls-current-language > a {color:#444444;background-color:#ffffff;}.wpml-ls-statics-footer .wpml-ls-current-language:hover>a, .wpml-ls-statics-footer .wpml-ls-current-language>a:focus {color:#000000;background-color:#eeeeee;}
+/*# sourceURL=wpml-legacy-horizontal-list-0-inline-css */
+</style>
+<link rel='stylesheet' id='style_css-css' href='https://cdn-sites-assets.mziq.com/wp-content/themes/mziq_automob_ri/style.css' media='all' />
+<script id="wpml-cookie-js-extra">
+var wpml_cookies = {"wp-wpml_current_language":{"value":"pt-br","expires":1,"path":"/"}};
+var wpml_cookies = {"wp-wpml_current_language":{"value":"pt-br","expires":1,"path":"/"}};
+//# sourceURL=wpml-cookie-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="wpml-cookie-js" src="https://cdn-sites-assets.mziq.com/wp-content/plugins/sitepress-multilingual-cms/res/js/cookies/language-cookie.js"></script>
+<script async data-wp-strategy="async" id="monsterinsights-frontend-script-js" src="https://cdn-sites-assets.mziq.com/wp-content/plugins/google-analytics-for-wordpress/assets/js/frontend-gtag.min.js"></script>
+<script data-cfasync="false" data-wpfc-render="false" type="text/javascript" id='monsterinsights-frontend-script-js-extra'>/* <![CDATA[ */
+var monsterinsights_frontend = {"js_events_tracking":"true","download_extensions":"doc,pdf,ppt,zip,xls,docx,pptx,xlsx","inbound_paths":"[{\"path\":\"\\\/go\\\/\",\"label\":\"affiliate\"},{\"path\":\"\\\/recommend\\\/\",\"label\":\"affiliate\"}]","home_url":"https:\/\/ri.automob.com.br","hash_tracking":"false","v4_id":"G-GBNNE153K3"};/* ]]> */
+</script>
+<script id="jquery-core-js" src="https://cdn-sites-assets.mziq.com/wp-includes/js/jquery/jquery.min.js"></script>
+<script id="jquery-migrate-js" src="https://cdn-sites-assets.mziq.com/wp-includes/js/jquery/jquery-migrate.min.js"></script>
+<script id="moment_js-js" src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.4/moment.min.js"></script>
+<script id="slick_js-js" src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://ri.automob.com.br/xmlrpc.php?rsd" />
+<link rel='shortlink' href='https://ri.automob.com.br/?p=313' />
+<meta name="generator" content="WPML ver:4.9.7 stt:1,42;" />
+
+<!-- BEGIN recaptcha, injected by plugin wp-recaptcha-integration  -->
+
+<!-- END recaptcha -->
+
+    <script>
+        const $ = jQuery.noConflict();
+        const lang = "pt-br";
+        const langCode = 'pt_BR';
+
+        const i18nDateFormat = 'DD/MM/YYYY';
+        const baseEventsUrl = "https://api.mziq.com/mzevents/events";
+        const ajaxurlPast = baseEventsUrl + "/past/" + COMPANIES[0].id + "/" + lang;
+        const ajaxurlCalendar = baseEventsUrl + "/calendar/" + COMPANIES[0].id + "/" + lang;
+        const ajaxurlFuture = baseEventsUrl + "/future/" + COMPANIES[0].id + "/" + lang;
+
+        const ajaxurl = 'https://ri.automob.com.br/wp-admin/admin-ajax.php?lang=pt-br';
+
+        const stockInfoId = 'ef2a0f14-cc46-11ef-8aef-127822a4adef';
+        const langCodeFormatted = langCode.split('-')[0];
+
+        const accessibilityShortcut = false;
+    </script>
+
+    <script async>
+    const translate = {
+        i18nShortQuarter : `T`,
+        noFileMessage    : `Nenhum arquivo encontrado.`,
+        ver_arquivo      : `Ver arquivo`,
+    }
+</script>    <link rel="stylesheet" href="https://cdn-sites-assets.mziq.com/wp-content/themes/mziq_automob_ri/assets/css/pages/mziq-file-manager.css?v4" />
+    <!-- Barra de Cookie -->
+    <!-- <script type="text/javascript" charset="UTF-8"
+        src="//cdn.cookie-script.com/s/c4011ecef90bc38dd613c520b639d709.js"></script> -->
+
+        <script src="https://consent.simpar.com.br/banner.js"
+        data-domain-id="6ac8f442f1c2cf9f1a744e51"
+        defer>
+</script>
+</head>
+
+<body id="lang-pt-br" class="wp-singular page-template page-template-page-templates page-template-mziq-file-manager page-template-page-templatesmziq-file-manager-php page page-id-313 page-child parent-pageid-311 wp-theme-mziq_automob_ri">
+    <header class="header">
+    <div class="header__top">
+        <div class="container">
+            <a href="https://ri.automob.com.br" class="header__top__logo">
+                    <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2026/03/Logo_Negativo-1-1.png" alt="">                <!-- <span><?#php the_field("global_titulo", "option"); ?></span> -->
+            </a>
+
+            <div class="header__top__quotes js-quotes">
+                <ul class="AMOB3">
+                    <li class="name">-</li>
+                    <li class="price">-</li>
+                    <li class="variation">-</li>
+                </ul>
+                <ul class="IBOV">
+                    <li class="name">-</li>
+                    <li class="price">-</li>
+                    <li class="variation">-</li>
+                </ul>
+            </div>
+
+            <div class="header__top__right">
+                <div class="fundo">
+                    <svg class="header__top__right__search js-search-open" width="33" height="33" viewBox="0 0 33 33"
+                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="33" height="33" rx="16.5" fill="#F7F7F7" />
+                        <path
+                            d="M15.0037 10.5001C13.8095 10.5001 12.6642 10.9746 11.8198 11.8191C10.9753 12.6635 10.5009 13.8089 10.5009 15.0032C10.5009 16.1974 10.9753 17.3428 11.8198 18.1873C12.6642 19.0318 13.8095 19.5062 15.0037 19.5062C16.1979 19.5062 17.3432 19.0318 18.1876 18.1873C19.0321 17.3428 19.5065 16.1974 19.5065 15.0032C19.5065 13.8089 19.0321 12.6635 18.1876 11.8191C17.3432 10.9746 16.1979 10.5001 15.0037 10.5001ZM9 15.0032C9.00014 14.0477 9.2283 13.106 9.66554 12.2564C10.1028 11.4069 10.7364 10.6739 11.5139 10.1185C12.2913 9.5631 13.1901 9.20128 14.1355 9.06311C15.0809 8.92494 16.0456 9.01441 16.9495 9.32409C17.8534 9.63377 18.6703 10.1547 19.3323 10.8436C19.9944 11.5325 20.4825 12.3695 20.756 13.285C21.0296 14.2005 21.0807 15.1681 20.9051 16.1073C20.7296 17.0465 20.3324 17.9303 19.7466 18.6851L23.7893 22.7281C23.926 22.8697 24.0017 23.0592 24 23.256C23.9983 23.4528 23.9193 23.641 23.7802 23.7802C23.6411 23.9193 23.4528 23.9983 23.2561 24C23.0593 24.0017 22.8697 23.926 22.7282 23.7893L18.6855 19.7464C17.798 20.4354 16.735 20.8616 15.6174 20.9764C14.4998 21.0913 13.3723 20.8902 12.3633 20.3961C11.3543 19.9019 10.5041 19.1345 9.90958 18.1812C9.31501 17.2278 8.99988 16.1268 9 15.0032Z"
+                            fill="#747474" />
+                    </svg>
+                </div>
+                <div class="header__top__right__langSwitcher">
+                    <div class="lang-current"><img src="https://cdn-sites-assets.mziq.com/wp-content/themes/mziq_automob_ri/assets/img/icons/flag-br.svg" alt="PT" /></div><span class="lang-dropdown-icon js-lang-toggle"><svg width="18" height="14" viewBox="0 0 18 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g filter="url(#filter0_d_2144_288)">
+                            <path d="M12.8333 0.833252L8.83325 4.83325L4.83325 0.833253" stroke="#fff" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round" shape-rendering="crispEdges"/>
+                            </g>
+                            <defs>
+                            <filter id="filter0_d_2144_288" x="0" y="0" width="17.6665" height="13.6665" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+                            <feOffset dy="4"/>
+                            <feGaussianBlur stdDeviation="2"/>
+                            <feComposite in2="hardAlpha" operator="out"/>
+                            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+                            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2144_288"/>
+                            <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2144_288" result="shape"/>
+                            </filter>
+                            </defs>
+                            </svg></span><div class="lang-dropdown"><a class="lang-option" href="https://ri.automob.com.br/en/disclosures-and-documents/results-center/"><img src="https://cdn-sites-assets.mziq.com/wp-content/themes/mziq_automob_ri/assets/img/icons/flag-eua.svg" alt="EN" /><span>EN</span></a></div>                </div>
+                <div class="header__top__right__settings">
+                    <svg class="js-settingsModal" width="18" height="18" viewBox="0 0 18 18" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M9 11.3182C10.2803 11.3182 11.3182 10.2803 11.3182 9C11.3182 7.7197 10.2803 6.68182 9 6.68182C7.7197 6.68182 6.68182 7.7197 6.68182 9C6.68182 10.2803 7.7197 11.3182 9 11.3182Z"
+                            stroke="#FFF" stroke-linecap="round" stroke-linejoin="round" />
+                        <path
+                            d="M14.7182 11.3182C14.6153 11.5512 14.5846 11.8098 14.6301 12.0605C14.6755 12.3111 14.795 12.5424 14.9732 12.7245L15.0195 12.7709C15.1632 12.9144 15.2772 13.0849 15.355 13.2725C15.4328 13.4601 15.4728 13.6612 15.4728 13.8643C15.4728 14.0674 15.4328 14.2685 15.355 14.4561C15.2772 14.6437 15.1632 14.8142 15.0195 14.9577C14.876 15.1014 14.7056 15.2154 14.518 15.2932C14.3303 15.371 14.1292 15.411 13.9261 15.411C13.723 15.411 13.5219 15.371 13.3343 15.2932C13.1467 15.2154 12.9763 15.1014 12.8327 14.9577L12.7864 14.9114C12.6042 14.7332 12.3729 14.6137 12.1223 14.5683C11.8716 14.5228 11.6131 14.5535 11.38 14.6564C11.1515 14.7543 10.9565 14.917 10.8192 15.1243C10.6819 15.3316 10.6083 15.5745 10.6073 15.8232V15.9545C10.6073 16.3644 10.4444 16.7575 10.1546 17.0473C9.86479 17.3372 9.4717 17.5 9.06182 17.5C8.65194 17.5 8.25885 17.3372 7.96902 17.0473C7.67919 16.7575 7.51636 16.3644 7.51636 15.9545V15.885C7.51038 15.6292 7.42759 15.3812 7.27876 15.1731C7.12992 14.965 6.92193 14.8065 6.68182 14.7182C6.44875 14.6153 6.19021 14.5846 5.93955 14.6301C5.68888 14.6755 5.45757 14.795 5.27545 14.9732L5.22909 15.0195C5.08556 15.1632 4.91511 15.2772 4.7275 15.355C4.53988 15.4328 4.33878 15.4728 4.13568 15.4728C3.93259 15.4728 3.73148 15.4328 3.54386 15.355C3.35625 15.2772 3.1858 15.1632 3.04227 15.0195C2.89858 14.876 2.78459 14.7056 2.70682 14.518C2.62904 14.3303 2.58901 14.1292 2.58901 13.9261C2.58901 13.723 2.62904 13.5219 2.70682 13.3343C2.78459 13.1467 2.89858 12.9763 3.04227 12.8327L3.08864 12.7864C3.26678 12.6042 3.38628 12.3729 3.43173 12.1223C3.47718 11.8716 3.4465 11.6131 3.34364 11.38C3.24568 11.1515 3.08304 10.9565 2.87572 10.8192C2.66841 10.6819 2.42547 10.6083 2.17682 10.6073H2.04545C1.63557 10.6073 1.24248 10.4444 0.952653 10.1546C0.662824 9.86479 0.5 9.4717 0.5 9.06182C0.5 8.65194 0.662824 8.25885 0.952653 7.96902C1.24248 7.67919 1.63557 7.51636 2.04545 7.51636H2.115C2.37077 7.51038 2.61882 7.42759 2.82691 7.27876C3.035 7.12992 3.19351 6.92193 3.28182 6.68182C3.38468 6.44875 3.41536 6.19021 3.36991 5.93955C3.32446 5.68888 3.20496 5.45757 3.02682 5.27545L2.98045 5.22909C2.83676 5.08556 2.72277 4.91511 2.645 4.7275C2.56722 4.53988 2.52719 4.33878 2.52719 4.13568C2.52719 3.93259 2.56722 3.73148 2.645 3.54386C2.72277 3.35625 2.83676 3.1858 2.98045 3.04227C3.12399 2.89858 3.29443 2.78459 3.48205 2.70682C3.66966 2.62904 3.87077 2.58901 4.07386 2.58901C4.27696 2.58901 4.47807 2.62904 4.66568 2.70682C4.8533 2.78459 5.02374 2.89858 5.16727 3.04227L5.21364 3.08864C5.39575 3.26678 5.62706 3.38628 5.87773 3.43173C6.1284 3.47718 6.38693 3.4465 6.62 3.34364H6.68182C6.91037 3.24568 7.10529 3.08304 7.24258 2.87572C7.37988 2.66841 7.45355 2.42547 7.45455 2.17682V2.04545C7.45455 1.63557 7.61737 1.24248 7.9072 0.952653C8.19703 0.662824 8.59012 0.5 9 0.5C9.40988 0.5 9.80297 0.662824 10.0928 0.952653C10.3826 1.24248 10.5455 1.63557 10.5455 2.04545V2.115C10.5464 2.36365 10.6201 2.60659 10.7574 2.81391C10.8947 3.02122 11.0896 3.18386 11.3182 3.28182C11.5512 3.38468 11.8098 3.41536 12.0605 3.36991C12.3111 3.32446 12.5424 3.20496 12.7245 3.02682L12.7709 2.98045C12.9144 2.83676 13.0849 2.72277 13.2725 2.645C13.4601 2.56722 13.6612 2.52719 13.8643 2.52719C14.0674 2.52719 14.2685 2.56722 14.4561 2.645C14.6437 2.72277 14.8142 2.83676 14.9577 2.98045C15.1014 3.12399 15.2154 3.29443 15.2932 3.48205C15.371 3.66966 15.411 3.87077 15.411 4.07386C15.411 4.27696 15.371 4.47807 15.2932 4.66568C15.2154 4.8533 15.1014 5.02374 14.9577 5.16727L14.9114 5.21364C14.7332 5.39575 14.6137 5.62706 14.5683 5.87773C14.5228 6.1284 14.5535 6.38693 14.6564 6.62V6.68182C14.7543 6.91037 14.917 7.10529 15.1243 7.24258C15.3316 7.37988 15.5745 7.45355 15.8232 7.45455H15.9545C16.3644 7.45455 16.7575 7.61737 17.0473 7.9072C17.3372 8.19703 17.5 8.59012 17.5 9C17.5 9.40988 17.3372 9.80297 17.0473 10.0928C16.7575 10.3826 16.3644 10.5455 15.9545 10.5455H15.885C15.6363 10.5464 15.3934 10.6201 15.1861 10.7574C14.9788 10.8947 14.8161 11.0896 14.7182 11.3182Z"
+                            stroke="#FFF" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <div class="settingsModal">
+                        <ul class="acessibilidade">
+    <li>
+        <span class="fontSize js-increase">A+</span>
+        <span class="fontSize js-decrease">A-</span>
+    </li>
+    <li>
+        <a href="#" class="acessibilidade__contrast js-contrast">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="14" height="14" rx="2" fill="url(#paint0_linear_1_5832)"/><g clip-path="url(#clip0_1_5832)"><path d="M6.6875 2.625H7.3125V3.5625H6.6875V2.625ZM10.4375 6.6875H11.375V7.3125H10.4375V6.6875ZM6.6875 10.4375H7.3125V11.375H6.6875V10.4375ZM2.625 6.6875H3.5625V7.3125H2.625V6.6875ZM3.70312 4.15094L4.145 3.70937L4.80813 4.37188L4.36563 4.81375L3.70312 4.15094ZM9.1875 4.36906L9.85 3.70625L10.2919 4.14813L9.62906 4.81125L9.1875 4.36906ZM9.18813 9.63L9.63 9.18813L10.2931 9.85125L9.85125 10.2931L9.18813 9.63ZM3.70937 9.85312L4.37188 9.1875L4.8125 9.63125L4.15 10.2938L3.70937 9.85312ZM7 4.5C6.50555 4.5 6.0222 4.64662 5.61107 4.92133C5.19995 5.19603 4.87952 5.58648 4.6903 6.04329C4.50108 6.50011 4.45157 7.00277 4.54804 7.48773C4.6445 7.97268 4.8826 8.41814 5.23223 8.76777C5.58186 9.1174 6.02732 9.3555 6.51227 9.45196C6.99723 9.54843 7.49989 9.49892 7.95671 9.3097C8.41352 9.12048 8.80397 8.80005 9.07867 8.38893C9.35338 7.9778 9.5 7.49445 9.5 7C9.5 6.33696 9.23661 5.70107 8.76777 5.23223C8.29893 4.76339 7.66304 4.5 7 4.5ZM7 8.875C6.50272 8.875 6.02581 8.67746 5.67417 8.32583C5.32254 7.97419 5.125 7.49728 5.125 7C5.125 6.50272 5.32254 6.02581 5.67417 5.67417C6.02581 5.32254 6.50272 5.125 7 5.125V8.875Z" fill="white"/></g><defs><linearGradient id="paint0_linear_1_5832" x1="7" y1="0" x2="7" y2="14" gradientUnits="userSpaceOnUse"><stop stop-color="#0D4D6D"/><stop offset="1" stop-color="#03324A"/></linearGradient><clipPath id="clip0_1_5832"><rect width="10" height="10" fill="white" transform="translate(2 2)"/></clipPath></defs></svg>
+            Contraste        </a>
+    </li>
+    </ul>                    </div>
+                </div>
+            </div>
+
+            <div class="navigationBars d-xl-none js-trigger-menu" style="display: block;">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+
+            <div class="header__navigation__mobileClose js-trigger-menu d-xl-none">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M5 5L19 19" stroke="#fff" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <path d="M5 19L19 5.00001" stroke="#fff" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <nav class="header__navigation js-menu">
+        <div class="container">
+            <ul id="menu-menu-principal-pt" class="primary-menu"><li id="menu-item-244" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-244"><a href="#">A Companhia</a>
+<ul class="sub-menu">
+	<li id="menu-item-275" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-275"><a href="https://ri.automob.com.br/a-companhia/perfil-organizacional/">Perfil Organizacional</a></li>
+	<li id="menu-item-274" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-274"><a href="https://ri.automob.com.br/a-companhia/historico/">Histórico</a></li>
+	<li id="menu-item-372" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-372"><a href="https://ri.automob.com.br/a-companhia/valores/">Valores</a></li>
+	<li id="menu-item-1869" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1869"><a target="_blank" href="https://automob.com.br/empresas-do-grupo/empresas/?paged=1">Empresas do Grupo</a></li>
+	<li id="menu-item-1870" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1870"><a target="_blank" href="https://automob.com.br/encontre-uma-loja-automob/">Nossas Lojas</a></li>
+	<li id="menu-item-1985" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1985"><a target="_blank" href="https://seminovos.automob.com.br/">Portal de Seminovos</a></li>
+</ul>
+</li>
+<li id="menu-item-245" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-245"><a href="#">Governança Corporativa</a>
+<ul class="sub-menu">
+	<li id="menu-item-811" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-811"><a href="https://ri.automob.com.br/governanca-corporativa/diretoria-e-conselho-de-administracao/">Diretoria e Conselho de Administração</a></li>
+	<li id="menu-item-309" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-309"><a href="https://ri.automob.com.br/governanca-corporativa/estrutura-societaria/">Estrutura Societária</a></li>
+	<li id="menu-item-1691" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1691"><a href="https://ri.automob.com.br/governanca-corporativa/composicao-acionaria/">Composição acionária</a></li>
+	<li id="menu-item-307" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-307"><a href="https://ri.automob.com.br/governanca-corporativa/estatuto-social-e-politicas/">Estatuto Social e Políticas</a></li>
+	<li id="menu-item-306" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-306"><a href="https://ri.automob.com.br/governanca-corporativa/atas-e-reuniao/">Atas e Reunião</a></li>
+</ul>
+</li>
+<li id="menu-item-246" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor current-menu-parent menu-item-has-children menu-item-246"><a href="#">Divulgações e Documentos</a>
+<ul class="sub-menu">
+	<li id="menu-item-326" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-313 current_page_item menu-item-326"><a href="https://ri.automob.com.br/divulgacoes-e-documentos/central-de-resultados/" aria-current="page">Central de Resultados</a></li>
+	<li id="menu-item-1616" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1616"><a href="https://ri.automob.com.br/governanca-corporativa/relatorios-integrados/">Relatórios Integrados</a></li>
+	<li id="menu-item-324" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-324"><a href="https://ri.automob.com.br/divulgacoes-e-documentos/arquivamentos-cvm/">Arquivamentos CVM</a></li>
+	<li id="menu-item-1435" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1435"><a href="https://ri.automob.com.br/formulario-de-referencia/">Formulário de Referência</a></li>
+	<li id="menu-item-323" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-323"><a href="https://ri.automob.com.br/divulgacoes-e-documentos/avisos-comunicados-e-fatos-relevantes/">Avisos, Comunicados e Fatos Relevantes</a></li>
+	<li id="menu-item-985" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-985"><a href="https://ri.automob.com.br/divulgacoes-e-documentos/apresentacoes/">Apresentações</a></li>
+	<li id="menu-item-1375" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1375"><a href="https://ri.automob.com.br/informacoes-aos-investidores/fundamentos-e-planilhas/">Fundamentos e Planilhas</a></li>
+</ul>
+</li>
+<li id="menu-item-368" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-368"><a href="#">Informações aos Investidores</a>
+<ul class="sub-menu">
+	<li id="menu-item-367" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-367"><a href="https://ri.automob.com.br/servicos-aos-investidores/fale-com-ri/">Fale com RI</a></li>
+	<li id="menu-item-366" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-366"><a href="https://ri.automob.com.br/servicos-aos-investidores/cadastre-se-no-mailing/">Cadastre-se no Mailing</a></li>
+	<li id="menu-item-1485" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1485"><a href="https://ri.automob.com.br/cobertura-de-analistas/">Cobertura de Analistas</a></li>
+	<li id="menu-item-364" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-364"><a href="https://ri.automob.com.br/servicos-aos-investidores/notas-legais/">Notas Legais</a></li>
+	<li id="menu-item-1382" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1382"><a href="https://ri.automob.com.br/servicos-aos-investidores/calendario-de-eventos/">Calendário de Eventos</a></li>
+	<li id="menu-item-1649" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1649"><a href="https://ri.automob.com.br/informacoes-aos-investidores/emissoes-no-mercado-de-capitais/">Emissões no Mercado de Capitais</a></li>
+	<li id="menu-item-1773" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1773"><a href="https://ri.automob.com.br/informacoes-aos-investidores/original-veiculos-ri/">Original Veículos – RI</a></li>
+</ul>
+</li>
+</ul>        </div>
+    </nav>
+</header>
+
+<script>
+
+    $(function () {
+
+        if (window.innerWidth > 1199) {
+            $('nav').mouseover(function () { adjustHeight(); });
+            $('nav').click(function () { adjustHeight(); });
+        }
+
+        function adjustHeight() {
+            $.when($(".primary-menu > li > .sub-menu").css('min-height', '0px')).done(function () {
+                var heights = $(".primary-menu > li > .sub-menu").map(function () {
+                    return $(this).height();
+                }).get();
+                $(".primary-menu > li > .sub-menu").css('min-height', Math.max(...heights) + 10 + 'px');
+            })
+        }
+
+        // Language dropdown toggle
+        $('.js-lang-toggle').on('click', function (e) {
+            e.stopPropagation();
+            $(this).toggleClass('active');
+            $('.lang-dropdown').toggleClass('active');
+        });
+
+        // Close dropdown when clicking outside
+        $(document).on('click', function (e) {
+            if (!$(e.target).closest('.header__top__right__langSwitcher').length) {
+                $('.js-lang-toggle').removeClass('active');
+                $('.lang-dropdown').removeClass('active');
+            }
+        });
+    });
+
+</script><!-- search popup -->
+<div class="searchPopup js-search">
+    <div class="searchPopup__form">
+        <form action="https://ri.automob.com.br" method="get">
+            <input type="text" name="s" id="search" value="" placeholder="Digite o que busca" onkeyup="this.value=this.value.replace(/[<>~;{}(\[\]):=]/g,'')" required>
+            <button type="submit"><svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6.00369 1.50015C4.80948 1.50015 3.66418 1.97457 2.81975 2.81905C1.97532 3.66354 1.50092 4.8089 1.50092 6.00317C1.50092 7.19745 1.97532 8.34281 2.81975 9.18729C3.66418 10.0318 4.80948 10.5062 6.00369 10.5062C7.1979 10.5062 8.34319 10.0318 9.18762 9.18729C10.0321 8.34281 10.5065 7.19745 10.5065 6.00317C10.5065 4.8089 10.0321 3.66354 9.18762 2.81905C8.34319 1.97457 7.1979 1.50015 6.00369 1.50015ZM3.7085e-08 6.00317C0.000136829 5.04768 0.228304 4.10601 0.665538 3.25644C1.10277 2.40686 1.73645 1.67391 2.5139 1.11851C3.29135 0.563101 4.19012 0.201277 5.13552 0.063107C6.08092 -0.0750631 7.04564 0.0144103 7.94951 0.324091C8.85338 0.633772 9.67029 1.15472 10.3323 1.84363C10.9944 2.53254 11.4825 3.36953 11.756 4.28503C12.0296 5.20052 12.0807 6.16809 11.9051 7.10732C11.7296 8.04655 11.3324 8.9303 10.7466 9.68515L14.7893 13.7281C14.926 13.8697 15.0017 14.0592 15 14.256C14.9983 14.4528 14.9193 14.641 14.7802 14.7802C14.6411 14.9193 14.4528 14.9983 14.2561 15C14.0593 15.0017 13.8697 14.926 13.7282 14.7893L9.68545 10.7464C8.798 11.4354 7.73502 11.8616 6.61739 11.9764C5.49976 12.0913 4.37233 11.8902 3.3633 11.3961C2.35427 10.9019 1.50414 10.1345 0.909577 9.18118C0.315013 8.22782 -0.000124817 7.12675 3.7085e-08 6.00317Z" fill="#747474"/></svg></button>
+        </form>
+        <svg class="searchPopup__close js-search-close" width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.99609 1L15.9961 15" stroke="#747474" stroke-width="2" stroke-linecap="round"/><path d="M15.9961 1L1.99609 15" stroke="#747474" stroke-width="2" stroke-linecap="round"/></svg>
+    </div>
+</div><main class="main">
+    <div class="internal-banner">
+        <div class="container">
+                <h1>Central de Resultados</h1>        </div>
+    </div>
+
+    <div class="wpContent">
+
+<script>
+    var categories = [];
+
+        var categoriesCompany1 = [];
+
+        categoriesCompany1.push({
+        title: "Demonstrações Financeiras (ITR/DFP)",
+        internal_name: 'itr',
+        icon: 'https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/03/Group-54081-1.png'
+    });
+        categoriesCompany1.push({
+        title: "Release de Resultados",
+        internal_name: 'release',
+        icon: 'https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/03/Group-54081-1.png'
+    });
+        categoriesCompany1.push({
+        title: "Apresentação de Resultados",
+        internal_name: 'apresentação_resultados',
+        icon: 'https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/03/Group-54081-1.png'
+    });
+        categoriesCompany1.push({
+        title: "Áudio da Conferência de Resultados",
+        internal_name: 'audio_teleconferencia',
+        icon: 'https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/03/Group-54081-1.png'
+    });
+        categoriesCompany1.push({
+        title: "Transcrição de Teleconferência",
+        internal_name: 'transcricao',
+        icon: 'https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/03/Group-54081-1.png'
+    });
+        categoriesCompany1.push({
+        title: "Vídeo da Conferência de Resultados",
+        internal_name: 'video_teleconferencia',
+        icon: 'https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/03/Group-54081-1.png'
+    });
+    
+    categories.push(categoriesCompany1);
+        var categoriesCompany2 = [];
+
+        categoriesCompany2.push({
+        title: "Demonstrações Financeiras (ITR/DFP)",
+        internal_name: 'demonstrações-financeiras-intermediárias',
+        icon: 'https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/03/Vector-23.png'
+    });
+    
+    categories.push(categoriesCompany2);
+    </script>
+
+<div class="container">
+
+    <div class="conteudo mb-4">
+            </div>    
+
+    <form id="lAnoLink" class="forms select ano ">
+        <select name="#" id="fempresa" class="form-control">
+                        <option value="0">Automob Participações S.A</option>
+                        <option value="1">Automob S.A</option>
+                    </select>
+    </form>
+
+            <form id="lAnoLink" class="forms select ano">
+            <select name="#" id="fano" class="form-control"></select>
+        </form>
+    
+    <div id="loading"> <div></div> </div>
+
+    
+                    <div id="data" class="inativo results-center">
+                <div id="table1" class="arquivos table-responsive">
+                    <table cellpadding="0" cellspacing="0" width="100%" id="tabela_1" class="tb-central"></table>
+                </div>
+            </div>
+        
+    
+    <div class="fmBoxe">
+            </div>
+</div>
+
+<script type="text/javascript">
+    $(document).ready(function() {
+        var configPage = {
+                        getByCompanies: false,
+            companiesFieldId: '#fempresa',
+                        getAllYears: false,
+            yearsFieldId: '#fano',
+            categories: categories,
+            isSpecific: false,
+            groupByYear: false,
+            groupByQuarter: false,
+            clearCallback: clearTablesRC,
+            fillCallback: fillResultsCenter,
+            loadingCallback: startLoading,
+            loadedCallback: stopLoading,
+            language: 'pt_BR',
+            baseUrl: 'https://ri.automob.com.br/wp-content/themes/mziq_automob_ri',
+            enableDebug: false,
+                        isResultsCenterFaq: Boolean(false),
+                    };
+
+        var cms = null;
+
+        cms = new mzcms(configPage);
+        cms.init();
+
+        console.log(configPage)
+    });
+</script>
+
+    </div>
+</main>
+<footer class="footer">
+    <div class="footer__logos">
+        <div class="container">
+            <div class="footer__logos__slider d-none">
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/bmw.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/bmw-motorrad.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/byd.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/caoa_cherry.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/chevrolet.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/chrysler.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/citroen.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/dodge.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/fiat.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/ford.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/gwm.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/07/harley_autostar_color.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/07/honda_color.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/HYUNDAI.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/jaguar.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/jeep.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/Kia.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/07/ktm_orange.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/land-rover.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/mini.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/Peugeot.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/07/ram_vert.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/renault.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/sbr-1.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/toyota.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/triumph.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/volkswagen.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/volvo.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/06/yamaha.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2025/01/VALTRA-1-1-1-1-1.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2025/01/Volkswagen-Caminhoes-e-Onibus-1-1.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2025/01/BOMAG-1.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2025/01/FENDT-1-2-1.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2025/01/KOMATSU-2-1-1.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2025/01/MANITOU-1-1-1.png" alt="">
+                        </div>
+                    </div>
+                                    <div> 
+                        <div class="item">
+                            <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2025/01/TOYOTA-1-1-2-1-1.png" alt="">
+                        </div>
+                    </div>
+                            </div>
+        </div>
+    </div>
+
+    <div class="footer__content">
+        <div class="container">
+            <p>Automob - Todos os Direitos Reservados</p>
+
+             
+                <ul class="footer__socialMedia">
+                                            <li>
+                            <a href="https://www.linkedin.com/company/automobbr" target="_blank">
+                                <img src="https://cdn-sites-assets.mziq.com/wp-content/themes/mziq_automob_ri/assets/img/social-media/icon-linkedin.png" alt="linkedin">
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://www.instagram.com/automob_oficial/" target="_blank">
+                                <img src="https://cdn-sites-assets.mziq.com/wp-content/themes/mziq_automob_ri/assets/img/social-media/icon-instagram.png" alt="instagram">
+                            </a>
+                        </li>
+                                    </ul>
+            
+            <ul class="footer__links">
+                                                    <li>
+                        <a href="https://cdn.appdealersites.com.br/simpar/automob-institucional/logos/POL0089-POLITICA%20DE%20PRIVACIDADE-SIMPAR.pdf" target="_blank">Politicas de Privacidade</a>
+                    </li>
+                                <li>
+                    <a href="https://www.mzgroup.com/" target="_blank">Powered by <strong>MZ</strong></a>
+                </li>
+            </ul>
+
+            <figure class="footer__logo">
+                <img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2024/07/image009-1-1-1.png">
+            </figure>
+        </div>
+    </div>
+</footer> 
+    <script src="https://cdn-sites-assets.mziq.com/wp-content/themes/mziq_automob_ri/assets/js/pages/mziq-file-manager.js"></script><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/mziq_automob_ri/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+
+<!-- BEGIN recaptcha, injected by plugin wp-recaptcha-integration  -->
+<script type="text/javascript">
+		var recaptcha_widgets={};
+		function wp_recaptchaLoadCallback(){
+			try {
+				grecaptcha;
+			} catch(err){
+				return;
+			}
+			var e = document.querySelectorAll ? document.querySelectorAll('.g-recaptcha:not(.wpcf7-form-control)') : document.getElementsByClassName('g-recaptcha'),
+				form_submits;
+
+			for (var i=0;i<e.length;i++) {
+				(function(el){
+					var wid;
+					// check if captcha element is unrendered
+					if ( ! el.childNodes.length) {
+						wid = grecaptcha.render(el,{
+							'sitekey':'6LcaF04pAAAAACOzyxZUSsK5HY4Wk548P5YHg6PW',
+							'theme':el.getAttribute('data-theme') || 'light'
+						});
+						el.setAttribute('data-widget-id',wid);
+					} else {
+						wid = el.getAttribute('data-widget-id');
+						grecaptcha.reset(wid);
+					}
+				})(e[i]);
+			}
+		}
+
+		// if jquery present re-render jquery/ajax loaded captcha elements
+		if ( typeof jQuery !== 'undefined' )
+			jQuery(document).ajaxComplete( function(evt,xhr,set){
+				if( xhr.responseText && xhr.responseText.indexOf('6LcaF04pAAAAACOzyxZUSsK5HY4Wk548P5YHg6PW') !== -1)
+					wp_recaptchaLoadCallback();
+			} );
+
+		</script><script src="https://www.google.com/recaptcha/api.js?onload=wp_recaptchaLoadCallback&#038;render=explicit&#038;hl=pt-BR" async defer></script>
+<!-- END recaptcha -->
+
+<div role="navigation" aria-label="Seletor de idioma" class="wpml-ls-statics-footer wpml-ls wpml-ls-legacy-list-horizontal">
+	<ul><li class="wpml-ls-slot-footer wpml-ls-item wpml-ls-item-en wpml-ls-first-item wpml-ls-item-legacy-list-horizontal">
+				<a href="https://ri.automob.com.br/en/disclosures-and-documents/results-center/" hreflang="en" lang="en" class="wpml-ls-link" aria-label="Mudar para Inglês (English)" title="Mudar para Inglês (English)">
+					                                    <img
+            class="wpml-ls-flag"
+            src="https://ri.automob.com.br/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.svg"
+            alt=""
+            loading="lazy"
+            width=18
+            height=12
+    /><span class="wpml-ls-native">English</span><span class="wpml-ls-display"><span class="wpml-ls-bracket"> (</span>Inglês<span class="wpml-ls-bracket">)</span></span></a>
+			</li><li class="wpml-ls-slot-footer wpml-ls-item wpml-ls-item-pt-br wpml-ls-current-language wpml-ls-last-item wpml-ls-item-legacy-list-horizontal">
+				<a href="https://ri.automob.com.br/divulgacoes-e-documentos/central-de-resultados/" hreflang="pt-br" lang="pt-br" class="wpml-ls-link" aria-current="page" aria-label="Mudar para Português (Português)" title="Mudar para Português (Português)">
+					                                    <img
+            class="wpml-ls-flag"
+            src="https://ri.automob.com.br/wp-content/plugins/sitepress-multilingual-cms/res/flags/pt-br.svg"
+            alt=""
+            loading="lazy"
+            width=18
+            height=12
+    /><span class="wpml-ls-native">Português</span></a>
+			</li></ul>
+</div>
+<script id="main_js-js" src="https://cdn-sites-assets.mziq.com/wp-content/themes/mziq_automob_ri/assets/js/main.js"></script>
+<script id="acessibilidade_js-js" src="https://cdn-sites-assets.mziq.com/wp-content/themes/mziq_automob_ri/assets/js/acessibilidade.js"></script>
+<script id="moment-js" src="https://cdn-sites-assets.mziq.com/wp-includes/js/dist/vendor/moment.min.js"></script>
+<script id="moment-js-after">
+moment.updateLocale( 'pt_BR', {"months":["janeiro","fevereiro","mar\u00e7o","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"],"monthsShort":["jan","fev","mar","abr","maio","jun","jul","ago","set","out","nov","dez"],"weekdays":["domingo","segunda-feira","ter\u00e7a-feira","quarta-feira","quinta-feira","sexta-feira","s\u00e1bado"],"weekdaysShort":["dom","seg","ter","qua","qui","sex","s\u00e1b"],"week":{"dow":0},"longDateFormat":{"LT":"H:i","LTS":null,"L":null,"LL":"j \\d\\e F \\d\\e Y","LLL":"j \\d\\e F \\d\\e Y, H:i","LLLL":null}} );
+//# sourceURL=moment-js-after
+</script>
+<script id="mziq_stockinfo-js" src="https://cdn.mziq.com/stockinfo-viewer/main/latest/js/main.js?v=1"></script>
+
+<script>
+    var jsonLd = {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Automob RI",
+        "logo": "https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/1341/2026/03/Logo_Negativo-1-1.png", 
+        "url": "https://ri.automob.com.br"
+    };
+
+    var script = document.createElement('script');
+    script.type = 'application/ld+json';
+    script.text = JSON.stringify(jsonLd);
+    document.head.appendChild(script); // ou document.body.appendChild(script);
+</script>
+
+</body>
+</html>
+
+<!--
+Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
+
+Page Caching using Redis 
+Content Delivery Network via Amazon Web Services: CloudFront: cdn-sites-assets.mziq.com
+
+Served from: ri.automob.com.br @ 2026-11-13 23:24:30 by W3 Total Cache
+-->

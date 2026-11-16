@@ -1,0 +1,83 @@
+{
+  "cnpj": "16676520000159",
+  "name": "HOSPITAL MATER DEI S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "16676520000159",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "2",
+    "DENOM_CIA": "HOSPITAL MATER DEI S.A.",
+    "CD_CVM": "025690",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155569",
+    "DT_RECEB": "2026-03-23",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155569",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "025690"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:03:32.024841+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155569&numVersao=2&numProtocolo=025690DFP311220250200155569-64&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:03:32.484988+00:00",
+      "status": 200,
+      "bytes": 13529331,
+      "sha256": "8feb6f67ddaa6cfa09eb11a099616153aed21fd9bc58a3199c8e06ac2dd469a3",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_16676520000159_155569_attempt1_8feb6f67ddaa.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "16676520000159",
+    "cvm": "025690",
+    "document_id": "155569",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "2"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjU2OTAiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_16676520000159_2026.json",
+    "sha256": "6880b7a0b0af6e9e275cee89a9cd524a043cd8a4ea3091e810ea6cd54b2a7704"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "025690",
+      "companyName": "HOSPITAL MATER DEI S.A.",
+      "tradingName": "MATER DEI"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Reapresentação",
+    "deliveryDate": "23/03/2026 10:11:52",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "2",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155569",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155569&numVersao=2&numProtocolo=025690DFP311220250200155569-64&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-23T10:11:52",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "HOSPITAL MATER DEI S.A."
+  },
+  "members": [
+    "025690DFP31-12-2025v2.xml",
+    "155569_025690_14112026230404.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_16676520000159_155569_v2.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155569&numVersao=2&numProtocolo=025690DFP311220250200155569-64&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "8feb6f67ddaa6cfa09eb11a099616153aed21fd9bc58a3199c8e06ac2dd469a3",
+  "bytes": 13529331
+}

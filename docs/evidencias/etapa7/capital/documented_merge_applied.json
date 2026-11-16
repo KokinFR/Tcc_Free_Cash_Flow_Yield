@@ -1,0 +1,766 @@
+{
+  "applied_at": "2026-11-14T04:20:26.676879+00:00",
+  "before_sha256": "24a76722bbff99ff963a6361afa47f6f95dd71546b06d54862475a5a732d8870",
+  "after_sha256": "6850c7f80391a96816eda41f2f896ba3137eb6477a69911e993a7113ff4c5ee9",
+  "rows_after": 257,
+  "native_rows_added_or_reused": 43,
+  "documented_capital_rows": 3,
+  "all_previous_facts_retained": true,
+  "event_invariance_registered": false,
+  "checks": [
+    {
+      "cnpj": "02351144000118",
+      "selected_positions": [
+        {
+          "cnpj": "02351144000118",
+          "cvm": "020800",
+          "document_id": "155185",
+          "reference": "2025-12-31",
+          "version": "1",
+          "class_id": "ON",
+          "kind": "ON",
+          "issued": "66002915",
+          "treasury": "65143",
+          "precision": "exact_override",
+          "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487447&numSequencia=1012153&numVersao=1",
+          "location": "PDF fisico64-65 nota19a/c",
+          "position_date": "2025-12-31",
+          "position_basis": "end_of_day",
+          "scale": "1",
+          "valid_from": "2025-12-31",
+          "valid_to": "2025-12-31",
+          "source_sha256": "1ad808162a337b0493bf10ed4562134eb673b78a222f7ba2cd95a6b3fc16eaf9",
+          "quantity_document": {
+            "CNPJ_Companhia": "02.351.144/0001-18",
+            "Nome_Companhia": "TEGMA GESTÃO LOGÍSTICA SA",
+            "Codigo_CVM": "20800",
+            "Data_Referencia": "2025-12-31",
+            "Categoria": "Dados Econômico-Financeiros",
+            "Tipo": "Demonstrações Financeiras Anuais Completas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-03-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "020800IPE311220250176292369-80",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487447&numSequencia=1012153&numVersao=1"
+          },
+          "source_reference": "2025-12-31",
+          "capital_document_type": "IPE_ANNUAL",
+          "capital_document_id": "020800IPE311220250176292369-80",
+          "capital_document_version": "1",
+          "ingestion_mode": "documented_stage7_capital",
+          "component_sources": {
+            "issued": {
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487447&numSequencia=1012153&numVersao=1",
+              "sha256": "1ad808162a337b0493bf10ed4562134eb673b78a222f7ba2cd95a6b3fc16eaf9",
+              "date": "2025-12-31"
+            },
+            "treasury": {
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487447&numSequencia=1012153&numVersao=1",
+              "sha256": "1ad808162a337b0493bf10ed4562134eb673b78a222f7ba2cd95a6b3fc16eaf9",
+              "date": "2025-12-31"
+            }
+          },
+          "unit_evidence": {
+            "method": "official_annual_exact_share_note",
+            "source_document": {
+              "CNPJ_Companhia": "02.351.144/0001-18",
+              "Nome_Companhia": "TEGMA GESTÃO LOGÍSTICA SA",
+              "Codigo_CVM": "20800",
+              "Data_Referencia": "2025-12-31",
+              "Categoria": "Dados Econômico-Financeiros",
+              "Tipo": "Demonstrações Financeiras Anuais Completas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-03-09",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "020800IPE311220250176292369-80",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487447&numSequencia=1012153&numVersao=1"
+            },
+            "source_path": "docs/evidencias/etapa7/research/tegma_annual_2025.pdf",
+            "source_sha256": "1ad808162a337b0493bf10ed4562134eb673b78a222f7ba2cd95a6b3fc16eaf9",
+            "raw_values": {
+              "QT_ACAO_ORDIN_CAP_INTEGR": "66002915",
+              "QT_ACAO_PREF_CAP_INTEGR": "65143",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "66068058",
+              "QT_ACAO_ORDIN_TESOURO": "0",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "0"
+            },
+            "role": "market_capital_position_only",
+            "numerator_changed": false
+          },
+          "reconciliation_reason": "Nota19 declara total exato66002915 de acoes ordinarias e65143ON em tesouraria. O CSV estruturado registra65143emPNemitidas e0tesouraria, em desacordo com a nota anual. Correcao documental de campos, sem fator de magnitude.",
+          "component_proofs": [
+            {
+              "component": "treasury",
+              "class_id": "ON",
+              "period_start": "2025-12-01",
+              "period_end": "2025-12-31",
+              "opening": "65143",
+              "closing": "65143",
+              "movements": [],
+              "scope_issuer_cnpj": "02351144000118",
+              "explicit_no_movements": true,
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1467506&numSequencia=992212&numVersao=1",
+              "source_sha256": "edb17fde48f468a580b719768d98af8c057e35d36d68da23de44d51a5d8b52ca",
+              "location": "PDF fisico1 formulario individual, propria companhia, nome/CNPJdaTegma, campo nao houve operacoes marcado"
+            }
+          ],
+          "capital_record_id": "8e1c0f314c72801da9815f4387fd61e6762d6ebee9c99b721045ae4971b2815d",
+          "position_records": [
+            {
+              "cnpj": "02351144000118",
+              "cvm": "020800",
+              "document_id": "155185",
+              "reference": "2025-12-31",
+              "version": "1",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": "66002915",
+              "treasury": "65143",
+              "precision": "exact_override",
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487447&numSequencia=1012153&numVersao=1",
+              "location": "PDF fisico64-65 nota19a/c",
+              "position_date": "2025-12-31",
+              "position_basis": "end_of_day",
+              "scale": "1",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "source_sha256": "1ad808162a337b0493bf10ed4562134eb673b78a222f7ba2cd95a6b3fc16eaf9",
+              "quantity_document": {
+                "CNPJ_Companhia": "02.351.144/0001-18",
+                "Nome_Companhia": "TEGMA GESTÃO LOGÍSTICA SA",
+                "Codigo_CVM": "20800",
+                "Data_Referencia": "2025-12-31",
+                "Categoria": "Dados Econômico-Financeiros",
+                "Tipo": "Demonstrações Financeiras Anuais Completas",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-03-09",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "020800IPE311220250176292369-80",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487447&numSequencia=1012153&numVersao=1"
+              },
+              "source_reference": "2025-12-31",
+              "capital_document_type": "IPE_ANNUAL",
+              "capital_document_id": "020800IPE311220250176292369-80",
+              "capital_document_version": "1",
+              "ingestion_mode": "documented_stage7_capital",
+              "component_sources": {
+                "issued": {
+                  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487447&numSequencia=1012153&numVersao=1",
+                  "sha256": "1ad808162a337b0493bf10ed4562134eb673b78a222f7ba2cd95a6b3fc16eaf9",
+                  "date": "2025-12-31"
+                },
+                "treasury": {
+                  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487447&numSequencia=1012153&numVersao=1",
+                  "sha256": "1ad808162a337b0493bf10ed4562134eb673b78a222f7ba2cd95a6b3fc16eaf9",
+                  "date": "2025-12-31"
+                }
+              },
+              "unit_evidence": {
+                "method": "official_annual_exact_share_note",
+                "source_document": {
+                  "CNPJ_Companhia": "02.351.144/0001-18",
+                  "Nome_Companhia": "TEGMA GESTÃO LOGÍSTICA SA",
+                  "Codigo_CVM": "20800",
+                  "Data_Referencia": "2025-12-31",
+                  "Categoria": "Dados Econômico-Financeiros",
+                  "Tipo": "Demonstrações Financeiras Anuais Completas",
+                  "Especie": "",
+                  "Assunto": "",
+                  "Data_Entrega": "2026-03-09",
+                  "Tipo_Apresentacao": "AP - Apresentação",
+                  "Protocolo_Entrega": "020800IPE311220250176292369-80",
+                  "Versao": "1",
+                  "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487447&numSequencia=1012153&numVersao=1"
+                },
+                "source_path": "docs/evidencias/etapa7/research/tegma_annual_2025.pdf",
+                "source_sha256": "1ad808162a337b0493bf10ed4562134eb673b78a222f7ba2cd95a6b3fc16eaf9",
+                "raw_values": {
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "66002915",
+                  "QT_ACAO_PREF_CAP_INTEGR": "65143",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "66068058",
+                  "QT_ACAO_ORDIN_TESOURO": "0",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "0"
+                },
+                "role": "market_capital_position_only",
+                "numerator_changed": false
+              },
+              "reconciliation_reason": "Nota19 declara total exato66002915 de acoes ordinarias e65143ON em tesouraria. O CSV estruturado registra65143emPNemitidas e0tesouraria, em desacordo com a nota anual. Correcao documental de campos, sem fator de magnitude.",
+              "component_proofs": [
+                {
+                  "component": "treasury",
+                  "class_id": "ON",
+                  "period_start": "2025-12-01",
+                  "period_end": "2025-12-31",
+                  "opening": "65143",
+                  "closing": "65143",
+                  "movements": [],
+                  "scope_issuer_cnpj": "02351144000118",
+                  "explicit_no_movements": true,
+                  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1467506&numSequencia=992212&numVersao=1",
+                  "source_sha256": "edb17fde48f468a580b719768d98af8c057e35d36d68da23de44d51a5d8b52ca",
+                  "location": "PDF fisico1 formulario individual, propria companhia, nome/CNPJdaTegma, campo nao houve operacoes marcado"
+                }
+              ],
+              "capital_record_id": "8e1c0f314c72801da9815f4387fd61e6762d6ebee9c99b721045ae4971b2815d"
+            }
+          ]
+        }
+      ],
+      "position_audit": [
+        {
+          "class_id": "ON",
+          "date": "2025-12-31",
+          "basis": "latest_eligible",
+          "available_dates": [
+            "2025-12-31"
+          ],
+          "records": [
+            {
+              "cnpj": "02351144000118",
+              "cvm": "020800",
+              "document_id": "155185",
+              "reference": "2025-12-31",
+              "version": "1",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": "66002915",
+              "treasury": "65143",
+              "precision": "exact_override",
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487447&numSequencia=1012153&numVersao=1",
+              "location": "PDF fisico64-65 nota19a/c",
+              "position_date": "2025-12-31",
+              "position_basis": "end_of_day",
+              "scale": "1",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "source_sha256": "1ad808162a337b0493bf10ed4562134eb673b78a222f7ba2cd95a6b3fc16eaf9",
+              "quantity_document": {
+                "CNPJ_Companhia": "02.351.144/0001-18",
+                "Nome_Companhia": "TEGMA GESTÃO LOGÍSTICA SA",
+                "Codigo_CVM": "20800",
+                "Data_Referencia": "2025-12-31",
+                "Categoria": "Dados Econômico-Financeiros",
+                "Tipo": "Demonstrações Financeiras Anuais Completas",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-03-09",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "020800IPE311220250176292369-80",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487447&numSequencia=1012153&numVersao=1"
+              },
+              "source_reference": "2025-12-31",
+              "capital_document_type": "IPE_ANNUAL",
+              "capital_document_id": "020800IPE311220250176292369-80",
+              "capital_document_version": "1",
+              "ingestion_mode": "documented_stage7_capital",
+              "component_sources": {
+                "issued": {
+                  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487447&numSequencia=1012153&numVersao=1",
+                  "sha256": "1ad808162a337b0493bf10ed4562134eb673b78a222f7ba2cd95a6b3fc16eaf9",
+                  "date": "2025-12-31"
+                },
+                "treasury": {
+                  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487447&numSequencia=1012153&numVersao=1",
+                  "sha256": "1ad808162a337b0493bf10ed4562134eb673b78a222f7ba2cd95a6b3fc16eaf9",
+                  "date": "2025-12-31"
+                }
+              },
+              "unit_evidence": {
+                "method": "official_annual_exact_share_note",
+                "source_document": {
+                  "CNPJ_Companhia": "02.351.144/0001-18",
+                  "Nome_Companhia": "TEGMA GESTÃO LOGÍSTICA SA",
+                  "Codigo_CVM": "20800",
+                  "Data_Referencia": "2025-12-31",
+                  "Categoria": "Dados Econômico-Financeiros",
+                  "Tipo": "Demonstrações Financeiras Anuais Completas",
+                  "Especie": "",
+                  "Assunto": "",
+                  "Data_Entrega": "2026-03-09",
+                  "Tipo_Apresentacao": "AP - Apresentação",
+                  "Protocolo_Entrega": "020800IPE311220250176292369-80",
+                  "Versao": "1",
+                  "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1487447&numSequencia=1012153&numVersao=1"
+                },
+                "source_path": "docs/evidencias/etapa7/research/tegma_annual_2025.pdf",
+                "source_sha256": "1ad808162a337b0493bf10ed4562134eb673b78a222f7ba2cd95a6b3fc16eaf9",
+                "raw_values": {
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "66002915",
+                  "QT_ACAO_PREF_CAP_INTEGR": "65143",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "66068058",
+                  "QT_ACAO_ORDIN_TESOURO": "0",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "0"
+                },
+                "role": "market_capital_position_only",
+                "numerator_changed": false
+              },
+              "reconciliation_reason": "Nota19 declara total exato66002915 de acoes ordinarias e65143ON em tesouraria. O CSV estruturado registra65143emPNemitidas e0tesouraria, em desacordo com a nota anual. Correcao documental de campos, sem fator de magnitude.",
+              "component_proofs": [
+                {
+                  "component": "treasury",
+                  "class_id": "ON",
+                  "period_start": "2025-12-01",
+                  "period_end": "2025-12-31",
+                  "opening": "65143",
+                  "closing": "65143",
+                  "movements": [],
+                  "scope_issuer_cnpj": "02351144000118",
+                  "explicit_no_movements": true,
+                  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1467506&numSequencia=992212&numVersao=1",
+                  "source_sha256": "edb17fde48f468a580b719768d98af8c057e35d36d68da23de44d51a5d8b52ca",
+                  "location": "PDF fisico1 formulario individual, propria companhia, nome/CNPJdaTegma, campo nao houve operacoes marcado"
+                }
+              ],
+              "capital_record_id": "8e1c0f314c72801da9815f4387fd61e6762d6ebee9c99b721045ae4971b2815d"
+            }
+          ],
+          "conflict": false,
+          "active_record_ids": [
+            "8e1c0f314c72801da9815f4387fd61e6762d6ebee9c99b721045ae4971b2815d"
+          ],
+          "superseded_record_ids": [],
+          "revision_issues": []
+        }
+      ],
+      "conflicts": []
+    },
+    {
+      "cnpj": "09346601000125",
+      "selected_positions": [],
+      "position_audit": [
+        {
+          "class_id": "ON",
+          "date": "2025-12-31",
+          "basis": "latest_eligible",
+          "available_dates": [
+            "2025-12-31"
+          ],
+          "records": [
+            {
+              "cnpj": "09346601000125",
+              "cvm": "021610",
+              "document_id": "154935",
+              "reference": "2025-12-31",
+              "version": "1",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": "5266500000",
+              "treasury": "231938708",
+              "precision": "exact",
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482619&numSequencia=1007325&numVersao=1",
+              "location": "PDF physical 76-77, note12a/b; exact number of shares, not monetary MIL scale",
+              "position_date": "2025-12-31",
+              "position_basis": "end_of_day",
+              "scale": "1",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "source_sha256": "17075a87648c47e200567151897e827ca5fdb1b6c5b147c1544a722731f1bc82",
+              "quantity_document": {
+                "CNPJ_Companhia": "09.346.601/0001-25",
+                "Nome_Companhia": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+                "Codigo_CVM": "21610",
+                "Data_Referencia": "2025-12-31",
+                "Categoria": "Dados Econômico-Financeiros",
+                "Tipo": "Demonstrações Financeiras Anuais Completas",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-02-26",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "021610IPE311220250163078359-43",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482619&numSequencia=1007325&numVersao=1"
+              },
+              "source_reference": "2025-12-31",
+              "capital_document_type": "IPE_ANNUAL",
+              "capital_document_id": "021610IPE311220250163078359-43",
+              "capital_document_version": "1",
+              "ingestion_mode": "documented_stage7_capital",
+              "component_sources": {
+                "issued": {
+                  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482619&numSequencia=1007325&numVersao=1",
+                  "sha256": "17075a87648c47e200567151897e827ca5fdb1b6c5b147c1544a722731f1bc82",
+                  "date": "2025-12-31"
+                },
+                "treasury": {
+                  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482619&numSequencia=1007325&numVersao=1",
+                  "sha256": "17075a87648c47e200567151897e827ca5fdb1b6c5b147c1544a722731f1bc82",
+                  "date": "2025-12-31"
+                }
+              },
+              "unit_evidence": {
+                "method": "official_annual_exact_share_note",
+                "source_document": {
+                  "CNPJ_Companhia": "09.346.601/0001-25",
+                  "Nome_Companhia": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+                  "Codigo_CVM": "21610",
+                  "Data_Referencia": "2025-12-31",
+                  "Categoria": "Dados Econômico-Financeiros",
+                  "Tipo": "Demonstrações Financeiras Anuais Completas",
+                  "Especie": "",
+                  "Assunto": "",
+                  "Data_Entrega": "2026-02-26",
+                  "Tipo_Apresentacao": "AP - Apresentação",
+                  "Protocolo_Entrega": "021610IPE311220250163078359-43",
+                  "Versao": "1",
+                  "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482619&numSequencia=1007325&numVersao=1"
+                },
+                "source_path": "docs/evidencias/etapa7/research/b3_annual_2025.pdf",
+                "source_sha256": "17075a87648c47e200567151897e827ca5fdb1b6c5b147c1544a722731f1bc82",
+                "raw_values": {
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "5266500000",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "5266500000",
+                  "QT_ACAO_ORDIN_TESOURO": "231938708",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "231938708"
+                },
+                "role": "market_capital_position_only",
+                "numerator_changed": false
+              },
+              "reconciliation_reason": "Nota anual comprova contagens exatas em unidades e corrobora o CSV; a divergência de uma ação com o informe mensal permanece registrada.",
+              "capital_record_id": "7b464b0e8468d2d6a8ad5b793ba75249c4e63367463917f8ac45039e09a878e2"
+            },
+            {
+              "cnpj": "09346601000125",
+              "cvm": "021610",
+              "document_id": "154935",
+              "reference": "2025-12-31",
+              "version": "1",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": "5266500000",
+              "treasury": "231938709",
+              "precision": "exact",
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465894&numSequencia=990600&numVersao=1",
+              "location": "PDF physical1-2, own-company form",
+              "position_date": "2025-12-31",
+              "position_basis": "month_end_closing_balance",
+              "scale": "1",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "source_sha256": "c87bd52387b46d3310e80541078ca481e1409cf14713d01bf0faf176aa3ddbaa",
+              "quantity_document": {
+                "CNPJ_Companhia": "09.346.601/0001-25",
+                "Nome_Companhia": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+                "Codigo_CVM": "21610",
+                "Data_Referencia": "2025-12-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-01-09",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "021610IPE011220250160783346-53",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465894&numSequencia=990600&numVersao=1"
+              },
+              "source_reference": "2025-12-01",
+              "capital_document_type": "IPE_OWN_SHARES_MONTHLY",
+              "capital_document_id": "021610IPE011220250160783346-53",
+              "capital_document_version": "1",
+              "ingestion_mode": "documented_stage7_capital",
+              "component_sources": {
+                "issued": {
+                  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482619&numSequencia=1007325&numVersao=1",
+                  "sha256": "17075a87648c47e200567151897e827ca5fdb1b6c5b147c1544a722731f1bc82",
+                  "date": "2025-12-31"
+                },
+                "treasury": {
+                  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465894&numSequencia=990600&numVersao=1",
+                  "sha256": "c87bd52387b46d3310e80541078ca481e1409cf14713d01bf0faf176aa3ddbaa",
+                  "date": "2025-12-31"
+                }
+              },
+              "unit_evidence": {
+                "method": "independent_component_sources_same_date",
+                "annual_issued_document": {
+                  "CNPJ_Companhia": "09.346.601/0001-25",
+                  "Nome_Companhia": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+                  "Codigo_CVM": "21610",
+                  "Data_Referencia": "2025-12-31",
+                  "Categoria": "Dados Econômico-Financeiros",
+                  "Tipo": "Demonstrações Financeiras Anuais Completas",
+                  "Especie": "",
+                  "Assunto": "",
+                  "Data_Entrega": "2026-02-26",
+                  "Tipo_Apresentacao": "AP - Apresentação",
+                  "Protocolo_Entrega": "021610IPE311220250163078359-43",
+                  "Versao": "1",
+                  "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482619&numSequencia=1007325&numVersao=1"
+                },
+                "monthly_treasury_document": {
+                  "CNPJ_Companhia": "09.346.601/0001-25",
+                  "Nome_Companhia": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+                  "Codigo_CVM": "21610",
+                  "Data_Referencia": "2025-12-01",
+                  "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                  "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+                  "Especie": "",
+                  "Assunto": "",
+                  "Data_Entrega": "2026-01-09",
+                  "Tipo_Apresentacao": "AP - Apresentação",
+                  "Protocolo_Entrega": "021610IPE011220250160783346-53",
+                  "Versao": "1",
+                  "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465894&numSequencia=990600&numVersao=1"
+                },
+                "monthly_source_path": "docs/evidencias/etapa7/research/b3_monthly_dec2025_2.pdf",
+                "monthly_source_sha256": "c87bd52387b46d3310e80541078ca481e1409cf14713d01bf0faf176aa3ddbaa",
+                "reported_movements": {
+                  "annual_treasury": "231938708",
+                  "monthly_treasury": "231938709",
+                  "difference_shares": "1",
+                  "monthly_opening": "199563972",
+                  "purchases": "32440000",
+                  "transfers_out": "65263",
+                  "calculated_monthly_final": "231938709",
+                  "monthly_reconciles": true,
+                  "latest_purchase_date": "2025-12-29",
+                  "latest_transfer_date": "2025-12-11",
+                  "monthly_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465894&numSequencia=990600&numVersao=1",
+                  "monthly_sha256": "c87bd52387b46d3310e80541078ca481e1409cf14713d01bf0faf176aa3ddbaa",
+                  "monthly_issuer_cnpj": "09346601000125",
+                  "location": "PDF physical1-2, own-company form",
+                  "conclusion": "No rounding or last-record precedence is authorized; one-share difference remains unexplained."
+                },
+                "position_date_basis": "Saldo final do formulário Em12/2025: fechamento do mês em31/12; data de referência nominal IPE01/12 e entrega09/01 preservadas na identidade documental.",
+                "role": "market_capital_position_only",
+                "numerator_changed": false
+              },
+              "reconciliation_reason": "Fato composto na mesma data: emitidas da nota anual e tesouraria do informe próprio de dezembro. O informe não comprova emitidas. A diferença de uma ação em relação à tesouraria anual não foi resolvida.",
+              "capital_record_id": "bae7875f71f13f4e05a406ec6b47b8a1f3058efa61d119c84513a3ad4c75e6c1"
+            }
+          ],
+          "conflict": true,
+          "active_record_ids": [
+            "7b464b0e8468d2d6a8ad5b793ba75249c4e63367463917f8ac45039e09a878e2",
+            "bae7875f71f13f4e05a406ec6b47b8a1f3058efa61d119c84513a3ad4c75e6c1"
+          ],
+          "superseded_record_ids": [],
+          "revision_issues": []
+        }
+      ],
+      "conflicts": [
+        {
+          "class_id": "ON",
+          "date": "2025-12-31",
+          "basis": "latest_eligible",
+          "available_dates": [
+            "2025-12-31"
+          ],
+          "records": [
+            {
+              "cnpj": "09346601000125",
+              "cvm": "021610",
+              "document_id": "154935",
+              "reference": "2025-12-31",
+              "version": "1",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": "5266500000",
+              "treasury": "231938708",
+              "precision": "exact",
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482619&numSequencia=1007325&numVersao=1",
+              "location": "PDF physical 76-77, note12a/b; exact number of shares, not monetary MIL scale",
+              "position_date": "2025-12-31",
+              "position_basis": "end_of_day",
+              "scale": "1",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "source_sha256": "17075a87648c47e200567151897e827ca5fdb1b6c5b147c1544a722731f1bc82",
+              "quantity_document": {
+                "CNPJ_Companhia": "09.346.601/0001-25",
+                "Nome_Companhia": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+                "Codigo_CVM": "21610",
+                "Data_Referencia": "2025-12-31",
+                "Categoria": "Dados Econômico-Financeiros",
+                "Tipo": "Demonstrações Financeiras Anuais Completas",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-02-26",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "021610IPE311220250163078359-43",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482619&numSequencia=1007325&numVersao=1"
+              },
+              "source_reference": "2025-12-31",
+              "capital_document_type": "IPE_ANNUAL",
+              "capital_document_id": "021610IPE311220250163078359-43",
+              "capital_document_version": "1",
+              "ingestion_mode": "documented_stage7_capital",
+              "component_sources": {
+                "issued": {
+                  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482619&numSequencia=1007325&numVersao=1",
+                  "sha256": "17075a87648c47e200567151897e827ca5fdb1b6c5b147c1544a722731f1bc82",
+                  "date": "2025-12-31"
+                },
+                "treasury": {
+                  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482619&numSequencia=1007325&numVersao=1",
+                  "sha256": "17075a87648c47e200567151897e827ca5fdb1b6c5b147c1544a722731f1bc82",
+                  "date": "2025-12-31"
+                }
+              },
+              "unit_evidence": {
+                "method": "official_annual_exact_share_note",
+                "source_document": {
+                  "CNPJ_Companhia": "09.346.601/0001-25",
+                  "Nome_Companhia": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+                  "Codigo_CVM": "21610",
+                  "Data_Referencia": "2025-12-31",
+                  "Categoria": "Dados Econômico-Financeiros",
+                  "Tipo": "Demonstrações Financeiras Anuais Completas",
+                  "Especie": "",
+                  "Assunto": "",
+                  "Data_Entrega": "2026-02-26",
+                  "Tipo_Apresentacao": "AP - Apresentação",
+                  "Protocolo_Entrega": "021610IPE311220250163078359-43",
+                  "Versao": "1",
+                  "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482619&numSequencia=1007325&numVersao=1"
+                },
+                "source_path": "docs/evidencias/etapa7/research/b3_annual_2025.pdf",
+                "source_sha256": "17075a87648c47e200567151897e827ca5fdb1b6c5b147c1544a722731f1bc82",
+                "raw_values": {
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "5266500000",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "5266500000",
+                  "QT_ACAO_ORDIN_TESOURO": "231938708",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "231938708"
+                },
+                "role": "market_capital_position_only",
+                "numerator_changed": false
+              },
+              "reconciliation_reason": "Nota anual comprova contagens exatas em unidades e corrobora o CSV; a divergência de uma ação com o informe mensal permanece registrada.",
+              "capital_record_id": "7b464b0e8468d2d6a8ad5b793ba75249c4e63367463917f8ac45039e09a878e2"
+            },
+            {
+              "cnpj": "09346601000125",
+              "cvm": "021610",
+              "document_id": "154935",
+              "reference": "2025-12-31",
+              "version": "1",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": "5266500000",
+              "treasury": "231938709",
+              "precision": "exact",
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465894&numSequencia=990600&numVersao=1",
+              "location": "PDF physical1-2, own-company form",
+              "position_date": "2025-12-31",
+              "position_basis": "month_end_closing_balance",
+              "scale": "1",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "source_sha256": "c87bd52387b46d3310e80541078ca481e1409cf14713d01bf0faf176aa3ddbaa",
+              "quantity_document": {
+                "CNPJ_Companhia": "09.346.601/0001-25",
+                "Nome_Companhia": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+                "Codigo_CVM": "21610",
+                "Data_Referencia": "2025-12-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-01-09",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "021610IPE011220250160783346-53",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465894&numSequencia=990600&numVersao=1"
+              },
+              "source_reference": "2025-12-01",
+              "capital_document_type": "IPE_OWN_SHARES_MONTHLY",
+              "capital_document_id": "021610IPE011220250160783346-53",
+              "capital_document_version": "1",
+              "ingestion_mode": "documented_stage7_capital",
+              "component_sources": {
+                "issued": {
+                  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482619&numSequencia=1007325&numVersao=1",
+                  "sha256": "17075a87648c47e200567151897e827ca5fdb1b6c5b147c1544a722731f1bc82",
+                  "date": "2025-12-31"
+                },
+                "treasury": {
+                  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465894&numSequencia=990600&numVersao=1",
+                  "sha256": "c87bd52387b46d3310e80541078ca481e1409cf14713d01bf0faf176aa3ddbaa",
+                  "date": "2025-12-31"
+                }
+              },
+              "unit_evidence": {
+                "method": "independent_component_sources_same_date",
+                "annual_issued_document": {
+                  "CNPJ_Companhia": "09.346.601/0001-25",
+                  "Nome_Companhia": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+                  "Codigo_CVM": "21610",
+                  "Data_Referencia": "2025-12-31",
+                  "Categoria": "Dados Econômico-Financeiros",
+                  "Tipo": "Demonstrações Financeiras Anuais Completas",
+                  "Especie": "",
+                  "Assunto": "",
+                  "Data_Entrega": "2026-02-26",
+                  "Tipo_Apresentacao": "AP - Apresentação",
+                  "Protocolo_Entrega": "021610IPE311220250163078359-43",
+                  "Versao": "1",
+                  "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482619&numSequencia=1007325&numVersao=1"
+                },
+                "monthly_treasury_document": {
+                  "CNPJ_Companhia": "09.346.601/0001-25",
+                  "Nome_Companhia": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+                  "Codigo_CVM": "21610",
+                  "Data_Referencia": "2025-12-01",
+                  "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                  "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+                  "Especie": "",
+                  "Assunto": "",
+                  "Data_Entrega": "2026-01-09",
+                  "Tipo_Apresentacao": "AP - Apresentação",
+                  "Protocolo_Entrega": "021610IPE011220250160783346-53",
+                  "Versao": "1",
+                  "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465894&numSequencia=990600&numVersao=1"
+                },
+                "monthly_source_path": "docs/evidencias/etapa7/research/b3_monthly_dec2025_2.pdf",
+                "monthly_source_sha256": "c87bd52387b46d3310e80541078ca481e1409cf14713d01bf0faf176aa3ddbaa",
+                "reported_movements": {
+                  "annual_treasury": "231938708",
+                  "monthly_treasury": "231938709",
+                  "difference_shares": "1",
+                  "monthly_opening": "199563972",
+                  "purchases": "32440000",
+                  "transfers_out": "65263",
+                  "calculated_monthly_final": "231938709",
+                  "monthly_reconciles": true,
+                  "latest_purchase_date": "2025-12-29",
+                  "latest_transfer_date": "2025-12-11",
+                  "monthly_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465894&numSequencia=990600&numVersao=1",
+                  "monthly_sha256": "c87bd52387b46d3310e80541078ca481e1409cf14713d01bf0faf176aa3ddbaa",
+                  "monthly_issuer_cnpj": "09346601000125",
+                  "location": "PDF physical1-2, own-company form",
+                  "conclusion": "No rounding or last-record precedence is authorized; one-share difference remains unexplained."
+                },
+                "position_date_basis": "Saldo final do formulário Em12/2025: fechamento do mês em31/12; data de referência nominal IPE01/12 e entrega09/01 preservadas na identidade documental.",
+                "role": "market_capital_position_only",
+                "numerator_changed": false
+              },
+              "reconciliation_reason": "Fato composto na mesma data: emitidas da nota anual e tesouraria do informe próprio de dezembro. O informe não comprova emitidas. A diferença de uma ação em relação à tesouraria anual não foi resolvida.",
+              "capital_record_id": "bae7875f71f13f4e05a406ec6b47b8a1f3058efa61d119c84513a3ad4c75e6c1"
+            }
+          ],
+          "conflict": true,
+          "active_record_ids": [
+            "7b464b0e8468d2d6a8ad5b793ba75249c4e63367463917f8ac45039e09a878e2",
+            "bae7875f71f13f4e05a406ec6b47b8a1f3058efa61d119c84513a3ad4c75e6c1"
+          ],
+          "superseded_record_ids": [],
+          "revision_issues": []
+        }
+      ]
+    }
+  ]
+}

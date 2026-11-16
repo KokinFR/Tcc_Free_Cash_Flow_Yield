@@ -1,0 +1,45 @@
+test_equipment_and_concession_rights_mixed_with_loans_are_not_excluded (test_accounting8.ExplicitFinancialDescriptionsTests.test_equipment_and_concession_rights_mixed_with_loans_are_not_excluded) ... 
+  test_equipment_and_concession_rights_mixed_with_loans_are_not_excluded (test_accounting8.ExplicitFinancialDescriptionsTests.test_equipment_and_concession_rights_mixed_with_loans_are_not_excluded) (description='Aquisição de equipamentos e mútuos') ... FAIL
+  test_equipment_and_concession_rights_mixed_with_loans_are_not_excluded (test_accounting8.ExplicitFinancialDescriptionsTests.test_equipment_and_concession_rights_mixed_with_loans_are_not_excluded) (description='Aquisição de direitos de concessão e mútuos') ... FAIL
+  test_equipment_and_concession_rights_mixed_with_loans_are_not_excluded (test_accounting8.ExplicitFinancialDescriptionsTests.test_equipment_and_concession_rights_mixed_with_loans_are_not_excluded) (description='Aquisição de concessões e cotas de FIDC') ... FAIL
+
+======================================================================
+FAIL: test_equipment_and_concession_rights_mixed_with_loans_are_not_excluded (test_accounting8.ExplicitFinancialDescriptionsTests.test_equipment_and_concession_rights_mixed_with_loans_are_not_excluded) (description='Aquisição de equipamentos e mútuos')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_accounting8.py", line 42, in test_equipment_and_concession_rights_mixed_with_loans_are_not_excluded
+    self.assertEqual(classify(description)[0], 'ambiguous')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'exclude' != 'ambiguous'
+- exclude
++ ambiguous
+
+
+======================================================================
+FAIL: test_equipment_and_concession_rights_mixed_with_loans_are_not_excluded (test_accounting8.ExplicitFinancialDescriptionsTests.test_equipment_and_concession_rights_mixed_with_loans_are_not_excluded) (description='Aquisição de direitos de concessão e mútuos')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_accounting8.py", line 42, in test_equipment_and_concession_rights_mixed_with_loans_are_not_excluded
+    self.assertEqual(classify(description)[0], 'ambiguous')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'exclude' != 'ambiguous'
+- exclude
++ ambiguous
+
+
+======================================================================
+FAIL: test_equipment_and_concession_rights_mixed_with_loans_are_not_excluded (test_accounting8.ExplicitFinancialDescriptionsTests.test_equipment_and_concession_rights_mixed_with_loans_are_not_excluded) (description='Aquisição de concessões e cotas de FIDC')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_accounting8.py", line 42, in test_equipment_and_concession_rights_mixed_with_loans_are_not_excluded
+    self.assertEqual(classify(description)[0], 'ambiguous')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'exclude' != 'ambiguous'
+- exclude
++ ambiguous
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.005s
+
+FAILED (failures=3)

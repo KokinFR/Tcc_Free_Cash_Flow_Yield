@@ -1,0 +1,28 @@
+test_exact_documented_position_at_quote_date_avoids_later_interval (test_stage6_dates.SessionDateTests.test_exact_documented_position_at_quote_date_avoids_later_interval) ... FAIL
+test_real_telebras_bank_position_is_used_at_the_same_quote_date (test_stage6_dates.SessionDateTests.test_real_telebras_bank_position_is_used_at_the_same_quote_date) ... FAIL
+
+======================================================================
+FAIL: test_exact_documented_position_at_quote_date_avoids_later_interval (test_stage6_dates.SessionDateTests.test_exact_documented_position_at_quote_date_avoids_later_interval)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage6_dates.py", line 83, in test_exact_documented_position_at_quote_date_avoids_later_interval
+    self.assertEqual({c['position_date'] for c in e['classes']},{'2025-12-30'})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'2025-12-31'
+Items in the second set but not the first:
+'2025-12-30'
+
+======================================================================
+FAIL: test_real_telebras_bank_position_is_used_at_the_same_quote_date (test_stage6_dates.SessionDateTests.test_real_telebras_bank_position_is_used_at_the_same_quote_date)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage6_dates.py", line 90, in test_real_telebras_bank_position_is_used_at_the_same_quote_date
+    self.assertTrue(r['checks']['events'])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.002s
+
+FAILED (failures=2)

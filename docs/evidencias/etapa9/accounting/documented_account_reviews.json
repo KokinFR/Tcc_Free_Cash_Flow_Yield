@@ -1,0 +1,434 @@
+[
+  {
+    "cnpj": "51466860000156",
+    "cvm": "020516",
+    "document_id": "157941",
+    "reference": "2026-03-31",
+    "version": "1",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.03": {
+        "decision": "include",
+        "description": "Adições ao ativo (plantio e tratos)",
+        "raw_value": "-1411892.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "reason": "A DFC anual consolidada declara separadamente o desembolso de plantio e tratos de 1.411.892 MIL. A nota 7 explica que os tratos aumentam produtividade e vida útil da lavoura imobilizada; não são compra de títulos ou apropriação de valor justo. Usa-se o caixa declarado, não adições patrimoniais. A aquisição Nova Egito é outra linha de caixa (6.02.09), mantida separada. Não se presume que rollforward patrimonial e pagamentos coincidam.",
+        "source": "https://ri.saomartinho.com.br/Download.aspx?Arquivo=paPTq6vp7Lk6GQe4qrmPbA==",
+        "location": "PDF RI físico 13, DFC consolidada; 28, nota 7; 30 e 40, rollforwards que identificam Nova Egito separadamente",
+        "source_file": "docs/evidencias/etapa7/research/saomartinho_financial_4t26.pdf",
+        "source_sha256": "4d8e471fc077b387fb8cea7e75df5a74f34089d44675d3703575a4895b7dbc93",
+        "supporting_sources": [
+          {
+            "file": "docs/evidencias/etapa7/research/saomartinho_financial_4t26.pdf",
+            "sha256": "4d8e471fc077b387fb8cea7e75df5a74f34089d44675d3703575a4895b7dbc93",
+            "url": "https://ri.saomartinho.com.br/Download.aspx?Arquivo=paPTq6vp7Lk6GQe4qrmPbA==",
+            "pages": [
+              9,
+              13,
+              16,
+              17,
+              28,
+              30,
+              39,
+              40,
+              42,
+              44
+            ]
+          }
+        ],
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "qualquer alteração de companhia, documento, versão, exercício, escopo, descrição, valor, moeda ou unidade"
+      },
+      "6.02.09": {
+        "decision": "components",
+        "description": "Aquisição de ativos Nova Egito",
+        "raw_value": "-175966.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "reason": "O caixa declarado em 6.02.09, 175.966 MIL, concilia exatamente com 67.864 de cana em pé (ativo biológico circulante), 94.655 de lavoura/planta portadora (imobilizado) e 13.447 de direitos contratuais (intangível). A política inclui apenas os dois componentes de longo prazo, sem classificar a compra corrente como CAPEX. A nota 1 trata aquisição de ativos, não compra genérica de participações. Os 155.061 MIL de novos direitos de uso e passivo IFRS16 estão fora dessa soma e não entram como caixa.",
+        "source": "https://ri.saomartinho.com.br/Download.aspx?Arquivo=paPTq6vp7Lk6GQe4qrmPbA==",
+        "location": "PDF RI físicos 9, 13, 16–17, 28, 30, 40, 42, 44",
+        "source_file": "docs/evidencias/etapa7/research/saomartinho_financial_4t26.pdf",
+        "source_sha256": "4d8e471fc077b387fb8cea7e75df5a74f34089d44675d3703575a4895b7dbc93",
+        "supporting_sources": [
+          {
+            "file": "docs/evidencias/etapa7/research/saomartinho_financial_4t26.pdf",
+            "sha256": "4d8e471fc077b387fb8cea7e75df5a74f34089d44675d3703575a4895b7dbc93",
+            "url": "https://ri.saomartinho.com.br/Download.aspx?Arquivo=paPTq6vp7Lk6GQe4qrmPbA==",
+            "pages": [
+              9,
+              13,
+              16,
+              17,
+              28,
+              30,
+              39,
+              40,
+              42,
+              44
+            ]
+          }
+        ],
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "qualquer alteração de companhia, documento, versão, exercício, escopo, descrição, valor, moeda ou unidade",
+        "policy": "operating_cash_assets_v1",
+        "source_outflow_sign": "negative",
+        "binding": {
+          "cnpj": "51466860000156",
+          "cvm": "020516",
+          "document_id": "157941",
+          "reference": "2026-03-31",
+          "version": "1",
+          "statement": "DFC_MI_con",
+          "period_start": "2025-04-01",
+          "period_end": "2026-03-31"
+        },
+        "source_document": {
+          "annual": true,
+          "scope": "consolidated",
+          "cnpj": "51466860000156",
+          "cvm": "020516",
+          "period_start": "2025-04-01",
+          "period_end": "2026-03-31",
+          "scale": "MIL",
+          "currency": "REAL"
+        },
+        "components": [
+          {
+            "id": "nova_egito_cane_crop",
+            "description": "Cana em pé adquirida da Nova Egito, produto agrícola para colheita",
+            "raw_value": "-67864",
+            "scale": "MIL",
+            "currency": "REAL",
+            "decision": "exclude",
+            "nature": "inventory_or_consumable_biological_asset",
+            "cash_effect": "cash_outflow",
+            "reason": "Ativo biológico circulante, distinto da planta portadora; fora do CAPEX operacional de longo prazo. O desembolso continua explícito na memória.",
+            "location": "PDF RI físicos 9 (balanço circulante), 28 (nota 7: produto agrícola/cana em pé) e 30 (nota 7: 67.864 Nova Egito)"
+          },
+          {
+            "id": "nova_egito_bearer_plants",
+            "description": "Lavoura de cana-de-açúcar / plantas portadoras adquiridas da Nova Egito",
+            "raw_value": "-94655",
+            "scale": "MIL",
+            "currency": "REAL",
+            "decision": "include",
+            "nature": "property_plant_equipment",
+            "cash_effect": "cash_outflow",
+            "reason": "Parcela da contraprestação atribuída à lavoura imobilizada; valor expresso da nota 11, sem rateio ou resíduo.",
+            "location": "PDF RI físico 40, nota 11, coluna lavoura e nota (i) de 94.655 Nova Egito; total de caixa no físico 13"
+          },
+          {
+            "id": "nova_egito_contract_rights",
+            "description": "Direitos sobre contratos de parceria agrícola e fornecimento de cana",
+            "raw_value": "-13447",
+            "scale": "MIL",
+            "currency": "REAL",
+            "decision": "include",
+            "nature": "intangible",
+            "cash_effect": "cash_outflow",
+            "reason": "Direitos contratuais de vida útil definida; valor expresso da aquisição Nova Egito, somando ao preço de caixa sem adicionar o direito de uso não caixa.",
+            "location": "PDF RI físico 42, nota 12 (ii), valor 13.447 Nova Egito; total de caixa no físico 13"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "cnpj": "62002886000160",
+    "cvm": "009415",
+    "document_id": "155795",
+    "reference": "2025-12-31",
+    "version": "1",
+    "statement": "DFC_MI_ind",
+    "accounts": {
+      "6.02.02": {
+        "decision": "include",
+        "description": "Intangível imóvel arrendado",
+        "raw_value": "-15.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "reason": "Apesar do rótulo estruturado Intangível imóvel arrendado, a DFC anual apresenta 15 MIL de aquisição/baixa de intangível e a nota 10 identifica adição de software de 15 MIL, sem baixa de software. As adições do arrendamento são 51 MIL e estão em linha patrimonial distinta; o pagamento do passivo está em financiamento. Inclui-se somente o software comprovado, uma vez.",
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155795",
+        "location": "PDF físico 24, DFC; 36, nota 10: software adição 15 e baixas zero; 39, nota 14: arrendamento separado",
+        "source_file": "docs/evidencias/etapa9/accounting/sources/62002886000160_155795_v1_78a12cfc0bde_member0.pdf",
+        "source_sha256": "ed012cefb7de10e1ca463d151501cf70343886f15c08b93ef26c4e36cd087045",
+        "supporting_sources": [
+          {
+            "file": "docs/evidencias/etapa9/accounting/sources/62002886000160_155795_v1_78a12cfc0bde_member0.pdf",
+            "sha256": "ed012cefb7de10e1ca463d151501cf70343886f15c08b93ef26c4e36cd087045",
+            "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155795",
+            "pages": [
+              8,
+              9,
+              24,
+              36,
+              39
+            ],
+            "package_path": "docs/evidencias/etapa9/accounting/sources/62002886000160_155795_v1_78a12cfc0bde.zip",
+            "package_sha256": "78a12cfc0bded44452c9a2a683daa90c5ecc0d205a7ca45d5477540c17b52a13"
+          }
+        ],
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "qualquer alteração de companhia, documento, versão, exercício, escopo, descrição, valor, moeda ou unidade"
+      }
+    }
+  },
+  {
+    "cnpj": "67010660000124",
+    "cvm": "020451",
+    "document_id": "155472",
+    "reference": "2025-12-31",
+    "version": "1",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.03": {
+        "decision": "exclude",
+        "description": "Redução de investimentos",
+        "raw_value": "4248.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "reason": "A redução de investimentos de 4.248 MIL corresponde à redução/distribuição de lucros da controlada em conjunto Sistema Fácil, Incorporadora Imobiliária Goiânia I SPE, na movimentação dos investimentos do consolidado. É fluxo societário recebido, não aquisição de ativo operacional. A rubrica mista de imobilizado e arrendamento financeiro permanece pendente de abertura própria.",
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155472",
+        "location": "PDF físico 25, DFC consolidada; 63, nota 8: controladas em conjunto/coligadas, redução/distribuição de lucros 4.248",
+        "source_file": "docs/evidencias/etapa9/accounting/sources/67010660000124_155472_v1_c1ba26c7f85d_member0.pdf",
+        "source_sha256": "020b76488181b8388494e223fda0bf55e5720283c86e9f31e9f905efd72e59f2",
+        "supporting_sources": [
+          {
+            "file": "docs/evidencias/etapa9/accounting/sources/67010660000124_155472_v1_c1ba26c7f85d_member0.pdf",
+            "sha256": "020b76488181b8388494e223fda0bf55e5720283c86e9f31e9f905efd72e59f2",
+            "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155472",
+            "pages": [
+              25,
+              61,
+              62,
+              63
+            ],
+            "package_path": "docs/evidencias/etapa9/accounting/sources/67010660000124_155472_v1_c1ba26c7f85d.zip",
+            "package_sha256": "c1ba26c7f85dd3e09f7de7fa0183b32f1c4d0aa16bfa86ff136b0a0272ed2845"
+          }
+        ],
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "qualquer alteração de companhia, documento, versão, exercício, escopo, descrição, valor, moeda ou unidade"
+      }
+    }
+  },
+  {
+    "cnpj": "28127603000178",
+    "cvm": "001155",
+    "document_id": "158790",
+    "reference": "2025-12-31",
+    "version": "2",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.01": {
+        "decision": "exclude",
+        "description": "Aquisição de instrumento de dívida e patrimônio - VJORA",
+        "raw_value": "-14594865.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "reason": "A DFC consolidada anual em IFRS explicita que estes são aquisições, alienações ou resgates de ativos financeiros (instrumentos de dívida e patrimônio), mensurados por VJR, VJORA ou custo amortizado. Não são compras de bens operacionais; preservam-se sinal e valor da DFP. A descrição ambígua do quadro estruturado é esclarecida pela DFC completa do mesmo pacote.",
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=158790",
+        "location": "PDF físico 125, DFC IFRS consolidada 2025, linhas de ativos financeiros; físico 23, quadro estruturado correspondente",
+        "source_file": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42_member0.pdf",
+        "source_sha256": "7d47d34f1e3993948c919a757c873a835732d33c579d14d71422da5b804c5adb",
+        "supporting_sources": [
+          {
+            "file": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42_member0.pdf",
+            "sha256": "7d47d34f1e3993948c919a757c873a835732d33c579d14d71422da5b804c5adb",
+            "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=158790",
+            "pages": [
+              23,
+              125,
+              174
+            ],
+            "package_path": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42.zip",
+            "package_sha256": "b44abbd95e42da0903ffed08a5f8cf36cb1c4cd483eeb45af02723a761352e0a"
+          }
+        ],
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "qualquer alteração de companhia, documento, versão, exercício, escopo, descrição, valor, moeda ou unidade"
+      },
+      "6.02.02": {
+        "decision": "exclude",
+        "description": "Aquisição de instrumento de dívida e patrimônio - VJR",
+        "raw_value": "14980873.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "reason": "A DFC consolidada anual em IFRS explicita que estes são aquisições, alienações ou resgates de ativos financeiros (instrumentos de dívida e patrimônio), mensurados por VJR, VJORA ou custo amortizado. Não são compras de bens operacionais; preservam-se sinal e valor da DFP. A descrição ambígua do quadro estruturado é esclarecida pela DFC completa do mesmo pacote.",
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=158790",
+        "location": "PDF físico 125, DFC IFRS consolidada 2025, linhas de ativos financeiros; físico 23, quadro estruturado correspondente",
+        "source_file": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42_member0.pdf",
+        "source_sha256": "7d47d34f1e3993948c919a757c873a835732d33c579d14d71422da5b804c5adb",
+        "supporting_sources": [
+          {
+            "file": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42_member0.pdf",
+            "sha256": "7d47d34f1e3993948c919a757c873a835732d33c579d14d71422da5b804c5adb",
+            "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=158790",
+            "pages": [
+              23,
+              125,
+              174
+            ],
+            "package_path": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42.zip",
+            "package_sha256": "b44abbd95e42da0903ffed08a5f8cf36cb1c4cd483eeb45af02723a761352e0a"
+          }
+        ],
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "qualquer alteração de companhia, documento, versão, exercício, escopo, descrição, valor, moeda ou unidade"
+      },
+      "6.02.03": {
+        "decision": "exclude",
+        "description": "Aquisição de instrumento de dívida e patrimônio - Custo amortizado",
+        "raw_value": "-429787.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "reason": "A DFC consolidada anual em IFRS explicita que estes são aquisições, alienações ou resgates de ativos financeiros (instrumentos de dívida e patrimônio), mensurados por VJR, VJORA ou custo amortizado. Não são compras de bens operacionais; preservam-se sinal e valor da DFP. A descrição ambígua do quadro estruturado é esclarecida pela DFC completa do mesmo pacote.",
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=158790",
+        "location": "PDF físico 125, DFC IFRS consolidada 2025, linhas de ativos financeiros; físico 23, quadro estruturado correspondente",
+        "source_file": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42_member0.pdf",
+        "source_sha256": "7d47d34f1e3993948c919a757c873a835732d33c579d14d71422da5b804c5adb",
+        "supporting_sources": [
+          {
+            "file": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42_member0.pdf",
+            "sha256": "7d47d34f1e3993948c919a757c873a835732d33c579d14d71422da5b804c5adb",
+            "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=158790",
+            "pages": [
+              23,
+              125,
+              174
+            ],
+            "package_path": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42.zip",
+            "package_sha256": "b44abbd95e42da0903ffed08a5f8cf36cb1c4cd483eeb45af02723a761352e0a"
+          }
+        ],
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "qualquer alteração de companhia, documento, versão, exercício, escopo, descrição, valor, moeda ou unidade"
+      },
+      "6.02.04": {
+        "decision": "exclude",
+        "description": "Venc./Amort. de instrumento de dividas - Custo Amortizado",
+        "raw_value": "1987678.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "reason": "A DFC consolidada anual em IFRS explicita que estes são aquisições, alienações ou resgates de ativos financeiros (instrumentos de dívida e patrimônio), mensurados por VJR, VJORA ou custo amortizado. Não são compras de bens operacionais; preservam-se sinal e valor da DFP. A descrição ambígua do quadro estruturado é esclarecida pela DFC completa do mesmo pacote.",
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=158790",
+        "location": "PDF físico 125, DFC IFRS consolidada 2025, linhas de ativos financeiros; físico 23, quadro estruturado correspondente",
+        "source_file": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42_member0.pdf",
+        "source_sha256": "7d47d34f1e3993948c919a757c873a835732d33c579d14d71422da5b804c5adb",
+        "supporting_sources": [
+          {
+            "file": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42_member0.pdf",
+            "sha256": "7d47d34f1e3993948c919a757c873a835732d33c579d14d71422da5b804c5adb",
+            "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=158790",
+            "pages": [
+              23,
+              125,
+              174
+            ],
+            "package_path": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42.zip",
+            "package_sha256": "b44abbd95e42da0903ffed08a5f8cf36cb1c4cd483eeb45af02723a761352e0a"
+          }
+        ],
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "qualquer alteração de companhia, documento, versão, exercício, escopo, descrição, valor, moeda ou unidade"
+      },
+      "6.02.14": {
+        "decision": "exclude",
+        "description": "Aquisição de instrumento de divida e patrimonio - VJR",
+        "raw_value": "7267.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "reason": "A DFC consolidada anual em IFRS explicita que estes são aquisições, alienações ou resgates de ativos financeiros (instrumentos de dívida e patrimônio), mensurados por VJR, VJORA ou custo amortizado. Não são compras de bens operacionais; preservam-se sinal e valor da DFP. A descrição ambígua do quadro estruturado é esclarecida pela DFC completa do mesmo pacote.",
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=158790",
+        "location": "PDF físico 125, DFC IFRS consolidada 2025, linhas de ativos financeiros; físico 23, quadro estruturado correspondente",
+        "source_file": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42_member0.pdf",
+        "source_sha256": "7d47d34f1e3993948c919a757c873a835732d33c579d14d71422da5b804c5adb",
+        "supporting_sources": [
+          {
+            "file": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42_member0.pdf",
+            "sha256": "7d47d34f1e3993948c919a757c873a835732d33c579d14d71422da5b804c5adb",
+            "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=158790",
+            "pages": [
+              23,
+              125,
+              174
+            ],
+            "package_path": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42.zip",
+            "package_sha256": "b44abbd95e42da0903ffed08a5f8cf36cb1c4cd483eeb45af02723a761352e0a"
+          }
+        ],
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "qualquer alteração de companhia, documento, versão, exercício, escopo, descrição, valor, moeda ou unidade"
+      },
+      "6.02.11": {
+        "decision": "exclude",
+        "description": "Aquisição de Ativos de Arrendamento",
+        "raw_value": "-50151.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "reason": "A nota 15 separa o imobilizado de arrendamento dos bens próprios e o identifica como contratos de aluguel, com reconhecimento de direito de uso. A rubrica não é aquisição mista de bens próprios e leasing. Mantém-se fora da medida principal conforme política de arrendamento, por prova documental, e não pela ocorrência isolada da palavra.",
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=158790",
+        "location": "PDF físico 125, DFC; 174, nota 15, coluna Imobilizado de Arrendamento e nota (*)",
+        "source_file": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42_member0.pdf",
+        "source_sha256": "7d47d34f1e3993948c919a757c873a835732d33c579d14d71422da5b804c5adb",
+        "supporting_sources": [
+          {
+            "file": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42_member0.pdf",
+            "sha256": "7d47d34f1e3993948c919a757c873a835732d33c579d14d71422da5b804c5adb",
+            "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=158790",
+            "pages": [
+              23,
+              125,
+              174
+            ],
+            "package_path": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42.zip",
+            "package_sha256": "b44abbd95e42da0903ffed08a5f8cf36cb1c4cd483eeb45af02723a761352e0a"
+          }
+        ],
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "qualquer alteração de companhia, documento, versão, exercício, escopo, descrição, valor, moeda ou unidade"
+      },
+      "6.02.12": {
+        "decision": "exclude",
+        "description": "Baixa de Ativos de Arrendamento",
+        "raw_value": "-2712.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "reason": "A nota 15 separa o imobilizado de arrendamento dos bens próprios e o identifica como contratos de aluguel, com reconhecimento de direito de uso. A rubrica não é aquisição mista de bens próprios e leasing. Mantém-se fora da medida principal conforme política de arrendamento, por prova documental, e não pela ocorrência isolada da palavra.",
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=158790",
+        "location": "PDF físico 125, DFC; 174, nota 15, coluna Imobilizado de Arrendamento e nota (*)",
+        "source_file": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42_member0.pdf",
+        "source_sha256": "7d47d34f1e3993948c919a757c873a835732d33c579d14d71422da5b804c5adb",
+        "supporting_sources": [
+          {
+            "file": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42_member0.pdf",
+            "sha256": "7d47d34f1e3993948c919a757c873a835732d33c579d14d71422da5b804c5adb",
+            "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=158790",
+            "pages": [
+              23,
+              125,
+              174
+            ],
+            "package_path": "docs/evidencias/etapa9/accounting/sources/28127603000178_158790_v2_b44abbd95e42.zip",
+            "package_sha256": "b44abbd95e42da0903ffed08a5f8cf36cb1c4cd483eeb45af02723a761352e0a"
+          }
+        ],
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "qualquer alteração de companhia, documento, versão, exercício, escopo, descrição, valor, moeda ou unidade"
+      }
+    }
+  }
+]

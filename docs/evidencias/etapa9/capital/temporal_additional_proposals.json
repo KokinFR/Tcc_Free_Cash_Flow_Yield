@@ -1,0 +1,183 @@
+{
+  "events": [
+    {
+      "cnpj": "04821041000108",
+      "cvm": "020613",
+      "document_id": "155550",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "ticker": "FRIO3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155550&numVersao=1&numProtocolo=020613DFP311220250100155550-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "source_sha256": "daa29ba72b94285b4b4f73d5ff91df45d721af3558f1113e5b74f306ef95148f",
+      "location": "Anual completa, páginas físicas 3, 7, 12, 13, 14, 27, 28, 72, 92, 93, 94, 109; complementos individualizados.",
+      "reason": "A nota22 e o quadro em unidades reconciliam6.286.293+96.084=6.382.377ON integralizadas. A ata975329v1 de19/11/2025 contém boletim de subscrição (p3) que declara todas96.084 subscritas naquela data e integralizadas à vista em dinheiro, e não apenas autorização futura. A nota do plano confirma exercício integral, saldo de opções0. A DMPL individual completa registra somente esse aumento7.123MIL e1.403MIL de transação entre acionistas de investida; a nota12p72 vincula os1.403MIL à MetalfrioTurquia. A CFF individual fecha345.188−289.046−12.736−61.820+7.123−7.755−3.370=−22.416MIL, sem fluxo próprio residual. Quadro exato declara próprias0 e quadro acionário complementar confirma tesouraria ausente.",
+      "documentary_judgment": "A cronologia de emissão/pagamento decorre do boletim contemporâneo assinado, não da data de aprovação isolada nem do aviso975413 que usa futuro. A única alteração anual de emitidas é anterior ao intervalo30–31/12. A representação anual integral de DMPL, plano exercido e financiamento permite excluir outro movimento de próprias nesse intervalo com o quadro exato. A linha consolidada intitulada ações em tesouraria não é aplicada à emissora:1.403MIL são da investidaTurquia e1.224MIL são participação de não controladores; a DFC classifica2.627MIL como transações entre acionistas de investidas.",
+      "scope_limitation": "A composição acionária complementar p109 é expressamente informação não revisada; ela é corroboração e não o fundamento exclusivo. EscalaMIL vale para valores monetários;6.382.377 e96.084 são quantidades expressas em unidades. Revisão limitada aON/FRIO3 e30–31/12/2025.",
+      "supporting_sources": [
+        {
+          "file": "docs/evidencias/etapa9/coverage/pdf/04821041000108_155550_v1.pdf",
+          "sha256": "daa29ba72b94285b4b4f73d5ff91df45d721af3558f1113e5b74f306ef95148f",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155550&numVersao=1&numProtocolo=020613DFP311220250100155550-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "pages": [
+            3,
+            7,
+            12,
+            13,
+            14,
+            27,
+            28,
+            72,
+            92,
+            93,
+            94,
+            109
+          ],
+          "role": "complete_primary_annual_with_selected_document_binding"
+        },
+        {
+          "file": "docs/evidencias/etapa9/capital/sources/04821041000108_975329_v1_22e769d7fb90.pdf",
+          "sha256": "22e769d7fb9075a05b36627f151c3da9789ac1f8aa2c90d5b4d3854e05a67959",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1450617&numSequencia=975329&numVersao=1",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "source_document": {
+            "cnpj": "04821041000108",
+            "index_archive": "docs/evidencias/etapa8/accounting/extra_events/ipe_cia_aberta_2025.zip",
+            "CNPJ_Companhia": "04.821.041/0001-08",
+            "Nome_Companhia": "METALFRIO SOLUTIONS S/A",
+            "Codigo_CVM": "20613",
+            "Data_Referencia": "2025-11-19",
+            "Categoria": "Reunião da Administração",
+            "Tipo": "Conselho de Administração",
+            "Especie": "Ata",
+            "Assunto": "(i) o aumento do capital social da Companhia, dentro do limite do capital autorizado, em decorrência do exercício de opção de compra de ações outorgadas||(ii) a celebração de \"Instrumento Particular de Mútuo com Garantia\" pela Companhia ao Sr. Luiz Eduardo Moreira Caio, Diretor Presidente e de Relações com Investidores da Companhia||(iii) a ratificação dos atos que a Diretoria da Companhia já tenha praticado em relação ao Mútuo||(iv) a autorização para que a Diretoria da Companhia pratique todos os atos necessários à execução das deliberações tomadas nesta reunião",
+            "Data_Entrega": "2025-11-27",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "020613IPE191120250199915316-09",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1450617&numSequencia=975329&numVersao=1"
+          }
+        }
+      ],
+      "expected_position": {
+        "position_date": "2025-12-31",
+        "issued": 6382377,
+        "treasury": 0
+      },
+      "reviewed_at": "2026-11-15T05:59:39.036733+00:00",
+      "method": "complete_documentary_reconciliation_scoped_to_actual_class_interval"
+    },
+    {
+      "cnpj": "08467115000100",
+      "cvm": "020648",
+      "document_id": "155697",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "ON",
+      "ticker": "CEED3",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155697&numVersao=1&numProtocolo=020648DFP311220250100155697-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "source_sha256": "20faa479b299d848871200cbf17b408b176d9a00f8599e026e321c7d7edbcc72",
+      "location": "Anual completa, páginas físicas 2, 8, 10, 11, 12, 13, 94, 95, 96; complementos individualizados.",
+      "reason": "A nota20p94 identifica capital subscrito e integralizado por68.090.916ON e164.014PN, distinguindo capital autorizado, e declara não ter havido outras transações envolvendo açõesON ou potenciais entre os balanços2025/2024. A DMPL integral2025 não tem alteração de capital nem aquisição/entrega de próprias:295MIL são241MIL do plano de opções sem exercício e54MIL do matching sem entrega, conforme nota21. A CFF fecha723.762−426.672+3.680.362−1.600.000−1.367=2.376.085MIL, sem movimento financeiro próprio. O quadro primário em unidades declara próprias0 em ambas as classes.",
+      "documentary_judgment": "O conjunto anual integral cobre as duas classes no intervalo30–31/12: capital/quadros exatos, representação completa de mutações, ausência explícita de outras operaçõesON, e explicação dos únicos lançamentos de remuneração. As opções mantêm112.500 no início/fim sem exercício; matching outorgado8.201 permanece integralmente pendente. Phantom refere-se a açõesEquatorial e é explicitamente passivo liquidável em caixa, não novas açõesCEEE-D. Não se converte despesa de remuneração em entrega nem se aplica operação da controladora à controlada.",
+      "scope_limitation": "O informe990479 foi consultado mas seu corpo pertence aEletrobras/AXIA e suas participações, não ao livro de própriasCEEE-D, e por isso não sustenta esta revisão. A afirmação explícita de ausência de operaçõesON não é extrapolada sozinha àPN: a coberturaPN vem de toda aDMPL/CFF, composição integral de capital e nota dos planos sem entrega. Não é liberação por igualdade de pontas ou tesouraria0 isoladas.",
+      "supporting_sources": [
+        {
+          "file": "docs/evidencias/etapa9/coverage/pdf/08467115000100_155697_v1.pdf",
+          "sha256": "20faa479b299d848871200cbf17b408b176d9a00f8599e026e321c7d7edbcc72",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155697&numVersao=1&numProtocolo=020648DFP311220250100155697-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "pages": [
+            2,
+            8,
+            10,
+            11,
+            12,
+            13,
+            94,
+            95,
+            96
+          ],
+          "role": "complete_primary_annual_with_selected_document_binding"
+        }
+      ],
+      "expected_position": {
+        "position_date": "2025-12-31",
+        "issued": 68090916,
+        "treasury": 0
+      },
+      "reviewed_at": "2026-11-15T05:59:39.036758+00:00",
+      "method": "complete_documentary_reconciliation_scoped_to_actual_class_interval"
+    },
+    {
+      "cnpj": "08467115000100",
+      "cvm": "020648",
+      "document_id": "155697",
+      "reference": "2025-12-31",
+      "version": "1",
+      "class_id": "PN",
+      "ticker": "CEED4",
+      "from_date": "2025-12-30",
+      "to_date": "2025-12-31",
+      "status": "verified",
+      "evidence_kind": "capital_invariance",
+      "quantities": [
+        "issued",
+        "treasury"
+      ],
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155697&numVersao=1&numProtocolo=020648DFP311220250100155697-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "source_sha256": "20faa479b299d848871200cbf17b408b176d9a00f8599e026e321c7d7edbcc72",
+      "location": "Anual completa, páginas físicas 2, 8, 10, 11, 12, 13, 94, 95, 96; complementos individualizados.",
+      "reason": "A nota20p94 identifica capital subscrito e integralizado por68.090.916ON e164.014PN, distinguindo capital autorizado, e declara não ter havido outras transações envolvendo açõesON ou potenciais entre os balanços2025/2024. A DMPL integral2025 não tem alteração de capital nem aquisição/entrega de próprias:295MIL são241MIL do plano de opções sem exercício e54MIL do matching sem entrega, conforme nota21. A CFF fecha723.762−426.672+3.680.362−1.600.000−1.367=2.376.085MIL, sem movimento financeiro próprio. O quadro primário em unidades declara próprias0 em ambas as classes.",
+      "documentary_judgment": "O conjunto anual integral cobre as duas classes no intervalo30–31/12: capital/quadros exatos, representação completa de mutações, ausência explícita de outras operaçõesON, e explicação dos únicos lançamentos de remuneração. As opções mantêm112.500 no início/fim sem exercício; matching outorgado8.201 permanece integralmente pendente. Phantom refere-se a açõesEquatorial e é explicitamente passivo liquidável em caixa, não novas açõesCEEE-D. Não se converte despesa de remuneração em entrega nem se aplica operação da controladora à controlada.",
+      "scope_limitation": "O informe990479 foi consultado mas seu corpo pertence aEletrobras/AXIA e suas participações, não ao livro de própriasCEEE-D, e por isso não sustenta esta revisão. A afirmação explícita de ausência de operaçõesON não é extrapolada sozinha àPN: a coberturaPN vem de toda aDMPL/CFF, composição integral de capital e nota dos planos sem entrega. Não é liberação por igualdade de pontas ou tesouraria0 isoladas.",
+      "supporting_sources": [
+        {
+          "file": "docs/evidencias/etapa9/coverage/pdf/08467115000100_155697_v1.pdf",
+          "sha256": "20faa479b299d848871200cbf17b408b176d9a00f8599e026e321c7d7edbcc72",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155697&numVersao=1&numProtocolo=020648DFP311220250100155697-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "pages": [
+            2,
+            8,
+            10,
+            11,
+            12,
+            13,
+            94,
+            95,
+            96
+          ],
+          "role": "complete_primary_annual_with_selected_document_binding"
+        }
+      ],
+      "expected_position": {
+        "position_date": "2025-12-31",
+        "issued": 164014,
+        "treasury": 0
+      },
+      "reviewed_at": "2026-11-15T05:59:39.036768+00:00",
+      "method": "complete_documentary_reconciliation_scoped_to_actual_class_interval"
+    }
+  ],
+  "baseline_run": "20261115T012614_c081c348",
+  "active_records_modified": false
+}

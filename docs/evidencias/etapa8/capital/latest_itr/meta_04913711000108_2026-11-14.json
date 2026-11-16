@@ -1,0 +1,76 @@
+{
+  "cnpj": "04913711000108",
+  "name": "BCO ESTADO DO PARA S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "04913711000108",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "BCO ESTADO DO PARA S.A.",
+    "CD_CVM": "001171",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155558",
+    "DT_RECEB": "2026-03-20",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155558",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "001171"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "requested_date": "2026-11-14",
+  "collected_at": "2026-11-15T02:19:39.817004+00:00",
+  "role": "market_capital_position_only",
+  "numerator_changed": false,
+  "temporal_transport_proven": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMTE3MSIsImxhbmd1YWdlIjoicHQtYnIiLCJzdGF0dXMiOnRydWUsInllYXIiOiIyMDI2IiwidHlwZVJlcG9ydCI6IjMifQ==",
+    "file": "docs/evidencias/etapa8/capital/latest_itr/index_04913711000108_2026-11-14.json",
+    "sha256": "6245609f4f1594510d268db43a1f1f17372063063f48e5db524d3a4a3cb046bf"
+  },
+  "expected": {
+    "cnpj": "04913711000108",
+    "cvm": "001171",
+    "document_id": "162611",
+    "type": "ITR",
+    "reference": "2026-09-30",
+    "version": "1"
+  },
+  "filing": {
+    "company": {
+      "codeCVM": "001171",
+      "companyName": "BCO ESTADO DO PARA S.A.",
+      "tradingName": "BANPARA"
+    },
+    "dateReference": "30/09/2026",
+    "delivery": "Apresentação",
+    "deliveryDate": "13/11/2026 18:32:45",
+    "status": "Ativo",
+    "category": "ITR-Informações Trimestrais",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=162611",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162611&numVersao=1&numProtocolo=001171ITR300920260100162611-78&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-11-13T18:32:45",
+    "dateTimeReference": "2026-09-30T00:00:00",
+    "tradingName": "BCO ESTADO DO PARA S.A."
+  },
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162611&numVersao=1&numProtocolo=001171ITR300920260100162611-78&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+  "path": "docs/evidencias/etapa8/capital/latest_itr/itr_04913711000108_162611_v1_175e1e52aefa.zip",
+  "sha256": "175e1e52aefa8573a1a7fd2c4575cb946d1c301c6964d9d29d288351b3d70fe8",
+  "bytes": 8259165,
+  "http_status": 200,
+  "members": [
+    "001171ITR30-09-2026v1.xml",
+    "162611_001171_14112026231949.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraITR.xml"
+  ],
+  "status": "package_obtained"
+}

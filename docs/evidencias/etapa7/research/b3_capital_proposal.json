@@ -1,0 +1,108 @@
+{
+  "cnpj": "09346601000125",
+  "cvm": "021610",
+  "document_id": "154935",
+  "reference": "2025-12-31",
+  "version": "1",
+  "proposal_status": "annual_point_sufficient_monthly_treasury_conflict_unresolved",
+  "all_classes_verified": true,
+  "capital_scale": 1,
+  "capital_scale_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482619&numSequencia=1007325&numVersao=1",
+  "classes_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482619&numSequencia=1007325&numVersao=1",
+  "capital_position": {
+    "position_date": "2025-12-31",
+    "position_basis": "end_of_day",
+    "precision": "exact",
+    "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482619&numSequencia=1007325&numVersao=1",
+    "source_sha256": "17075a87648c47e200567151897e827ca5fdb1b6c5b147c1544a722731f1bc82",
+    "quantity_document": {
+      "CNPJ_Companhia": "09.346.601/0001-25",
+      "Nome_Companhia": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+      "Codigo_CVM": "21610",
+      "Data_Referencia": "2025-12-31",
+      "Categoria": "Dados Econômico-Financeiros",
+      "Tipo": "Demonstrações Financeiras Anuais Completas",
+      "Especie": "",
+      "Assunto": "",
+      "Data_Entrega": "2026-02-26",
+      "Tipo_Apresentacao": "AP - Apresentação",
+      "Protocolo_Entrega": "021610IPE311220250163078359-43",
+      "Versao": "1",
+      "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482619&numSequencia=1007325&numVersao=1"
+    },
+    "class_id": "ON",
+    "kind": "ON",
+    "issued": "5266500000",
+    "treasury": "231938708",
+    "outstanding": "5034561292",
+    "location": "PDF physical 76-77, note12a/b; exact number of shares, not monetary MIL scale",
+    "dfp_raw_values": {
+      "QT_ACAO_ORDIN_CAP_INTEGR": "5266500000",
+      "QT_ACAO_PREF_CAP_INTEGR": "0",
+      "QT_ACAO_TOTAL_CAP_INTEGR": "5266500000",
+      "QT_ACAO_ORDIN_TESOURO": "231938708",
+      "QT_ACAO_PREF_TESOURO": "0",
+      "QT_ACAO_TOTAL_TESOURO": "231938708"
+    }
+  },
+  "annual_issued_movements": {
+    "opening_date": "2024-12-31",
+    "opening": "5426500000",
+    "reported_movements": [
+      {
+        "reported_date": "2025-02-20",
+        "kind": "cancellation_of_treasury_shares",
+        "quantity": "160000000",
+        "effective_date": null,
+        "date_basis": "Dated annual capital movement table; no substitution from a program approval date."
+      }
+    ],
+    "closing_date": "2025-12-31",
+    "closing": "5266500000",
+    "reconciles": true,
+    "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482619&numSequencia=1007325&numVersao=1",
+    "location": "PDF physical76 note12a",
+    "candidate_component_proof": {
+      "component": "issued",
+      "class_id": "ON",
+      "start": "2025-12-30",
+      "end": "2025-12-31",
+      "basis": "Annual movement table reports all issued-share changes and final count; no year-end movement listed."
+    }
+  },
+  "treasury_conflict": {
+    "annual_treasury": "231938708",
+    "monthly_treasury": "231938709",
+    "difference_shares": "1",
+    "monthly_opening": "199563972",
+    "purchases": "32440000",
+    "transfers_out": "65263",
+    "calculated_monthly_final": "231938709",
+    "monthly_reconciles": true,
+    "latest_purchase_date": "2025-12-29",
+    "latest_transfer_date": "2025-12-11",
+    "monthly_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465894&numSequencia=990600&numVersao=1",
+    "monthly_sha256": "c87bd52387b46d3310e80541078ca481e1409cf14713d01bf0faf176aa3ddbaa",
+    "monthly_issuer_cnpj": "09346601000125",
+    "location": "PDF physical1-2, own-company form",
+    "conclusion": "No rounding or last-record precedence is authorized; one-share difference remains unexplained."
+  },
+  "subsequent_approval_not_applied_to_current": {
+    "approval_date": "2026-02-26",
+    "effective_date": null,
+    "quantity": "220000000",
+    "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1482619&numSequencia=1007325&numVersao=1",
+    "location": "PDF physical97 note22c",
+    "restriction": "Approval after the retrospective cutoff cannot change the 2025 position, and is not an assumed effective date for 2026."
+  },
+  "unresolved": [
+    {
+      "component": "treasury",
+      "interval": [
+        "2025-12-30",
+        "2025-12-31"
+      ],
+      "needed": "Issuer rectification or contemporaneous depository evidence reconciling the one-share annual/monthly discrepancy."
+    }
+  ]
+}

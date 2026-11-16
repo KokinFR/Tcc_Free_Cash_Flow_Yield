@@ -1,0 +1,88 @@
+{
+  "cnpj": "42278473000103",
+  "name": "WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "42278473000103",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A.",
+    "CD_CVM": "023590",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155497",
+    "DT_RECEB": "2026-03-19",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155497",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "023590"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T11:01:51.380262+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155497&numVersao=1&numProtocolo=023590DFP311220250100155497-77&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T11:01:51.762356+00:00",
+      "error": "[WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155497",
+      "collected_at": "2026-11-15T11:02:34.554468+00:00",
+      "status": 200,
+      "bytes": 16229182,
+      "sha256": "05eb4cbc0f54d88e14e3f81b636b1ab4f6898dec261419e484f3d77f7ef7560e",
+      "file": "docs/evidencias/etapa10/coverage/annual/raw_42278473000103_155497_attempt2_05eb4cbc0f54.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "42278473000103",
+    "cvm": "023590",
+    "document_id": "155497",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjM1OTAiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa10/coverage/annual/index_42278473000103_2026.json",
+    "sha256": "0f0a0d6f7ea31c987af700d1cc5d9df6ba627c92a12ce39ba7ef16c15cbdfdbe"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "023590",
+      "companyName": "WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A.",
+      "tradingName": "WIZ CO"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "19/03/2026 17:58:30",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155497",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155497&numVersao=1&numProtocolo=023590DFP311220250100155497-77&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-19T17:58:30",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A."
+  },
+  "members": [
+    "023590DFP31-12-2025v1.xml",
+    "155497_023590_15112026080256.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa10/coverage/annual/dfp_42278473000103_155497_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155497",
+  "sha256": "05eb4cbc0f54d88e14e3f81b636b1ab4f6898dec261419e484f3d77f7ef7560e",
+  "bytes": 16229182
+}

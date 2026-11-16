@@ -1,0 +1,76 @@
+{
+  "cnpj": "02635522000195",
+  "name": "JALLES MACHADO S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "02635522000195",
+    "DT_REFER": "2026-03-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "JALLES MACHADO S.A.",
+    "CD_CVM": "025496",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "159112",
+    "DT_RECEB": "2026-06-16",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=159112",
+    "archive": "dfp_cia_aberta_2026.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "025496"
+    ],
+    "exercise": "2026",
+    "older_reference_restatement": false
+  },
+  "requested_date": "2026-11-14",
+  "collected_at": "2026-11-15T02:22:59.855923+00:00",
+  "role": "market_capital_position_only",
+  "numerator_changed": false,
+  "temporal_transport_proven": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjU0OTYiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiIzIn0=",
+    "file": "docs/evidencias/etapa8/capital/latest_itr/index_02635522000195_2026-11-14.json",
+    "sha256": "419b778153f3bb7b21774c7391adf5311f7d6c530b1d4699f6618828c6376971"
+  },
+  "expected": {
+    "cnpj": "02635522000195",
+    "cvm": "025496",
+    "document_id": "162410",
+    "type": "ITR",
+    "reference": "2026-09-30",
+    "version": "1"
+  },
+  "filing": {
+    "company": {
+      "codeCVM": "025496",
+      "companyName": "Jalles Machado S.A.",
+      "tradingName": "JALLESMACHAD"
+    },
+    "dateReference": "30/09/2026",
+    "delivery": "Apresentação",
+    "deliveryDate": "12/11/2026 18:18:10",
+    "status": "Ativo",
+    "category": "ITR-Informações Trimestrais",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=162410",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162410&numVersao=1&numProtocolo=025496ITR300920260100162410-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-11-12T18:18:10",
+    "dateTimeReference": "2026-09-30T00:00:00",
+    "tradingName": "Jalles Machado S.A."
+  },
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=162410&numVersao=1&numProtocolo=025496ITR300920260100162410-76&descTipo=Informações Trimestrais&CodigoInstituicao=1",
+  "path": "docs/evidencias/etapa8/capital/latest_itr/itr_02635522000195_162410_v1_e38aa04c49e1.zip",
+  "sha256": "e38aa04c49e19abe88510a47927f07ab65225c9ed5c04f1a2645501d34ae5c4f",
+  "bytes": 13454692,
+  "http_status": 200,
+  "members": [
+    "025496ITR30-09-2026v1.xml",
+    "162410_025496_14112026232325.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraITR.xml"
+  ],
+  "status": "package_obtained"
+}

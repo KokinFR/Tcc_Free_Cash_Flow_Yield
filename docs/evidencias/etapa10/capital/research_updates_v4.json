@@ -1,0 +1,478 @@
+{
+  "research": [
+    {
+      "cnpj": "61351532000168",
+      "name": "AZEVEDO & TRAVASSOS S.A.",
+      "cvm": "011975",
+      "document_id": "155955",
+      "reference": "2025-12-31",
+      "version": "1",
+      "scenario": "current",
+      "status": "partial",
+      "classification": "effective_date_not_resolved_by_corrected_notice",
+      "finding": "O aviso975146v2,26/11/2025,repete foram emitidas1ON+2PN e a homologacao14/11; nos mesmos itens conserva a serem emitidas/passara. Os itens3/4/5/7 dizem aumento foi realizado por exercicio de bonus, mas nao trazem boleto quitado, afirmacao totalmente subscritas/integralizadas nem dia do credito. A revisao nao transforma aprovacao em eficacia. As versoes retificadas corrigem o valor monetario10,51, sem resolver o dia das quantidades.",
+      "missing_information": [
+        {
+          "requirement": "events",
+          "needed": "Integralizacao ou registro efetivo ate30/12/2025 das1ON+2PN do exercicioAZEV11 de04-26/09, ou posicao propria de30/12 porclasse; o aviso975146v2 nao fecha essa data."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "file": "docs/evidencias/etapa10/capital/sources/61351532000168_975146_v2_6b09483767e8.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1450434&numSequencia=975146&numVersao=2",
+          "sha256": "6b09483767e814ff5e62bbb909762f65a496588d40b1745845b64c5da00bff51",
+          "bytes": 194977,
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "source_document": {
+            "CNPJ_Companhia": "61.351.532/0001-68",
+            "Nome_Companhia": "AZEVEDO & TRAVASSOS SA",
+            "Codigo_CVM": "11975",
+            "Data_Referencia": "2025-11-14",
+            "Categoria": "Aviso aos Acionistas",
+            "Tipo": "Aumento de capital por subscrição privada deliberado em RCA",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2025-11-27",
+            "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+            "Protocolo_Entrega": "011975IPE141120250253597278-84",
+            "Versao": "2",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1450434&numSequencia=975146&numVersao=2",
+            "cnpj": "61351532000168",
+            "index_archive": "docs/evidencias/etapa5/historical/ipe2025.zip",
+            "index_archive_sha256": "fdde2726b0986783f4a55fb7943a66d6b00a623ca443931447481c0be766d05d"
+          }
+        }
+      ],
+      "reviewed_at": "2026-11-15T11:36:08.397336+00:00",
+      "stage": "10",
+      "financial_values_changed_by_annotation": false,
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "AZEV3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 148927, referência 2025-01-01, versão 2",
+          "identity_conflict": false,
+          "issued": 201978758,
+          "treasury": 0,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "quantity_location": "DFP composição de capital ID155955 e FRE ID157692 / capital ID351245",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "61.351.532/0001-68",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "AZEVEDO E TRAVASSOS S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "201978758",
+              "QT_ACAO_PREF_CAP_INTEGR": "390776842",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "592755600",
+              "QT_ACAO_ORDIN_TESOURO": "0",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "0"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "61.351.532/0001-68",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "16",
+                "ID_Documento": "157692",
+                "Nome_Companhia": "AZEVEDO E TRAVASSOS S.A.",
+                "ID_Capital_Social": "351245",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2025-08-29",
+                "Valor_Capital": "1208980590.89",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "201978758",
+                "Quantidade_Acoes_Preferenciais": "390776842",
+                "Quantidade_Total_Acoes": "592755600"
+              },
+              {
+                "CNPJ_Companhia": "61.351.532/0001-68",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "16",
+                "ID_Documento": "157692",
+                "Nome_Companhia": "AZEVEDO E TRAVASSOS S.A.",
+                "ID_Capital_Social": "351246",
+                "Tipo_Capital": "Capital Emitido",
+                "Data_Autorizacao_Aprovacao": "2025-08-29",
+                "Valor_Capital": "1208980590.89",
+                "Prazo_Integralizacao": "N/A",
+                "Quantidade_Acoes_Ordinarias": "201978758",
+                "Quantidade_Acoes_Preferenciais": "390776842",
+                "Quantidade_Total_Acoes": "592755600"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "61351532000168",
+              "document_id": "155955",
+              "reference": "2025-12-31",
+              "version": "1",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": 201978758,
+              "treasury": 0,
+              "scale": "1",
+              "precision": "exact_cross_source",
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155955 e FRE ID157692 / capital ID351245",
+              "unit_evidence": {
+                "method": "exact_cross_source_counts",
+                "dfp_raw": {
+                  "CNPJ_CIA": "61.351.532/0001-68",
+                  "DT_REFER": "2025-12-31",
+                  "VERSAO": "1",
+                  "DENOM_CIA": "AZEVEDO E TRAVASSOS S.A.",
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "201978758",
+                  "QT_ACAO_PREF_CAP_INTEGR": "390776842",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "592755600",
+                  "QT_ACAO_ORDIN_TESOURO": "0",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "0"
+                },
+                "fre_records": [
+                  {
+                    "CNPJ_Companhia": "61.351.532/0001-68",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "16",
+                    "ID_Documento": "157692",
+                    "Nome_Companhia": "AZEVEDO E TRAVASSOS S.A.",
+                    "ID_Capital_Social": "351245",
+                    "Tipo_Capital": "Capital Integralizado",
+                    "Data_Autorizacao_Aprovacao": "2025-08-29",
+                    "Valor_Capital": "1208980590.89",
+                    "Prazo_Integralizacao": "",
+                    "Quantidade_Acoes_Ordinarias": "201978758",
+                    "Quantidade_Acoes_Preferenciais": "390776842",
+                    "Quantidade_Total_Acoes": "592755600"
+                  },
+                  {
+                    "CNPJ_Companhia": "61.351.532/0001-68",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "16",
+                    "ID_Documento": "157692",
+                    "Nome_Companhia": "AZEVEDO E TRAVASSOS S.A.",
+                    "ID_Capital_Social": "351246",
+                    "Tipo_Capital": "Capital Emitido",
+                    "Data_Autorizacao_Aprovacao": "2025-08-29",
+                    "Valor_Capital": "1208980590.89",
+                    "Prazo_Integralizacao": "N/A",
+                    "Quantidade_Acoes_Ordinarias": "201978758",
+                    "Quantidade_Acoes_Preferenciais": "390776842",
+                    "Quantidade_Total_Acoes": "592755600"
+                  }
+                ],
+                "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+              },
+              "ingestion_mode": "automatic_cvm_reconciliation",
+              "capital_record_id": "70163bf052fb2500e7bef84c7981acb1caff06d63c85dc9e4307f0cff092dd9c"
+            }
+          ],
+          "position_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155955 e FRE ID157692 / capital ID351245",
+              "record_id": "70163bf052fb2500e7bef84c7981acb1caff06d63c85dc9e4307f0cff092dd9c",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155955 e FRE ID157692 / capital ID351245",
+              "record_id": "70163bf052fb2500e7bef84c7981acb1caff06d63c85dc9e4307f0cff092dd9c",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "price": 0.25,
+          "price_date": "2025-12-30",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/AZEV3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "AZEV3",
+            "symbol": "AZEV3.SA",
+            "date": "2025-12-30",
+            "price": 0.25,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-15T03:01:55.865186+00:00",
+            "source": "https://finance.yahoo.com/quote/AZEV3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "5.0",
+            "split_factor_after_quote": "0.05",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-15",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-16",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "exchange_timezone": "America/Sao_Paulo",
+            "collection_local_date": "2026-11-15",
+            "session_end_at": null,
+            "session_completed": true,
+            "library_version": "1.8.0",
+            "query_id": "cc44ddcfc2d8a6009013cfa75ffc448e1f63a40401502f10c3c3a8d7e40fe86c",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\cc44ddcfc2d8a6009013cfa75ffc448e1f63a40401502f10c3c3a8d7e40fe86c_1794711716140562900.json.gz",
+            "snapshot_sha256": "388364f8d65e2ecd68e12ee6468f64d0ccbbef5152ef05bdd8d307d98dbb3b70",
+            "from_cache": true,
+            "requested_date": "2025-12-31",
+            "valuation_mode": "retrospective"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [],
+          "yfinance_status": "ok",
+          "outstanding": 201978758,
+          "issued_exact": "201978758",
+          "treasury_exact": "0",
+          "outstanding_exact": "201978758",
+          "value": 50494689.5,
+          "value_exact": "50494689.50"
+        },
+        {
+          "class_id": "PN",
+          "kind": "PN",
+          "ticker": "AZEV4",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 148927, referência 2025-01-01, versão 2",
+          "identity_conflict": false,
+          "issued": 390776842,
+          "treasury": 0,
+          "quantity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+          "quantity_location": "DFP composição de capital ID155955 e FRE ID157692 / capital ID351245",
+          "precision": "exact_cross_source",
+          "unit_evidence": {
+            "method": "exact_cross_source_counts",
+            "dfp_raw": {
+              "CNPJ_CIA": "61.351.532/0001-68",
+              "DT_REFER": "2025-12-31",
+              "VERSAO": "1",
+              "DENOM_CIA": "AZEVEDO E TRAVASSOS S.A.",
+              "QT_ACAO_ORDIN_CAP_INTEGR": "201978758",
+              "QT_ACAO_PREF_CAP_INTEGR": "390776842",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "592755600",
+              "QT_ACAO_ORDIN_TESOURO": "0",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "0"
+            },
+            "fre_records": [
+              {
+                "CNPJ_Companhia": "61.351.532/0001-68",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "16",
+                "ID_Documento": "157692",
+                "Nome_Companhia": "AZEVEDO E TRAVASSOS S.A.",
+                "ID_Capital_Social": "351245",
+                "Tipo_Capital": "Capital Integralizado",
+                "Data_Autorizacao_Aprovacao": "2025-08-29",
+                "Valor_Capital": "1208980590.89",
+                "Prazo_Integralizacao": "",
+                "Quantidade_Acoes_Ordinarias": "201978758",
+                "Quantidade_Acoes_Preferenciais": "390776842",
+                "Quantidade_Total_Acoes": "592755600"
+              },
+              {
+                "CNPJ_Companhia": "61.351.532/0001-68",
+                "Data_Referencia": "2025-12-31",
+                "Versao": "16",
+                "ID_Documento": "157692",
+                "Nome_Companhia": "AZEVEDO E TRAVASSOS S.A.",
+                "ID_Capital_Social": "351246",
+                "Tipo_Capital": "Capital Emitido",
+                "Data_Autorizacao_Aprovacao": "2025-08-29",
+                "Valor_Capital": "1208980590.89",
+                "Prazo_Integralizacao": "N/A",
+                "Quantidade_Acoes_Ordinarias": "201978758",
+                "Quantidade_Acoes_Preferenciais": "390776842",
+                "Quantidade_Total_Acoes": "592755600"
+              }
+            ],
+            "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+            "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "61351532000168",
+              "document_id": "155955",
+              "reference": "2025-12-31",
+              "version": "1",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "class_id": "PN",
+              "kind": "PN",
+              "issued": 390776842,
+              "treasury": 0,
+              "scale": "1",
+              "precision": "exact_cross_source",
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155955 e FRE ID157692 / capital ID351245",
+              "unit_evidence": {
+                "method": "exact_cross_source_counts",
+                "dfp_raw": {
+                  "CNPJ_CIA": "61.351.532/0001-68",
+                  "DT_REFER": "2025-12-31",
+                  "VERSAO": "1",
+                  "DENOM_CIA": "AZEVEDO E TRAVASSOS S.A.",
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "201978758",
+                  "QT_ACAO_PREF_CAP_INTEGR": "390776842",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "592755600",
+                  "QT_ACAO_ORDIN_TESOURO": "0",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "0"
+                },
+                "fre_records": [
+                  {
+                    "CNPJ_Companhia": "61.351.532/0001-68",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "16",
+                    "ID_Documento": "157692",
+                    "Nome_Companhia": "AZEVEDO E TRAVASSOS S.A.",
+                    "ID_Capital_Social": "351245",
+                    "Tipo_Capital": "Capital Integralizado",
+                    "Data_Autorizacao_Aprovacao": "2025-08-29",
+                    "Valor_Capital": "1208980590.89",
+                    "Prazo_Integralizacao": "",
+                    "Quantidade_Acoes_Ordinarias": "201978758",
+                    "Quantidade_Acoes_Preferenciais": "390776842",
+                    "Quantidade_Total_Acoes": "592755600"
+                  },
+                  {
+                    "CNPJ_Companhia": "61.351.532/0001-68",
+                    "Data_Referencia": "2025-12-31",
+                    "Versao": "16",
+                    "ID_Documento": "157692",
+                    "Nome_Companhia": "AZEVEDO E TRAVASSOS S.A.",
+                    "ID_Capital_Social": "351246",
+                    "Tipo_Capital": "Capital Emitido",
+                    "Data_Autorizacao_Aprovacao": "2025-08-29",
+                    "Valor_Capital": "1208980590.89",
+                    "Prazo_Integralizacao": "N/A",
+                    "Quantidade_Acoes_Ordinarias": "201978758",
+                    "Quantidade_Acoes_Preferenciais": "390776842",
+                    "Quantidade_Total_Acoes": "592755600"
+                  }
+                ],
+                "fre_sha256": "cf20738928f94ad0a4da61cfc53452aa38ca9af7046cb9e45f4f307e5cecbf4e",
+                "interpretation": "campos de quantidade de ações (não monetários) concordam exatamente entre formulários; sem fator por magnitude; tesouraria/data são da DFP"
+              },
+              "ingestion_mode": "automatic_cvm_reconciliation",
+              "capital_record_id": "dcf0cea83e67c9ff9164cf31306262dbfafde394adf29ec8bb369dbadb14b25d"
+            }
+          ],
+          "position_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155955 e FRE ID157692 / capital ID351245",
+              "record_id": "dcf0cea83e67c9ff9164cf31306262dbfafde394adf29ec8bb369dbadb14b25d",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FRE/DADOS/fre_cia_aberta_2025.zip",
+              "location": "DFP composição de capital ID155955 e FRE ID157692 / capital ID351245",
+              "record_id": "dcf0cea83e67c9ff9164cf31306262dbfafde394adf29ec8bb369dbadb14b25d",
+              "capital_document_id": null,
+              "source_reference": null
+            }
+          ],
+          "price": 0.20999999046325685,
+          "price_date": "2025-12-30",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/AZEV4.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "AZEV4",
+            "symbol": "AZEV4.SA",
+            "date": "2025-12-30",
+            "price": 0.20999999046325685,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-15T03:01:57.413043+00:00",
+            "source": "https://finance.yahoo.com/quote/AZEV4.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "4.199999809265137",
+            "split_factor_after_quote": "0.05",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-15",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-16",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "exchange_timezone": "America/Sao_Paulo",
+            "collection_local_date": "2026-11-15",
+            "session_end_at": null,
+            "session_completed": true,
+            "library_version": "1.8.0",
+            "query_id": "81a7a62e900e65282e2814777b92a430658fa16fbd42d2979421330d390de3a3",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\81a7a62e900e65282e2814777b92a430658fa16fbd42d2979421330d390de3a3_1794711717711581100.json.gz",
+            "snapshot_sha256": "eda591a0ec8b740c1bc441f26b2f69018a643220e56bdf94d859a082ff720b6a",
+            "from_cache": true,
+            "requested_date": "2025-12-31",
+            "valuation_mode": "retrospective"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [],
+          "yfinance_status": "ok",
+          "outstanding": 390776842,
+          "issued_exact": "390776842",
+          "treasury_exact": "0",
+          "outstanding_exact": "390776842",
+          "value": 82063133.09326163,
+          "value_exact": "82063133.09326162887786770"
+        }
+      ]
+    }
+  ],
+  "active_records_modified": false
+}

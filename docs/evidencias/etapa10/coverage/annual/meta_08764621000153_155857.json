@@ -1,0 +1,83 @@
+{
+  "cnpj": "08764621000153",
+  "name": "GENERAL SHOPPING E OUTLETS DO BRASIL BRASIL S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "08764621000153",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "GENERAL SHOPPING E OUTLETS DO BRASIL BRASIL S.A.",
+    "CD_CVM": "021008",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155857",
+    "DT_RECEB": "2026-03-30",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155857",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "021008"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T10:59:52.379454+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155857&numVersao=1&numProtocolo=021008DFP311220250100155857-73&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T10:59:52.785014+00:00",
+      "status": 200,
+      "bytes": 10420855,
+      "sha256": "4a8a7cdbfb5c32354433eaba225374f44b4afb7bc62bf7a8588535af58c88610",
+      "file": "docs/evidencias/etapa10/coverage/annual/raw_08764621000153_155857_attempt1_4a8a7cdbfb5c.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "08764621000153",
+    "cvm": "021008",
+    "document_id": "155857",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjEwMDgiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa10/coverage/annual/index_08764621000153_2026.json",
+    "sha256": "8e752d9ac6e1c7ace65499e9924fbdc07dd1ac4f4f5486a5ae06e4d20b8b8d53"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "021008",
+      "companyName": "GENERAL SHOPPING E OUTLETS DO BRASIL BRASIL S.A.",
+      "tradingName": "GENERALSHOPP"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "30/03/2026 21:47:21",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155857",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155857&numVersao=1&numProtocolo=021008DFP311220250100155857-73&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-30T21:47:21",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "GENERAL SHOPPING E OUTLETS DO BRASIL BRASIL S.A."
+  },
+  "members": [
+    "021008DFP31-12-2025v1.xml",
+    "155857_021008_15112026080013.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa10/coverage/annual/dfp_08764621000153_155857_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155857&numVersao=1&numProtocolo=021008DFP311220250100155857-73&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "4a8a7cdbfb5c32354433eaba225374f44b4afb7bc62bf7a8588535af58c88610",
+  "bytes": 10420855
+}

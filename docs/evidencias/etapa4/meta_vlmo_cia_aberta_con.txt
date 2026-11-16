@@ -1,0 +1,140 @@
+-----------------------
+Campo: CNPJ_Companhia
+-----------------------
+   Descrição : CNPJ da companhia
+   Domínio   : Alfanumérico
+   Tipo Dados: varchar
+   Tamanho   : 18
+
+-----------------------
+Campo: Data_Referencia
+-----------------------
+   Descrição : Data de referência do documento
+   Domínio   : AAAA-MM-DD
+   Tipo Dados: date
+   Tamanho   : 10
+
+-----------------------
+Campo: Nome_Companhia
+-----------------------
+   Descrição : Nome da Companhia
+   Domínio   : Alfanumérico
+   Tipo Dados: varchar
+   Tamanho   : 100
+
+-----------------------
+Campo: Preco_Unitario
+-----------------------
+   Descrição : Preço Unitário
+   Domínio   : Numérico
+   Tipo Dados: decimal
+   Precisão  : 38
+   Scale     : 10
+
+-----------------------
+Campo: Tipo_Ativo
+-----------------------
+   Descrição : Tipo de Ativo (Valor Mobiliário)
+   Domínio   : Alfanumérico
+   Tipo Dados: varchar
+   Tamanho   : 150
+
+-----------------------
+Campo: Versao
+-----------------------
+   Descrição : Versão do documento
+   Domínio   : Numérico
+   Tipo Dados: int
+   Precisão  : 10
+   Scale     : 0
+
+-----------------------
+Campo: Descricao_Movimentacao
+-----------------------
+   Descrição : 
+   Domínio   : 
+   Tipo Dados: varchar
+   Tamanho   : 100
+
+-----------------------
+Campo: Intermediario
+-----------------------
+   Descrição : 
+   Domínio   : 
+   Tipo Dados: varchar
+   Tamanho   : 60
+
+-----------------------
+Campo: Tipo_Cargo
+-----------------------
+   Descrição : 
+   Domínio   : 
+   Tipo Dados: varchar
+   Tamanho   : 50
+
+-----------------------
+Campo: Empresa
+-----------------------
+   Descrição : 
+   Domínio   : 
+   Tipo Dados: varchar
+   Tamanho   : 100
+
+-----------------------
+Campo: Data_Movimentacao
+-----------------------
+   Descrição : 
+   Domínio   : 
+   Tipo Dados: date
+   Tamanho   : 10
+
+-----------------------
+Campo: Tipo_Movimentacao
+-----------------------
+   Descrição : 
+   Domínio   : 
+   Tipo Dados: varchar
+   Tamanho   : 150
+
+-----------------------
+Campo: Quantidade
+-----------------------
+   Descrição : 
+   Domínio   : 
+   Tipo Dados: bigint
+   Precisão  : 19
+   Scale     : 0
+
+-----------------------
+Campo: Caracteristica_Valor_Mobiliario
+-----------------------
+   Descrição : 
+   Domínio   : 
+   Tipo Dados: varchar
+   Tamanho   : 50
+
+-----------------------
+Campo: Volume
+-----------------------
+   Descrição : 
+   Domínio   : 
+   Tipo Dados: decimal
+   Precisão  : 38
+   Scale     : 10
+
+-----------------------
+Campo: Tipo_Empresa
+-----------------------
+   Descrição : 
+   Domínio   : 
+   Tipo Dados: varchar
+   Tamanho   : 12
+
+-----------------------
+Campo: Tipo_Operacao
+-----------------------
+   Descrição : 
+   Domínio   : 
+   Tipo Dados: varchar
+   Tamanho   : 7
+

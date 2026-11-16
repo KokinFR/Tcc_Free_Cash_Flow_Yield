@@ -1,0 +1,45 @@
+test_complete_valid_value_is_separate_from_partial (test_market_states7.MarketValueStateTests.test_complete_valid_value_is_separate_from_partial) ... ERROR
+test_complete_zero_is_invalid_for_yield (test_market_states7.MarketValueStateTests.test_complete_zero_is_invalid_for_yield) ... ERROR
+test_missing_quantity_is_unavailable_and_not_zero_market_value (test_market_states7.MarketValueStateTests.test_missing_quantity_is_unavailable_and_not_zero_market_value) ... FAIL
+test_partial_components_are_not_a_complete_capitalization (test_market_states7.MarketValueStateTests.test_partial_components_are_not_a_complete_capitalization) ... ERROR
+
+======================================================================
+ERROR: test_complete_valid_value_is_separate_from_partial (test_market_states7.MarketValueStateTests.test_complete_valid_value_is_separate_from_partial)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_market_states7.py", line 42, in test_complete_valid_value_is_separate_from_partial
+    self.assertEqual(result['valuation_state'], 'complete')
+                     ~~~~~~^^^^^^^^^^^^^^^^^^^
+KeyError: 'valuation_state'
+
+======================================================================
+ERROR: test_complete_zero_is_invalid_for_yield (test_market_states7.MarketValueStateTests.test_complete_zero_is_invalid_for_yield)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_market_states7.py", line 36, in test_complete_zero_is_invalid_for_yield
+    self.assertEqual(result['valuation_state'], 'invalid')
+                     ~~~~~~^^^^^^^^^^^^^^^^^^^
+KeyError: 'valuation_state'
+
+======================================================================
+ERROR: test_partial_components_are_not_a_complete_capitalization (test_market_states7.MarketValueStateTests.test_partial_components_are_not_a_complete_capitalization)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_market_states7.py", line 22, in test_partial_components_are_not_a_complete_capitalization
+    self.assertEqual(result['valuation_state'], 'partial')
+                     ~~~~~~^^^^^^^^^^^^^^^^^^^
+KeyError: 'valuation_state'
+
+======================================================================
+FAIL: test_missing_quantity_is_unavailable_and_not_zero_market_value (test_market_states7.MarketValueStateTests.test_missing_quantity_is_unavailable_and_not_zero_market_value)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_market_states7.py", line 14, in test_missing_quantity_is_unavailable_and_not_zero_market_value
+    self.assertNotIn('valor_mercado_nao_positivo_finito', result['issues'])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'valor_mercado_nao_positivo_finito' unexpectedly found in ['quantidade:ON:quantidade_ausente_ou_invalida', 'quantidade:PN:quantidade_ausente_ou_invalida', 'valor_mercado_incompleto_quantidades', 'valor_mercado_nao_positivo_finito']
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+FAILED (failures=1, errors=3)

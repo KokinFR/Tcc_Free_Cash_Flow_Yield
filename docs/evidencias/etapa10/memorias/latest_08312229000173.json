@@ -1,0 +1,3069 @@
+{
+  "run_id": "20261115T083740_ebceb69b",
+  "scenario": "latest",
+  "company": {
+    "cnpj": "08312229000173",
+    "cvm": "020770",
+    "name": "EZ TEC EMPREEND. E PARTICIPACOES S.A.",
+    "sector": "Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "08312229000173",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "EZ TEC EMPREEND. E PARTICIPACOES S.A.",
+      "CD_CVM": "020770",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155329",
+      "DT_RECEB": "2026-03-12",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155329",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "020770"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 503785000.0,
+      "capex": 21775000.0,
+      "fcf": 482010000.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "503785.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 503785000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-719602.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -719602000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Aquisição de títulos financeiros",
+          "raw_value": "-3446546.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -3446546000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "Resgate de títulos financeiros",
+          "raw_value": "2809438.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 2809438000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.03",
+          "description": "Aquisição de bens do imobilizado e intangível",
+          "raw_value": "-21775.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -21775000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 21775000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.04",
+          "description": "Aquisição e aportes em controladas, liquido de caixa recebido",
+          "raw_value": "-77288.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -77288000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.05",
+          "description": "Mais valia na aquisição de investimentos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.06",
+          "description": "Outras movimentações",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.07",
+          "description": "Redução de Capital recebida de controladas e controladas em conjunto",
+          "raw_value": "16569.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 16569000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "observations": [
+        {
+          "code": "6.02.05",
+          "description": "Mais valia na aquisição de investimentos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        },
+        {
+          "code": "6.02.06",
+          "description": "Outras movimentações",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "ambiguous",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+        }
+      ],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "08.312.229/0001-73",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "EZ TEC EMPREEND. E PARTICIPACOES S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "281000000",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "281000000",
+        "QT_ACAO_ORDIN_TESOURO": "3640973",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "3640973"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "partial_value": 2737533564.7487783,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "EZTC3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 158144, referência 2026-01-01, versão 1",
+          "identity_conflict": false,
+          "issued": "277359027",
+          "treasury": "0",
+          "quantity_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+          "quantity_location": "native\\canonical_itr_08312229000173_162069_v1.zip / 162069_020770_13112026225921.pdf, páginas físicas35 nota16(a)/(f) e43 quadros em unidades de ações; quadro2/Mil rejeitado e preservado",
+          "precision": "exact_override",
+          "unit_evidence": {
+            "method": "official_pdf_notes_position",
+            "source_document": {
+              "cnpj": "08312229000173",
+              "cvm": "020770",
+              "document_id": "162069",
+              "type": "ITR",
+              "reference": "2026-09-30",
+              "version": "1"
+            },
+            "raw_values": {
+              "QT_ACAO_ORDIN_CAP_INTEGR": "277359027",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "277359027",
+              "QT_ACAO_ORDIN_TESOURO": "0",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "0"
+            },
+            "provenance": {
+              "package_sha256": "5d35fe7489ccdde01c0a023d08510bf87d62937cfbf8e1f8d8c0cf304cd58dec",
+              "pdf_member": "162069_020770_13112026225921.pdf",
+              "pdf_sha256": "27c4f109cfde6dea98e073aa23012b791f5daab8bd775909fc0b61459e17e07f",
+              "quantity_unit": "unidades de ações, explicitamente no quadro p43",
+              "note_text_sha256": "23e7cbd3208af32ae254819f818338878ce8c648b395a4e5a3e1e4569fd5fb2c",
+              "table_text_sha256": "83ec4fdada7202059edb2d34144a686a624b3b36617841e53c5967473bb4d808",
+              "unit_conflict_preserved": {
+                "native_composition_page": 2,
+                "xml_scale": "2",
+                "pdf_unit_label": "Mil",
+                "parser_rejected": true
+              },
+              "zero_pn_basis": "Nota16(a) representa todo o capital em ordinárias; quadro p43 ON=total. O zero explícito PN do quadro2 é invariante à escala e não substitui a prova do total ON.",
+              "treasury_basis": "Dois quadros em unidades p43 declaram tesouraria0; nota16(f)p35 reconcilia cancelamento de3.640.973 em11/06 e ausência de recompra até fechamento das informações."
+            },
+            "pdf_notes_pages": [
+              35,
+              43
+            ],
+            "pdf_note_text_file": "proofs/capital_notes_08312229000173_p35.txt",
+            "pdf_shareholder_text_file": "proofs/capital_notes_08312229000173_p43.txt",
+            "source_file": "native\\canonical_itr_08312229000173_162069_v1.zip",
+            "role": "market_capital_position_only",
+            "numerator_changed": false
+          },
+          "position_date": "2026-09-30",
+          "position_valid_to": "2026-09-30",
+          "position_records": [
+            {
+              "cnpj": "08312229000173",
+              "document_id": "155329",
+              "reference": "2025-12-31",
+              "version": "1",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": "277359027",
+              "treasury": "0",
+              "scale": "1",
+              "precision": "exact_override",
+              "scenario": "latest",
+              "position_date": "2026-09-30",
+              "valid_from": "2026-09-30",
+              "valid_to": "2026-09-30",
+              "position_basis": "period_end",
+              "capital_document_id": "162069",
+              "capital_document_type": "ITR",
+              "capital_document_version": "1",
+              "source_reference": "2026-09-30",
+              "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+              "location": "native\\canonical_itr_08312229000173_162069_v1.zip / 162069_020770_13112026225921.pdf, páginas físicas35 nota16(a)/(f) e43 quadros em unidades de ações; quadro2/Mil rejeitado e preservado",
+              "reconciliation_reason": "Posição30/09/2026 comprovada por nota16(a) que declara277.359.027ordinárias representando todo capital e pelos dois quadros p43 explicitamente em unidades com ON=total277.359.027 e tesouraria0. Nota16(f) informa cancelamento de3.640.973ações11/06 e nenhuma recompra até fechamento das informações. A escalaMil incorreta do quadro2 permanece rejeitada pelo parser; não se escolhe unidade por magnitude nem se reescreve o raw. Posição independente para o denominador; FCO/CAPEX anuais e raw anual permanecem inalterados; nenhuma vigência posterior é inferida.",
+              "unit_evidence": {
+                "method": "official_pdf_notes_position",
+                "source_document": {
+                  "cnpj": "08312229000173",
+                  "cvm": "020770",
+                  "document_id": "162069",
+                  "type": "ITR",
+                  "reference": "2026-09-30",
+                  "version": "1"
+                },
+                "raw_values": {
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "277359027",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "277359027",
+                  "QT_ACAO_ORDIN_TESOURO": "0",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "0"
+                },
+                "provenance": {
+                  "package_sha256": "5d35fe7489ccdde01c0a023d08510bf87d62937cfbf8e1f8d8c0cf304cd58dec",
+                  "pdf_member": "162069_020770_13112026225921.pdf",
+                  "pdf_sha256": "27c4f109cfde6dea98e073aa23012b791f5daab8bd775909fc0b61459e17e07f",
+                  "quantity_unit": "unidades de ações, explicitamente no quadro p43",
+                  "note_text_sha256": "23e7cbd3208af32ae254819f818338878ce8c648b395a4e5a3e1e4569fd5fb2c",
+                  "table_text_sha256": "83ec4fdada7202059edb2d34144a686a624b3b36617841e53c5967473bb4d808",
+                  "unit_conflict_preserved": {
+                    "native_composition_page": 2,
+                    "xml_scale": "2",
+                    "pdf_unit_label": "Mil",
+                    "parser_rejected": true
+                  },
+                  "zero_pn_basis": "Nota16(a) representa todo o capital em ordinárias; quadro p43 ON=total. O zero explícito PN do quadro2 é invariante à escala e não substitui a prova do total ON.",
+                  "treasury_basis": "Dois quadros em unidades p43 declaram tesouraria0; nota16(f)p35 reconcilia cancelamento de3.640.973 em11/06 e ausência de recompra até fechamento das informações."
+                },
+                "pdf_notes_pages": [
+                  35,
+                  43
+                ],
+                "pdf_note_text_file": "proofs/capital_notes_08312229000173_p35.txt",
+                "pdf_shareholder_text_file": "proofs/capital_notes_08312229000173_p43.txt",
+                "source_file": "native\\canonical_itr_08312229000173_162069_v1.zip",
+                "role": "market_capital_position_only",
+                "numerator_changed": false
+              },
+              "review_group": "stage6",
+              "capital_record_id": "e750f46c6ff02e294e50629327443869b8a84aca6f849f56b11cef887e6ca01a"
+            }
+          ],
+          "position_basis": "period_end",
+          "capital_document_id": "162069",
+          "capital_document_type": "ITR",
+          "capital_document_version": "1",
+          "source_reference": "2026-09-30",
+          "position_sources": [
+            {
+              "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+              "location": "native\\canonical_itr_08312229000173_162069_v1.zip / 162069_020770_13112026225921.pdf, páginas físicas35 nota16(a)/(f) e43 quadros em unidades de ações; quadro2/Mil rejeitado e preservado",
+              "record_id": "e750f46c6ff02e294e50629327443869b8a84aca6f849f56b11cef887e6ca01a",
+              "capital_document_id": "162069",
+              "source_reference": "2026-09-30"
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+              "location": "native\\canonical_itr_08312229000173_162069_v1.zip / 162069_020770_13112026225921.pdf, páginas físicas35 nota16(a)/(f) e43 quadros em unidades de ações; quadro2/Mil rejeitado e preservado",
+              "record_id": "e750f46c6ff02e294e50629327443869b8a84aca6f849f56b11cef887e6ca01a",
+              "capital_document_id": "162069",
+              "source_reference": "2026-09-30"
+            }
+          ],
+          "price": 9.869999885559082,
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/EZTC3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "EZTC3",
+            "symbol": "EZTC3.SA",
+            "date": "2026-11-13",
+            "price": 9.869999885559082,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-15T03:02:41.795036+00:00",
+            "source": "https://finance.yahoo.com/quote/EZTC3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "9.869999885559082",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-15",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-16",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "exchange_timezone": "America/Sao_Paulo",
+            "collection_local_date": "2026-11-15",
+            "session_end_at": "2026-11-13T17:00:00-03:00",
+            "session_completed": true,
+            "library_version": "1.8.0",
+            "query_id": "be9b47a73708cd1f2ea9665288b91741e4ebea361bf6d7a94acafd8283cc45d7",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\be9b47a73708cd1f2ea9665288b91741e4ebea361bf6d7a94acafd8283cc45d7_1794711762094874500.json.gz",
+            "snapshot_sha256": "f7904f1aa53d2725f73db4b6e719c8f3903e3a1c1a087d006cd288244696159c",
+            "from_cache": true,
+            "requested_date": "2026-11-15",
+            "valuation_mode": "latest"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [
+            {
+              "ticker": "EZTC3",
+              "symbol": "EZTC3.SA",
+              "date": "2026-11-13",
+              "price": 9.869999885559082,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-14T01:58:00.587031+00:00",
+              "source": "https://finance.yahoo.com/quote/EZTC3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "9.869999885559082",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2026-10-30",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-13",
+              "session_end_at": "2026-11-13T17:00:00-03:00",
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "44f2b8a5adde001a431b5664e053e65533799c187e1b0ee898afa185d541efc8",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\44f2b8a5adde001a431b5664e053e65533799c187e1b0ee898afa185d541efc8_1794621480837712700.json.gz",
+              "snapshot_sha256": "d17d79592ba4cb39d2fc7d072302d0d6cc3359d5280d3a1277b6a9fb974331fd",
+              "from_cache": false,
+              "requested_date": "2026-11-13",
+              "valuation_mode": "latest"
+            }
+          ],
+          "yfinance_status": "ok",
+          "outstanding": 277359027,
+          "issued_exact": "277359027",
+          "treasury_exact": "0",
+          "outstanding_exact": "277359027",
+          "value": 2737533564.7487783,
+          "value_exact": "2737533564.748778334533214"
+        }
+      ],
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "warnings": [
+        "quantidades_de_posicao_posterior_com_fonte_propria"
+      ],
+      "evidence": {
+        "cnpj": "08312229000173",
+        "document_id": "155329",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "EZTC3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 158144, referência 2026-01-01, versão 1",
+            "identity_conflict": false,
+            "issued": "277359027",
+            "treasury": "0",
+            "quantity_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+            "quantity_location": "native\\canonical_itr_08312229000173_162069_v1.zip / 162069_020770_13112026225921.pdf, páginas físicas35 nota16(a)/(f) e43 quadros em unidades de ações; quadro2/Mil rejeitado e preservado",
+            "precision": "exact_override",
+            "unit_evidence": {
+              "method": "official_pdf_notes_position",
+              "source_document": {
+                "cnpj": "08312229000173",
+                "cvm": "020770",
+                "document_id": "162069",
+                "type": "ITR",
+                "reference": "2026-09-30",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "277359027",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "277359027",
+                "QT_ACAO_ORDIN_TESOURO": "0",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "0"
+              },
+              "provenance": {
+                "package_sha256": "5d35fe7489ccdde01c0a023d08510bf87d62937cfbf8e1f8d8c0cf304cd58dec",
+                "pdf_member": "162069_020770_13112026225921.pdf",
+                "pdf_sha256": "27c4f109cfde6dea98e073aa23012b791f5daab8bd775909fc0b61459e17e07f",
+                "quantity_unit": "unidades de ações, explicitamente no quadro p43",
+                "note_text_sha256": "23e7cbd3208af32ae254819f818338878ce8c648b395a4e5a3e1e4569fd5fb2c",
+                "table_text_sha256": "83ec4fdada7202059edb2d34144a686a624b3b36617841e53c5967473bb4d808",
+                "unit_conflict_preserved": {
+                  "native_composition_page": 2,
+                  "xml_scale": "2",
+                  "pdf_unit_label": "Mil",
+                  "parser_rejected": true
+                },
+                "zero_pn_basis": "Nota16(a) representa todo o capital em ordinárias; quadro p43 ON=total. O zero explícito PN do quadro2 é invariante à escala e não substitui a prova do total ON.",
+                "treasury_basis": "Dois quadros em unidades p43 declaram tesouraria0; nota16(f)p35 reconcilia cancelamento de3.640.973 em11/06 e ausência de recompra até fechamento das informações."
+              },
+              "pdf_notes_pages": [
+                35,
+                43
+              ],
+              "pdf_note_text_file": "proofs/capital_notes_08312229000173_p35.txt",
+              "pdf_shareholder_text_file": "proofs/capital_notes_08312229000173_p43.txt",
+              "source_file": "native\\canonical_itr_08312229000173_162069_v1.zip",
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "position_date": "2026-09-30",
+            "position_valid_to": "2026-09-30",
+            "position_records": [
+              {
+                "cnpj": "08312229000173",
+                "document_id": "155329",
+                "reference": "2025-12-31",
+                "version": "1",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "277359027",
+                "treasury": "0",
+                "scale": "1",
+                "precision": "exact_override",
+                "scenario": "latest",
+                "position_date": "2026-09-30",
+                "valid_from": "2026-09-30",
+                "valid_to": "2026-09-30",
+                "position_basis": "period_end",
+                "capital_document_id": "162069",
+                "capital_document_type": "ITR",
+                "capital_document_version": "1",
+                "source_reference": "2026-09-30",
+                "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+                "location": "native\\canonical_itr_08312229000173_162069_v1.zip / 162069_020770_13112026225921.pdf, páginas físicas35 nota16(a)/(f) e43 quadros em unidades de ações; quadro2/Mil rejeitado e preservado",
+                "reconciliation_reason": "Posição30/09/2026 comprovada por nota16(a) que declara277.359.027ordinárias representando todo capital e pelos dois quadros p43 explicitamente em unidades com ON=total277.359.027 e tesouraria0. Nota16(f) informa cancelamento de3.640.973ações11/06 e nenhuma recompra até fechamento das informações. A escalaMil incorreta do quadro2 permanece rejeitada pelo parser; não se escolhe unidade por magnitude nem se reescreve o raw. Posição independente para o denominador; FCO/CAPEX anuais e raw anual permanecem inalterados; nenhuma vigência posterior é inferida.",
+                "unit_evidence": {
+                  "method": "official_pdf_notes_position",
+                  "source_document": {
+                    "cnpj": "08312229000173",
+                    "cvm": "020770",
+                    "document_id": "162069",
+                    "type": "ITR",
+                    "reference": "2026-09-30",
+                    "version": "1"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "277359027",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "277359027",
+                    "QT_ACAO_ORDIN_TESOURO": "0",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "0"
+                  },
+                  "provenance": {
+                    "package_sha256": "5d35fe7489ccdde01c0a023d08510bf87d62937cfbf8e1f8d8c0cf304cd58dec",
+                    "pdf_member": "162069_020770_13112026225921.pdf",
+                    "pdf_sha256": "27c4f109cfde6dea98e073aa23012b791f5daab8bd775909fc0b61459e17e07f",
+                    "quantity_unit": "unidades de ações, explicitamente no quadro p43",
+                    "note_text_sha256": "23e7cbd3208af32ae254819f818338878ce8c648b395a4e5a3e1e4569fd5fb2c",
+                    "table_text_sha256": "83ec4fdada7202059edb2d34144a686a624b3b36617841e53c5967473bb4d808",
+                    "unit_conflict_preserved": {
+                      "native_composition_page": 2,
+                      "xml_scale": "2",
+                      "pdf_unit_label": "Mil",
+                      "parser_rejected": true
+                    },
+                    "zero_pn_basis": "Nota16(a) representa todo o capital em ordinárias; quadro p43 ON=total. O zero explícito PN do quadro2 é invariante à escala e não substitui a prova do total ON.",
+                    "treasury_basis": "Dois quadros em unidades p43 declaram tesouraria0; nota16(f)p35 reconcilia cancelamento de3.640.973 em11/06 e ausência de recompra até fechamento das informações."
+                  },
+                  "pdf_notes_pages": [
+                    35,
+                    43
+                  ],
+                  "pdf_note_text_file": "proofs/capital_notes_08312229000173_p35.txt",
+                  "pdf_shareholder_text_file": "proofs/capital_notes_08312229000173_p43.txt",
+                  "source_file": "native\\canonical_itr_08312229000173_162069_v1.zip",
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "review_group": "stage6",
+                "capital_record_id": "e750f46c6ff02e294e50629327443869b8a84aca6f849f56b11cef887e6ca01a"
+              }
+            ],
+            "position_basis": "period_end",
+            "capital_document_id": "162069",
+            "capital_document_type": "ITR",
+            "capital_document_version": "1",
+            "source_reference": "2026-09-30",
+            "position_sources": [
+              {
+                "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+                "location": "native\\canonical_itr_08312229000173_162069_v1.zip / 162069_020770_13112026225921.pdf, páginas físicas35 nota16(a)/(f) e43 quadros em unidades de ações; quadro2/Mil rejeitado e preservado",
+                "record_id": "e750f46c6ff02e294e50629327443869b8a84aca6f849f56b11cef887e6ca01a",
+                "capital_document_id": "162069",
+                "source_reference": "2026-09-30"
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+                "location": "native\\canonical_itr_08312229000173_162069_v1.zip / 162069_020770_13112026225921.pdf, páginas físicas35 nota16(a)/(f) e43 quadros em unidades de ações; quadro2/Mil rejeitado e preservado",
+                "record_id": "e750f46c6ff02e294e50629327443869b8a84aca6f849f56b11cef887e6ca01a",
+                "capital_document_id": "162069",
+                "source_reference": "2026-09-30"
+              }
+            ],
+            "price": 9.869999885559082,
+            "price_date": "2026-11-13",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/EZTC3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "EZTC3",
+              "symbol": "EZTC3.SA",
+              "date": "2026-11-13",
+              "price": 9.869999885559082,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-15T03:02:41.795036+00:00",
+              "source": "https://finance.yahoo.com/quote/EZTC3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "9.869999885559082",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-15",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-16",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-15",
+              "session_end_at": "2026-11-13T17:00:00-03:00",
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "be9b47a73708cd1f2ea9665288b91741e4ebea361bf6d7a94acafd8283cc45d7",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\be9b47a73708cd1f2ea9665288b91741e4ebea361bf6d7a94acafd8283cc45d7_1794711762094874500.json.gz",
+              "snapshot_sha256": "f7904f1aa53d2725f73db4b6e719c8f3903e3a1c1a087d006cd288244696159c",
+              "from_cache": true,
+              "requested_date": "2026-11-15",
+              "valuation_mode": "latest"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [
+              {
+                "ticker": "EZTC3",
+                "symbol": "EZTC3.SA",
+                "date": "2026-11-13",
+                "price": 9.869999885559082,
+                "currency": "BRL",
+                "adjusted": "false",
+                "provider": "yfinance",
+                "collected_at": "2026-11-14T01:58:00.587031+00:00",
+                "source": "https://finance.yahoo.com/quote/EZTC3.SA/history/",
+                "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+                "yahoo_close": "9.869999885559082",
+                "split_factor_after_quote": "1",
+                "split_reconciliation_complete": true,
+                "adjustment_basis": "reconstructed_trade_date",
+                "events_observed_through": "2026-11-13",
+                "params": {
+                  "start": "2026-10-30",
+                  "end": "2026-11-14",
+                  "interval": "1d",
+                  "auto_adjust": false,
+                  "back_adjust": false,
+                  "actions": true,
+                  "repair": false,
+                  "keepna": true,
+                  "rounding": false,
+                  "prepost": false,
+                  "timeout": 15
+                },
+                "ingestion_mode": "provider",
+                "exchange_timezone": "America/Sao_Paulo",
+                "collection_local_date": "2026-11-13",
+                "session_end_at": "2026-11-13T17:00:00-03:00",
+                "session_completed": true,
+                "library_version": "1.8.0",
+                "query_id": "44f2b8a5adde001a431b5664e053e65533799c187e1b0ee898afa185d541efc8",
+                "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\44f2b8a5adde001a431b5664e053e65533799c187e1b0ee898afa185d541efc8_1794621480837712700.json.gz",
+                "snapshot_sha256": "d17d79592ba4cb39d2fc7d072302d0d6cc3359d5280d3a1277b6a9fb974331fd",
+                "from_cache": false,
+                "requested_date": "2026-11-13",
+                "valuation_mode": "latest"
+              }
+            ],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "08312229000173",
+            "document_id": "155329",
+            "reference": "2025-12-31",
+            "version": "1",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "277359027",
+            "treasury": "0",
+            "scale": "1",
+            "precision": "exact_override",
+            "scenario": "latest",
+            "position_date": "2026-09-30",
+            "valid_from": "2026-09-30",
+            "valid_to": "2026-09-30",
+            "position_basis": "period_end",
+            "capital_document_id": "162069",
+            "capital_document_type": "ITR",
+            "capital_document_version": "1",
+            "source_reference": "2026-09-30",
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+            "location": "native\\canonical_itr_08312229000173_162069_v1.zip / 162069_020770_13112026225921.pdf, páginas físicas35 nota16(a)/(f) e43 quadros em unidades de ações; quadro2/Mil rejeitado e preservado",
+            "reconciliation_reason": "Posição30/09/2026 comprovada por nota16(a) que declara277.359.027ordinárias representando todo capital e pelos dois quadros p43 explicitamente em unidades com ON=total277.359.027 e tesouraria0. Nota16(f) informa cancelamento de3.640.973ações11/06 e nenhuma recompra até fechamento das informações. A escalaMil incorreta do quadro2 permanece rejeitada pelo parser; não se escolhe unidade por magnitude nem se reescreve o raw. Posição independente para o denominador; FCO/CAPEX anuais e raw anual permanecem inalterados; nenhuma vigência posterior é inferida.",
+            "unit_evidence": {
+              "method": "official_pdf_notes_position",
+              "source_document": {
+                "cnpj": "08312229000173",
+                "cvm": "020770",
+                "document_id": "162069",
+                "type": "ITR",
+                "reference": "2026-09-30",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "277359027",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "277359027",
+                "QT_ACAO_ORDIN_TESOURO": "0",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "0"
+              },
+              "provenance": {
+                "package_sha256": "5d35fe7489ccdde01c0a023d08510bf87d62937cfbf8e1f8d8c0cf304cd58dec",
+                "pdf_member": "162069_020770_13112026225921.pdf",
+                "pdf_sha256": "27c4f109cfde6dea98e073aa23012b791f5daab8bd775909fc0b61459e17e07f",
+                "quantity_unit": "unidades de ações, explicitamente no quadro p43",
+                "note_text_sha256": "23e7cbd3208af32ae254819f818338878ce8c648b395a4e5a3e1e4569fd5fb2c",
+                "table_text_sha256": "83ec4fdada7202059edb2d34144a686a624b3b36617841e53c5967473bb4d808",
+                "unit_conflict_preserved": {
+                  "native_composition_page": 2,
+                  "xml_scale": "2",
+                  "pdf_unit_label": "Mil",
+                  "parser_rejected": true
+                },
+                "zero_pn_basis": "Nota16(a) representa todo o capital em ordinárias; quadro p43 ON=total. O zero explícito PN do quadro2 é invariante à escala e não substitui a prova do total ON.",
+                "treasury_basis": "Dois quadros em unidades p43 declaram tesouraria0; nota16(f)p35 reconcilia cancelamento de3.640.973 em11/06 e ausência de recompra até fechamento das informações."
+              },
+              "pdf_notes_pages": [
+                35,
+                43
+              ],
+              "pdf_note_text_file": "proofs/capital_notes_08312229000173_p35.txt",
+              "pdf_shareholder_text_file": "proofs/capital_notes_08312229000173_p43.txt",
+              "source_file": "native\\canonical_itr_08312229000173_162069_v1.zip",
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "review_group": "stage6",
+            "capital_record_id": "e750f46c6ff02e294e50629327443869b8a84aca6f849f56b11cef887e6ca01a"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2026-09-30",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31",
+              "2026-09-30"
+            ],
+            "records": [
+              {
+                "cnpj": "08312229000173",
+                "document_id": "155329",
+                "reference": "2025-12-31",
+                "version": "1",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "277359027",
+                "treasury": "0",
+                "scale": "1",
+                "precision": "exact_override",
+                "scenario": "latest",
+                "position_date": "2026-09-30",
+                "valid_from": "2026-09-30",
+                "valid_to": "2026-09-30",
+                "position_basis": "period_end",
+                "capital_document_id": "162069",
+                "capital_document_type": "ITR",
+                "capital_document_version": "1",
+                "source_reference": "2026-09-30",
+                "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+                "location": "native\\canonical_itr_08312229000173_162069_v1.zip / 162069_020770_13112026225921.pdf, páginas físicas35 nota16(a)/(f) e43 quadros em unidades de ações; quadro2/Mil rejeitado e preservado",
+                "reconciliation_reason": "Posição30/09/2026 comprovada por nota16(a) que declara277.359.027ordinárias representando todo capital e pelos dois quadros p43 explicitamente em unidades com ON=total277.359.027 e tesouraria0. Nota16(f) informa cancelamento de3.640.973ações11/06 e nenhuma recompra até fechamento das informações. A escalaMil incorreta do quadro2 permanece rejeitada pelo parser; não se escolhe unidade por magnitude nem se reescreve o raw. Posição independente para o denominador; FCO/CAPEX anuais e raw anual permanecem inalterados; nenhuma vigência posterior é inferida.",
+                "unit_evidence": {
+                  "method": "official_pdf_notes_position",
+                  "source_document": {
+                    "cnpj": "08312229000173",
+                    "cvm": "020770",
+                    "document_id": "162069",
+                    "type": "ITR",
+                    "reference": "2026-09-30",
+                    "version": "1"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "277359027",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "277359027",
+                    "QT_ACAO_ORDIN_TESOURO": "0",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "0"
+                  },
+                  "provenance": {
+                    "package_sha256": "5d35fe7489ccdde01c0a023d08510bf87d62937cfbf8e1f8d8c0cf304cd58dec",
+                    "pdf_member": "162069_020770_13112026225921.pdf",
+                    "pdf_sha256": "27c4f109cfde6dea98e073aa23012b791f5daab8bd775909fc0b61459e17e07f",
+                    "quantity_unit": "unidades de ações, explicitamente no quadro p43",
+                    "note_text_sha256": "23e7cbd3208af32ae254819f818338878ce8c648b395a4e5a3e1e4569fd5fb2c",
+                    "table_text_sha256": "83ec4fdada7202059edb2d34144a686a624b3b36617841e53c5967473bb4d808",
+                    "unit_conflict_preserved": {
+                      "native_composition_page": 2,
+                      "xml_scale": "2",
+                      "pdf_unit_label": "Mil",
+                      "parser_rejected": true
+                    },
+                    "zero_pn_basis": "Nota16(a) representa todo o capital em ordinárias; quadro p43 ON=total. O zero explícito PN do quadro2 é invariante à escala e não substitui a prova do total ON.",
+                    "treasury_basis": "Dois quadros em unidades p43 declaram tesouraria0; nota16(f)p35 reconcilia cancelamento de3.640.973 em11/06 e ausência de recompra até fechamento das informações."
+                  },
+                  "pdf_notes_pages": [
+                    35,
+                    43
+                  ],
+                  "pdf_note_text_file": "proofs/capital_notes_08312229000173_p35.txt",
+                  "pdf_shareholder_text_file": "proofs/capital_notes_08312229000173_p43.txt",
+                  "source_file": "native\\canonical_itr_08312229000173_162069_v1.zip",
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "review_group": "stage6",
+                "capital_record_id": "e750f46c6ff02e294e50629327443869b8a84aca6f849f56b11cef887e6ca01a"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "e750f46c6ff02e294e50629327443869b8a84aca6f849f56b11cef887e6ca01a"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2026-09-30",
+            "position_valid_to": "2026-09-30"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "latest",
+        "valuation_date": "2026-11-15",
+        "position_date": "2026-09-30",
+        "position_valid_to": "2026-09-30",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+        "capital_scale_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+            "location": "native\\canonical_itr_08312229000173_162069_v1.zip / 162069_020770_13112026225921.pdf, páginas físicas35 nota16(a)/(f) e43 quadros em unidades de ações; quadro2/Mil rejeitado e preservado",
+            "record_id": "e750f46c6ff02e294e50629327443869b8a84aca6f849f56b11cef887e6ca01a"
+          }
+        ],
+        "capital_scale_basis": "documented_sources_agree_on_units",
+        "exact_capital_override": {
+          "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+          "location": "native\\canonical_itr_08312229000173_162069_v1.zip / 162069_020770_13112026225921.pdf, páginas físicas35 nota16(a)/(f) e43 quadros em unidades de ações; quadro2/Mil rejeitado e preservado",
+          "reason": "Posição30/09/2026 comprovada por nota16(a) que declara277.359.027ordinárias representando todo capital e pelos dois quadros p43 explicitamente em unidades com ON=total277.359.027 e tesouraria0. Nota16(f) informa cancelamento de3.640.973ações11/06 e nenhuma recompra até fechamento das informações. A escalaMil incorreta do quadro2 permanece rejeitada pelo parser; não se escolhe unidade por magnitude nem se reescreve o raw. Posição independente para o denominador; FCO/CAPEX anuais e raw anual permanecem inalterados; nenhuma vigência posterior é inferida.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "281000000",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "281000000",
+            "QT_ACAO_ORDIN_TESOURO": "3640973",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "3640973"
+          }
+        },
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "EZTC3",
+            "from_date": "2026-09-30",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "EZTC3",
+            "from_date": "2026-09-30",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price",
+            "verified": false,
+            "mode": "missing",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2026-09-30",
+          "2026-11-13"
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "valuation_state": "partial",
+      "reconstruction_state": "complete",
+      "component_coverage": {
+        "expected_classes": 1,
+        "valued_classes": 1,
+        "invalid_component": false
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "capital_reconciliation": {
+        "raw": [
+          {
+            "CNPJ_CIA": "08.312.229/0001-73",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "EZ TEC EMPREEND. E PARTICIPACOES S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "281000000",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "281000000",
+            "QT_ACAO_ORDIN_TESOURO": "3640973",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "3640973"
+          }
+        ],
+        "exact_totals": {
+          "ON": [
+            277359027,
+            0
+          ],
+          "PN": [
+            0,
+            0
+          ]
+        },
+        "review": {
+          "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+          "location": "native\\canonical_itr_08312229000173_162069_v1.zip / 162069_020770_13112026225921.pdf, páginas físicas35 nota16(a)/(f) e43 quadros em unidades de ações; quadro2/Mil rejeitado e preservado",
+          "reason": "Posição30/09/2026 comprovada por nota16(a) que declara277.359.027ordinárias representando todo capital e pelos dois quadros p43 explicitamente em unidades com ON=total277.359.027 e tesouraria0. Nota16(f) informa cancelamento de3.640.973ações11/06 e nenhuma recompra até fechamento das informações. A escalaMil incorreta do quadro2 permanece rejeitada pelo parser; não se escolhe unidade por magnitude nem se reescreve o raw. Posição independente para o denominador; FCO/CAPEX anuais e raw anual permanecem inalterados; nenhuma vigência posterior é inferida.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "281000000",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "281000000",
+            "QT_ACAO_ORDIN_TESOURO": "3640973",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "3640973"
+          }
+        }
+      },
+      "partial_value_exact": "2737533564.748778334533214",
+      "valuation_date": "2026-11-15",
+      "position_date": "2026-09-30",
+      "quote_dates": [
+        "2026-11-13"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "date_audit": [
+        {
+          "cnpj": "08312229000173",
+          "class_id": "ON",
+          "ticker": "EZTC3",
+          "requested_date": "2026-11-15",
+          "quote_requested_date": "2026-11-15",
+          "effective_quote_date": "2026-11-13",
+          "collected_at": "2026-11-15T03:02:41.795036+00:00",
+          "collected_at_local": "2026-11-15T00:02:41.795036-03:00",
+          "collected_after_run_started": false,
+          "provider": "yfinance",
+          "quote_from_cache": true,
+          "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\be9b47a73708cd1f2ea9665288b91741e4ebea361bf6d7a94acafd8283cc45d7_1794711762094874500.json.gz",
+          "snapshot_sha256": "f7904f1aa53d2725f73db4b6e719c8f3903e3a1c1a087d006cd288244696159c",
+          "requested_in_collection": true,
+          "same_collection": true,
+          "latest_attempt_status": "ok",
+          "latest_attempt_collected_at": "2026-11-15T03:02:41.795036+00:00",
+          "freshness_status": "prior_close_after_refresh",
+          "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+        }
+      ],
+      "source_research": [
+        {
+          "cnpj": "08312229000173",
+          "scenario": "latest",
+          "document_id": "155329",
+          "reference": "2025-12-31",
+          "version": "1",
+          "status": "partial",
+          "checked_at": "2026-11-15T11:28:09.042264+00:00",
+          "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+          "missing_information": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ],
+          "supporting_sources": [
+            {
+              "cnpj": "08312229000173",
+              "ipe": {
+                "CNPJ_Companhia": "08.312.229/0001-73",
+                "Nome_Companhia": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+                "Codigo_CVM": "20770",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Consolidada",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-10",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "020770IPE011020260167797319-60",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587098&numSequencia=1111804&numVersao=1",
+                "cnpj": "08312229000173"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587098&numSequencia=1111804&numVersao=1",
+              "started_at": "2026-11-15T11:07:33.967752+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587098&numSequencia=1111804&numVersao=1",
+                  "status": 200,
+                  "bytes": 100440,
+                  "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111804_v1_3fb2c055949e.pdf",
+                  "sha256": "3fb2c055949e728f60b37216ffea4151c9c4cdc248bd7fa06f4ded81e5e40e79",
+                  "collected_at": "2026-11-15T11:07:34.498312+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111804_v1_3fb2c055949e.pdf",
+              "sha256": "3fb2c055949e728f60b37216ffea4151c9c4cdc248bd7fa06f4ded81e5e40e79",
+              "status": "retrieved",
+              "pages": 4,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/08312229000173_1111804_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:34.532102+00:00"
+            },
+            {
+              "cnpj": "08312229000173",
+              "ipe": {
+                "CNPJ_Companhia": "08.312.229/0001-73",
+                "Nome_Companhia": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+                "Codigo_CVM": "20770",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-10",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "020770IPE011020260110813195-79",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587099&numSequencia=1111805&numVersao=1",
+                "cnpj": "08312229000173"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587099&numSequencia=1111805&numVersao=1",
+              "started_at": "2026-11-15T11:07:34.008681+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587099&numSequencia=1111805&numVersao=1",
+                  "status": 200,
+                  "bytes": 27208,
+                  "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111805_v1_41ebcc8726fc.pdf",
+                  "sha256": "41ebcc8726fcfa63688653e06f1f956c4b0bb8a19c8cbfe5cf9d80771d761219",
+                  "collected_at": "2026-11-15T11:07:34.418047+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111805_v1_41ebcc8726fc.pdf",
+              "sha256": "41ebcc8726fcfa63688653e06f1f956c4b0bb8a19c8cbfe5cf9d80771d761219",
+              "status": "retrieved",
+              "pages": 1,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/08312229000173_1111805_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:34.429918+00:00"
+            }
+          ],
+          "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+          "active_market_records_modified": false
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "EZTC3",
+            "ticker_original": "EZTC3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 158144, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2007-06-15",
+            "DT_CANCEL": "",
+            "DT_REG": "2007-06-15",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": null,
+    "valuation_mode": "latest",
+    "scenario": "latest",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [
+      "quantidades_de_posicao_posterior_com_fonte_propria"
+    ],
+    "tickers": [
+      "EZTC3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": null
+  },
+  "requirements": {
+    "cnpj": "08312229000173",
+    "cvm": "020770",
+    "name": "EZ TEC EMPREEND. E PARTICIPACOES S.A.",
+    "scenario": "latest",
+    "valuation_date": "2026-11-15",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "08312229000173",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "EZ TEC EMPREEND. E PARTICIPACOES S.A.",
+      "CD_CVM": "020770",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155329",
+      "DT_RECEB": "2026-03-12",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155329",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "020770"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": 503785000.0,
+    "capex": 21775000.0,
+    "fcf": 482010000.0,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": true,
+    "accounting_status": "validated",
+    "accounting_issues": [],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "503785.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 503785000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "-719602.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -719602000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Aquisição de títulos financeiros",
+        "raw_value": "-3446546.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -3446546000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.02",
+        "description": "Resgate de títulos financeiros",
+        "raw_value": "2809438.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 2809438000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.03",
+        "description": "Aquisição de bens do imobilizado e intangível",
+        "raw_value": "-21775.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -21775000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 21775000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.04",
+        "description": "Aquisição e aportes em controladas, liquido de caixa recebido",
+        "raw_value": "-77288.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -77288000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.05",
+        "description": "Mais valia na aquisição de investimentos",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.06",
+        "description": "Outras movimentações",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.07",
+        "description": "Redução de Capital recebida de controladas e controladas em conjunto",
+        "raw_value": "16569.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 16569000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "EZTC3",
+            "ticker_original": "EZTC3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 158144, referência 2026-01-01, versão 1"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2007-06-15",
+            "DT_CANCEL": "",
+            "DT_REG": "2007-06-15",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "events",
+    "valuation_state": "partial",
+    "reconstruction_state": "complete",
+    "component_coverage": {
+      "expected_classes": 1,
+      "valued_classes": 1,
+      "invalid_component": false
+    },
+    "accounting_observations": [
+      {
+        "code": "6.02.05",
+        "description": "Mais valia na aquisição de investimentos",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      },
+      {
+        "code": "6.02.06",
+        "description": "Outras movimentações",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "ambiguous",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa"
+      }
+    ],
+    "accounting_observation_count": 2,
+    "accounting_blocking_item_count": 0,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": true,
+      "identity": true,
+      "quantities": true,
+      "prices": true,
+      "events": false,
+      "capital_date": false
+    },
+    "scale_valid": true,
+    "capital_scale": 1.0,
+    "capital_position_date": "2026-09-30",
+    "capital_valid_to": "2026-09-30",
+    "capital_scale_sources": [
+      {
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+        "location": "native\\canonical_itr_08312229000173_162069_v1.zip / 162069_020770_13112026225921.pdf, páginas físicas35 nota16(a)/(f) e43 quadros em unidades de ações; quadro2/Mil rejeitado e preservado",
+        "record_id": "e750f46c6ff02e294e50629327443869b8a84aca6f849f56b11cef887e6ca01a"
+      }
+    ],
+    "capital_scale_basis": "documented_sources_agree_on_units",
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2026-09-30",
+        "position_valid_to": "2026-09-30"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "08.312.229/0001-73",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "EZ TEC EMPREEND. E PARTICIPACOES S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "281000000",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "281000000",
+        "QT_ACAO_ORDIN_TESOURO": "3640973",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "3640973"
+      }
+    ],
+    "capital_reconciliation": {
+      "raw": [
+        {
+          "CNPJ_CIA": "08.312.229/0001-73",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "EZ TEC EMPREEND. E PARTICIPACOES S.A.",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "281000000",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "281000000",
+          "QT_ACAO_ORDIN_TESOURO": "3640973",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "3640973"
+        }
+      ],
+      "exact_totals": {
+        "ON": [
+          277359027,
+          0
+        ],
+        "PN": [
+          0,
+          0
+        ]
+      },
+      "review": {
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+        "location": "native\\canonical_itr_08312229000173_162069_v1.zip / 162069_020770_13112026225921.pdf, páginas físicas35 nota16(a)/(f) e43 quadros em unidades de ações; quadro2/Mil rejeitado e preservado",
+        "reason": "Posição30/09/2026 comprovada por nota16(a) que declara277.359.027ordinárias representando todo capital e pelos dois quadros p43 explicitamente em unidades com ON=total277.359.027 e tesouraria0. Nota16(f) informa cancelamento de3.640.973ações11/06 e nenhuma recompra até fechamento das informações. A escalaMil incorreta do quadro2 permanece rejeitada pelo parser; não se escolhe unidade por magnitude nem se reescreve o raw. Posição independente para o denominador; FCO/CAPEX anuais e raw anual permanecem inalterados; nenhuma vigência posterior é inferida.",
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "281000000",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "281000000",
+          "QT_ACAO_ORDIN_TESOURO": "3640973",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "3640973"
+        }
+      }
+    },
+    "assets": [
+      {
+        "cnpj": "08312229000173",
+        "cvm": "020770",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "EZTC3",
+        "ticker_original": "EZTC3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "148781",
+        "source_reference": "2025-01-01",
+        "source_version": "1",
+        "source_trading_from": "2007-06-20",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 148781, referência 2025-01-01, versão 1",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "08312229000173",
+        "cvm": "020770",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "EZTC3",
+        "ticker_original": "EZTC3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "158144",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2007-06-20",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 158144, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "08312229000173",
+        "cvm": "020770",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "EZTC3",
+        "ticker_original": "EZTC3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "158144",
+        "source_reference": "2026-01-01",
+        "source_version": "1",
+        "source_trading_from": "2007-06-20",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 158144, referência 2026-01-01, versão 1",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "EZTC3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "identity_conflict": false,
+        "issued": "277359027",
+        "issued_exact": "277359027",
+        "treasury": "0",
+        "treasury_exact": "0",
+        "outstanding": 277359027,
+        "outstanding_exact": "277359027",
+        "precision": "exact_override",
+        "quantity_source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+        "quantity_location": "native\\canonical_itr_08312229000173_162069_v1.zip / 162069_020770_13112026225921.pdf, páginas físicas35 nota16(a)/(f) e43 quadros em unidades de ações; quadro2/Mil rejeitado e preservado",
+        "position_date": "2026-09-30",
+        "position_valid_to": "2026-09-30",
+        "position_basis": "period_end",
+        "position_time": null,
+        "position_timezone": null,
+        "price": 9.869999885559082,
+        "price_date": "2026-11-13",
+        "price_provider": "yfinance",
+        "price_source": "https://finance.yahoo.com/quote/EZTC3.SA/history/",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": "2737533564.748778334533214",
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": "2026-11-15",
+        "quote_collected_at": "2026-11-15T03:02:41.795036+00:00",
+        "adjustment_basis": "reconstructed_trade_date",
+        "unit_evidence": {
+          "method": "official_pdf_notes_position",
+          "source_document": {
+            "cnpj": "08312229000173",
+            "cvm": "020770",
+            "document_id": "162069",
+            "type": "ITR",
+            "reference": "2026-09-30",
+            "version": "1"
+          },
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "277359027",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "277359027",
+            "QT_ACAO_ORDIN_TESOURO": "0",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "0"
+          },
+          "provenance": {
+            "package_sha256": "5d35fe7489ccdde01c0a023d08510bf87d62937cfbf8e1f8d8c0cf304cd58dec",
+            "pdf_member": "162069_020770_13112026225921.pdf",
+            "pdf_sha256": "27c4f109cfde6dea98e073aa23012b791f5daab8bd775909fc0b61459e17e07f",
+            "quantity_unit": "unidades de ações, explicitamente no quadro p43",
+            "note_text_sha256": "23e7cbd3208af32ae254819f818338878ce8c648b395a4e5a3e1e4569fd5fb2c",
+            "table_text_sha256": "83ec4fdada7202059edb2d34144a686a624b3b36617841e53c5967473bb4d808",
+            "unit_conflict_preserved": {
+              "native_composition_page": 2,
+              "xml_scale": "2",
+              "pdf_unit_label": "Mil",
+              "parser_rejected": true
+            },
+            "zero_pn_basis": "Nota16(a) representa todo o capital em ordinárias; quadro p43 ON=total. O zero explícito PN do quadro2 é invariante à escala e não substitui a prova do total ON.",
+            "treasury_basis": "Dois quadros em unidades p43 declaram tesouraria0; nota16(f)p35 reconcilia cancelamento de3.640.973 em11/06 e ausência de recompra até fechamento das informações."
+          },
+          "pdf_notes_pages": [
+            35,
+            43
+          ],
+          "pdf_note_text_file": "proofs/capital_notes_08312229000173_p35.txt",
+          "pdf_shareholder_text_file": "proofs/capital_notes_08312229000173_p43.txt",
+          "source_file": "native\\canonical_itr_08312229000173_162069_v1.zip",
+          "role": "market_capital_position_only",
+          "numerator_changed": false
+        },
+        "position_records": [
+          {
+            "cnpj": "08312229000173",
+            "document_id": "155329",
+            "reference": "2025-12-31",
+            "version": "1",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "277359027",
+            "treasury": "0",
+            "scale": "1",
+            "precision": "exact_override",
+            "scenario": "latest",
+            "position_date": "2026-09-30",
+            "valid_from": "2026-09-30",
+            "valid_to": "2026-09-30",
+            "position_basis": "period_end",
+            "capital_document_id": "162069",
+            "capital_document_type": "ITR",
+            "capital_document_version": "1",
+            "source_reference": "2026-09-30",
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+            "location": "native\\canonical_itr_08312229000173_162069_v1.zip / 162069_020770_13112026225921.pdf, páginas físicas35 nota16(a)/(f) e43 quadros em unidades de ações; quadro2/Mil rejeitado e preservado",
+            "reconciliation_reason": "Posição30/09/2026 comprovada por nota16(a) que declara277.359.027ordinárias representando todo capital e pelos dois quadros p43 explicitamente em unidades com ON=total277.359.027 e tesouraria0. Nota16(f) informa cancelamento de3.640.973ações11/06 e nenhuma recompra até fechamento das informações. A escalaMil incorreta do quadro2 permanece rejeitada pelo parser; não se escolhe unidade por magnitude nem se reescreve o raw. Posição independente para o denominador; FCO/CAPEX anuais e raw anual permanecem inalterados; nenhuma vigência posterior é inferida.",
+            "unit_evidence": {
+              "method": "official_pdf_notes_position",
+              "source_document": {
+                "cnpj": "08312229000173",
+                "cvm": "020770",
+                "document_id": "162069",
+                "type": "ITR",
+                "reference": "2026-09-30",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "277359027",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "277359027",
+                "QT_ACAO_ORDIN_TESOURO": "0",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "0"
+              },
+              "provenance": {
+                "package_sha256": "5d35fe7489ccdde01c0a023d08510bf87d62937cfbf8e1f8d8c0cf304cd58dec",
+                "pdf_member": "162069_020770_13112026225921.pdf",
+                "pdf_sha256": "27c4f109cfde6dea98e073aa23012b791f5daab8bd775909fc0b61459e17e07f",
+                "quantity_unit": "unidades de ações, explicitamente no quadro p43",
+                "note_text_sha256": "23e7cbd3208af32ae254819f818338878ce8c648b395a4e5a3e1e4569fd5fb2c",
+                "table_text_sha256": "83ec4fdada7202059edb2d34144a686a624b3b36617841e53c5967473bb4d808",
+                "unit_conflict_preserved": {
+                  "native_composition_page": 2,
+                  "xml_scale": "2",
+                  "pdf_unit_label": "Mil",
+                  "parser_rejected": true
+                },
+                "zero_pn_basis": "Nota16(a) representa todo o capital em ordinárias; quadro p43 ON=total. O zero explícito PN do quadro2 é invariante à escala e não substitui a prova do total ON.",
+                "treasury_basis": "Dois quadros em unidades p43 declaram tesouraria0; nota16(f)p35 reconcilia cancelamento de3.640.973 em11/06 e ausência de recompra até fechamento das informações."
+              },
+              "pdf_notes_pages": [
+                35,
+                43
+              ],
+              "pdf_note_text_file": "proofs/capital_notes_08312229000173_p35.txt",
+              "pdf_shareholder_text_file": "proofs/capital_notes_08312229000173_p43.txt",
+              "source_file": "native\\canonical_itr_08312229000173_162069_v1.zip",
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "review_group": "stage6",
+            "capital_record_id": "e750f46c6ff02e294e50629327443869b8a84aca6f849f56b11cef887e6ca01a"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": "2026-09-30",
+        "capital_document_id": "162069",
+        "capital_document_type": "ITR",
+        "capital_document_version": "1",
+        "position_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+            "location": "native\\canonical_itr_08312229000173_162069_v1.zip / 162069_020770_13112026225921.pdf, páginas físicas35 nota16(a)/(f) e43 quadros em unidades de ações; quadro2/Mil rejeitado e preservado",
+            "record_id": "e750f46c6ff02e294e50629327443869b8a84aca6f849f56b11cef887e6ca01a",
+            "capital_document_id": "162069",
+            "source_reference": "2026-09-30"
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162069",
+            "location": "native\\canonical_itr_08312229000173_162069_v1.zip / 162069_020770_13112026225921.pdf, páginas físicas35 nota16(a)/(f) e43 quadros em unidades de ações; quadro2/Mil rejeitado e preservado",
+            "record_id": "e750f46c6ff02e294e50629327443869b8a84aca6f849f56b11cef887e6ca01a",
+            "capital_document_id": "162069",
+            "source_reference": "2026-09-30"
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": "ok"
+      }
+    ],
+    "quote_dates": [
+      "2026-11-13"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [],
+    "events": {
+      "verified": false,
+      "reason": null,
+      "source": null,
+      "interval": null,
+      "required_interval": [
+        "2026-09-30",
+        "2026-11-13"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "EZTC3",
+          "position_date": "2026-09-30",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2026-09-30",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "EZTC3",
+          "from_date": "2026-09-30",
+          "to_date": "2026-11-13",
+          "quote_date_basis": "class_price",
+          "verified": false,
+          "mode": "missing",
+          "reviews": [],
+          "capital_invariance_verified": false,
+          "capital_invariance_reviews": []
+        }
+      ],
+      "location": null,
+      "reviews": []
+    },
+    "missing_evidence": [
+      {
+        "requirement": "events",
+        "code": "eventos_societarios_nao_verificados",
+        "class_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "EZTC3",
+            "position_date": "2026-09-30",
+            "quote_date": "2026-11-13",
+            "required_interval": [
+              "2026-09-30",
+              "2026-11-13"
+            ],
+            "direction": "forward",
+            "needs_reconciliation": true
+          }
+        ],
+        "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+      },
+      {
+        "requirement": "capital_date",
+        "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+        "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+      },
+      {
+        "requirement": "capital_date",
+        "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+        "origin": "source_research"
+      },
+      {
+        "requirement": "events",
+        "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+        "origin": "source_research"
+      }
+    ],
+    "source_research": [
+      {
+        "cnpj": "08312229000173",
+        "scenario": "latest",
+        "document_id": "155329",
+        "reference": "2025-12-31",
+        "version": "1",
+        "status": "partial",
+        "checked_at": "2026-11-15T11:28:09.042264+00:00",
+        "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+        "missing_information": [
+          {
+            "requirement": "capital_date",
+            "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+          },
+          {
+            "requirement": "events",
+            "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+          }
+        ],
+        "supporting_sources": [
+          {
+            "cnpj": "08312229000173",
+            "ipe": {
+              "CNPJ_Companhia": "08.312.229/0001-73",
+              "Nome_Companhia": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+              "Codigo_CVM": "20770",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Consolidada",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-10",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "020770IPE011020260167797319-60",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587098&numSequencia=1111804&numVersao=1",
+              "cnpj": "08312229000173"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587098&numSequencia=1111804&numVersao=1",
+            "started_at": "2026-11-15T11:07:33.967752+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587098&numSequencia=1111804&numVersao=1",
+                "status": 200,
+                "bytes": 100440,
+                "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111804_v1_3fb2c055949e.pdf",
+                "sha256": "3fb2c055949e728f60b37216ffea4151c9c4cdc248bd7fa06f4ded81e5e40e79",
+                "collected_at": "2026-11-15T11:07:34.498312+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111804_v1_3fb2c055949e.pdf",
+            "sha256": "3fb2c055949e728f60b37216ffea4151c9c4cdc248bd7fa06f4ded81e5e40e79",
+            "status": "retrieved",
+            "pages": 4,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/08312229000173_1111804_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:34.532102+00:00"
+          },
+          {
+            "cnpj": "08312229000173",
+            "ipe": {
+              "CNPJ_Companhia": "08.312.229/0001-73",
+              "Nome_Companhia": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+              "Codigo_CVM": "20770",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-10",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "020770IPE011020260110813195-79",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587099&numSequencia=1111805&numVersao=1",
+              "cnpj": "08312229000173"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587099&numSequencia=1111805&numVersao=1",
+            "started_at": "2026-11-15T11:07:34.008681+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587099&numSequencia=1111805&numVersao=1",
+                "status": 200,
+                "bytes": 27208,
+                "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111805_v1_41ebcc8726fc.pdf",
+                "sha256": "41ebcc8726fcfa63688653e06f1f956c4b0bb8a19c8cbfe5cf9d80771d761219",
+                "collected_at": "2026-11-15T11:07:34.418047+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111805_v1_41ebcc8726fc.pdf",
+            "sha256": "41ebcc8726fcfa63688653e06f1f956c4b0bb8a19c8cbfe5cf9d80771d761219",
+            "status": "retrieved",
+            "pages": 1,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/08312229000173_1111805_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:34.429918+00:00"
+          }
+        ],
+        "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+        "active_market_records_modified": false
+      }
+    ],
+    "quote_date_audit": [
+      {
+        "cnpj": "08312229000173",
+        "class_id": "ON",
+        "ticker": "EZTC3",
+        "requested_date": "2026-11-15",
+        "quote_requested_date": "2026-11-15",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-15T03:02:41.795036+00:00",
+        "collected_at_local": "2026-11-15T00:02:41.795036-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": true,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\be9b47a73708cd1f2ea9665288b91741e4ebea361bf6d7a94acafd8283cc45d7_1794711762094874500.json.gz",
+        "snapshot_sha256": "f7904f1aa53d2725f73db4b6e719c8f3903e3a1c1a087d006cd288244696159c",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-15T03:02:41.795036+00:00",
+        "freshness_status": "prior_close_after_refresh",
+        "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+      }
+    ],
+    "market_cap": null,
+    "partial_value": 2737533564.7487783,
+    "yield_percent": null,
+    "supplier_estimates": [],
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [
+      "quantidades_de_posicao_posterior_com_fonte_propria"
+    ]
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false,
+  "stage10_supplementary_research": [
+    {
+      "cnpj": "08312229000173",
+      "name": "EZ TEC EMPREEND. E PARTICIPACOES S.A.",
+      "run_id": "20261115T034006_58923370",
+      "annual_document": {
+        "CNPJ_CIA": "08312229000173",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "EZ TEC EMPREEND. E PARTICIPACOES S.A.",
+        "CD_CVM": "020770",
+        "CATEG_DOC": "DFP",
+        "ID_DOC": "155329",
+        "DT_RECEB": "2026-03-12",
+        "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155329",
+        "archive": "dfp_cia_aberta_2025.zip",
+        "selection_issues": [],
+        "cvm_codes_observed": [
+          "020770"
+        ],
+        "exercise": "2025",
+        "older_reference_restatement": false
+      },
+      "fcf": 482010000.0,
+      "requested_date": "2026-11-15",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "EZTC3",
+          "issued": "277359027",
+          "treasury": "0",
+          "position_date": "2026-09-30",
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false
+        }
+      ],
+      "position_earliest": "2026-09-30",
+      "price_latest": "2026-11-13",
+      "monthly_reference_latest": "2026-10",
+      "monthly_documents": [
+        {
+          "CNPJ_Companhia": "08.312.229/0001-73",
+          "Nome_Companhia": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+          "Codigo_CVM": "20770",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Consolidada",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-10",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "020770IPE011020260167797319-60",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587098&numSequencia=1111804&numVersao=1",
+          "cnpj": "08312229000173"
+        },
+        {
+          "CNPJ_Companhia": "08.312.229/0001-73",
+          "Nome_Companhia": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+          "Codigo_CVM": "20770",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-10",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "020770IPE011020260110813195-79",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587099&numSequencia=1111805&numVersao=1",
+          "cnpj": "08312229000173"
+        }
+      ],
+      "event_documents": [
+        {
+          "CNPJ_Companhia": "08.312.229/0001-73",
+          "Nome_Companhia": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+          "Codigo_CVM": "20770",
+          "Data_Referencia": "2026-11-05",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-11-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "020770IPE051120260196449808-03",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585024&numSequencia=1109730&numVersao=1",
+          "cnpj": "08312229000173"
+        },
+        {
+          "CNPJ_Companhia": "08.312.229/0001-73",
+          "Nome_Companhia": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+          "Codigo_CVM": "20770",
+          "Data_Referencia": "2026-09-30",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Especie": "",
+          "Assunto": "Demonstrações Financeiras 30/09/2026 com RAI assinado",
+          "Data_Entrega": "2026-11-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "020770IPE300920260109277462-12",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585015&numSequencia=1109721&numVersao=1",
+          "cnpj": "08312229000173"
+        },
+        {
+          "CNPJ_Companhia": "08.312.229/0001-73",
+          "Nome_Companhia": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+          "Codigo_CVM": "20770",
+          "Data_Referencia": "2026-11-04",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Comitê de Auditoria",
+          "Especie": "Ata",
+          "Assunto": "Apreciar o resultado da assessoria de auditoria interna prestada pela Grant Thornton ao longo do primeiro semestre de 2026.||Parecer acerca das Demonstrações Financeiras||Reporte ao Conselho de Administração das atividades realizadas no terceiro trimestre de 2026",
+          "Data_Entrega": "2026-11-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "020770IPE041120260149424777-78",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584905&numSequencia=1109611&numVersao=1",
+          "cnpj": "08312229000173"
+        },
+        {
+          "CNPJ_Companhia": "08.312.229/0001-73",
+          "Nome_Companhia": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+          "Codigo_CVM": "20770",
+          "Data_Referencia": "2026-11-05",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Deliberar sobre a aprovação do Relatório da Administração, das Informações Financeiras Trimestrais e do relatório dos auditores independentes, referentes ao período de 01/07/2026 a 30/09/2026||Distribuição de Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-11-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "020770IPE051120260167297729-90",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584825&numSequencia=1109531&numVersao=1",
+          "cnpj": "08312229000173"
+        }
+      ],
+      "source_limitation": "Mês do formulário, entrega e aprovação não são data da quantidade. Não se afirma invariância por índice vazio; documentos ainda exigem associação, escopo e vigência.",
+      "active_records_modified": false,
+      "class_audit": [
+        {
+          "class_id": "ON",
+          "ticker": "EZTC3",
+          "annual_selected": {
+            "CNPJ_CIA": "08312229000173",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "EZ TEC EMPREEND. E PARTICIPACOES S.A.",
+            "CD_CVM": "020770",
+            "CATEG_DOC": "DFP",
+            "ID_DOC": "155329",
+            "DT_RECEB": "2026-03-12",
+            "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155329",
+            "archive": "dfp_cia_aberta_2025.zip",
+            "selection_issues": [],
+            "cvm_codes_observed": [
+              "020770"
+            ],
+            "exercise": "2025",
+            "older_reference_restatement": false
+          },
+          "baseline_issued": "277359027",
+          "baseline_treasury": "0",
+          "baseline_position_date": "2026-09-30",
+          "price_date": "2026-11-13",
+          "price": 9.869999885559082,
+          "currency": "BRL",
+          "adjusted": false,
+          "monthly_treasury": 0,
+          "monthly_position_date": "2026-10-31",
+          "monthly_source": {
+            "cnpj": "08312229000173",
+            "ipe": {
+              "CNPJ_Companhia": "08.312.229/0001-73",
+              "Nome_Companhia": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+              "Codigo_CVM": "20770",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-10",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "020770IPE011020260110813195-79",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587099&numSequencia=1111805&numVersao=1",
+              "cnpj": "08312229000173"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587099&numSequencia=1111805&numVersao=1",
+            "started_at": "2026-11-15T11:07:34.008681+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587099&numSequencia=1111805&numVersao=1",
+                "status": 200,
+                "bytes": 27208,
+                "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111805_v1_41ebcc8726fc.pdf",
+                "sha256": "41ebcc8726fcfa63688653e06f1f956c4b0bb8a19c8cbfe5cf9d80771d761219",
+                "collected_at": "2026-11-15T11:07:34.418047+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111805_v1_41ebcc8726fc.pdf",
+            "sha256": "41ebcc8726fcfa63688653e06f1f956c4b0bb8a19c8cbfe5cf9d80771d761219",
+            "status": "retrieved",
+            "pages": 1,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/08312229000173_1111805_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:34.429918+00:00"
+          },
+          "issued_supported_by_monthly": false,
+          "monthly_covers_original_interval": false,
+          "active_market_records_modified": false,
+          "needed": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ]
+        }
+      ],
+      "monthly_issuer_forms": 1,
+      "sources": [
+        {
+          "cnpj": "08312229000173",
+          "ipe": {
+            "CNPJ_Companhia": "08.312.229/0001-73",
+            "Nome_Companhia": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+            "Codigo_CVM": "20770",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "020770IPE011020260167797319-60",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587098&numSequencia=1111804&numVersao=1",
+            "cnpj": "08312229000173"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587098&numSequencia=1111804&numVersao=1",
+          "started_at": "2026-11-15T11:07:33.967752+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587098&numSequencia=1111804&numVersao=1",
+              "status": 200,
+              "bytes": 100440,
+              "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111804_v1_3fb2c055949e.pdf",
+              "sha256": "3fb2c055949e728f60b37216ffea4151c9c4cdc248bd7fa06f4ded81e5e40e79",
+              "collected_at": "2026-11-15T11:07:34.498312+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111804_v1_3fb2c055949e.pdf",
+          "sha256": "3fb2c055949e728f60b37216ffea4151c9c4cdc248bd7fa06f4ded81e5e40e79",
+          "status": "retrieved",
+          "pages": 4,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/08312229000173_1111804_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:34.532102+00:00"
+        },
+        {
+          "cnpj": "08312229000173",
+          "ipe": {
+            "CNPJ_Companhia": "08.312.229/0001-73",
+            "Nome_Companhia": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+            "Codigo_CVM": "20770",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "020770IPE011020260110813195-79",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587099&numSequencia=1111805&numVersao=1",
+            "cnpj": "08312229000173"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587099&numSequencia=1111805&numVersao=1",
+          "started_at": "2026-11-15T11:07:34.008681+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587099&numSequencia=1111805&numVersao=1",
+              "status": 200,
+              "bytes": 27208,
+              "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111805_v1_41ebcc8726fc.pdf",
+              "sha256": "41ebcc8726fcfa63688653e06f1f956c4b0bb8a19c8cbfe5cf9d80771d761219",
+              "collected_at": "2026-11-15T11:07:34.418047+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111805_v1_41ebcc8726fc.pdf",
+          "sha256": "41ebcc8726fcfa63688653e06f1f956c4b0bb8a19c8cbfe5cf9d80771d761219",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/08312229000173_1111805_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:34.429918+00:00"
+        }
+      ],
+      "recent_acts": [],
+      "specific_missing": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "status": "partial_monthly_treasury",
+      "findings_limit": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "source_attempts_recorded": 2,
+      "scenario": "latest",
+      "binding": {
+        "cnpj": "08312229000173",
+        "document_id": "155329",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "08312229000173",
+          "ipe": {
+            "CNPJ_Companhia": "08.312.229/0001-73",
+            "Nome_Companhia": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+            "Codigo_CVM": "20770",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "020770IPE011020260167797319-60",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587098&numSequencia=1111804&numVersao=1",
+            "cnpj": "08312229000173"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587098&numSequencia=1111804&numVersao=1",
+          "started_at": "2026-11-15T11:07:33.967752+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587098&numSequencia=1111804&numVersao=1",
+              "status": 200,
+              "bytes": 100440,
+              "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111804_v1_3fb2c055949e.pdf",
+              "sha256": "3fb2c055949e728f60b37216ffea4151c9c4cdc248bd7fa06f4ded81e5e40e79",
+              "collected_at": "2026-11-15T11:07:34.498312+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111804_v1_3fb2c055949e.pdf",
+          "sha256": "3fb2c055949e728f60b37216ffea4151c9c4cdc248bd7fa06f4ded81e5e40e79",
+          "status": "retrieved",
+          "pages": 4,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/08312229000173_1111804_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:34.532102+00:00"
+        },
+        {
+          "cnpj": "08312229000173",
+          "ipe": {
+            "CNPJ_Companhia": "08.312.229/0001-73",
+            "Nome_Companhia": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+            "Codigo_CVM": "20770",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "020770IPE011020260110813195-79",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587099&numSequencia=1111805&numVersao=1",
+            "cnpj": "08312229000173"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587099&numSequencia=1111805&numVersao=1",
+          "started_at": "2026-11-15T11:07:34.008681+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587099&numSequencia=1111805&numVersao=1",
+              "status": 200,
+              "bytes": 27208,
+              "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111805_v1_41ebcc8726fc.pdf",
+              "sha256": "41ebcc8726fcfa63688653e06f1f956c4b0bb8a19c8cbfe5cf9d80771d761219",
+              "collected_at": "2026-11-15T11:07:34.418047+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111805_v1_41ebcc8726fc.pdf",
+          "sha256": "41ebcc8726fcfa63688653e06f1f956c4b0bb8a19c8cbfe5cf9d80771d761219",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/08312229000173_1111805_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:34.429918+00:00"
+        }
+      ],
+      "finding": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "report_source_sha256": "ef905ae9c57b2695ab3f63c47c1b4cb8ed09b746983fea391cc7b7302e9f6646",
+      "report_supplementary_context_only": true
+    },
+    {
+      "cnpj": "08312229000173",
+      "scenario": "latest",
+      "document_id": "155329",
+      "reference": "2025-12-31",
+      "version": "1",
+      "status": "partial",
+      "checked_at": "2026-11-15T11:28:09.042264+00:00",
+      "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 0 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "08312229000173",
+          "ipe": {
+            "CNPJ_Companhia": "08.312.229/0001-73",
+            "Nome_Companhia": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+            "Codigo_CVM": "20770",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "020770IPE011020260167797319-60",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587098&numSequencia=1111804&numVersao=1",
+            "cnpj": "08312229000173"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587098&numSequencia=1111804&numVersao=1",
+          "started_at": "2026-11-15T11:07:33.967752+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587098&numSequencia=1111804&numVersao=1",
+              "status": 200,
+              "bytes": 100440,
+              "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111804_v1_3fb2c055949e.pdf",
+              "sha256": "3fb2c055949e728f60b37216ffea4151c9c4cdc248bd7fa06f4ded81e5e40e79",
+              "collected_at": "2026-11-15T11:07:34.498312+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111804_v1_3fb2c055949e.pdf",
+          "sha256": "3fb2c055949e728f60b37216ffea4151c9c4cdc248bd7fa06f4ded81e5e40e79",
+          "status": "retrieved",
+          "pages": 4,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/08312229000173_1111804_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:34.532102+00:00"
+        },
+        {
+          "cnpj": "08312229000173",
+          "ipe": {
+            "CNPJ_Companhia": "08.312.229/0001-73",
+            "Nome_Companhia": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+            "Codigo_CVM": "20770",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "020770IPE011020260110813195-79",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587099&numSequencia=1111805&numVersao=1",
+            "cnpj": "08312229000173"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587099&numSequencia=1111805&numVersao=1",
+          "started_at": "2026-11-15T11:07:34.008681+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587099&numSequencia=1111805&numVersao=1",
+              "status": 200,
+              "bytes": 27208,
+              "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111805_v1_41ebcc8726fc.pdf",
+              "sha256": "41ebcc8726fcfa63688653e06f1f956c4b0bb8a19c8cbfe5cf9d80771d761219",
+              "collected_at": "2026-11-15T11:07:34.418047+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/08312229000173_1111805_v1_41ebcc8726fc.pdf",
+          "sha256": "41ebcc8726fcfa63688653e06f1f956c4b0bb8a19c8cbfe5cf9d80771d761219",
+          "status": "retrieved",
+          "pages": 1,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/08312229000173_1111805_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:34.429918+00:00"
+        }
+      ],
+      "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "active_market_records_modified": false,
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json",
+      "report_source_sha256": "a02e177affbd3d402a79134dc9b955b54bb9b43d417d3d97cdad775aa981f35b",
+      "report_supplementary_context_only": true
+    }
+  ],
+  "active_information_missing": [
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "code": "eventos_societarios_nao_verificados",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "EZTC3",
+          "position_date": "2026-09-30",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2026-09-30",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+    },
+    {
+      "requirement": "capital_date",
+      "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+      "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 0 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    }
+  ]
+}

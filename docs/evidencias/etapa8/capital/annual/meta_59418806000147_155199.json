@@ -1,0 +1,92 @@
+{
+  "cnpj": "59418806000147",
+  "name": "TRACK & FIELD CO S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "59418806000147",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "TRACK & FIELD CO S.A.",
+    "CD_CVM": "025208",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155199",
+    "DT_RECEB": "2026-03-09",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155199",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "025208"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:06:34.197247+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155199&numVersao=1&numProtocolo=025208DFP311220250100155199-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:06:34.686278+00:00",
+      "status": 200,
+      "bytes": 4262,
+      "sha256": "de96270fe1db2ede5da6a56bf4143373cdaae1e4c4f5aebbdcc7080ac8dbe073",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_59418806000147_155199_attempt1_de96270fe1db.bin",
+      "issue": "resposta_nao_e_pacote_nativo_zip"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155199",
+      "collected_at": "2026-11-15T02:06:35.053109+00:00",
+      "status": 200,
+      "bytes": 10646121,
+      "sha256": "07eabbd15636b1f9aedf3eb5c1d4d5048db2f8293638f13184839d2065db93b6",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_59418806000147_155199_attempt2_07eabbd15636.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "59418806000147",
+    "cvm": "025208",
+    "document_id": "155199",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjUyMDgiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_59418806000147_2026.json",
+    "sha256": "258bb610fc380384c94bb64153c7359f6a94e666ccc6e1d7643f36f1f6a6be70"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "025208",
+      "companyName": "TRACK & FIELD CO S.A.",
+      "tradingName": "TRACK FIELD"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "09/03/2026 20:28:57",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155199",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155199&numVersao=1&numProtocolo=025208DFP311220250100155199-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-09T20:28:57",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "TRACK & FIELD CO S.A."
+  },
+  "members": [
+    "025208DFP31-12-2025v1.xml",
+    "155199_025208_14112026230706.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_59418806000147_155199_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155199",
+  "sha256": "07eabbd15636b1f9aedf3eb5c1d4d5048db2f8293638f13184839d2065db93b6",
+  "bytes": 10646121
+}

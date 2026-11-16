@@ -1,0 +1,78 @@
+test_pdf_unit_values_and_document_must_corroborate_the_xml (test_stage6_capital.NativeCapitalTests.test_pdf_unit_values_and_document_must_corroborate_the_xml) ... 
+  test_pdf_unit_values_and_document_must_corroborate_the_xml (test_stage6_capital.NativeCapitalTests.test_pdf_unit_values_and_document_must_corroborate_the_xml) (text='ITR - Informações Trimestrais - 30/09/2026 - Exemplo S.A. Versão : 1\nDados da Empresa / Composição do Capital\nNúmero de Ações Trimestre Atual\n(Milhares) 30/09/2026\nDo Capital Integralizado\nOrdinárias 9.007.199.254.740.993\nPreferenciais 0\nTotal 9.007.199.254.740.993\nEm Tesouraria\nOrdinárias 3\nPreferenciais 0\nTotal 3') ... FAIL
+  test_pdf_unit_values_and_document_must_corroborate_the_xml (test_stage6_capital.NativeCapitalTests.test_pdf_unit_values_and_document_must_corroborate_the_xml) (text='ITR - Informações Trimestrais - 30/06/2026 - Exemplo S.A. Versão : 1\nDados da Empresa / Composição do Capital\nNúmero de Ações Trimestre Atual\n(Unidades) 30/09/2026\nDo Capital Integralizado\nOrdinárias 9.007.199.254.740.993\nPreferenciais 0\nTotal 9.007.199.254.740.993\nEm Tesouraria\nOrdinárias 3\nPreferenciais 0\nTotal 3') ... FAIL
+  test_pdf_unit_values_and_document_must_corroborate_the_xml (test_stage6_capital.NativeCapitalTests.test_pdf_unit_values_and_document_must_corroborate_the_xml) (text='ITR - Informações Trimestrais - 30/09/2026 - Exemplo S.A. Versão : 2\nDados da Empresa / Composição do Capital\nNúmero de Ações Trimestre Atual\n(Unidades) 30/09/2026\nDo Capital Integralizado\nOrdinárias 9.007.199.254.740.993\nPreferenciais 0\nTotal 9.007.199.254.740.993\nEm Tesouraria\nOrdinárias 3\nPreferenciais 0\nTotal 3') ... FAIL
+  test_pdf_unit_values_and_document_must_corroborate_the_xml (test_stage6_capital.NativeCapitalTests.test_pdf_unit_values_and_document_must_corroborate_the_xml) (text='ITR - Informações Trimestrais - 30/09/2026 - Outra S.A. Versão : 1\nDados da Empresa / Composição do Capital\nNúmero de Ações Trimestre Atual\n(Unidades) 30/09/2026\nDo Capital Integralizado\nOrdinárias 9.007.199.254.740.993\nPreferenciais 0\nTotal 9.007.199.254.740.993\nEm Tesouraria\nOrdinárias 3\nPreferenciais 0\nTotal 3') ... FAIL
+  test_pdf_unit_values_and_document_must_corroborate_the_xml (test_stage6_capital.NativeCapitalTests.test_pdf_unit_values_and_document_must_corroborate_the_xml) (text='ITR - Informações Trimestrais - 30/09/2026 - Exemplo S.A. Versão : 1\nDados da Empresa / Composição do Capital\nNúmero de Ações Trimestre Atual\n(Unidades) 30/09/2026\nDo Capital Integralizado\nOrdinárias 9.007.199.254.740.993\nPreferenciais 0\nTotal 9.007.199.254.740.993\nEm Tesouraria\nOrdinárias 4\nPreferenciais 0\nTotal 3') ... FAIL
+  test_pdf_unit_values_and_document_must_corroborate_the_xml (test_stage6_capital.NativeCapitalTests.test_pdf_unit_values_and_document_must_corroborate_the_xml) (text='ITR - Informações Trimestrais - 30/09/2026 - Exemplo S.A. Versão : 1\nDados da Empresa / Composição do Capital\nNúmero de Ações Trimestre Atual\n(Unidades) 30/09/2026\nDo Capital Integralizado\nOrdinárias 9.007.199.254.740.993\nPreferenciais 0\nTotal 9.007.199.254.740.993\nTexto sem seção de tesouraria\nOrdinárias 3\nPreferenciais 0\nTotal 3') ... FAIL
+  test_pdf_unit_values_and_document_must_corroborate_the_xml (test_stage6_capital.NativeCapitalTests.test_pdf_unit_values_and_document_must_corroborate_the_xml) (text=None) ... FAIL
+test_position_preserves_exact_integers_beyond_float_precision (test_stage6_capital.NativeCapitalTests.test_position_preserves_exact_integers_beyond_float_precision) ... ok
+test_rejects_wrong_company_document_reference_version_and_member_identity (test_stage6_capital.NativeCapitalTests.test_rejects_wrong_company_document_reference_version_and_member_identity) ... ok
+
+======================================================================
+FAIL: test_pdf_unit_values_and_document_must_corroborate_the_xml (test_stage6_capital.NativeCapitalTests.test_pdf_unit_values_and_document_must_corroborate_the_xml) (text='ITR - Informações Trimestrais - 30/09/2026 - Exemplo S.A. Versão : 1\nDados da Empresa / Composição do Capital\nNúmero de Ações Trimestre Atual\n(Milhares) 30/09/2026\nDo Capital Integralizado\nOrdinárias 9.007.199.254.740.993\nPreferenciais 0\nTotal 9.007.199.254.740.993\nEm Tesouraria\nOrdinárias 3\nPreferenciais 0\nTotal 3')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage6_capital.py", line 66, in test_pdf_unit_values_and_document_must_corroborate_the_xml
+    with self.subTest(text=text),self.assertRaises(ValueError):
+                                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_pdf_unit_values_and_document_must_corroborate_the_xml (test_stage6_capital.NativeCapitalTests.test_pdf_unit_values_and_document_must_corroborate_the_xml) (text='ITR - Informações Trimestrais - 30/06/2026 - Exemplo S.A. Versão : 1\nDados da Empresa / Composição do Capital\nNúmero de Ações Trimestre Atual\n(Unidades) 30/09/2026\nDo Capital Integralizado\nOrdinárias 9.007.199.254.740.993\nPreferenciais 0\nTotal 9.007.199.254.740.993\nEm Tesouraria\nOrdinárias 3\nPreferenciais 0\nTotal 3')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage6_capital.py", line 66, in test_pdf_unit_values_and_document_must_corroborate_the_xml
+    with self.subTest(text=text),self.assertRaises(ValueError):
+                                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_pdf_unit_values_and_document_must_corroborate_the_xml (test_stage6_capital.NativeCapitalTests.test_pdf_unit_values_and_document_must_corroborate_the_xml) (text='ITR - Informações Trimestrais - 30/09/2026 - Exemplo S.A. Versão : 2\nDados da Empresa / Composição do Capital\nNúmero de Ações Trimestre Atual\n(Unidades) 30/09/2026\nDo Capital Integralizado\nOrdinárias 9.007.199.254.740.993\nPreferenciais 0\nTotal 9.007.199.254.740.993\nEm Tesouraria\nOrdinárias 3\nPreferenciais 0\nTotal 3')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage6_capital.py", line 66, in test_pdf_unit_values_and_document_must_corroborate_the_xml
+    with self.subTest(text=text),self.assertRaises(ValueError):
+                                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_pdf_unit_values_and_document_must_corroborate_the_xml (test_stage6_capital.NativeCapitalTests.test_pdf_unit_values_and_document_must_corroborate_the_xml) (text='ITR - Informações Trimestrais - 30/09/2026 - Outra S.A. Versão : 1\nDados da Empresa / Composição do Capital\nNúmero de Ações Trimestre Atual\n(Unidades) 30/09/2026\nDo Capital Integralizado\nOrdinárias 9.007.199.254.740.993\nPreferenciais 0\nTotal 9.007.199.254.740.993\nEm Tesouraria\nOrdinárias 3\nPreferenciais 0\nTotal 3')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage6_capital.py", line 66, in test_pdf_unit_values_and_document_must_corroborate_the_xml
+    with self.subTest(text=text),self.assertRaises(ValueError):
+                                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_pdf_unit_values_and_document_must_corroborate_the_xml (test_stage6_capital.NativeCapitalTests.test_pdf_unit_values_and_document_must_corroborate_the_xml) (text='ITR - Informações Trimestrais - 30/09/2026 - Exemplo S.A. Versão : 1\nDados da Empresa / Composição do Capital\nNúmero de Ações Trimestre Atual\n(Unidades) 30/09/2026\nDo Capital Integralizado\nOrdinárias 9.007.199.254.740.993\nPreferenciais 0\nTotal 9.007.199.254.740.993\nEm Tesouraria\nOrdinárias 4\nPreferenciais 0\nTotal 3')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage6_capital.py", line 66, in test_pdf_unit_values_and_document_must_corroborate_the_xml
+    with self.subTest(text=text),self.assertRaises(ValueError):
+                                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_pdf_unit_values_and_document_must_corroborate_the_xml (test_stage6_capital.NativeCapitalTests.test_pdf_unit_values_and_document_must_corroborate_the_xml) (text='ITR - Informações Trimestrais - 30/09/2026 - Exemplo S.A. Versão : 1\nDados da Empresa / Composição do Capital\nNúmero de Ações Trimestre Atual\n(Unidades) 30/09/2026\nDo Capital Integralizado\nOrdinárias 9.007.199.254.740.993\nPreferenciais 0\nTotal 9.007.199.254.740.993\nTexto sem seção de tesouraria\nOrdinárias 3\nPreferenciais 0\nTotal 3')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage6_capital.py", line 66, in test_pdf_unit_values_and_document_must_corroborate_the_xml
+    with self.subTest(text=text),self.assertRaises(ValueError):
+                                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_pdf_unit_values_and_document_must_corroborate_the_xml (test_stage6_capital.NativeCapitalTests.test_pdf_unit_values_and_document_must_corroborate_the_xml) (text=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\KokinFR\Desktop\Faculdade\Faculdade\Rene\TCC\tests\test_stage6_capital.py", line 66, in test_pdf_unit_values_and_document_must_corroborate_the_xml
+    with self.subTest(text=text),self.assertRaises(ValueError):
+                                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.011s
+
+FAILED (failures=7)

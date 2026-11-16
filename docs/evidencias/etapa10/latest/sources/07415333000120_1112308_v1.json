@@ -1,0 +1,37 @@
+{
+  "cnpj": "07415333000120",
+  "ipe": {
+    "CNPJ_Companhia": "07.415.333/0001-20",
+    "Nome_Companhia": "SIMPAR S.A.",
+    "Codigo_CVM": "25003",
+    "Data_Referencia": "2026-10-01",
+    "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+    "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+    "Especie": "",
+    "Assunto": "",
+    "Data_Entrega": "2026-11-10",
+    "Tipo_Apresentacao": "AP - Apresentação",
+    "Protocolo_Entrega": "025003IPE011020260140091197-78",
+    "Versao": "1",
+    "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587602&numSequencia=1112308&numVersao=1",
+    "cnpj": "07415333000120"
+  },
+  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587602&numSequencia=1112308&numVersao=1",
+  "started_at": "2026-11-15T11:07:32.530851+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587602&numSequencia=1112308&numVersao=1",
+      "status": 200,
+      "bytes": 27954,
+      "file": "docs/evidencias/etapa10/latest/sources/07415333000120_1112308_v1_250b81865590.pdf",
+      "sha256": "250b8186559052ccacc4805764300fb2d7e3daa851d7afaf2b10b2c03a57b12d",
+      "collected_at": "2026-11-15T11:07:33.150202+00:00"
+    }
+  ],
+  "file": "docs/evidencias/etapa10/latest/sources/07415333000120_1112308_v1_250b81865590.pdf",
+  "sha256": "250b8186559052ccacc4805764300fb2d7e3daa851d7afaf2b10b2c03a57b12d",
+  "status": "retrieved",
+  "pages": 1,
+  "extracted_pages": "docs/evidencias/etapa10/latest/sources/07415333000120_1112308_v1_pages.json",
+  "finished_at": "2026-11-15T11:07:33.174414+00:00"
+}

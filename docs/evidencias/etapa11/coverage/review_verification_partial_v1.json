@@ -1,0 +1,99 @@
+[
+  {
+    "cnpj": "16404287000155",
+    "name": "SUZANO S.A.",
+    "document": {
+      "CNPJ_CIA": "16404287000155",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "SUZANO S.A.",
+      "CD_CVM": "013986",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "154674",
+      "DT_RECEB": "2026-02-10",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154674",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "013986"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "before": {
+      "fco": 18152175000.0,
+      "capex": 4661318000.0,
+      "fcf": null,
+      "issues": [
+        "capex_ambiguo:6.02.03",
+        "capex_ambiguo:6.02.13"
+      ]
+    },
+    "after": {
+      "fco": 18152175000.0,
+      "capex": 12574801000.0,
+      "fcf": null,
+      "issues": [
+        "capex_ambiguo:6.02.07"
+      ]
+    },
+    "resolved_numerator": false,
+    "fixture": "docs/evidencias/etapa11/coverage/fixtures/16404287000155_DFC_MI_con.csv",
+    "fixture_sha256": "1940798f67520982dd1925e17f2d4129bad6693f6b3396ce5927249544d74ccd",
+    "no_automatic_capital_event_release": true,
+    "source": {
+      "cnpj": "16404287000155",
+      "name": "SUZANO S.A.",
+      "document_id": "154674",
+      "reference": "2025-12-31",
+      "version": "1",
+      "cvm": "013986",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154674&numVersao=1&numProtocolo=013986DFP311220250100154674-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "file": "docs/evidencias/etapa10/coverage/pdf/16404287000155_154674_v1.pdf",
+      "sha256": "deaef73629c318997660e352fceaa9e7dba1771394f99dcf675989bb1ec478b0",
+      "bytes": 8388608,
+      "package_file": "docs/evidencias/etapa10/coverage/annual/dfp_16404287000155_154674_v1.zip",
+      "package_sha256": "02d55f4da160601e231a2080b21a3e6cf0721de87b904659c2d85ad1f9b8a036",
+      "package_bytes": 8130221,
+      "xml_member": "013986DFP31-12-2025v1.xml",
+      "xml_sha256": "f1668f298c8fcce4b3770aacaf2935fc0440dc1ad3249743aa17ceb5a4be5362",
+      "xml_identity": {
+        "cnpj": "16404287000155",
+        "cvm": "013986",
+        "type_code": "4",
+        "version": "1",
+        "reference": "2025-12-31"
+      },
+      "package_crc_verified": true,
+      "pdf_header_versions": [
+        "1"
+      ],
+      "pdf_member": "154674_013986_15112026080122.pdf",
+      "page_count": 200,
+      "pages_file": "docs/evidencias/etapa10/coverage/pages/16404287000155_154674_v1.json",
+      "cashflow_candidates": [
+        9,
+        12,
+        17,
+        24,
+        27,
+        32,
+        38,
+        40,
+        51,
+        74,
+        84,
+        87,
+        88,
+        101,
+        104,
+        115,
+        117,
+        173,
+        184,
+        185
+      ]
+    }
+  }
+]

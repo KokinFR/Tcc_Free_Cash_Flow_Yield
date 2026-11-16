@@ -1,0 +1,877 @@
+{
+  "run_id": "20261115T034006_58923370",
+  "scenario": "latest",
+  "company": {
+    "cnpj": "17359233000188",
+    "cvm": "026760",
+    "name": "TECIDOS E ARMARINHOS MIGUEL BARTOLOMEU S.A.",
+    "sector": "Comércio (Atacado e Varejo)",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "17359233000188",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "TECIDOS E ARMARINHOS MIGUEL BARTOLOMEU S.A.",
+      "CD_CVM": "026760",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155608",
+      "DT_RECEB": "2026-03-24",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155608",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "026760"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 103133000.0,
+      "capex": null,
+      "fcf": null,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "103133.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 103133000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-29179.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -29179000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Títulos e valores mobiliários",
+          "raw_value": "-9475.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -9475000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "Aquisição de propriedades para investimento, imobilizado e intangível",
+          "raw_value": "-35510.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -35510000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "ambiguous",
+          "reason": "Aquisição operacional agregada a investimentos não identificados exige abertura",
+          "economic_decision": "ambiguous",
+          "capex_contribution": null,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "classification_pending",
+          "calculation_message": "Classificação pendente",
+          "blocks_fcf": true,
+          "blocking_issues": [
+            "capex_ambiguo:6.02.02"
+          ]
+        },
+        {
+          "code": "6.02.03",
+          "description": "Seguros recebidos",
+          "raw_value": "16000.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 16000000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "ambiguous",
+          "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+          "economic_decision": "ambiguous",
+          "capex_contribution": null,
+          "classification_status": "pending",
+          "classification_message": "Classificação pendente",
+          "calculation_status": "classification_pending",
+          "calculation_message": "Classificação pendente",
+          "blocks_fcf": true,
+          "blocking_issues": [
+            "capex_ambiguo:6.02.03"
+          ]
+        },
+        {
+          "code": "6.02.04",
+          "description": "Venda de bens do imobilizado",
+          "raw_value": "-194.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -194000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.03.09",
+          "description": "Pagamento de passivos de arrendamento",
+          "raw_value": "-25270.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -25270000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Arrendamento não incorporado automaticamente",
+          "economic_decision": "exclude",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [
+        "capex_ambiguo:6.02.02",
+        "capex_ambiguo:6.02.03",
+        "capex_nao_identificado"
+      ],
+      "warnings": [],
+      "observations": [],
+      "provisional_fcf": null,
+      "status": "pending"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "17.359.233/0001-88",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "TECIDOS E ARMARINHOS MIGUEL BARTOLOMEU S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "383000000",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "383000000",
+        "QT_ACAO_ORDIN_TESOURO": "0",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "0"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "partial_value": null,
+      "classes": [],
+      "issues": [
+        "identidade_ativo_classe_nao_verificada",
+        "escala_quantidade_nao_verificada",
+        "cotacoes_compativeis_ausentes"
+      ],
+      "warnings": [],
+      "evidence": null,
+      "checks": {
+        "identity": false,
+        "quantities": false,
+        "scale": false,
+        "prices": false,
+        "events": false
+      },
+      "valuation_state": "unavailable",
+      "reconstruction_state": "unavailable",
+      "component_coverage": {
+        "expected_classes": 0,
+        "valued_classes": 0,
+        "invalid_component": false
+      },
+      "valuation_date": "2026-11-15",
+      "position_date": null,
+      "quote_dates": [],
+      "price_sources": [],
+      "supplier_observations": [],
+      "date_audit": [],
+      "source_research": []
+    },
+    "trading_status": "no_equity_declared",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "ineligible",
+      "eligible": false,
+      "reason": "no_equity_declared",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-15",
+      "trading": {
+        "status": "no_equity_declared",
+        "target_date": "2026-11-15",
+        "evidence": [
+          {
+            "cnpj": "17359233000188",
+            "cvm": "026760",
+            "year": 2026,
+            "document_id": "157026",
+            "status": "no_equity_declared",
+            "equity_identity_resolved": false,
+            "parser_rejections": [],
+            "reference": "2026-01-01",
+            "version": "2",
+            "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "registry_status": "Ativo",
+            "registry_status_date": "2022-04-27",
+            "issuer_status": "Fase Operacional",
+            "issuer_status_date": "1968-10-14",
+            "equity_intervals": [],
+            "unit_intervals": [],
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "validity_policy": "source_year_intersected_with_declared_trading_dates"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-15",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2022-04-27",
+            "DT_CANCEL": "",
+            "DT_REG": "2022-04-27",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2021-12-10"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": null,
+    "valuation_mode": "latest",
+    "scenario": "latest",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "capex_ambiguo:6.02.02",
+      "capex_ambiguo:6.02.03",
+      "capex_nao_identificado",
+      "cotacoes_compativeis_ausentes",
+      "eligibilidade:no_equity_declared",
+      "escala_quantidade_nao_verificada",
+      "identidade_ativo_classe_nao_verificada"
+    ],
+    "warnings": [],
+    "tickers": [],
+    "blockers": {
+      "primary": {
+        "requirement": "eligibility",
+        "label": "Elegibilidade na data",
+        "codes": [
+          "eligibilidade:no_equity_declared"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "eligibility",
+          "label": "Elegibilidade na data",
+          "codes": [
+            "eligibilidade:no_equity_declared"
+          ]
+        },
+        {
+          "requirement": "identity",
+          "label": "Identidade das ações",
+          "codes": [
+            "identidade_ativo_classe_nao_verificada"
+          ]
+        },
+        {
+          "requirement": "fcf",
+          "label": "FCO e CAPEX anuais",
+          "codes": [
+            "capex_ambiguo:6.02.02",
+            "capex_ambiguo:6.02.03",
+            "capex_nao_identificado"
+          ]
+        },
+        {
+          "requirement": "quantities",
+          "label": "Quantidades, classes e escala",
+          "codes": [
+            "escala_quantidade_nao_verificada"
+          ]
+        },
+        {
+          "requirement": "prices",
+          "label": "Preços compatíveis",
+          "codes": [
+            "cotacoes_compativeis_ausentes"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "capex_ambiguo:6.02.02",
+        "capex_ambiguo:6.02.03",
+        "capex_nao_identificado",
+        "cotacoes_compativeis_ausentes",
+        "eligibilidade:no_equity_declared",
+        "escala_quantidade_nao_verificada",
+        "identidade_ativo_classe_nao_verificada"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": null
+  },
+  "requirements": {
+    "cnpj": "17359233000188",
+    "cvm": "026760",
+    "name": "TECIDOS E ARMARINHOS MIGUEL BARTOLOMEU S.A.",
+    "scenario": "latest",
+    "valuation_date": "2026-11-15",
+    "trading_status": "no_equity_declared",
+    "document": {
+      "CNPJ_CIA": "17359233000188",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "TECIDOS E ARMARINHOS MIGUEL BARTOLOMEU S.A.",
+      "CD_CVM": "026760",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155608",
+      "DT_RECEB": "2026-03-24",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155608",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "026760"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": 103133000.0,
+    "capex": null,
+    "fcf": null,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": false,
+    "accounting_status": "pending",
+    "accounting_issues": [
+      "capex_ambiguo:6.02.02",
+      "capex_ambiguo:6.02.03",
+      "capex_nao_identificado"
+    ],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "103133.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 103133000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "-29179.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -29179000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Títulos e valores mobiliários",
+        "raw_value": "-9475.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -9475000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.02",
+        "description": "Aquisição de propriedades para investimento, imobilizado e intangível",
+        "raw_value": "-35510.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -35510000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "classification_pending",
+        "calculation_message": "Classificação pendente",
+        "blocks_fcf": true,
+        "blocking_issues": [
+          "capex_ambiguo:6.02.02"
+        ],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição operacional agregada a investimentos não identificados exige abertura",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.03",
+        "description": "Seguros recebidos",
+        "raw_value": "16000.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 16000000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "ambiguous",
+        "decision": "ambiguous",
+        "classification_status": "pending",
+        "classification_message": "Classificação pendente",
+        "calculation_status": "classification_pending",
+        "calculation_message": "Classificação pendente",
+        "blocks_fcf": true,
+        "blocking_issues": [
+          "capex_ambiguo:6.02.03"
+        ],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Descrição não permite determinar CAPEX operacional de caixa",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.04",
+        "description": "Venda de bens do imobilizado",
+        "raw_value": "-194.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -194000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Receita de alienação não é desembolso de aquisição",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.03.09",
+        "description": "Pagamento de passivos de arrendamento",
+        "raw_value": "-25270.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -25270000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Arrendamento não incorporado automaticamente",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "ineligible",
+      "eligible": false,
+      "reason": "no_equity_declared",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-15",
+      "trading": {
+        "status": "no_equity_declared",
+        "target_date": "2026-11-15",
+        "evidence": [
+          {
+            "cnpj": "17359233000188",
+            "cvm": "026760",
+            "year": 2026,
+            "document_id": "157026",
+            "status": "no_equity_declared",
+            "equity_identity_resolved": false,
+            "parser_rejections": [],
+            "reference": "2026-01-01",
+            "version": "2",
+            "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "registry_status": "Ativo",
+            "registry_status_date": "2022-04-27",
+            "issuer_status": "Fase Operacional",
+            "issuer_status_date": "1968-10-14",
+            "equity_intervals": [],
+            "unit_intervals": [],
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "validity_policy": "source_year_intersected_with_declared_trading_dates"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-15",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2022-04-27",
+            "DT_CANCEL": "",
+            "DT_REG": "2022-04-27",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2021-12-10"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "eligibility",
+        "label": "Elegibilidade na data",
+        "codes": [
+          "eligibilidade:no_equity_declared"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "eligibility",
+          "label": "Elegibilidade na data",
+          "codes": [
+            "eligibilidade:no_equity_declared"
+          ]
+        },
+        {
+          "requirement": "identity",
+          "label": "Identidade das ações",
+          "codes": [
+            "identidade_ativo_classe_nao_verificada"
+          ]
+        },
+        {
+          "requirement": "fcf",
+          "label": "FCO e CAPEX anuais",
+          "codes": [
+            "capex_ambiguo:6.02.02",
+            "capex_ambiguo:6.02.03",
+            "capex_nao_identificado"
+          ]
+        },
+        {
+          "requirement": "quantities",
+          "label": "Quantidades, classes e escala",
+          "codes": [
+            "escala_quantidade_nao_verificada"
+          ]
+        },
+        {
+          "requirement": "prices",
+          "label": "Preços compatíveis",
+          "codes": [
+            "cotacoes_compativeis_ausentes"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "capex_ambiguo:6.02.02",
+        "capex_ambiguo:6.02.03",
+        "capex_nao_identificado",
+        "cotacoes_compativeis_ausentes",
+        "eligibilidade:no_equity_declared",
+        "escala_quantidade_nao_verificada",
+        "identidade_ativo_classe_nao_verificada"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "eligibility",
+    "valuation_state": "unavailable",
+    "reconstruction_state": "unavailable",
+    "component_coverage": {
+      "expected_classes": 0,
+      "valued_classes": 0,
+      "invalid_component": false
+    },
+    "accounting_observations": [],
+    "accounting_observation_count": 0,
+    "accounting_blocking_item_count": 2,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": false,
+      "identity": false,
+      "quantities": false,
+      "prices": false,
+      "events": false,
+      "capital_date": false
+    },
+    "scale_valid": false,
+    "capital_scale": null,
+    "capital_position_date": null,
+    "capital_valid_to": null,
+    "capital_scale_sources": null,
+    "capital_scale_basis": null,
+    "position_dates_by_class": null,
+    "conflict_dates": null,
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "17.359.233/0001-88",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "TECIDOS E ARMARINHOS MIGUEL BARTOLOMEU S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "383000000",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "383000000",
+        "QT_ACAO_ORDIN_TESOURO": "0",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "0"
+      }
+    ],
+    "capital_reconciliation": null,
+    "assets": [],
+    "effective_assets": [],
+    "identity_period_reviews": [],
+    "classes": [],
+    "quote_dates": [],
+    "classes_with_quote": [],
+    "classes_without_quote": [],
+    "events": {
+      "verified": false,
+      "reason": null,
+      "source": null,
+      "interval": null,
+      "required_interval": null,
+      "class_intervals": [],
+      "class_checks": null,
+      "location": null,
+      "reviews": []
+    },
+    "missing_evidence": [
+      {
+        "requirement": "events",
+        "code": "eventos_societarios_nao_verificados",
+        "class_intervals": [],
+        "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+      },
+      {
+        "requirement": "capital_date",
+        "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+        "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+      }
+    ],
+    "source_research": [],
+    "quote_date_audit": [],
+    "market_cap": null,
+    "partial_value": null,
+    "yield_percent": null,
+    "supplier_estimates": [],
+    "issues": [
+      "capex_ambiguo:6.02.02",
+      "capex_ambiguo:6.02.03",
+      "capex_nao_identificado",
+      "cotacoes_compativeis_ausentes",
+      "eligibilidade:no_equity_declared",
+      "escala_quantidade_nao_verificada",
+      "identidade_ativo_classe_nao_verificada"
+    ],
+    "warnings": []
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false
+}

@@ -1,0 +1,83 @@
+{
+  "cnpj": "84683671000194",
+  "name": "WETZEL S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "84683671000194",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "WETZEL S.A.",
+    "CD_CVM": "011991",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155762",
+    "DT_RECEB": "2026-03-27",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155762",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "011991"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T02:07:44.264598+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155762&numVersao=1&numProtocolo=011991DFP311220250100155762-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T02:07:44.649608+00:00",
+      "status": 200,
+      "bytes": 9410174,
+      "sha256": "8fb4c1e52f5ebc338bbc39e83e725c451228ab708af453baedd1cc32f43f34e0",
+      "file": "docs/evidencias/etapa8/capital/annual/raw_84683671000194_155762_attempt1_8fb4c1e52f5e.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "84683671000194",
+    "cvm": "011991",
+    "document_id": "155762",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMTE5OTEiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa8/capital/annual/index_84683671000194_2026.json",
+    "sha256": "3834096e5d14d407b6c755638c90fe461e57525c254f6e5191f9bf0382b8771e"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "011991",
+      "companyName": "WETZEL S.A.",
+      "tradingName": "WETZEL S/A"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "27/03/2026 08:20:04",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155762",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155762&numVersao=1&numProtocolo=011991DFP311220250100155762-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-27T08:20:04",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "WETZEL S.A."
+  },
+  "members": [
+    "011991DFP31-12-2025v1.xml",
+    "155762_011991_14112026230811.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa8/capital/annual/dfp_84683671000194_155762_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155762&numVersao=1&numProtocolo=011991DFP311220250100155762-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "8fb4c1e52f5ebc338bbc39e83e725c451228ab708af453baedd1cc32f43f34e0",
+  "bytes": 9410174
+}

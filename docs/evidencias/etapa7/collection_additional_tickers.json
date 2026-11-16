@@ -1,0 +1,91 @@
+{
+  "basis": "Novos tickers de companhias ja presentes tambem exigem consulta; nao apenas novos CNPJs.",
+  "cnpjs": [
+    "52270350000171"
+  ],
+  "report": {
+    "started_at": "2026-11-14T04:13:13.445423+00:00",
+    "finished_at": "2026-11-14T04:13:16.772323+00:00",
+    "requested_as_of": "2026-11-14",
+    "requested_symbols": 2,
+    "requested_companies": 1,
+    "identity_registry": null,
+    "valuation_modes": [
+      "retrospective",
+      "latest"
+    ],
+    "requested_symbols_list": [
+      "ADMF3",
+      "B1003"
+    ],
+    "execution_timezone": "America/Sao_Paulo",
+    "batch_size": 5,
+    "concurrency": 1,
+    "statistics": {
+      "logical_queries": 2,
+      "network_queries": 2,
+      "attempts": 2,
+      "cache_hits": 0,
+      "succeeded": 1,
+      "failed": 1,
+      "not_attempted": 0
+    },
+    "attempts": [
+      {
+        "symbol": "ADMF3.SA",
+        "status": "no_history",
+        "original_status": null,
+        "classification_revision": null,
+        "from_cache": false,
+        "collected_at": "2026-11-14T04:13:13.445690+00:00",
+        "params": {
+          "start": "2025-12-17",
+          "end": "2026-11-15",
+          "interval": "1d",
+          "auto_adjust": false,
+          "back_adjust": false,
+          "actions": true,
+          "repair": false,
+          "keepna": true,
+          "rounding": false,
+          "prepost": false,
+          "timeout": 15
+        },
+        "library_version": "1.8.0",
+        "query_id": "e090f39b9edf2817c7a0481890226f58188fcd6da4b1e2bd72ad80e2169fabfb",
+        "error": {
+          "type": "HTTPError",
+          "message": "HTTP Error 404: "
+        },
+        "snapshot": null
+      },
+      {
+        "symbol": "B1003.SA",
+        "status": "ok",
+        "original_status": null,
+        "classification_revision": null,
+        "from_cache": false,
+        "collected_at": "2026-11-14T04:13:16.045225+00:00",
+        "params": {
+          "start": "2026-10-31",
+          "end": "2026-11-15",
+          "interval": "1d",
+          "auto_adjust": false,
+          "back_adjust": false,
+          "actions": true,
+          "repair": false,
+          "keepna": true,
+          "rounding": false,
+          "prepost": false,
+          "timeout": 15
+        },
+        "library_version": "1.8.0",
+        "query_id": "15520fcf0bbe75fbc45932a8e7c951001df4336bce77eb36ba78cb348d5ce89a",
+        "error": null,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\15520fcf0bbe75fbc45932a8e7c951001df4336bce77eb36ba78cb348d5ce89a_1794629596516817300.json.gz"
+      }
+    ],
+    "library_version": "1.8.0",
+    "scope": "consultas lógicas por ativo; não contagem de requisições HTTP internas da biblioteca"
+  }
+}

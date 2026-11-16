@@ -1,0 +1,3770 @@
+{
+  "run_id": "20261115T083740_ebceb69b",
+  "scenario": "latest",
+  "company": {
+    "cnpj": "02932074000191",
+    "cvm": "021431",
+    "name": "HYPERA S.A.",
+    "sector": "Farmacêutico e Higiene",
+    "registry_status": "ATIVO",
+    "document": {
+      "CNPJ_CIA": "02932074000191",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "HYPERA S.A.",
+      "CD_CVM": "021431",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155321",
+      "DT_RECEB": "2026-03-12",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155321",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "021431"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "statement_assessment": {
+      "chosen": "DFC_MI_con",
+      "issues": [],
+      "warnings": [],
+      "states": {
+        "DFC_MI_con": "populated",
+        "DFC_MD_con": "absent",
+        "DFC_MI_ind": "populated",
+        "DFC_MD_ind": "absent",
+        "BPA_con": "populated"
+      },
+      "evidence": null,
+      "invalid_value_counts": {
+        "DFC_MI_con": 0,
+        "DFC_MD_con": 0,
+        "DFC_MI_ind": 0,
+        "DFC_MD_ind": 0,
+        "BPA_con": 0
+      }
+    },
+    "flow": {
+      "fco": 2574431000.0,
+      "capex": 799362000.0,
+      "fcf": 1775069000.0,
+      "period": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "days": 365,
+        "annualized": false
+      },
+      "accounts": [
+        {
+          "code": "6.01",
+          "description": "Caixa Líquido Atividades Operacionais",
+          "raw_value": "2574431.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 2574431000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "fco",
+          "reason": "Total de caixa das atividades operacionais 6.01",
+          "economic_decision": "fco",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02",
+          "description": "Caixa Líquido Atividades de Investimento",
+          "raw_value": "-689503.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -689503000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "subtotal",
+          "reason": "Investimento total não é CAPEX; não utilizado na soma",
+          "economic_decision": "subtotal",
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.01",
+          "description": "Aquisição de Controladas (Menos Caixa Líquido na Aquisição)",
+          "raw_value": "-28657.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -28657000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.02",
+          "description": "Compra de Ativo Imobilizado",
+          "raw_value": "-523216.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -523216000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 523216000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.03",
+          "description": "Compra/desenvolvimento de Intangíves",
+          "raw_value": "-276146.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -276146000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "include",
+          "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+          "economic_decision": "include",
+          "capex_contribution": 276146000.0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "included",
+          "calculation_message": "Valor utilizado no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.04",
+          "description": "Venda de ativos de natureza permanentes",
+          "raw_value": "-9054.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -9054000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Receita de alienação não é desembolso de aquisição",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.05",
+          "description": "Juros e Outros",
+          "raw_value": "146585.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 146585000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.06",
+          "description": "Aumento de Capital nas Controladas/Coligadas",
+          "raw_value": "-311.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": -311000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.07",
+          "description": "Instrumentos Financeiros Derivativos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "declared_zero": true,
+          "value_state": "declared_zero",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "zero_treatment": "no_impact",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        },
+        {
+          "code": "6.02.08",
+          "description": "Dividendos recebidos",
+          "raw_value": "1296.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 1296000.0,
+          "declared_zero": false,
+          "value_state": "normalized",
+          "decision": "exclude",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+          "economic_decision": "exclude",
+          "capex_contribution": 0,
+          "classification_status": "classified",
+          "classification_message": null,
+          "calculation_status": "outside_measure",
+          "calculation_message": "Sem contribuição direta à soma do CAPEX",
+          "blocks_fcf": false,
+          "blocking_issues": []
+        }
+      ],
+      "issues": [],
+      "warnings": [],
+      "observations": [
+        {
+          "code": "6.02.07",
+          "description": "Instrumentos Financeiros Derivativos",
+          "raw_value": "0.0000000000",
+          "scale": "MIL",
+          "currency": "REAL",
+          "value_brl": 0.0,
+          "economic_decision": "exclude",
+          "classification_message": null,
+          "calculation_status": "zero_no_impact",
+          "calculation_message": "Zero declarado — sem impacto no cálculo",
+          "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+          "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+        }
+      ],
+      "provisional_fcf": null,
+      "status": "validated"
+    },
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "02.932.074/0001-91",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "HYPERA S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "633420823",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "633420823",
+        "QT_ACAO_ORDIN_TESOURO": "467311",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "467311"
+      }
+    ],
+    "market": {
+      "market_cap": null,
+      "partial_value": 14222464980.025314,
+      "classes": [
+        {
+          "class_id": "ON",
+          "kind": "ON",
+          "ticker": "HYPE3",
+          "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+          "identity_location": "valor_mobiliario + geral; FCA ID 160980, referência 2026-01-01, versão 2",
+          "identity_conflict": false,
+          "issued": "633420823",
+          "treasury": "467311",
+          "quantity_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155321&numVersao=1&numProtocolo=021431DFP311220250100155321-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "quantity_location": "dfp_02932074000191_155321_v1.zip; composição do capital, página física 3",
+          "precision": "exact_override",
+          "unit_evidence": {
+            "method": "native_cvm_xml_pdf_units",
+            "source_document": {
+              "cnpj": "02932074000191",
+              "cvm": "021431",
+              "document_id": "155321",
+              "type": "DFP",
+              "reference": "2025-12-31",
+              "version": "1"
+            },
+            "raw_values": {
+              "QT_ACAO_ORDIN_CAP_INTEGR": "633420823",
+              "QT_ACAO_PREF_CAP_INTEGR": "0",
+              "QT_ACAO_TOTAL_CAP_INTEGR": "633420823",
+              "QT_ACAO_ORDIN_TESOURO": "467311",
+              "QT_ACAO_PREF_TESOURO": "0",
+              "QT_ACAO_TOTAL_TESOURO": "467311"
+            },
+            "provenance": {
+              "package_sha256": "b208ce9e76e4a54ec5217c7f8b5cbcd5b51997fa1142d4b6a0fee58f06a04609",
+              "xml_member": "021431DFP31-12-2025v1.xml",
+              "xml_sha256": "e558acdacbe9861ebb20230824967065917d0c94569c9ae13b8eb5b221ef432c",
+              "pdf_member": "155321_021431_14112026223858.pdf",
+              "pdf_sha256": "119d0fc6b4815d0543c0156065ee1c61f4d7dfa2cbaa2130af0187e509ad57d2",
+              "pdf_text_sha256": "4b1dbf15e83fbb32587a6f793ed62520cb9d1b0b08246ae98c3b63f018fb7bfe",
+              "quantity_unit": "unidades",
+              "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>633420823</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>633420823</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>467311</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>467311</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+            },
+            "role": "market_capital_position_only",
+            "numerator_changed": false
+          },
+          "position_date": "2025-12-31",
+          "position_valid_to": "2025-12-31",
+          "position_records": [
+            {
+              "cnpj": "02932074000191",
+              "document_id": "155321",
+              "reference": "2025-12-31",
+              "version": "1",
+              "cvm": "021431",
+              "class_id": "ON",
+              "kind": "ON",
+              "issued": "633420823",
+              "treasury": "467311",
+              "scale": "1",
+              "precision": "exact_override",
+              "position_date": "2025-12-31",
+              "valid_from": "2025-12-31",
+              "valid_to": "2025-12-31",
+              "position_basis": "period_end",
+              "capital_document_id": "155321",
+              "capital_document_type": "DFP",
+              "capital_document_version": "1",
+              "source_reference": "2025-12-31",
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155321&numVersao=1&numProtocolo=021431DFP311220250100155321-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+              "location": "dfp_02932074000191_155321_v1.zip; composição do capital, página física 3",
+              "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+              "unit_evidence": {
+                "method": "native_cvm_xml_pdf_units",
+                "source_document": {
+                  "cnpj": "02932074000191",
+                  "cvm": "021431",
+                  "document_id": "155321",
+                  "type": "DFP",
+                  "reference": "2025-12-31",
+                  "version": "1"
+                },
+                "raw_values": {
+                  "QT_ACAO_ORDIN_CAP_INTEGR": "633420823",
+                  "QT_ACAO_PREF_CAP_INTEGR": "0",
+                  "QT_ACAO_TOTAL_CAP_INTEGR": "633420823",
+                  "QT_ACAO_ORDIN_TESOURO": "467311",
+                  "QT_ACAO_PREF_TESOURO": "0",
+                  "QT_ACAO_TOTAL_TESOURO": "467311"
+                },
+                "provenance": {
+                  "package_sha256": "b208ce9e76e4a54ec5217c7f8b5cbcd5b51997fa1142d4b6a0fee58f06a04609",
+                  "xml_member": "021431DFP31-12-2025v1.xml",
+                  "xml_sha256": "e558acdacbe9861ebb20230824967065917d0c94569c9ae13b8eb5b221ef432c",
+                  "pdf_member": "155321_021431_14112026223858.pdf",
+                  "pdf_sha256": "119d0fc6b4815d0543c0156065ee1c61f4d7dfa2cbaa2130af0187e509ad57d2",
+                  "pdf_text_sha256": "4b1dbf15e83fbb32587a6f793ed62520cb9d1b0b08246ae98c3b63f018fb7bfe",
+                  "quantity_unit": "unidades",
+                  "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>633420823</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>633420823</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>467311</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>467311</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+                },
+                "role": "market_capital_position_only",
+                "numerator_changed": false
+              },
+              "ingestion_mode": "automatic_native_cvm_capital",
+              "capital_record_id": "f743341b735fb5c5000f25faccc626202f6cc96d9ee6a8980bda0381774a7288"
+            }
+          ],
+          "position_basis": "period_end",
+          "capital_document_id": "155321",
+          "capital_document_type": "DFP",
+          "capital_document_version": "1",
+          "source_reference": "2025-12-31",
+          "position_sources": [
+            {
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155321&numVersao=1&numProtocolo=021431DFP311220250100155321-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+              "location": "dfp_02932074000191_155321_v1.zip; composição do capital, página física 3",
+              "record_id": "f743341b735fb5c5000f25faccc626202f6cc96d9ee6a8980bda0381774a7288",
+              "capital_document_id": "155321",
+              "source_reference": "2025-12-31"
+            }
+          ],
+          "quantity_sources": [
+            {
+              "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155321&numVersao=1&numProtocolo=021431DFP311220250100155321-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+              "location": "dfp_02932074000191_155321_v1.zip; composição do capital, página física 3",
+              "record_id": "f743341b735fb5c5000f25faccc626202f6cc96d9ee6a8980bda0381774a7288",
+              "capital_document_id": "155321",
+              "source_reference": "2025-12-31"
+            }
+          ],
+          "price": 22.469999313354492,
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false,
+          "price_source": "https://finance.yahoo.com/quote/HYPE3.SA/history/",
+          "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+          "price_evidence": {
+            "ticker": "HYPE3",
+            "symbol": "HYPE3.SA",
+            "date": "2026-11-13",
+            "price": 22.469999313354492,
+            "currency": "BRL",
+            "adjusted": "false",
+            "provider": "yfinance",
+            "collected_at": "2026-11-15T03:02:54.358341+00:00",
+            "source": "https://finance.yahoo.com/quote/HYPE3.SA/history/",
+            "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "yahoo_close": "22.469999313354492",
+            "split_factor_after_quote": "1",
+            "split_reconciliation_complete": true,
+            "adjustment_basis": "reconstructed_trade_date",
+            "events_observed_through": "2026-11-15",
+            "params": {
+              "start": "2025-12-17",
+              "end": "2026-11-16",
+              "interval": "1d",
+              "auto_adjust": false,
+              "back_adjust": false,
+              "actions": true,
+              "repair": false,
+              "keepna": true,
+              "rounding": false,
+              "prepost": false,
+              "timeout": 15
+            },
+            "ingestion_mode": "provider",
+            "exchange_timezone": "America/Sao_Paulo",
+            "collection_local_date": "2026-11-15",
+            "session_end_at": "2026-11-13T17:00:00-03:00",
+            "session_completed": true,
+            "library_version": "1.8.0",
+            "query_id": "9f8af2f7fc7fc3e8ed5a3cce61ad72da5eeb187a47187aa22f1891acc219d3e1",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\9f8af2f7fc7fc3e8ed5a3cce61ad72da5eeb187a47187aa22f1891acc219d3e1_1794711774648676000.json.gz",
+            "snapshot_sha256": "bf5bdb504274aaa1aa39d6f652238f20308e713db9e4324d370c2a3ba3e4e3bc",
+            "from_cache": true,
+            "requested_date": "2026-11-15",
+            "valuation_mode": "latest"
+          },
+          "price_provider": "yfinance",
+          "alternative_quotes": [
+            {
+              "ticker": "HYPE3",
+              "symbol": "HYPE3.SA",
+              "date": "2026-11-12",
+              "price": 22.209999084472656,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-13T17:05:38.124837+00:00",
+              "source": "https://finance.yahoo.com/quote/HYPE3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "22.209999084472656",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-13",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-14",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "library_version": "1.8.0",
+              "query_id": "13c9c31f019651fb5170a6c316297975945646542d77b6e78a83ff0c5c3095b8",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\13c9c31f019651fb5170a6c316297975945646542d77b6e78a83ff0c5c3095b8_1794589538607879100.json.gz",
+              "snapshot_sha256": "1d7fe3f8bd87d9e243425346f2015dde9e7384ee647529baab6b255101468ff7",
+              "requested_date": "2026-11-13",
+              "valuation_mode": "latest"
+            }
+          ],
+          "yfinance_status": "ok",
+          "outstanding": 632953512,
+          "issued_exact": "633420823",
+          "treasury_exact": "467311",
+          "outstanding_exact": "632953512",
+          "value": 14222464980.025314,
+          "value_exact": "14222464980.025314212375904"
+        }
+      ],
+      "issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "warnings": [
+        "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+      ],
+      "evidence": {
+        "cnpj": "02932074000191",
+        "document_id": "155321",
+        "reference": "2025-12-31",
+        "classes": [
+          {
+            "class_id": "ON",
+            "kind": "ON",
+            "ticker": "HYPE3",
+            "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "identity_location": "valor_mobiliario + geral; FCA ID 160980, referência 2026-01-01, versão 2",
+            "identity_conflict": false,
+            "issued": "633420823",
+            "treasury": "467311",
+            "quantity_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155321&numVersao=1&numProtocolo=021431DFP311220250100155321-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "quantity_location": "dfp_02932074000191_155321_v1.zip; composição do capital, página física 3",
+            "precision": "exact_override",
+            "unit_evidence": {
+              "method": "native_cvm_xml_pdf_units",
+              "source_document": {
+                "cnpj": "02932074000191",
+                "cvm": "021431",
+                "document_id": "155321",
+                "type": "DFP",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "633420823",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "633420823",
+                "QT_ACAO_ORDIN_TESOURO": "467311",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "467311"
+              },
+              "provenance": {
+                "package_sha256": "b208ce9e76e4a54ec5217c7f8b5cbcd5b51997fa1142d4b6a0fee58f06a04609",
+                "xml_member": "021431DFP31-12-2025v1.xml",
+                "xml_sha256": "e558acdacbe9861ebb20230824967065917d0c94569c9ae13b8eb5b221ef432c",
+                "pdf_member": "155321_021431_14112026223858.pdf",
+                "pdf_sha256": "119d0fc6b4815d0543c0156065ee1c61f4d7dfa2cbaa2130af0187e509ad57d2",
+                "pdf_text_sha256": "4b1dbf15e83fbb32587a6f793ed62520cb9d1b0b08246ae98c3b63f018fb7bfe",
+                "quantity_unit": "unidades",
+                "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>633420823</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>633420823</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>467311</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>467311</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+              },
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31",
+            "position_records": [
+              {
+                "cnpj": "02932074000191",
+                "document_id": "155321",
+                "reference": "2025-12-31",
+                "version": "1",
+                "cvm": "021431",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "633420823",
+                "treasury": "467311",
+                "scale": "1",
+                "precision": "exact_override",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "position_basis": "period_end",
+                "capital_document_id": "155321",
+                "capital_document_type": "DFP",
+                "capital_document_version": "1",
+                "source_reference": "2025-12-31",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155321&numVersao=1&numProtocolo=021431DFP311220250100155321-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "location": "dfp_02932074000191_155321_v1.zip; composição do capital, página física 3",
+                "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+                "unit_evidence": {
+                  "method": "native_cvm_xml_pdf_units",
+                  "source_document": {
+                    "cnpj": "02932074000191",
+                    "cvm": "021431",
+                    "document_id": "155321",
+                    "type": "DFP",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "633420823",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "633420823",
+                    "QT_ACAO_ORDIN_TESOURO": "467311",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "467311"
+                  },
+                  "provenance": {
+                    "package_sha256": "b208ce9e76e4a54ec5217c7f8b5cbcd5b51997fa1142d4b6a0fee58f06a04609",
+                    "xml_member": "021431DFP31-12-2025v1.xml",
+                    "xml_sha256": "e558acdacbe9861ebb20230824967065917d0c94569c9ae13b8eb5b221ef432c",
+                    "pdf_member": "155321_021431_14112026223858.pdf",
+                    "pdf_sha256": "119d0fc6b4815d0543c0156065ee1c61f4d7dfa2cbaa2130af0187e509ad57d2",
+                    "pdf_text_sha256": "4b1dbf15e83fbb32587a6f793ed62520cb9d1b0b08246ae98c3b63f018fb7bfe",
+                    "quantity_unit": "unidades",
+                    "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>633420823</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>633420823</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>467311</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>467311</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+                  },
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "ingestion_mode": "automatic_native_cvm_capital",
+                "capital_record_id": "f743341b735fb5c5000f25faccc626202f6cc96d9ee6a8980bda0381774a7288"
+              }
+            ],
+            "position_basis": "period_end",
+            "capital_document_id": "155321",
+            "capital_document_type": "DFP",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "position_sources": [
+              {
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155321&numVersao=1&numProtocolo=021431DFP311220250100155321-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "location": "dfp_02932074000191_155321_v1.zip; composição do capital, página física 3",
+                "record_id": "f743341b735fb5c5000f25faccc626202f6cc96d9ee6a8980bda0381774a7288",
+                "capital_document_id": "155321",
+                "source_reference": "2025-12-31"
+              }
+            ],
+            "quantity_sources": [
+              {
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155321&numVersao=1&numProtocolo=021431DFP311220250100155321-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "location": "dfp_02932074000191_155321_v1.zip; composição do capital, página física 3",
+                "record_id": "f743341b735fb5c5000f25faccc626202f6cc96d9ee6a8980bda0381774a7288",
+                "capital_document_id": "155321",
+                "source_reference": "2025-12-31"
+              }
+            ],
+            "price": 22.469999313354492,
+            "price_date": "2026-11-13",
+            "currency": "BRL",
+            "adjusted": false,
+            "price_source": "https://finance.yahoo.com/quote/HYPE3.SA/history/",
+            "price_location": "Ticker.history Close; parâmetros e eventos no snapshot",
+            "price_evidence": {
+              "ticker": "HYPE3",
+              "symbol": "HYPE3.SA",
+              "date": "2026-11-13",
+              "price": 22.469999313354492,
+              "currency": "BRL",
+              "adjusted": "false",
+              "provider": "yfinance",
+              "collected_at": "2026-11-15T03:02:54.358341+00:00",
+              "source": "https://finance.yahoo.com/quote/HYPE3.SA/history/",
+              "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+              "yahoo_close": "22.469999313354492",
+              "split_factor_after_quote": "1",
+              "split_reconciliation_complete": true,
+              "adjustment_basis": "reconstructed_trade_date",
+              "events_observed_through": "2026-11-15",
+              "params": {
+                "start": "2025-12-17",
+                "end": "2026-11-16",
+                "interval": "1d",
+                "auto_adjust": false,
+                "back_adjust": false,
+                "actions": true,
+                "repair": false,
+                "keepna": true,
+                "rounding": false,
+                "prepost": false,
+                "timeout": 15
+              },
+              "ingestion_mode": "provider",
+              "exchange_timezone": "America/Sao_Paulo",
+              "collection_local_date": "2026-11-15",
+              "session_end_at": "2026-11-13T17:00:00-03:00",
+              "session_completed": true,
+              "library_version": "1.8.0",
+              "query_id": "9f8af2f7fc7fc3e8ed5a3cce61ad72da5eeb187a47187aa22f1891acc219d3e1",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\9f8af2f7fc7fc3e8ed5a3cce61ad72da5eeb187a47187aa22f1891acc219d3e1_1794711774648676000.json.gz",
+              "snapshot_sha256": "bf5bdb504274aaa1aa39d6f652238f20308e713db9e4324d370c2a3ba3e4e3bc",
+              "from_cache": true,
+              "requested_date": "2026-11-15",
+              "valuation_mode": "latest"
+            },
+            "price_provider": "yfinance",
+            "alternative_quotes": [
+              {
+                "ticker": "HYPE3",
+                "symbol": "HYPE3.SA",
+                "date": "2026-11-12",
+                "price": 22.209999084472656,
+                "currency": "BRL",
+                "adjusted": "false",
+                "provider": "yfinance",
+                "collected_at": "2026-11-13T17:05:38.124837+00:00",
+                "source": "https://finance.yahoo.com/quote/HYPE3.SA/history/",
+                "location": "Ticker.history Close; parâmetros e eventos no snapshot",
+                "yahoo_close": "22.209999084472656",
+                "split_factor_after_quote": "1",
+                "split_reconciliation_complete": true,
+                "adjustment_basis": "reconstructed_trade_date",
+                "events_observed_through": "2026-11-13",
+                "params": {
+                  "start": "2025-12-17",
+                  "end": "2026-11-14",
+                  "interval": "1d",
+                  "auto_adjust": false,
+                  "back_adjust": false,
+                  "actions": true,
+                  "repair": false,
+                  "keepna": true,
+                  "rounding": false,
+                  "prepost": false,
+                  "timeout": 15
+                },
+                "ingestion_mode": "provider",
+                "library_version": "1.8.0",
+                "query_id": "13c9c31f019651fb5170a6c316297975945646542d77b6e78a83ff0c5c3095b8",
+                "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\13c9c31f019651fb5170a6c316297975945646542d77b6e78a83ff0c5c3095b8_1794589538607879100.json.gz",
+                "snapshot_sha256": "1d7fe3f8bd87d9e243425346f2015dde9e7384ee647529baab6b255101468ff7",
+                "requested_date": "2026-11-13",
+                "valuation_mode": "latest"
+              }
+            ],
+            "yfinance_status": "ok"
+          }
+        ],
+        "batch_manifest": {
+          "imported_at": "2026-11-13T22:59:07.680967+00:00",
+          "mode": "structured_file_import",
+          "files": {
+            "capital": {
+              "sha256": "f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2",
+              "rows": 4,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f493c51dc300ebf4c0028dfc2309fdc59168b9339c5d63e10757351c531569b2\\capital.csv"
+            },
+            "quotes": {
+              "sha256": "f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004",
+              "rows": 3,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\f06abcaeb47be99b30bbf3472835c89777478020eb6df0b688ec40b59b984004\\quotes.csv"
+            },
+            "events": {
+              "sha256": "65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b",
+              "rows": 16,
+              "path": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\imports\\65e6811ab18f0126486b7ab5fff6669efa23d0e08773ad4e336356996c5bdf7b\\events.csv"
+            }
+          },
+          "identity_collection": {
+            "year": 2026,
+            "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+            "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+            "collected_at": "2026-11-14T04:09:21.988954+00:00",
+            "collection_timestamp_status": "known",
+            "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+            "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+            "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+            "mode": "automatic_cvm_fca",
+            "input_mode": "remote",
+            "action": "refreshed",
+            "coverage_policy": 3,
+            "parser_version": "fca-identity-v3",
+            "assets": 426,
+            "companies": 319,
+            "rejected_records": 85,
+            "etag": "\"6af04b2f-58d95\"",
+            "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+            "source_validity": {
+              "references": [
+                "2026-01-01"
+              ],
+              "coverage_from": "2026-01-01",
+              "coverage_to": "2026-12-31",
+              "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+            }
+          },
+          "identity_collections": {
+            "2025": {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 447,
+              "companies": 339,
+              "rejected_records": 88,
+              "etag": "\"6af04b3e-5da7d\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:18 GMT",
+              "source_validity": {
+                "references": [
+                  "2025-01-01"
+                ],
+                "coverage_from": "2025-01-01",
+                "coverage_to": "2025-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            },
+            "2026": {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\market\\identity_snapshots\\b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917.zip",
+              "retrieved_at": "2026-11-14T04:09:21.988954+00:00",
+              "collected_at": "2026-11-14T04:09:21.988954+00:00",
+              "collection_timestamp_status": "known",
+              "legacy_retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "parsed_at": "2026-11-14T04:09:21.988954+00:00",
+              "last_checked_at": "2026-11-14T04:09:21.988954+00:00",
+              "mode": "automatic_cvm_fca",
+              "input_mode": "remote",
+              "action": "refreshed",
+              "coverage_policy": 3,
+              "parser_version": "fca-identity-v3",
+              "assets": 426,
+              "companies": 319,
+              "rejected_records": 85,
+              "etag": "\"6af04b2f-58d95\"",
+              "last_modified": "Sun, 08 Nov 2026 10:13:03 GMT",
+              "source_validity": {
+                "references": [
+                  "2026-01-01"
+                ],
+                "coverage_from": "2026-01-01",
+                "coverage_to": "2026-12-31",
+                "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+              }
+            }
+          },
+          "stage5": {
+            "registered_at": "2026-11-13T22:59:07.935085+00:00",
+            "companies": 11,
+            "class_reviews": 13,
+            "research_company_scenarios": 69,
+            "research_files": {
+              "docs\\evidencias\\etapa5\\historical\\findings.json": "bb976e906bf7a9fd7dec8602aacb0c45bf41c1a82411de84d02ecbdf564d5a24",
+              "docs\\evidencias\\etapa5\\latest\\findings.json": "b4096a41eddc956bc457a57717c765e67d0106182abaceeeeac56ce99ab45e2c",
+              "docs\\evidencias\\etapa5\\historical\\proposed_events.json": "af91bb07d097f3456aefd368adb6a05d6df1a4342f6a98e40489697217f3596b"
+            }
+          },
+          "stage6": {
+            "registered_at": "2026-11-14T02:39:00.392006+00:00",
+            "capital_rows": 47,
+            "new_retrospective_records": 4,
+            "source_files": {
+              "docs\\evidencias\\etapa6\\historical\\findings.json": "323fa1d9b68986478d3951243490accc0f35a27ba281d36471f81f53a2aa54cc",
+              "docs\\evidencias\\etapa6\\latest\\findings.json": "47f24d3383d2e9c41168d457d031684bfbf0dc0730862c82aacb47ab055845ad"
+            }
+          },
+          "identity_collection_history": [
+            {
+              "year": 2025,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+              "sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+              "retrieved_at": "2026-11-13T17:20:52.399372+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 445,
+              "companies": 337
+            },
+            {
+              "year": 2026,
+              "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+              "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+              "retrieved_at": "2026-11-13T17:20:52.572452+00:00",
+              "mode": "automatic_cvm_fca",
+              "coverage_policy": 2,
+              "assets": 423,
+              "companies": 316
+            }
+          ],
+          "identity_refresh_attempts": {
+            "2025": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            },
+            "2026": {
+              "at": "2026-11-14T04:09:21.988954+00:00",
+              "status": "succeeded"
+            }
+          }
+        },
+        "classes_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "all_classes_verified": true,
+        "position_reconciliation": [
+          {
+            "cnpj": "02932074000191",
+            "document_id": "155321",
+            "reference": "2025-12-31",
+            "version": "1",
+            "cvm": "021431",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "633420823",
+            "treasury": "467311",
+            "scale": "1",
+            "precision": "exact_override",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "position_basis": "period_end",
+            "capital_document_id": "155321",
+            "capital_document_type": "DFP",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155321&numVersao=1&numProtocolo=021431DFP311220250100155321-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "dfp_02932074000191_155321_v1.zip; composição do capital, página física 3",
+            "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+            "unit_evidence": {
+              "method": "native_cvm_xml_pdf_units",
+              "source_document": {
+                "cnpj": "02932074000191",
+                "cvm": "021431",
+                "document_id": "155321",
+                "type": "DFP",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "633420823",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "633420823",
+                "QT_ACAO_ORDIN_TESOURO": "467311",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "467311"
+              },
+              "provenance": {
+                "package_sha256": "b208ce9e76e4a54ec5217c7f8b5cbcd5b51997fa1142d4b6a0fee58f06a04609",
+                "xml_member": "021431DFP31-12-2025v1.xml",
+                "xml_sha256": "e558acdacbe9861ebb20230824967065917d0c94569c9ae13b8eb5b221ef432c",
+                "pdf_member": "155321_021431_14112026223858.pdf",
+                "pdf_sha256": "119d0fc6b4815d0543c0156065ee1c61f4d7dfa2cbaa2130af0187e509ad57d2",
+                "pdf_text_sha256": "4b1dbf15e83fbb32587a6f793ed62520cb9d1b0b08246ae98c3b63f018fb7bfe",
+                "quantity_unit": "unidades",
+                "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>633420823</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>633420823</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>467311</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>467311</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+              },
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "ingestion_mode": "automatic_native_cvm_capital",
+            "capital_record_id": "f743341b735fb5c5000f25faccc626202f6cc96d9ee6a8980bda0381774a7288"
+          }
+        ],
+        "position_selection": [
+          {
+            "class_id": "ON",
+            "date": "2025-12-31",
+            "basis": "latest_eligible",
+            "available_dates": [
+              "2025-12-31"
+            ],
+            "records": [
+              {
+                "cnpj": "02932074000191",
+                "document_id": "155321",
+                "reference": "2025-12-31",
+                "version": "1",
+                "cvm": "021431",
+                "class_id": "ON",
+                "kind": "ON",
+                "issued": "633420823",
+                "treasury": "467311",
+                "scale": "1",
+                "precision": "exact_override",
+                "position_date": "2025-12-31",
+                "valid_from": "2025-12-31",
+                "valid_to": "2025-12-31",
+                "position_basis": "period_end",
+                "capital_document_id": "155321",
+                "capital_document_type": "DFP",
+                "capital_document_version": "1",
+                "source_reference": "2025-12-31",
+                "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155321&numVersao=1&numProtocolo=021431DFP311220250100155321-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+                "location": "dfp_02932074000191_155321_v1.zip; composição do capital, página física 3",
+                "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+                "unit_evidence": {
+                  "method": "native_cvm_xml_pdf_units",
+                  "source_document": {
+                    "cnpj": "02932074000191",
+                    "cvm": "021431",
+                    "document_id": "155321",
+                    "type": "DFP",
+                    "reference": "2025-12-31",
+                    "version": "1"
+                  },
+                  "raw_values": {
+                    "QT_ACAO_ORDIN_CAP_INTEGR": "633420823",
+                    "QT_ACAO_PREF_CAP_INTEGR": "0",
+                    "QT_ACAO_TOTAL_CAP_INTEGR": "633420823",
+                    "QT_ACAO_ORDIN_TESOURO": "467311",
+                    "QT_ACAO_PREF_TESOURO": "0",
+                    "QT_ACAO_TOTAL_TESOURO": "467311"
+                  },
+                  "provenance": {
+                    "package_sha256": "b208ce9e76e4a54ec5217c7f8b5cbcd5b51997fa1142d4b6a0fee58f06a04609",
+                    "xml_member": "021431DFP31-12-2025v1.xml",
+                    "xml_sha256": "e558acdacbe9861ebb20230824967065917d0c94569c9ae13b8eb5b221ef432c",
+                    "pdf_member": "155321_021431_14112026223858.pdf",
+                    "pdf_sha256": "119d0fc6b4815d0543c0156065ee1c61f4d7dfa2cbaa2130af0187e509ad57d2",
+                    "pdf_text_sha256": "4b1dbf15e83fbb32587a6f793ed62520cb9d1b0b08246ae98c3b63f018fb7bfe",
+                    "quantity_unit": "unidades",
+                    "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>633420823</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>633420823</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>467311</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>467311</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+                  },
+                  "role": "market_capital_position_only",
+                  "numerator_changed": false
+                },
+                "ingestion_mode": "automatic_native_cvm_capital",
+                "capital_record_id": "f743341b735fb5c5000f25faccc626202f6cc96d9ee6a8980bda0381774a7288"
+              }
+            ],
+            "conflict": false,
+            "active_record_ids": [
+              "f743341b735fb5c5000f25faccc626202f6cc96d9ee6a8980bda0381774a7288"
+            ],
+            "superseded_record_ids": [],
+            "revision_issues": []
+          }
+        ],
+        "position_conflicts": [],
+        "position_dates_by_class": {
+          "ON": {
+            "position_date": "2025-12-31",
+            "position_valid_to": "2025-12-31"
+          }
+        },
+        "conflict_dates": [],
+        "valuation_mode": "latest",
+        "valuation_date": "2026-11-15",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "capital_scale": 1.0,
+        "capital_scale_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155321&numVersao=1&numProtocolo=021431DFP311220250100155321-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "capital_scale_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155321&numVersao=1&numProtocolo=021431DFP311220250100155321-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "dfp_02932074000191_155321_v1.zip; composição do capital, página física 3",
+            "record_id": "f743341b735fb5c5000f25faccc626202f6cc96d9ee6a8980bda0381774a7288"
+          }
+        ],
+        "capital_scale_basis": "documented_sources_agree_on_units",
+        "exact_capital_override": {
+          "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155321&numVersao=1&numProtocolo=021431DFP311220250100155321-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "location": "dfp_02932074000191_155321_v1.zip; composição do capital, página física 3",
+          "reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "633420823",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "633420823",
+            "QT_ACAO_ORDIN_TESOURO": "467311",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "467311"
+          }
+        },
+        "events_required_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "HYPE3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price"
+          }
+        ],
+        "events_class_checks": [
+          {
+            "class_id": "ON",
+            "ticker": "HYPE3",
+            "from_date": "2025-12-31",
+            "to_date": "2026-11-13",
+            "quote_date_basis": "class_price",
+            "verified": false,
+            "mode": "missing",
+            "reviews": [],
+            "capital_invariance_verified": false,
+            "capital_invariance_reviews": []
+          }
+        ],
+        "events_required_interval": [
+          "2025-12-31",
+          "2026-11-13"
+        ]
+      },
+      "checks": {
+        "identity": true,
+        "quantities": true,
+        "scale": true,
+        "prices": true,
+        "events": false,
+        "capital_date": false
+      },
+      "valuation_state": "partial",
+      "reconstruction_state": "complete",
+      "component_coverage": {
+        "expected_classes": 1,
+        "valued_classes": 1,
+        "invalid_component": false
+      },
+      "input_context": {
+        "document_match": true,
+        "reference_match": true
+      },
+      "capital_reconciliation": {
+        "raw": [
+          {
+            "CNPJ_CIA": "02.932.074/0001-91",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "HYPERA S.A.",
+            "QT_ACAO_ORDIN_CAP_INTEGR": "633420823",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "633420823",
+            "QT_ACAO_ORDIN_TESOURO": "467311",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "467311"
+          }
+        ],
+        "exact_totals": {
+          "ON": [
+            633420823,
+            467311
+          ],
+          "PN": [
+            0,
+            0
+          ]
+        },
+        "review": {
+          "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155321&numVersao=1&numProtocolo=021431DFP311220250100155321-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+          "location": "dfp_02932074000191_155321_v1.zip; composição do capital, página física 3",
+          "reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "633420823",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "633420823",
+            "QT_ACAO_ORDIN_TESOURO": "467311",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "467311"
+          }
+        }
+      },
+      "partial_value_exact": "14222464980.025314212375904",
+      "valuation_date": "2026-11-15",
+      "position_date": "2025-12-31",
+      "quote_dates": [
+        "2026-11-13"
+      ],
+      "price_sources": [
+        "yfinance"
+      ],
+      "supplier_observations": [],
+      "date_audit": [
+        {
+          "cnpj": "02932074000191",
+          "class_id": "ON",
+          "ticker": "HYPE3",
+          "requested_date": "2026-11-15",
+          "quote_requested_date": "2026-11-15",
+          "effective_quote_date": "2026-11-13",
+          "collected_at": "2026-11-15T03:02:54.358341+00:00",
+          "collected_at_local": "2026-11-15T00:02:54.358341-03:00",
+          "collected_after_run_started": false,
+          "provider": "yfinance",
+          "quote_from_cache": true,
+          "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\9f8af2f7fc7fc3e8ed5a3cce61ad72da5eeb187a47187aa22f1891acc219d3e1_1794711774648676000.json.gz",
+          "snapshot_sha256": "bf5bdb504274aaa1aa39d6f652238f20308e713db9e4324d370c2a3ba3e4e3bc",
+          "requested_in_collection": true,
+          "same_collection": true,
+          "latest_attempt_status": "ok",
+          "latest_attempt_collected_at": "2026-11-15T03:02:54.358341+00:00",
+          "freshness_status": "prior_close_after_refresh",
+          "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+        }
+      ],
+      "source_research": [
+        {
+          "cnpj": "02932074000191",
+          "scenario": "latest",
+          "document_id": "155321",
+          "reference": "2025-12-31",
+          "version": "1",
+          "status": "partial",
+          "checked_at": "2026-11-15T11:28:09.041646+00:00",
+          "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 2 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+          "missing_information": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 13104 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ],
+          "supporting_sources": [
+            {
+              "cnpj": "02932074000191",
+              "ipe": {
+                "CNPJ_Companhia": "02.932.074/0001-91",
+                "Nome_Companhia": "HYPERA S/A",
+                "Codigo_CVM": "21431",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Consolidada",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-10",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "021431IPE011020260193665390-38",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587167&numSequencia=1111873&numVersao=1",
+                "cnpj": "02932074000191"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587167&numSequencia=1111873&numVersao=1",
+              "started_at": "2026-11-15T11:07:28.089641+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587167&numSequencia=1111873&numVersao=1",
+                  "status": 200,
+                  "bytes": 131229,
+                  "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111873_v1_9a59efded89d.pdf",
+                  "sha256": "9a59efded89df0da0f0c74ded113095de437ded35a2b8d82ed994ab850a74991",
+                  "collected_at": "2026-11-15T11:07:29.079709+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111873_v1_9a59efded89d.pdf",
+              "sha256": "9a59efded89df0da0f0c74ded113095de437ded35a2b8d82ed994ab850a74991",
+              "status": "retrieved",
+              "pages": 6,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1111873_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:29.151505+00:00"
+            },
+            {
+              "cnpj": "02932074000191",
+              "ipe": {
+                "CNPJ_Companhia": "02.932.074/0001-91",
+                "Nome_Companhia": "HYPERA S/A",
+                "Codigo_CVM": "21431",
+                "Data_Referencia": "2026-10-01",
+                "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+                "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+                "Especie": "",
+                "Assunto": "",
+                "Data_Entrega": "2026-11-10",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "021431IPE011020260174448109-67",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587166&numSequencia=1111872&numVersao=1",
+                "cnpj": "02932074000191"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587166&numSequencia=1111872&numVersao=1",
+              "started_at": "2026-11-15T11:07:28.209932+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587166&numSequencia=1111872&numVersao=1",
+                  "status": 200,
+                  "bytes": 158064,
+                  "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111872_v1_c22583bf48ca.pdf",
+                  "sha256": "c22583bf48ca592b7541644773ce6cf12980202e40e6b2e0b65bebc5b06d7de3",
+                  "collected_at": "2026-11-15T11:07:28.839326+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111872_v1_c22583bf48ca.pdf",
+              "sha256": "c22583bf48ca592b7541644773ce6cf12980202e40e6b2e0b65bebc5b06d7de3",
+              "status": "retrieved",
+              "pages": 7,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1111872_v1_pages.json",
+              "finished_at": "2026-11-15T11:07:28.894184+00:00"
+            },
+            {
+              "cnpj": "02932074000191",
+              "ipe": {
+                "CNPJ_Companhia": "02.932.074/0001-91",
+                "Nome_Companhia": "HYPERA S/A",
+                "Codigo_CVM": "21431",
+                "Data_Referencia": "2026-10-27",
+                "Categoria": "Reunião da Administração",
+                "Tipo": "Conselho de Administração",
+                "Especie": "Sumário das Decisões",
+                "Assunto": "(i) Apreciação dos resultados do terceiro trimestre de 2026 (ii) aprovou a criação de um novo programa de recompra de ações da Companhia",
+                "Data_Entrega": "2026-11-05",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "021431IPE271020260155028087-47",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+                "cnpj": "02932074000191"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+              "started_at": "2026-11-15T11:14:55.486117+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+                  "status": 200,
+                  "bytes": 86534,
+                  "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_8c1c22af9024.response",
+                  "sha256": "8c1c22af9024d08bb3e77bd4cdf8558f545c1cbc1ebb6092a0d4de5353c4feaf",
+                  "collected_at": "2026-11-15T11:14:55.894267+00:00"
+                },
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+                  "status": 200,
+                  "bytes": 183003,
+                  "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_63876c8568bc.pdf",
+                  "sha256": "63876c8568bcfdaa3d64203791f04a7db68df9c1f6fcdaf4cf26c829543d6ec7",
+                  "collected_at": "2026-11-15T11:14:56.586489+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_63876c8568bc.pdf",
+              "sha256": "63876c8568bcfdaa3d64203791f04a7db68df9c1f6fcdaf4cf26c829543d6ec7",
+              "status": "retrieved",
+              "pages": 5,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_pages.json",
+              "finished_at": "2026-11-15T11:14:56.610587+00:00"
+            },
+            {
+              "cnpj": "02932074000191",
+              "ipe": {
+                "CNPJ_Companhia": "02.932.074/0001-91",
+                "Nome_Companhia": "HYPERA S/A",
+                "Codigo_CVM": "21431",
+                "Data_Referencia": "2026-10-27",
+                "Categoria": "Fato Relevante",
+                "Tipo": "",
+                "Especie": "",
+                "Assunto": "Aprovação do novo Programa de Recompra de Ações Ordinárias da Companhia",
+                "Data_Entrega": "2026-10-27",
+                "Tipo_Apresentacao": "AP - Apresentação",
+                "Protocolo_Entrega": "021431IPE271020260163030613-21",
+                "Versao": "1",
+                "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+                "cnpj": "02932074000191"
+              },
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+              "started_at": "2026-11-15T11:14:55.548434+00:00",
+              "attempts": [
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+                  "status": 200,
+                  "bytes": 86534,
+                  "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_c00b051e92b6.response",
+                  "sha256": "c00b051e92b6e7d0cb153fbca4b1ce5b460baa1daf27b7325f5bd354961705d7",
+                  "collected_at": "2026-11-15T11:14:55.961748+00:00"
+                },
+                {
+                  "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+                  "status": 200,
+                  "bytes": 211522,
+                  "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_24e197b85355.pdf",
+                  "sha256": "24e197b853551a0118a8956cf5ba8f9c1dec1f9f7852ff55cd7975ad1481f835",
+                  "collected_at": "2026-11-15T11:14:56.716469+00:00"
+                }
+              ],
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_24e197b85355.pdf",
+              "sha256": "24e197b853551a0118a8956cf5ba8f9c1dec1f9f7852ff55cd7975ad1481f835",
+              "status": "retrieved",
+              "pages": 9,
+              "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_pages.json",
+              "finished_at": "2026-11-15T11:14:56.767425+00:00"
+            }
+          ],
+          "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+          "active_market_records_modified": false
+        }
+      ]
+    },
+    "trading_status": "equity_identified",
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "HYPE3",
+            "ticker_original": "HYPE3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 160980, referência 2026-01-01, versão 2"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2008-04-16",
+            "DT_CANCEL": "",
+            "DT_REG": "2008-04-16",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "diagnostic_yield_percent": null,
+    "valuation_mode": "latest",
+    "scenario": "latest",
+    "yield_percent": null,
+    "status": "pendente",
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [
+      "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+    ],
+    "tickers": [
+      "HYPE3"
+    ],
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "rank": null
+  },
+  "requirements": {
+    "cnpj": "02932074000191",
+    "cvm": "021431",
+    "name": "HYPERA S.A.",
+    "scenario": "latest",
+    "valuation_date": "2026-11-15",
+    "trading_status": "equity_identified",
+    "document": {
+      "CNPJ_CIA": "02932074000191",
+      "DT_REFER": "2025-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "HYPERA S.A.",
+      "CD_CVM": "021431",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "155321",
+      "DT_RECEB": "2026-03-12",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155321",
+      "archive": "dfp_cia_aberta_2025.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "021431"
+      ],
+      "exercise": "2025",
+      "older_reference_restatement": false
+    },
+    "statement": "DFC_MI_con",
+    "annual_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "annualized": false
+    },
+    "exercise": "2025",
+    "fco": 2574431000.0,
+    "capex": 799362000.0,
+    "fcf": 1775069000.0,
+    "provisional_fcf": null,
+    "fco_valid": true,
+    "capex_valid": true,
+    "accounting_status": "validated",
+    "accounting_issues": [],
+    "accounts": [
+      {
+        "code": "6.01",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "2574431.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 2574431000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "fco",
+        "decision": "fco",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Total de caixa das atividades operacionais 6.01",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02",
+        "description": "Caixa Líquido Atividades de Investimento",
+        "raw_value": "-689503.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -689503000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "subtotal",
+        "decision": "subtotal",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": null,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Investimento total não é CAPEX; não utilizado na soma",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.01",
+        "description": "Aquisição de Controladas (Menos Caixa Líquido na Aquisição)",
+        "raw_value": "-28657.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -28657000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.02",
+        "description": "Compra de Ativo Imobilizado",
+        "raw_value": "-523216.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -523216000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 523216000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.03",
+        "description": "Compra/desenvolvimento de Intangíves",
+        "raw_value": "-276146.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -276146000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "include",
+        "decision": "include",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "included",
+        "calculation_message": "Valor utilizado no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 276146000.0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Aquisição de imobilizado, intangível ou ativo operacional identificada na DFC",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.04",
+        "description": "Venda de ativos de natureza permanentes",
+        "raw_value": "-9054.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -9054000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Receita de alienação não é desembolso de aquisição",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.05",
+        "description": "Juros e Outros",
+        "raw_value": "146585.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 146585000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.06",
+        "description": "Aumento de Capital nas Controladas/Coligadas",
+        "raw_value": "-311.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": -311000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.07",
+        "description": "Instrumentos Financeiros Derivativos",
+        "raw_value": "0.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "value_state": "declared_zero",
+        "declared_zero": true,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": "no_impact",
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      },
+      {
+        "code": "6.02.08",
+        "description": "Dividendos recebidos",
+        "raw_value": "1296.0000000000",
+        "raw_representation": null,
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 1296000.0,
+        "value_state": "normalized",
+        "declared_zero": false,
+        "economic_decision": "exclude",
+        "decision": "exclude",
+        "classification_status": "classified",
+        "classification_message": null,
+        "calculation_status": "outside_measure",
+        "calculation_message": "Sem contribuição direta à soma do CAPEX",
+        "blocks_fcf": false,
+        "blocking_issues": [],
+        "zero_treatment": null,
+        "capex_contribution": 0,
+        "component_review": null,
+        "documentary_conflict": null,
+        "observation": null,
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional",
+        "normalization_issue": null,
+        "review_source": null
+      }
+    ],
+    "eligibility": {
+      "policy": "equity-ranking-temporal-v1",
+      "state": "eligible",
+      "eligible": true,
+      "reason": "active_registry_and_documented_equity",
+      "scenario": "latest",
+      "requested_date": "2026-11-15",
+      "assessment_date": "2026-11-13",
+      "trading": {
+        "status": "equity_identified",
+        "target_date": "2026-11-13",
+        "evidence": [
+          {
+            "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+            "source_reference": "2026-01-01",
+            "valid_from": "2026-01-01",
+            "valid_to": "2026-12-31",
+            "ticker": "HYPE3",
+            "ticker_original": "HYPE3",
+            "sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+            "location": "valor_mobiliario + geral; FCA ID 160980, referência 2026-01-01, versão 2"
+          }
+        ],
+        "scope": "Ações B3 individuais; ausência no parser não comprova ausência de mercado."
+      },
+      "registry": {
+        "state": "active",
+        "target_date": "2026-11-13",
+        "records": [
+          {
+            "SIT": "ATIVO",
+            "DT_INI_SIT": "2008-04-16",
+            "DT_CANCEL": "",
+            "DT_REG": "2008-04-16",
+            "CATEG_REG": "Categoria A",
+            "DT_INI_CATEG": "2010-01-01"
+          }
+        ],
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/CAD/DADOS/cad_cia_aberta.csv",
+        "sha256": "d82fb8abf3125ffb7ec7645e39c2c6b2e00db91f0d294e6596942689ae8e3826",
+        "collected_at": "2026-11-13T14:20:53.070159+00:00",
+        "checked_at": "2026-11-14T04:09:21.980739+00:00",
+        "note": "A situação corrente só se aplica a partir de sua data efetiva; não reconstrói estados anteriores."
+      },
+      "criteria": [
+        "identidade documental de ação B3 na data",
+        "situação cadastral pertinente à data",
+        "retrospectivo admite identidade e cotação históricas sem aplicar situação posterior"
+      ],
+      "financial_requirements_separate": true
+    },
+    "blockers": {
+      "primary": {
+        "requirement": "events",
+        "label": "Eventos no intervalo efetivo",
+        "codes": [
+          "eventos_societarios_nao_verificados"
+        ]
+      },
+      "causes": [
+        {
+          "requirement": "events",
+          "label": "Eventos no intervalo efetivo",
+          "codes": [
+            "eventos_societarios_nao_verificados"
+          ]
+        },
+        {
+          "requirement": "capital_date",
+          "label": "Vigência do capital",
+          "codes": [
+            "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+          ]
+        }
+      ],
+      "consequences": [],
+      "all_issues": [
+        "eventos_societarios_nao_verificados",
+        "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+      ],
+      "priority": [
+        "eligibility",
+        "identity",
+        "annual_document",
+        "fcf",
+        "quantities",
+        "prices",
+        "events",
+        "capital_date",
+        "invalid_value",
+        "other",
+        "complete"
+      ],
+      "note": "Uma causa principal por companhia; consequências não contam como causas adicionais."
+    },
+    "primary_cause": "events",
+    "valuation_state": "partial",
+    "reconstruction_state": "complete",
+    "component_coverage": {
+      "expected_classes": 1,
+      "valued_classes": 1,
+      "invalid_component": false
+    },
+    "accounting_observations": [
+      {
+        "code": "6.02.07",
+        "description": "Instrumentos Financeiros Derivativos",
+        "raw_value": "0.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "value_brl": 0.0,
+        "economic_decision": "exclude",
+        "classification_message": null,
+        "calculation_status": "zero_no_impact",
+        "calculation_message": "Zero declarado — sem impacto no cálculo",
+        "observation": "Zero declarado na DFP: contribuição numérica zero; a classificação econômica permanece registrada.",
+        "reason": "Fluxo financeiro ou societário não é CAPEX operacional"
+      }
+    ],
+    "accounting_observation_count": 1,
+    "accounting_blocking_item_count": 0,
+    "zero_capex_basis": null,
+    "requirements": {
+      "fcf": true,
+      "identity": true,
+      "quantities": true,
+      "prices": true,
+      "events": false,
+      "capital_date": false
+    },
+    "scale_valid": true,
+    "capital_scale": 1.0,
+    "capital_position_date": "2025-12-31",
+    "capital_valid_to": "2025-12-31",
+    "capital_scale_sources": [
+      {
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155321&numVersao=1&numProtocolo=021431DFP311220250100155321-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "location": "dfp_02932074000191_155321_v1.zip; composição do capital, página física 3",
+        "record_id": "f743341b735fb5c5000f25faccc626202f6cc96d9ee6a8980bda0381774a7288"
+      }
+    ],
+    "capital_scale_basis": "documented_sources_agree_on_units",
+    "position_dates_by_class": {
+      "ON": {
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31"
+      }
+    },
+    "conflict_dates": [],
+    "capital_raw": [
+      {
+        "CNPJ_CIA": "02.932.074/0001-91",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "HYPERA S.A.",
+        "QT_ACAO_ORDIN_CAP_INTEGR": "633420823",
+        "QT_ACAO_PREF_CAP_INTEGR": "0",
+        "QT_ACAO_TOTAL_CAP_INTEGR": "633420823",
+        "QT_ACAO_ORDIN_TESOURO": "467311",
+        "QT_ACAO_PREF_TESOURO": "0",
+        "QT_ACAO_TOTAL_TESOURO": "467311"
+      }
+    ],
+    "capital_reconciliation": {
+      "raw": [
+        {
+          "CNPJ_CIA": "02.932.074/0001-91",
+          "DT_REFER": "2025-12-31",
+          "VERSAO": "1",
+          "DENOM_CIA": "HYPERA S.A.",
+          "QT_ACAO_ORDIN_CAP_INTEGR": "633420823",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "633420823",
+          "QT_ACAO_ORDIN_TESOURO": "467311",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "467311"
+        }
+      ],
+      "exact_totals": {
+        "ON": [
+          633420823,
+          467311
+        ],
+        "PN": [
+          0,
+          0
+        ]
+      },
+      "review": {
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155321&numVersao=1&numProtocolo=021431DFP311220250100155321-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "location": "dfp_02932074000191_155321_v1.zip; composição do capital, página física 3",
+        "reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+        "raw_values": {
+          "QT_ACAO_ORDIN_CAP_INTEGR": "633420823",
+          "QT_ACAO_PREF_CAP_INTEGR": "0",
+          "QT_ACAO_TOTAL_CAP_INTEGR": "633420823",
+          "QT_ACAO_ORDIN_TESOURO": "467311",
+          "QT_ACAO_PREF_TESOURO": "0",
+          "QT_ACAO_TOTAL_TESOURO": "467311"
+        }
+      }
+    },
+    "assets": [
+      {
+        "cnpj": "02932074000191",
+        "cvm": "021431",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "HYPE3",
+        "ticker_original": "HYPE3",
+        "valid_from": "2025-01-01",
+        "valid_to": "2025-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "146194",
+        "source_reference": "2025-01-01",
+        "source_version": "1",
+        "source_trading_from": "2008-04-17",
+        "source_trading_to": null,
+        "identity_source_year": 2025,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 146194, referência 2025-01-01, versão 1",
+        "identity_sha256": "62877519e3543a568b64f8bd5ea8c956327ae9b21bb0cb0e7af901e94aa1f926",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": false,
+        "active_at_scenario": true
+      },
+      {
+        "cnpj": "02932074000191",
+        "cvm": "021431",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "HYPE3",
+        "ticker_original": "HYPE3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "160980",
+        "source_reference": "2026-01-01",
+        "source_version": "2",
+        "source_trading_from": "2008-04-17",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 160980, referência 2026-01-01, versão 2",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false,
+        "raw_interval_contains_scenario": true,
+        "active_at_scenario": true
+      }
+    ],
+    "effective_assets": [
+      {
+        "cnpj": "02932074000191",
+        "cvm": "021431",
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "HYPE3",
+        "ticker_original": "HYPE3",
+        "valid_from": "2026-01-01",
+        "valid_to": "2026-12-31",
+        "source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "source_instrument": "Ações Ordinárias",
+        "source_document_id": "160980",
+        "source_reference": "2026-01-01",
+        "source_version": "2",
+        "source_trading_from": "2008-04-17",
+        "source_trading_to": null,
+        "identity_source_year": 2026,
+        "identity_parser_version": "fca-identity-v3",
+        "ingestion_mode": "automatic_cvm_fca",
+        "validity_policy": "source_year_intersected_with_declared_trading_dates",
+        "location": "valor_mobiliario + geral; FCA ID 160980, referência 2026-01-01, versão 2",
+        "identity_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+        "identity_conflict": false
+      }
+    ],
+    "identity_period_reviews": [],
+    "classes": [
+      {
+        "class_id": "ON",
+        "kind": "ON",
+        "ticker": "HYPE3",
+        "tradable": null,
+        "identity_source": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+        "identity_conflict": false,
+        "issued": "633420823",
+        "issued_exact": "633420823",
+        "treasury": "467311",
+        "treasury_exact": "467311",
+        "outstanding": 632953512,
+        "outstanding_exact": "632953512",
+        "precision": "exact_override",
+        "quantity_source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155321&numVersao=1&numProtocolo=021431DFP311220250100155321-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "quantity_location": "dfp_02932074000191_155321_v1.zip; composição do capital, página física 3",
+        "position_date": "2025-12-31",
+        "position_valid_to": "2025-12-31",
+        "position_basis": "period_end",
+        "position_time": null,
+        "position_timezone": null,
+        "price": 22.469999313354492,
+        "price_date": "2026-11-13",
+        "price_provider": "yfinance",
+        "price_source": "https://finance.yahoo.com/quote/HYPE3.SA/history/",
+        "currency": "BRL",
+        "adjusted": false,
+        "value_exact": "14222464980.025314212375904",
+        "identity_valid_from": null,
+        "identity_valid_to": null,
+        "identity_price_compatible": null,
+        "identity_class_reviews": null,
+        "quote_requested_date": "2026-11-15",
+        "quote_collected_at": "2026-11-15T03:02:54.358341+00:00",
+        "adjustment_basis": "reconstructed_trade_date",
+        "unit_evidence": {
+          "method": "native_cvm_xml_pdf_units",
+          "source_document": {
+            "cnpj": "02932074000191",
+            "cvm": "021431",
+            "document_id": "155321",
+            "type": "DFP",
+            "reference": "2025-12-31",
+            "version": "1"
+          },
+          "raw_values": {
+            "QT_ACAO_ORDIN_CAP_INTEGR": "633420823",
+            "QT_ACAO_PREF_CAP_INTEGR": "0",
+            "QT_ACAO_TOTAL_CAP_INTEGR": "633420823",
+            "QT_ACAO_ORDIN_TESOURO": "467311",
+            "QT_ACAO_PREF_TESOURO": "0",
+            "QT_ACAO_TOTAL_TESOURO": "467311"
+          },
+          "provenance": {
+            "package_sha256": "b208ce9e76e4a54ec5217c7f8b5cbcd5b51997fa1142d4b6a0fee58f06a04609",
+            "xml_member": "021431DFP31-12-2025v1.xml",
+            "xml_sha256": "e558acdacbe9861ebb20230824967065917d0c94569c9ae13b8eb5b221ef432c",
+            "pdf_member": "155321_021431_14112026223858.pdf",
+            "pdf_sha256": "119d0fc6b4815d0543c0156065ee1c61f4d7dfa2cbaa2130af0187e509ad57d2",
+            "pdf_text_sha256": "4b1dbf15e83fbb32587a6f793ed62520cb9d1b0b08246ae98c3b63f018fb7bfe",
+            "quantity_unit": "unidades",
+            "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>633420823</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>633420823</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>467311</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>467311</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+          },
+          "role": "market_capital_position_only",
+          "numerator_changed": false
+        },
+        "position_records": [
+          {
+            "cnpj": "02932074000191",
+            "document_id": "155321",
+            "reference": "2025-12-31",
+            "version": "1",
+            "cvm": "021431",
+            "class_id": "ON",
+            "kind": "ON",
+            "issued": "633420823",
+            "treasury": "467311",
+            "scale": "1",
+            "precision": "exact_override",
+            "position_date": "2025-12-31",
+            "valid_from": "2025-12-31",
+            "valid_to": "2025-12-31",
+            "position_basis": "period_end",
+            "capital_document_id": "155321",
+            "capital_document_type": "DFP",
+            "capital_document_version": "1",
+            "source_reference": "2025-12-31",
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155321&numVersao=1&numProtocolo=021431DFP311220250100155321-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "dfp_02932074000191_155321_v1.zip; composição do capital, página física 3",
+            "reconciliation_reason": "Documento nativo de capital independente: identidade, unidade e seis contagens concordam entre XML e PDF. O vínculo à última DFP anual identifica apenas o numerador; não transporta a posição até outro pregão.",
+            "unit_evidence": {
+              "method": "native_cvm_xml_pdf_units",
+              "source_document": {
+                "cnpj": "02932074000191",
+                "cvm": "021431",
+                "document_id": "155321",
+                "type": "DFP",
+                "reference": "2025-12-31",
+                "version": "1"
+              },
+              "raw_values": {
+                "QT_ACAO_ORDIN_CAP_INTEGR": "633420823",
+                "QT_ACAO_PREF_CAP_INTEGR": "0",
+                "QT_ACAO_TOTAL_CAP_INTEGR": "633420823",
+                "QT_ACAO_ORDIN_TESOURO": "467311",
+                "QT_ACAO_PREF_TESOURO": "0",
+                "QT_ACAO_TOTAL_TESOURO": "467311"
+              },
+              "provenance": {
+                "package_sha256": "b208ce9e76e4a54ec5217c7f8b5cbcd5b51997fa1142d4b6a0fee58f06a04609",
+                "xml_member": "021431DFP31-12-2025v1.xml",
+                "xml_sha256": "e558acdacbe9861ebb20230824967065917d0c94569c9ae13b8eb5b221ef432c",
+                "pdf_member": "155321_021431_14112026223858.pdf",
+                "pdf_sha256": "119d0fc6b4815d0543c0156065ee1c61f4d7dfa2cbaa2130af0187e509ad57d2",
+                "pdf_text_sha256": "4b1dbf15e83fbb32587a6f793ed62520cb9d1b0b08246ae98c3b63f018fb7bfe",
+                "quantity_unit": "unidades",
+                "xml_capital": "<ComposicaoCapital>\n          <CaptalIntegralizado>\n            <Ordinarias>633420823</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>633420823</QtdeTotalAcoes>\n          </CaptalIntegralizado>\n          <Tesouraria>\n            <Ordinarias>467311</Ordinarias>\n            <Preferenciais>0</Preferenciais>\n            <QtdeTotalAcoes>467311</QtdeTotalAcoes>\n          </Tesouraria>\n        </ComposicaoCapital>\n      "
+              },
+              "role": "market_capital_position_only",
+              "numerator_changed": false
+            },
+            "ingestion_mode": "automatic_native_cvm_capital",
+            "capital_record_id": "f743341b735fb5c5000f25faccc626202f6cc96d9ee6a8980bda0381774a7288"
+          }
+        ],
+        "quantity_conflict": null,
+        "quantity_conflict_reason": null,
+        "source_reference": "2025-12-31",
+        "capital_document_id": "155321",
+        "capital_document_type": "DFP",
+        "capital_document_version": "1",
+        "position_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155321&numVersao=1&numProtocolo=021431DFP311220250100155321-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "dfp_02932074000191_155321_v1.zip; composição do capital, página física 3",
+            "record_id": "f743341b735fb5c5000f25faccc626202f6cc96d9ee6a8980bda0381774a7288",
+            "capital_document_id": "155321",
+            "source_reference": "2025-12-31"
+          }
+        ],
+        "quantity_sources": [
+          {
+            "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155321&numVersao=1&numProtocolo=021431DFP311220250100155321-63&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+            "location": "dfp_02932074000191_155321_v1.zip; composição do capital, página física 3",
+            "record_id": "f743341b735fb5c5000f25faccc626202f6cc96d9ee6a8980bda0381774a7288",
+            "capital_document_id": "155321",
+            "source_reference": "2025-12-31"
+          }
+        ],
+        "conflict_dates": null,
+        "provider_status": "ok"
+      }
+    ],
+    "quote_dates": [
+      "2026-11-13"
+    ],
+    "classes_with_quote": [
+      "ON"
+    ],
+    "classes_without_quote": [],
+    "events": {
+      "verified": false,
+      "reason": null,
+      "source": null,
+      "interval": null,
+      "required_interval": [
+        "2025-12-31",
+        "2026-11-13"
+      ],
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "HYPE3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "class_checks": [
+        {
+          "class_id": "ON",
+          "ticker": "HYPE3",
+          "from_date": "2025-12-31",
+          "to_date": "2026-11-13",
+          "quote_date_basis": "class_price",
+          "verified": false,
+          "mode": "missing",
+          "reviews": [],
+          "capital_invariance_verified": false,
+          "capital_invariance_reviews": []
+        }
+      ],
+      "location": null,
+      "reviews": []
+    },
+    "missing_evidence": [
+      {
+        "requirement": "events",
+        "code": "eventos_societarios_nao_verificados",
+        "class_intervals": [
+          {
+            "class_id": "ON",
+            "ticker": "HYPE3",
+            "position_date": "2025-12-31",
+            "quote_date": "2026-11-13",
+            "required_interval": [
+              "2025-12-31",
+              "2026-11-13"
+            ],
+            "direction": "forward",
+            "needs_reconciliation": true
+          }
+        ],
+        "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+      },
+      {
+        "requirement": "capital_date",
+        "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+        "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+      },
+      {
+        "requirement": "capital_date",
+        "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+        "origin": "source_research"
+      },
+      {
+        "requirement": "events",
+        "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 13104 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+        "origin": "source_research"
+      }
+    ],
+    "source_research": [
+      {
+        "cnpj": "02932074000191",
+        "scenario": "latest",
+        "document_id": "155321",
+        "reference": "2025-12-31",
+        "version": "1",
+        "status": "partial",
+        "checked_at": "2026-11-15T11:28:09.041646+00:00",
+        "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 2 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+        "missing_information": [
+          {
+            "requirement": "capital_date",
+            "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+          },
+          {
+            "requirement": "events",
+            "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 13104 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+          }
+        ],
+        "supporting_sources": [
+          {
+            "cnpj": "02932074000191",
+            "ipe": {
+              "CNPJ_Companhia": "02.932.074/0001-91",
+              "Nome_Companhia": "HYPERA S/A",
+              "Codigo_CVM": "21431",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Consolidada",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-10",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "021431IPE011020260193665390-38",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587167&numSequencia=1111873&numVersao=1",
+              "cnpj": "02932074000191"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587167&numSequencia=1111873&numVersao=1",
+            "started_at": "2026-11-15T11:07:28.089641+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587167&numSequencia=1111873&numVersao=1",
+                "status": 200,
+                "bytes": 131229,
+                "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111873_v1_9a59efded89d.pdf",
+                "sha256": "9a59efded89df0da0f0c74ded113095de437ded35a2b8d82ed994ab850a74991",
+                "collected_at": "2026-11-15T11:07:29.079709+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111873_v1_9a59efded89d.pdf",
+            "sha256": "9a59efded89df0da0f0c74ded113095de437ded35a2b8d82ed994ab850a74991",
+            "status": "retrieved",
+            "pages": 6,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1111873_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:29.151505+00:00"
+          },
+          {
+            "cnpj": "02932074000191",
+            "ipe": {
+              "CNPJ_Companhia": "02.932.074/0001-91",
+              "Nome_Companhia": "HYPERA S/A",
+              "Codigo_CVM": "21431",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-10",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "021431IPE011020260174448109-67",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587166&numSequencia=1111872&numVersao=1",
+              "cnpj": "02932074000191"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587166&numSequencia=1111872&numVersao=1",
+            "started_at": "2026-11-15T11:07:28.209932+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587166&numSequencia=1111872&numVersao=1",
+                "status": 200,
+                "bytes": 158064,
+                "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111872_v1_c22583bf48ca.pdf",
+                "sha256": "c22583bf48ca592b7541644773ce6cf12980202e40e6b2e0b65bebc5b06d7de3",
+                "collected_at": "2026-11-15T11:07:28.839326+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111872_v1_c22583bf48ca.pdf",
+            "sha256": "c22583bf48ca592b7541644773ce6cf12980202e40e6b2e0b65bebc5b06d7de3",
+            "status": "retrieved",
+            "pages": 7,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1111872_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:28.894184+00:00"
+          },
+          {
+            "cnpj": "02932074000191",
+            "ipe": {
+              "CNPJ_Companhia": "02.932.074/0001-91",
+              "Nome_Companhia": "HYPERA S/A",
+              "Codigo_CVM": "21431",
+              "Data_Referencia": "2026-10-27",
+              "Categoria": "Reunião da Administração",
+              "Tipo": "Conselho de Administração",
+              "Especie": "Sumário das Decisões",
+              "Assunto": "(i) Apreciação dos resultados do terceiro trimestre de 2026 (ii) aprovou a criação de um novo programa de recompra de ações da Companhia",
+              "Data_Entrega": "2026-11-05",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "021431IPE271020260155028087-47",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+              "cnpj": "02932074000191"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+            "started_at": "2026-11-15T11:14:55.486117+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+                "status": 200,
+                "bytes": 86534,
+                "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_8c1c22af9024.response",
+                "sha256": "8c1c22af9024d08bb3e77bd4cdf8558f545c1cbc1ebb6092a0d4de5353c4feaf",
+                "collected_at": "2026-11-15T11:14:55.894267+00:00"
+              },
+              {
+                "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+                "status": 200,
+                "bytes": 183003,
+                "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_63876c8568bc.pdf",
+                "sha256": "63876c8568bcfdaa3d64203791f04a7db68df9c1f6fcdaf4cf26c829543d6ec7",
+                "collected_at": "2026-11-15T11:14:56.586489+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_63876c8568bc.pdf",
+            "sha256": "63876c8568bcfdaa3d64203791f04a7db68df9c1f6fcdaf4cf26c829543d6ec7",
+            "status": "retrieved",
+            "pages": 5,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_pages.json",
+            "finished_at": "2026-11-15T11:14:56.610587+00:00"
+          },
+          {
+            "cnpj": "02932074000191",
+            "ipe": {
+              "CNPJ_Companhia": "02.932.074/0001-91",
+              "Nome_Companhia": "HYPERA S/A",
+              "Codigo_CVM": "21431",
+              "Data_Referencia": "2026-10-27",
+              "Categoria": "Fato Relevante",
+              "Tipo": "",
+              "Especie": "",
+              "Assunto": "Aprovação do novo Programa de Recompra de Ações Ordinárias da Companhia",
+              "Data_Entrega": "2026-10-27",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "021431IPE271020260163030613-21",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+              "cnpj": "02932074000191"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+            "started_at": "2026-11-15T11:14:55.548434+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+                "status": 200,
+                "bytes": 86534,
+                "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_c00b051e92b6.response",
+                "sha256": "c00b051e92b6e7d0cb153fbca4b1ce5b460baa1daf27b7325f5bd354961705d7",
+                "collected_at": "2026-11-15T11:14:55.961748+00:00"
+              },
+              {
+                "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+                "status": 200,
+                "bytes": 211522,
+                "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_24e197b85355.pdf",
+                "sha256": "24e197b853551a0118a8956cf5ba8f9c1dec1f9f7852ff55cd7975ad1481f835",
+                "collected_at": "2026-11-15T11:14:56.716469+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_24e197b85355.pdf",
+            "sha256": "24e197b853551a0118a8956cf5ba8f9c1dec1f9f7852ff55cd7975ad1481f835",
+            "status": "retrieved",
+            "pages": 9,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_pages.json",
+            "finished_at": "2026-11-15T11:14:56.767425+00:00"
+          }
+        ],
+        "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+        "active_market_records_modified": false
+      }
+    ],
+    "quote_date_audit": [
+      {
+        "cnpj": "02932074000191",
+        "class_id": "ON",
+        "ticker": "HYPE3",
+        "requested_date": "2026-11-15",
+        "quote_requested_date": "2026-11-15",
+        "effective_quote_date": "2026-11-13",
+        "collected_at": "2026-11-15T03:02:54.358341+00:00",
+        "collected_at_local": "2026-11-15T00:02:54.358341-03:00",
+        "collected_after_run_started": false,
+        "provider": "yfinance",
+        "quote_from_cache": true,
+        "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\9f8af2f7fc7fc3e8ed5a3cce61ad72da5eeb187a47187aa22f1891acc219d3e1_1794711774648676000.json.gz",
+        "snapshot_sha256": "bf5bdb504274aaa1aa39d6f652238f20308e713db9e4324d370c2a3ba3e4e3bc",
+        "requested_in_collection": true,
+        "same_collection": true,
+        "latest_attempt_status": "ok",
+        "latest_attempt_collected_at": "2026-11-15T03:02:54.358341+00:00",
+        "freshness_status": "prior_close_after_refresh",
+        "reason": "A consulta deste lote retornou pregão anterior; calendário/negociação não foram certificados para chamá-lo de fechamento atual."
+      }
+    ],
+    "market_cap": null,
+    "partial_value": 14222464980.025314,
+    "yield_percent": null,
+    "supplier_estimates": [],
+    "issues": [
+      "eventos_societarios_nao_verificados",
+      "posicao_acionaria_nao_comprovada_no_fechamento_atual"
+    ],
+    "warnings": [
+      "quantidades_exatas_substituem_csv_com_perda_de_precisao"
+    ]
+  },
+  "alternative_policies": [],
+  "economic_certification_of_other_companies": false,
+  "stage10_supplementary_research": [
+    {
+      "cnpj": "02932074000191",
+      "name": "HYPERA S.A.",
+      "run_id": "20261115T034006_58923370",
+      "annual_document": {
+        "CNPJ_CIA": "02932074000191",
+        "DT_REFER": "2025-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "HYPERA S.A.",
+        "CD_CVM": "021431",
+        "CATEG_DOC": "DFP",
+        "ID_DOC": "155321",
+        "DT_RECEB": "2026-03-12",
+        "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155321",
+        "archive": "dfp_cia_aberta_2025.zip",
+        "selection_issues": [],
+        "cvm_codes_observed": [
+          "021431"
+        ],
+        "exercise": "2025",
+        "older_reference_restatement": false
+      },
+      "fcf": 1775069000.0,
+      "requested_date": "2026-11-15",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "HYPE3",
+          "issued": "633420823",
+          "treasury": "467311",
+          "position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "currency": "BRL",
+          "adjusted": false
+        }
+      ],
+      "position_earliest": "2025-12-31",
+      "price_latest": "2026-11-13",
+      "monthly_reference_latest": "2026-10",
+      "monthly_documents": [
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Consolidada",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-10",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE011020260193665390-38",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587167&numSequencia=1111873&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-10-01",
+          "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+          "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-11-10",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE011020260174448109-67",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587166&numSequencia=1111872&numVersao=1",
+          "cnpj": "02932074000191"
+        }
+      ],
+      "event_documents": [
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-04-27",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Ata",
+          "Assunto": "Distribuição de Dividendos/Juros sobre Capital Próprio||A proposta da administração de orçamento de capital para o exercício social de 2026||Destinação dos Resultados||Eleição de membros do Conselho Fiscal||O novo plano de incentivo de longo prazo baseado em ações da Companhia||Remuneração dos Administradores e Conselheiros||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-04-27",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE270420260156950996-93",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1509381&numSequencia=1034087&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-04-27",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Edital de Convocação",
+          "Assunto": "A eleição dos membros do Conselho Fiscal da Companhia, caso instalado||A proposta da administração de orçamento de capital para o exercício social de 2026||Destinação dos Resultados||O novo plano de incentivo de longo prazo baseado em ações da Companhia.||Remuneração dos Administradores e Conselheiros||Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras",
+          "Data_Entrega": "2026-03-27",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE270420260198865787-69",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1497435&numSequencia=1022141&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-04-27",
+          "Categoria": "Assembleia",
+          "Tipo": "AGO/E",
+          "Especie": "Proposta da Administração",
+          "Assunto": "A eleição dos membros do Conselho Fiscal da Companhia, caso instalado A proposta da administração de orçamento de capital para o exercício social de 2026||Destinação dos Resultados Tomada de Contas-Votação do Relatório da Administração e das Demonstrações Financeiras Remuneração dos Administradores e Conselheiros||O novo plano de incentivo de longo prazo baseado em ações da Companhia.",
+          "Data_Entrega": "2026-03-27",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE270420260107457433-85",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1497449&numSequencia=1022155&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-03-18",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Resultado do Exercício do Direito de Preferência e Abertura do Prazo para Subscrição de Sobras",
+          "Data_Entrega": "2026-03-18",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE180320260174405821-59",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492261&numSequencia=1016967&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-03-26",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-03-26",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE260320260195212797-57",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1495815&numSequencia=1020521&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-03-31",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Homologação integral do aumento do capital social da Companhia, dentro do limite do capital autorizado, nos termos do do Estatuto Social da Companhia, no valor de R$1.500.000.015,00",
+          "Data_Entrega": "2026-03-31",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE310320260141908591-28",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1499178&numSequencia=1023884&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-06-23",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-06-23",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE230620260101091573-74",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1537629&numSequencia=1062335&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-09-23",
+          "Categoria": "Aviso aos Acionistas",
+          "Tipo": "Outros avisos",
+          "Especie": "",
+          "Assunto": "Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-09-23",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE230920260158980022-96",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1571010&numSequencia=1095716&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2025-12-31",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Adicionais",
+          "Especie": "Demonstrações Financeiras em Padrões Internacionais",
+          "Assunto": "Demonstrações Financeiras em Inglês",
+          "Data_Entrega": "2026-03-27",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE311220250132377143-22",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1497180&numSequencia=1021886&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-03-31",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Adicionais",
+          "Especie": "Demonstrações Financeiras em Padrões Internacionais",
+          "Assunto": "Demonstrações Financeiras em Padrões Internacionais",
+          "Data_Entrega": "2026-05-13",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE310320260173710661-87",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1521283&numSequencia=1045989&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-02-03",
+          "Categoria": "Fato Relevante",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "Aumento de capital da Companhia",
+          "Data_Entrega": "2026-02-03",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE030220260129315075-77",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1472750&numSequencia=997456&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-02-03",
+          "Categoria": "Fato Relevante",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "Aumento de capital da Companhia",
+          "Data_Entrega": "2026-02-04",
+          "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+          "Protocolo_Entrega": "021431IPE030220260298388343-40",
+          "Versao": "2",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1473201&numSequencia=997907&numVersao=2",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-10-27",
+          "Categoria": "Fato Relevante",
+          "Tipo": "",
+          "Especie": "",
+          "Assunto": "Aprovação do novo Programa de Recompra de Ações Ordinárias da Companhia",
+          "Data_Entrega": "2026-10-27",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE271020260163030613-21",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-03-10",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Comitê de Auditoria",
+          "Especie": "Ata",
+          "Assunto": "Parecer acerca das Demonstrações Financeiras",
+          "Data_Entrega": "2026-03-18",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE100320260156123054-83",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492240&numSequencia=1016946&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-02-03",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Aumento de capital por subscrição privada",
+          "Data_Entrega": "2026-02-12",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE030220260120791276-98",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1477145&numSequencia=1001851&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-03-12",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Estudo Técnico de Viabilidade e Teste de Recuperabilidade  Demonstrações Financeiras da Companhia 2025 Orçamento de Capital para o Exercício Social de 2026||proposta da Destinação de Resultados da Companhia - 2025 convocação da AGO para o dia 27/04/2026 e a respectiva Proposta da Administração",
+          "Data_Entrega": "2026-03-20",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE120320260181210764-38",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1493255&numSequencia=1017961&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-03-26",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Distribuição de Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-03-26",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE260320260183788872-98",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1495820&numSequencia=1020526&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-03-31",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Ata",
+          "Assunto": "Homologação do aumento do capital social da Companhia",
+          "Data_Entrega": "2026-03-31",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE310320260148607883-41",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1499161&numSequencia=1023867&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-06-23",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Sumário das Decisões",
+          "Assunto": "Distribuição de Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-06-23",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE230620260172570150-21",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1537632&numSequencia=1062338&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-09-23",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Sumário das Decisões",
+          "Assunto": "Distribuição de Dividendos/Juros sobre Capital Próprio",
+          "Data_Entrega": "2026-09-23",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE230920260134303828-72",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1571016&numSequencia=1095722&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-10-27",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho de Administração",
+          "Especie": "Sumário das Decisões",
+          "Assunto": "(i) Apreciação dos resultados do terceiro trimestre de 2026 (ii) aprovou a criação de um novo programa de recompra de ações da Companhia",
+          "Data_Entrega": "2026-11-05",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE271020260155028087-47",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-02-03",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho Fiscal",
+          "Especie": "Ata",
+          "Assunto": "Parecer sobre aumento de capital",
+          "Data_Entrega": "2026-02-03",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE030220260154518558-07",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1472752&numSequencia=997458&numVersao=1",
+          "cnpj": "02932074000191"
+        },
+        {
+          "CNPJ_Companhia": "02.932.074/0001-91",
+          "Nome_Companhia": "HYPERA S/A",
+          "Codigo_CVM": "21431",
+          "Data_Referencia": "2026-03-10",
+          "Categoria": "Reunião da Administração",
+          "Tipo": "Conselho Fiscal",
+          "Especie": "Ata",
+          "Assunto": "Parecer acerca das Demonstrações Financeiras",
+          "Data_Entrega": "2026-03-18",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "021431IPE100320260193409166-92",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1492226&numSequencia=1016932&numVersao=1",
+          "cnpj": "02932074000191"
+        }
+      ],
+      "source_limitation": "Mês do formulário, entrega e aprovação não são data da quantidade. Não se afirma invariância por índice vazio; documentos ainda exigem associação, escopo e vigência.",
+      "active_records_modified": false,
+      "class_audit": [
+        {
+          "class_id": "ON",
+          "ticker": "HYPE3",
+          "annual_selected": {
+            "CNPJ_CIA": "02932074000191",
+            "DT_REFER": "2025-12-31",
+            "VERSAO": "1",
+            "DENOM_CIA": "HYPERA S.A.",
+            "CD_CVM": "021431",
+            "CATEG_DOC": "DFP",
+            "ID_DOC": "155321",
+            "DT_RECEB": "2026-03-12",
+            "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155321",
+            "archive": "dfp_cia_aberta_2025.zip",
+            "selection_issues": [],
+            "cvm_codes_observed": [
+              "021431"
+            ],
+            "exercise": "2025",
+            "older_reference_restatement": false
+          },
+          "baseline_issued": "633420823",
+          "baseline_treasury": "467311",
+          "baseline_position_date": "2025-12-31",
+          "price_date": "2026-11-13",
+          "price": 22.469999313354492,
+          "currency": "BRL",
+          "adjusted": false,
+          "monthly_treasury": 13104,
+          "monthly_position_date": "2026-10-31",
+          "monthly_source": {
+            "cnpj": "02932074000191",
+            "ipe": {
+              "CNPJ_Companhia": "02.932.074/0001-91",
+              "Nome_Companhia": "HYPERA S/A",
+              "Codigo_CVM": "21431",
+              "Data_Referencia": "2026-10-01",
+              "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+              "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-11-10",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "021431IPE011020260174448109-67",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587166&numSequencia=1111872&numVersao=1",
+              "cnpj": "02932074000191"
+            },
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587166&numSequencia=1111872&numVersao=1",
+            "started_at": "2026-11-15T11:07:28.209932+00:00",
+            "attempts": [
+              {
+                "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587166&numSequencia=1111872&numVersao=1",
+                "status": 200,
+                "bytes": 158064,
+                "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111872_v1_c22583bf48ca.pdf",
+                "sha256": "c22583bf48ca592b7541644773ce6cf12980202e40e6b2e0b65bebc5b06d7de3",
+                "collected_at": "2026-11-15T11:07:28.839326+00:00"
+              }
+            ],
+            "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111872_v1_c22583bf48ca.pdf",
+            "sha256": "c22583bf48ca592b7541644773ce6cf12980202e40e6b2e0b65bebc5b06d7de3",
+            "status": "retrieved",
+            "pages": 7,
+            "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1111872_v1_pages.json",
+            "finished_at": "2026-11-15T11:07:28.894184+00:00"
+          },
+          "issued_supported_by_monthly": false,
+          "monthly_covers_original_interval": false,
+          "active_market_records_modified": false,
+          "needed": [
+            {
+              "requirement": "capital_date",
+              "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+            },
+            {
+              "requirement": "events",
+              "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 13104 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+            }
+          ]
+        }
+      ],
+      "monthly_issuer_forms": 1,
+      "sources": [
+        {
+          "cnpj": "02932074000191",
+          "ipe": {
+            "CNPJ_Companhia": "02.932.074/0001-91",
+            "Nome_Companhia": "HYPERA S/A",
+            "Codigo_CVM": "21431",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "021431IPE011020260193665390-38",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587167&numSequencia=1111873&numVersao=1",
+            "cnpj": "02932074000191"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587167&numSequencia=1111873&numVersao=1",
+          "started_at": "2026-11-15T11:07:28.089641+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587167&numSequencia=1111873&numVersao=1",
+              "status": 200,
+              "bytes": 131229,
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111873_v1_9a59efded89d.pdf",
+              "sha256": "9a59efded89df0da0f0c74ded113095de437ded35a2b8d82ed994ab850a74991",
+              "collected_at": "2026-11-15T11:07:29.079709+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111873_v1_9a59efded89d.pdf",
+          "sha256": "9a59efded89df0da0f0c74ded113095de437ded35a2b8d82ed994ab850a74991",
+          "status": "retrieved",
+          "pages": 6,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1111873_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:29.151505+00:00"
+        },
+        {
+          "cnpj": "02932074000191",
+          "ipe": {
+            "CNPJ_Companhia": "02.932.074/0001-91",
+            "Nome_Companhia": "HYPERA S/A",
+            "Codigo_CVM": "21431",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "021431IPE011020260174448109-67",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587166&numSequencia=1111872&numVersao=1",
+            "cnpj": "02932074000191"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587166&numSequencia=1111872&numVersao=1",
+          "started_at": "2026-11-15T11:07:28.209932+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587166&numSequencia=1111872&numVersao=1",
+              "status": 200,
+              "bytes": 158064,
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111872_v1_c22583bf48ca.pdf",
+              "sha256": "c22583bf48ca592b7541644773ce6cf12980202e40e6b2e0b65bebc5b06d7de3",
+              "collected_at": "2026-11-15T11:07:28.839326+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111872_v1_c22583bf48ca.pdf",
+          "sha256": "c22583bf48ca592b7541644773ce6cf12980202e40e6b2e0b65bebc5b06d7de3",
+          "status": "retrieved",
+          "pages": 7,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1111872_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:28.894184+00:00"
+        },
+        {
+          "cnpj": "02932074000191",
+          "ipe": {
+            "CNPJ_Companhia": "02.932.074/0001-91",
+            "Nome_Companhia": "HYPERA S/A",
+            "Codigo_CVM": "21431",
+            "Data_Referencia": "2026-10-27",
+            "Categoria": "Reunião da Administração",
+            "Tipo": "Conselho de Administração",
+            "Especie": "Sumário das Decisões",
+            "Assunto": "(i) Apreciação dos resultados do terceiro trimestre de 2026 (ii) aprovou a criação de um novo programa de recompra de ações da Companhia",
+            "Data_Entrega": "2026-11-05",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "021431IPE271020260155028087-47",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+            "cnpj": "02932074000191"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+          "started_at": "2026-11-15T11:14:55.486117+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+              "status": 200,
+              "bytes": 86534,
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_8c1c22af9024.response",
+              "sha256": "8c1c22af9024d08bb3e77bd4cdf8558f545c1cbc1ebb6092a0d4de5353c4feaf",
+              "collected_at": "2026-11-15T11:14:55.894267+00:00"
+            },
+            {
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+              "status": 200,
+              "bytes": 183003,
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_63876c8568bc.pdf",
+              "sha256": "63876c8568bcfdaa3d64203791f04a7db68df9c1f6fcdaf4cf26c829543d6ec7",
+              "collected_at": "2026-11-15T11:14:56.586489+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_63876c8568bc.pdf",
+          "sha256": "63876c8568bcfdaa3d64203791f04a7db68df9c1f6fcdaf4cf26c829543d6ec7",
+          "status": "retrieved",
+          "pages": 5,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_pages.json",
+          "finished_at": "2026-11-15T11:14:56.610587+00:00"
+        },
+        {
+          "cnpj": "02932074000191",
+          "ipe": {
+            "CNPJ_Companhia": "02.932.074/0001-91",
+            "Nome_Companhia": "HYPERA S/A",
+            "Codigo_CVM": "21431",
+            "Data_Referencia": "2026-10-27",
+            "Categoria": "Fato Relevante",
+            "Tipo": "",
+            "Especie": "",
+            "Assunto": "Aprovação do novo Programa de Recompra de Ações Ordinárias da Companhia",
+            "Data_Entrega": "2026-10-27",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "021431IPE271020260163030613-21",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+            "cnpj": "02932074000191"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+          "started_at": "2026-11-15T11:14:55.548434+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+              "status": 200,
+              "bytes": 86534,
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_c00b051e92b6.response",
+              "sha256": "c00b051e92b6e7d0cb153fbca4b1ce5b460baa1daf27b7325f5bd354961705d7",
+              "collected_at": "2026-11-15T11:14:55.961748+00:00"
+            },
+            {
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+              "status": 200,
+              "bytes": 211522,
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_24e197b85355.pdf",
+              "sha256": "24e197b853551a0118a8956cf5ba8f9c1dec1f9f7852ff55cd7975ad1481f835",
+              "collected_at": "2026-11-15T11:14:56.716469+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_24e197b85355.pdf",
+          "sha256": "24e197b853551a0118a8956cf5ba8f9c1dec1f9f7852ff55cd7975ad1481f835",
+          "status": "retrieved",
+          "pages": 9,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_pages.json",
+          "finished_at": "2026-11-15T11:14:56.767425+00:00"
+        }
+      ],
+      "recent_acts": [
+        {
+          "ipe": {
+            "CNPJ_Companhia": "02.932.074/0001-91",
+            "Nome_Companhia": "HYPERA S/A",
+            "Codigo_CVM": "21431",
+            "Data_Referencia": "2026-10-27",
+            "Categoria": "Reunião da Administração",
+            "Tipo": "Conselho de Administração",
+            "Especie": "Sumário das Decisões",
+            "Assunto": "(i) Apreciação dos resultados do terceiro trimestre de 2026 (ii) aprovou a criação de um novo programa de recompra de ações da Companhia",
+            "Data_Entrega": "2026-11-05",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "021431IPE271020260155028087-47",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+            "cnpj": "02932074000191"
+          },
+          "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_63876c8568bc.pdf",
+          "sha256": "63876c8568bcfdaa3d64203791f04a7db68df9c1f6fcdaf4cf26c829543d6ec7",
+          "status": "retrieved",
+          "interpretation": "Assunto/data do índice localizam o ato; a aprovação não prova subscrição, crédito, cancelamento efetivo nem data da posição."
+        },
+        {
+          "ipe": {
+            "CNPJ_Companhia": "02.932.074/0001-91",
+            "Nome_Companhia": "HYPERA S/A",
+            "Codigo_CVM": "21431",
+            "Data_Referencia": "2026-10-27",
+            "Categoria": "Fato Relevante",
+            "Tipo": "",
+            "Especie": "",
+            "Assunto": "Aprovação do novo Programa de Recompra de Ações Ordinárias da Companhia",
+            "Data_Entrega": "2026-10-27",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "021431IPE271020260163030613-21",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+            "cnpj": "02932074000191"
+          },
+          "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_24e197b85355.pdf",
+          "sha256": "24e197b853551a0118a8956cf5ba8f9c1dec1f9f7852ff55cd7975ad1481f835",
+          "status": "retrieved",
+          "interpretation": "Assunto/data do índice localizam o ato; a aprovação não prova subscrição, crédito, cancelamento efetivo nem data da posição."
+        }
+      ],
+      "specific_missing": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 13104 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "status": "partial_monthly_treasury",
+      "findings_limit": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "source_attempts_recorded": 4,
+      "scenario": "latest",
+      "binding": {
+        "cnpj": "02932074000191",
+        "document_id": "155321",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 13104 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "02932074000191",
+          "ipe": {
+            "CNPJ_Companhia": "02.932.074/0001-91",
+            "Nome_Companhia": "HYPERA S/A",
+            "Codigo_CVM": "21431",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "021431IPE011020260193665390-38",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587167&numSequencia=1111873&numVersao=1",
+            "cnpj": "02932074000191"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587167&numSequencia=1111873&numVersao=1",
+          "started_at": "2026-11-15T11:07:28.089641+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587167&numSequencia=1111873&numVersao=1",
+              "status": 200,
+              "bytes": 131229,
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111873_v1_9a59efded89d.pdf",
+              "sha256": "9a59efded89df0da0f0c74ded113095de437ded35a2b8d82ed994ab850a74991",
+              "collected_at": "2026-11-15T11:07:29.079709+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111873_v1_9a59efded89d.pdf",
+          "sha256": "9a59efded89df0da0f0c74ded113095de437ded35a2b8d82ed994ab850a74991",
+          "status": "retrieved",
+          "pages": 6,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1111873_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:29.151505+00:00"
+        },
+        {
+          "cnpj": "02932074000191",
+          "ipe": {
+            "CNPJ_Companhia": "02.932.074/0001-91",
+            "Nome_Companhia": "HYPERA S/A",
+            "Codigo_CVM": "21431",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "021431IPE011020260174448109-67",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587166&numSequencia=1111872&numVersao=1",
+            "cnpj": "02932074000191"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587166&numSequencia=1111872&numVersao=1",
+          "started_at": "2026-11-15T11:07:28.209932+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587166&numSequencia=1111872&numVersao=1",
+              "status": 200,
+              "bytes": 158064,
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111872_v1_c22583bf48ca.pdf",
+              "sha256": "c22583bf48ca592b7541644773ce6cf12980202e40e6b2e0b65bebc5b06d7de3",
+              "collected_at": "2026-11-15T11:07:28.839326+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111872_v1_c22583bf48ca.pdf",
+          "sha256": "c22583bf48ca592b7541644773ce6cf12980202e40e6b2e0b65bebc5b06d7de3",
+          "status": "retrieved",
+          "pages": 7,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1111872_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:28.894184+00:00"
+        },
+        {
+          "cnpj": "02932074000191",
+          "ipe": {
+            "CNPJ_Companhia": "02.932.074/0001-91",
+            "Nome_Companhia": "HYPERA S/A",
+            "Codigo_CVM": "21431",
+            "Data_Referencia": "2026-10-27",
+            "Categoria": "Reunião da Administração",
+            "Tipo": "Conselho de Administração",
+            "Especie": "Sumário das Decisões",
+            "Assunto": "(i) Apreciação dos resultados do terceiro trimestre de 2026 (ii) aprovou a criação de um novo programa de recompra de ações da Companhia",
+            "Data_Entrega": "2026-11-05",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "021431IPE271020260155028087-47",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+            "cnpj": "02932074000191"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+          "started_at": "2026-11-15T11:14:55.486117+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+              "status": 200,
+              "bytes": 86534,
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_8c1c22af9024.response",
+              "sha256": "8c1c22af9024d08bb3e77bd4cdf8558f545c1cbc1ebb6092a0d4de5353c4feaf",
+              "collected_at": "2026-11-15T11:14:55.894267+00:00"
+            },
+            {
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+              "status": 200,
+              "bytes": 183003,
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_63876c8568bc.pdf",
+              "sha256": "63876c8568bcfdaa3d64203791f04a7db68df9c1f6fcdaf4cf26c829543d6ec7",
+              "collected_at": "2026-11-15T11:14:56.586489+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_63876c8568bc.pdf",
+          "sha256": "63876c8568bcfdaa3d64203791f04a7db68df9c1f6fcdaf4cf26c829543d6ec7",
+          "status": "retrieved",
+          "pages": 5,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_pages.json",
+          "finished_at": "2026-11-15T11:14:56.610587+00:00"
+        },
+        {
+          "cnpj": "02932074000191",
+          "ipe": {
+            "CNPJ_Companhia": "02.932.074/0001-91",
+            "Nome_Companhia": "HYPERA S/A",
+            "Codigo_CVM": "21431",
+            "Data_Referencia": "2026-10-27",
+            "Categoria": "Fato Relevante",
+            "Tipo": "",
+            "Especie": "",
+            "Assunto": "Aprovação do novo Programa de Recompra de Ações Ordinárias da Companhia",
+            "Data_Entrega": "2026-10-27",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "021431IPE271020260163030613-21",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+            "cnpj": "02932074000191"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+          "started_at": "2026-11-15T11:14:55.548434+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+              "status": 200,
+              "bytes": 86534,
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_c00b051e92b6.response",
+              "sha256": "c00b051e92b6e7d0cb153fbca4b1ce5b460baa1daf27b7325f5bd354961705d7",
+              "collected_at": "2026-11-15T11:14:55.961748+00:00"
+            },
+            {
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+              "status": 200,
+              "bytes": 211522,
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_24e197b85355.pdf",
+              "sha256": "24e197b853551a0118a8956cf5ba8f9c1dec1f9f7852ff55cd7975ad1481f835",
+              "collected_at": "2026-11-15T11:14:56.716469+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_24e197b85355.pdf",
+          "sha256": "24e197b853551a0118a8956cf5ba8f9c1dec1f9f7852ff55cd7975ad1481f835",
+          "status": "retrieved",
+          "pages": 9,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_pages.json",
+          "finished_at": "2026-11-15T11:14:56.767425+00:00"
+        }
+      ],
+      "finding": "Ausência de ato na seleção limitada não comprova invariância. Nenhum saldo mensal foi promovido para capitalização ou yield.",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "report_source_sha256": "ef905ae9c57b2695ab3f63c47c1b4cb8ed09b746983fea391cc7b7302e9f6646",
+      "report_supplementary_context_only": true
+    },
+    {
+      "cnpj": "02932074000191",
+      "scenario": "latest",
+      "document_id": "155321",
+      "reference": "2025-12-31",
+      "version": "1",
+      "status": "partial",
+      "checked_at": "2026-11-15T11:28:09.041646+00:00",
+      "findings": "Revisão mensal individual: 1 formulário(s) próprios com saldos reconhecidos; 2 ato(s) recente(s) coletado(s). Mês, titular, data de entrega e aprovação foram separados.",
+      "missing_information": [
+        {
+          "requirement": "capital_date",
+          "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas."
+        },
+        {
+          "requirement": "events",
+          "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 13104 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo."
+        }
+      ],
+      "supporting_sources": [
+        {
+          "cnpj": "02932074000191",
+          "ipe": {
+            "CNPJ_Companhia": "02.932.074/0001-91",
+            "Nome_Companhia": "HYPERA S/A",
+            "Codigo_CVM": "21431",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Consolidada",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "021431IPE011020260193665390-38",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587167&numSequencia=1111873&numVersao=1",
+            "cnpj": "02932074000191"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587167&numSequencia=1111873&numVersao=1",
+          "started_at": "2026-11-15T11:07:28.089641+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587167&numSequencia=1111873&numVersao=1",
+              "status": 200,
+              "bytes": 131229,
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111873_v1_9a59efded89d.pdf",
+              "sha256": "9a59efded89df0da0f0c74ded113095de437ded35a2b8d82ed994ab850a74991",
+              "collected_at": "2026-11-15T11:07:29.079709+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111873_v1_9a59efded89d.pdf",
+          "sha256": "9a59efded89df0da0f0c74ded113095de437ded35a2b8d82ed994ab850a74991",
+          "status": "retrieved",
+          "pages": 6,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1111873_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:29.151505+00:00"
+        },
+        {
+          "cnpj": "02932074000191",
+          "ipe": {
+            "CNPJ_Companhia": "02.932.074/0001-91",
+            "Nome_Companhia": "HYPERA S/A",
+            "Codigo_CVM": "21431",
+            "Data_Referencia": "2026-10-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-11-10",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "021431IPE011020260174448109-67",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587166&numSequencia=1111872&numVersao=1",
+            "cnpj": "02932074000191"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587166&numSequencia=1111872&numVersao=1",
+          "started_at": "2026-11-15T11:07:28.209932+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587166&numSequencia=1111872&numVersao=1",
+              "status": 200,
+              "bytes": 158064,
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111872_v1_c22583bf48ca.pdf",
+              "sha256": "c22583bf48ca592b7541644773ce6cf12980202e40e6b2e0b65bebc5b06d7de3",
+              "collected_at": "2026-11-15T11:07:28.839326+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1111872_v1_c22583bf48ca.pdf",
+          "sha256": "c22583bf48ca592b7541644773ce6cf12980202e40e6b2e0b65bebc5b06d7de3",
+          "status": "retrieved",
+          "pages": 7,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1111872_v1_pages.json",
+          "finished_at": "2026-11-15T11:07:28.894184+00:00"
+        },
+        {
+          "cnpj": "02932074000191",
+          "ipe": {
+            "CNPJ_Companhia": "02.932.074/0001-91",
+            "Nome_Companhia": "HYPERA S/A",
+            "Codigo_CVM": "21431",
+            "Data_Referencia": "2026-10-27",
+            "Categoria": "Reunião da Administração",
+            "Tipo": "Conselho de Administração",
+            "Especie": "Sumário das Decisões",
+            "Assunto": "(i) Apreciação dos resultados do terceiro trimestre de 2026 (ii) aprovou a criação de um novo programa de recompra de ações da Companhia",
+            "Data_Entrega": "2026-11-05",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "021431IPE271020260155028087-47",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+            "cnpj": "02932074000191"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+          "started_at": "2026-11-15T11:14:55.486117+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+              "status": 200,
+              "bytes": 86534,
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_8c1c22af9024.response",
+              "sha256": "8c1c22af9024d08bb3e77bd4cdf8558f545c1cbc1ebb6092a0d4de5353c4feaf",
+              "collected_at": "2026-11-15T11:14:55.894267+00:00"
+            },
+            {
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585098&numSequencia=1109804&numVersao=1",
+              "status": 200,
+              "bytes": 183003,
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_63876c8568bc.pdf",
+              "sha256": "63876c8568bcfdaa3d64203791f04a7db68df9c1f6fcdaf4cf26c829543d6ec7",
+              "collected_at": "2026-11-15T11:14:56.586489+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_63876c8568bc.pdf",
+          "sha256": "63876c8568bcfdaa3d64203791f04a7db68df9c1f6fcdaf4cf26c829543d6ec7",
+          "status": "retrieved",
+          "pages": 5,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1109804_v1_pages.json",
+          "finished_at": "2026-11-15T11:14:56.610587+00:00"
+        },
+        {
+          "cnpj": "02932074000191",
+          "ipe": {
+            "CNPJ_Companhia": "02.932.074/0001-91",
+            "Nome_Companhia": "HYPERA S/A",
+            "Codigo_CVM": "21431",
+            "Data_Referencia": "2026-10-27",
+            "Categoria": "Fato Relevante",
+            "Tipo": "",
+            "Especie": "",
+            "Assunto": "Aprovação do novo Programa de Recompra de Ações Ordinárias da Companhia",
+            "Data_Entrega": "2026-10-27",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "021431IPE271020260163030613-21",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+            "cnpj": "02932074000191"
+          },
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+          "started_at": "2026-11-15T11:14:55.548434+00:00",
+          "attempts": [
+            {
+              "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?Tela=99&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+              "status": 200,
+              "bytes": 86534,
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_c00b051e92b6.response",
+              "sha256": "c00b051e92b6e7d0cb153fbca4b1ce5b460baa1daf27b7325f5bd354961705d7",
+              "collected_at": "2026-11-15T11:14:55.961748+00:00"
+            },
+            {
+              "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580871&numSequencia=1105577&numVersao=1",
+              "status": 200,
+              "bytes": 211522,
+              "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_24e197b85355.pdf",
+              "sha256": "24e197b853551a0118a8956cf5ba8f9c1dec1f9f7852ff55cd7975ad1481f835",
+              "collected_at": "2026-11-15T11:14:56.716469+00:00"
+            }
+          ],
+          "file": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_24e197b85355.pdf",
+          "sha256": "24e197b853551a0118a8956cf5ba8f9c1dec1f9f7852ff55cd7975ad1481f835",
+          "status": "retrieved",
+          "pages": 9,
+          "extracted_pages": "docs/evidencias/etapa10/latest/sources/02932074000191_1105577_v1_pages.json",
+          "finished_at": "2026-11-15T11:14:56.767425+00:00"
+        }
+      ],
+      "audit_file": "docs/evidencias/etapa10/latest/individual_audit.json",
+      "active_market_records_modified": false,
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json",
+      "report_source_sha256": "a02e177affbd3d402a79134dc9b955b54bb9b43d417d3d97cdad775aa981f35b",
+      "report_supplementary_context_only": true
+    }
+  ],
+  "active_information_missing": [
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 13104 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/individual_audit.json"
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 13104 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "stage10_supplementary_research",
+      "report_source_file": "docs/evidencias/etapa10/latest/research_updates.json"
+    },
+    {
+      "requirement": "events",
+      "code": "eventos_societarios_nao_verificados",
+      "class_intervals": [
+        {
+          "class_id": "ON",
+          "ticker": "HYPE3",
+          "position_date": "2025-12-31",
+          "quote_date": "2026-11-13",
+          "required_interval": [
+            "2025-12-31",
+            "2026-11-13"
+          ],
+          "direction": "forward",
+          "needs_reconciliation": true
+        }
+      ],
+      "needed": "Evidência das alterações ou invariância de emitidas e tesouraria, por classe, somente entre a posição e o pregão utilizados; aprovação ou divulgação não substitui vigência efetiva."
+    },
+    {
+      "requirement": "capital_date",
+      "code": "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+      "needed": "Posição total emitida e em tesouraria por classe no pregão, ou posição anterior conciliada até ele com quantidades exatas e fontes próprias."
+    },
+    {
+      "requirement": "capital_date",
+      "needed": "Emitidas exatas de ON com vigência compatível ao pregão 2026-11-13; o formulário de próprias não comprova emitidas.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    },
+    {
+      "requirement": "events",
+      "needed": "Evolução completa de próprias ON entre 2026-11-01 e 2026-11-13, partindo de 13104 no fechamento de 2026-10-31. O mês anterior não cobre esse intervalo.",
+      "origin": "latest_contextual_source_research",
+      "research_reviewed_at": null
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "current": {
+    "source_run": "20261113T143446_359db4b7",
+    "method": "Only market functions replayed using immutable original inputs; accounting not recomputed",
+    "checks_before_after": {
+      "identity": [
+        313,
+        313
+      ],
+      "quantities": [
+        130,
+        130
+      ],
+      "scale": [
+        130,
+        130
+      ],
+      "prices": [
+        257,
+        257
+      ],
+      "events": [
+        7,
+        7
+      ],
+      "capital_date": [
+        130,
+        130
+      ]
+    },
+    "complete_market_before_after": [
+      6,
+      6
+    ],
+    "changed": []
+  },
+  "latest": {
+    "source_run": "20261113T143824_23bdb628",
+    "method": "Only market functions replayed using immutable original inputs; accounting not recomputed",
+    "checks_before_after": {
+      "identity": [
+        312,
+        313
+      ],
+      "quantities": [
+        126,
+        126
+      ],
+      "scale": [
+        126,
+        126
+      ],
+      "prices": [
+        272,
+        272
+      ],
+      "events": [
+        0,
+        0
+      ],
+      "capital_date": [
+        0,
+        0
+      ]
+    },
+    "complete_market_before_after": [
+      0,
+      0
+    ],
+    "changed": [
+      {
+        "cnpj": "52841191000118",
+        "name": "REVEE S.A.",
+        "checks_before": {
+          "identity": false,
+          "quantities": false,
+          "scale": false,
+          "prices": true,
+          "events": false,
+          "capital_date": false
+        },
+        "checks_after": {
+          "identity": true,
+          "quantities": false,
+          "scale": false,
+          "prices": true,
+          "events": false,
+          "capital_date": false
+        },
+        "issues_before": [
+          "classes_capital_nao_reconciliadas",
+          "classes_duplicadas_ou_ausentes",
+          "escala_quantidade_nao_verificada",
+          "eventos_societarios_nao_verificados",
+          "identidade_ativo_classe_nao_verificada",
+          "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+          "quantidade:ON:quantidade_ausente_ou_invalida",
+          "valor_mercado_incompleto_quantidades",
+          "valor_mercado_nao_positivo_finito"
+        ],
+        "issues_after": [
+          "classes_capital_nao_reconciliadas",
+          "escala_quantidade_nao_verificada",
+          "eventos_societarios_nao_verificados",
+          "posicao_acionaria_nao_comprovada_no_fechamento_atual",
+          "quantidade:ON:quantidade_ausente_ou_invalida",
+          "valor_mercado_incompleto_quantidades",
+          "valor_mercado_nao_positivo_finito"
+        ]
+      }
+    ]
+  }
+}
