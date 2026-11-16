@@ -1,9 +1,0 @@
-{
-  "runs": {"current": "20261115T083709_7327e5f0", "latest": "20261115T083740_ebceb69b"},
-  "passed": false,
-  "observed_error": "AssertionError: ('matrix_csv_all_exported_fields_mismatch', 'current')",
-  "diagnosis": "O CSV fisico foi lido com utf-8-sig, removendo BOM. O CSV regenerado em StringIO manteve BOM em seu primeiro nome de coluna. A segunda leitura direta reproduziu KeyError: 'cnpj'.",
-  "correction": "Remover somente BOM inicial do CSV regenerado antes de DictReader, preservando a comparacao completa de todos os campos.",
-  "before_script": "docs/evidencias/etapa10/verifier_before_bom.py",
-  "financial_engine_or_run_data_changed": false
-}

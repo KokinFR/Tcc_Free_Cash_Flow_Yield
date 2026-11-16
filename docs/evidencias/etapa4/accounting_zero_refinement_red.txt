@@ -1,4 +1,0 @@
-Observed unittest run before zero refinement: 13 tests; 2 failures.
-FAIL test_disposal_of_investments_is_not_an_acquisition_by_word_investment: ambiguous != exclude.
-FAIL test_zero_net_advance_does_not_infer_unreported_gross_compensation: fcf None != 70000.
-The preceding intermediate implementation falsely treated INVESTIMENTO in a pure disposal as acquisition and extended the mixed acquisition/disposal zero veto to a generic net advance.
