@@ -1,0 +1,38 @@
+{
+  "checked_at": "2026-11-15T13:58:28.912837+00:00",
+  "years": [
+    {
+      "year": 2026,
+      "action": "refreshed",
+      "network_attempted": true,
+      "refresh_status": "updated",
+      "parser_version": "fca-identity-v3",
+      "coverage_policy": 3,
+      "checked_at": "2026-11-15T13:58:28.912837+00:00",
+      "before_sha256": "b24da0981f891532bb7d3068bf714f93d76c3a0cdf0ecb16badbab52b7081917",
+      "source_check_age_days": 1.4091079153125,
+      "refresh_due": false,
+      "refresh_max_age_days": 7,
+      "after_sha256": "338821f7109fea415bab2e56bc1f04dc47f9c1854355372478eaac2c085ba9d6",
+      "collected_at": "2026-11-15T13:58:28.912837+00:00",
+      "source_changed": true,
+      "parsed_at": "2026-11-15T13:58:28.912837+00:00",
+      "last_checked_at": "2026-11-15T13:58:28.912837+00:00",
+      "source_validity": {
+        "references": [
+          "2026-01-01"
+        ],
+        "coverage_from": "2026-01-01",
+        "coverage_to": "2026-12-31",
+        "basis": "Calendário do arquivo FCA intersectado com datas de negociação declaradas por linha; não é data de coleta nem data de capital."
+      },
+      "available": true
+    }
+  ],
+  "errors": [],
+  "refresh_requested": true,
+  "network_allowed": true,
+  "max_age_days": 7,
+  "retry_cooldown_hours": 6,
+  "policy": "Parser migration reuses preserved bytes; source refresh is explicit, TTL controlled and limited to one request per year."
+}

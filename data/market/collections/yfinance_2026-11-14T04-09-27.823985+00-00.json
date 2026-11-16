@@ -1,0 +1,82 @@
+{
+  "started_at": "2026-11-14T04:09:27.823985+00:00",
+  "finished_at": "2026-11-14T04:09:30.522875+00:00",
+  "requested_as_of": "2026-11-14",
+  "requested_symbols": 2,
+  "requested_companies": 2,
+  "identity_registry": null,
+  "valuation_modes": [
+    "retrospective",
+    "latest"
+  ],
+  "requested_symbols_list": [
+    "B3SA3",
+    "TGMA3"
+  ],
+  "execution_timezone": "America/Sao_Paulo",
+  "batch_size": 3,
+  "concurrency": 1,
+  "statistics": {
+    "logical_queries": 2,
+    "network_queries": 2,
+    "attempts": 2,
+    "cache_hits": 0,
+    "succeeded": 2,
+    "failed": 0,
+    "not_attempted": 0
+  },
+  "attempts": [
+    {
+      "symbol": "B3SA3.SA",
+      "status": "ok",
+      "original_status": null,
+      "classification_revision": null,
+      "from_cache": false,
+      "collected_at": "2026-11-14T04:09:27.824164+00:00",
+      "params": {
+        "start": "2025-12-17",
+        "end": "2026-11-15",
+        "interval": "1d",
+        "auto_adjust": false,
+        "back_adjust": false,
+        "actions": true,
+        "repair": false,
+        "keepna": true,
+        "rounding": false,
+        "prepost": false,
+        "timeout": 15
+      },
+      "library_version": "1.8.0",
+      "query_id": "5baf5d0e539b23f41c3714eb698952d96446a783a0a209e435c56cc4fd258c72",
+      "error": null,
+      "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\5baf5d0e539b23f41c3714eb698952d96446a783a0a209e435c56cc4fd258c72_1794629369578744300.json.gz"
+    },
+    {
+      "symbol": "TGMA3.SA",
+      "status": "ok",
+      "original_status": null,
+      "classification_revision": null,
+      "from_cache": false,
+      "collected_at": "2026-11-14T04:09:29.842321+00:00",
+      "params": {
+        "start": "2025-12-17",
+        "end": "2026-11-15",
+        "interval": "1d",
+        "auto_adjust": false,
+        "back_adjust": false,
+        "actions": true,
+        "repair": false,
+        "keepna": true,
+        "rounding": false,
+        "prepost": false,
+        "timeout": 15
+      },
+      "library_version": "1.8.0",
+      "query_id": "a7d3773179c51aa5223f036717b4eeed31a5e960989d267ad3ecb12d439405ae",
+      "error": null,
+      "snapshot": "C:\\Users\\KokinFR\\Desktop\\Faculdade\\Faculdade\\Rene\\TCC\\data\\yfinance\\snapshots\\a7d3773179c51aa5223f036717b4eeed31a5e960989d267ad3ecb12d439405ae_1794629370262113800.json.gz"
+    }
+  ],
+  "library_version": "1.8.0",
+  "scope": "consultas lógicas por ativo; não contagem de requisições HTTP internas da biblioteca"
+}
