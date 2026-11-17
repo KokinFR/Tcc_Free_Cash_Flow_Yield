@@ -1,0 +1,46 @@
+{
+  "checked_at": "2026-11-15T11:30:34.156116+00:00",
+  "passed": true,
+  "scope": "Directed adversarial post-fix checks, not full-suite certification",
+  "monthly_original_no_operations_preserved": true,
+  "same_month_conflicting_operations_invalidates_both_forms": true,
+  "issued_supported": false,
+  "automatic_capital_transport": false,
+  "october_does_not_extend_to_november": true,
+  "classifier_cases": [
+    {
+      "description": "Caixa utilizado pela Investimentos Imobilizados S.A.",
+      "expected": "ambiguous",
+      "actual": "ambiguous"
+    },
+    {
+      "description": "Caixa proveniente do recebimento da RJ PARTICIPACOES e Dimensa",
+      "expected": "ambiguous",
+      "actual": "ambiguous"
+    },
+    {
+      "description": "Caixa utilizado na aquisicao de imobilizado",
+      "expected": "include",
+      "actual": "include"
+    },
+    {
+      "description": "Caixa proveniente da venda de participacoes societarias",
+      "expected": "exclude",
+      "actual": "exclude"
+    },
+    {
+      "description": "Caixa recebido na aquisicao de investimentos",
+      "expected": "ambiguous",
+      "actual": "ambiguous"
+    },
+    {
+      "description": "Caixa recebido na aquisicao de empresas",
+      "expected": "exclude",
+      "actual": "exclude"
+    }
+  ],
+  "core_sha256": {
+    "src/fcf/accounting.py": "0c05c72e5b2ab83ca1af69f6f04936b790efcabc555d7e97c9838102d2f058af",
+    "src/fcf/cvm_monthly.py": "b79f81199dd86d9698b55c7cf446b3399f02fd975d40ad9dd61ccd1fc8de61b7"
+  }
+}

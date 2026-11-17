@@ -18,6 +18,7 @@ from .storage import ROOT, latest_run, now, read_json, settings, write_json
 from .normalization import text
 from .accounting import account_audit, accounting_observations
 from .blockers import blocker_tree
+from .calculations import is_rankable, ranking
 
 app = FastAPI(title="Observatório FCF", version="1.0.0", description="DFPs anuais CVM; dados ausentes permanecem pendentes.")
 job_guard = threading.Lock()
@@ -54,8 +55,23 @@ def registry_bucket(value):
 
 
 @app.get("/api/summary")
-def summary(scenario: Literal["current", "historical", "latest"] = "current"):
+def summary(scenario: Literal["current", "historical", "latest"] = "current",
+            scope: Literal['all', 'ranking'] = 'all'):
     run = load_run(scenario)
+    if scope == 'ranking':
+        values = ranking(run['companies'])
+        yields = [c['yield_percent'] for c in values]
+        return {k: run.get(k) for k in ('id', 'scenario', 'as_of', 'finished_at', 'valuation_label')} | {
+            'scope': 'ranking', 'calculated': len(values),
+            'fcf_available': len(values), 'market_complete': len(values),
+            'negative': sum(v < 0 for v in yields), 'zero': sum(v == 0 for v in yields),
+            'positive': sum(v > 0 for v in yields),
+            'sectors': len({c['sector'] for c in values}),
+            'methodology': 'operating_cash_assets_v1',
+            'notices': ['FCF = FCO − CAPEX operacional de caixa; yield = 100 × FCF / capitalização por classes.',
+                        'Somente cálculos completos com elegibilidade comprovada na data.'],
+            'sources': run.get('sources', []), 'collection': run.get('collection', {}),
+        }
     return {k: v for k, v in run.items() if k != "companies"}
 
 
@@ -67,7 +83,12 @@ def companies(scenario: Literal["current", "historical", "latest"] = "current", 
               trading:Literal['all','equity_identified','no_equity_identified','identity_unresolved','unit_only','equity_declared_unresolved','no_equity_declared','trading_ended','trading_not_started','coverage_missing','identity_conflict','coverage_conflict']='all',
               eligibility:Literal['all','eligible','review','ineligible']='all',
               offset: int = Query(0, ge=0), limit: int = Query(100, ge=1, le=2000)):
-    values = [compact(c) for c in load_run(scenario)["companies"]]
+    raw = load_run(scenario)['companies']
+    # Filtros existentes mantêm o contrato; "calculado" agora exige validação
+    # efetiva, mesmo quando um snapshot antigo tem flags incompletas.
+    if status == 'calculado':
+        raw = [c for c in raw if is_rankable(c)]
+    values = [compact(c) for c in raw]
     query = q.casefold()
     if query and re.fullmatch(r"[\d./\-\s]+", query):
         query = re.sub(r"\D", "", query)
@@ -88,12 +109,19 @@ def detail(company_cnpj: str, scenario: Literal["current", "historical", "latest
     found = next((c for c in load_run(scenario)["companies"] if c["cnpj"] == company_cnpj), None)
     if not found:
         raise HTTPException(404, "Companhia não encontrada neste cenário")
-    return found
+    return found | {'ranking_eligible': is_rankable(found)}
 
 
 @app.get("/api/sectors")
-def sectors(scenario: Literal["current", "historical", "latest"] = "current"):
-    return sorted({c["sector"] for c in load_run(scenario)["companies"]})
+def sectors(scenario: Literal["current", "historical", "latest"] = "current",
+            status: Literal['all', 'calculado'] = 'all',
+            eligibility: Literal['all', 'eligible'] = 'all'):
+    values = load_run(scenario)['companies']
+    if status == 'calculado':
+        values = [c for c in values if is_rankable(c)]
+    if eligibility == 'eligible':
+        values = [c for c in values if (c.get('eligibility') or {}).get('state') == 'eligible']
+    return sorted({c['sector'] for c in values})
 
 
 @app.get('/api/requirements')

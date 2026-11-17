@@ -1,0 +1,101 @@
+{
+  "audited_at": "2026-11-15T11:26:32.838050+00:00",
+  "proposal_file": "docs/evidencias/etapa10/coverage/documented_pending_reviews_v1.json",
+  "proposal_sha256": "2057066405b7f00a51998d4d71136ae64bd8dd8ac71b998a14138bcf1f5c3a3d",
+  "proposal_snapshot": "docs/evidencias/etapa10/accounting/audit_inputs/pending_v1_2057066405b7.json",
+  "accepted_cases": [
+    {
+      "cnpj": "43470988000165",
+      "document_id": "155582",
+      "statement": "DFC_MI_con",
+      "accepted": true,
+      "decisions": {
+        "6.02.01": "ambiguous",
+        "6.02.04": "exclude",
+        "6.02.05": "exclude"
+      },
+      "fcf_before": null,
+      "fcf_after": null,
+      "primary_source": {
+        "file": "docs/evidencias/etapa10/coverage/annual/dfp_43470988000165_155582_v1.zip",
+        "sha256": "cef652a05e9a758bf81ceb0df0e2d7395f23ee3c12babbb4448420886e9ee632",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155582&numVersao=1&numProtocolo=020524DFP311220250100155582-61&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "pdf_file": "docs/evidencias/etapa10/coverage/pdf/43470988000165_155582_v1.pdf",
+        "pdf_sha256": "749781cf355d74f742622a9ca0f0276f6c4d0d4834b300803b0d81919ded5ee6",
+        "pages": [
+          22,
+          35,
+          55
+        ],
+        "scope": "DFC_MI_con",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "fixture_sha256": "a312092c723ef50c6e1b70adc2d0d66e3a49b416d854fcab5c03134019fbc2f3",
+      "scope": "Partial documentary counterevidence. Net PPE/discontinued entity cash remains unresolved; corporate/AFAC receipts and payments excluded only by their documented nature."
+    },
+    {
+      "cnpj": "12181987000177",
+      "document_id": "155461",
+      "statement": "DFC_MI_con",
+      "accepted": true,
+      "decisions": {
+        "6.02.02": "ambiguous",
+        "6.02.06": "exclude"
+      },
+      "fcf_before": null,
+      "fcf_after": null,
+      "primary_source": {
+        "file": "docs/evidencias/etapa10/coverage/annual/dfp_12181987000177_155461_v1.zip",
+        "sha256": "33c500cfda2478648fefe9d6e7787782f73e71539e097b8252f3eec36f2789f8",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155461&numVersao=1&numProtocolo=025119DFP311220250100155461-77&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "pdf_file": "docs/evidencias/etapa10/coverage/pdf/12181987000177_155461_v1.pdf",
+        "pdf_sha256": "a7ec7f0760a0d278f16a91d5f23cb929d03c5fb717fc1776c1fe91f4211c7827",
+        "pages": [
+          23,
+          56
+        ],
+        "scope": "DFC_MI_con",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "fixture_sha256": "1a03017e61f04d96be781c740200c44c4503c8f4551e1d1f30017484ab5325ea",
+      "scope": "Partial documentary counterevidence. Net PPE/discontinued entity cash remains unresolved; corporate/AFAC receipts and payments excluded only by their documented nature."
+    },
+    {
+      "cnpj": "53113791000122",
+      "document_id": "154722",
+      "statement": "DFC_MI_con",
+      "accepted": true,
+      "decisions": {
+        "6.02.09": "exclude",
+        "6.02.12": "exclude",
+        "6.02.17": "ambiguous"
+      },
+      "fcf_before": null,
+      "fcf_after": null,
+      "primary_source": {
+        "file": "docs/evidencias/etapa10/coverage/annual/dfp_53113791000122_154722_v1.zip",
+        "sha256": "b48efdd95c40978ffa551beb370bf6d21ad46b963420240a990127b17721a52b",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154722&numVersao=1&numProtocolo=019992DFP311220250100154722-61&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "pdf_file": "docs/evidencias/etapa10/coverage/pdf/53113791000122_154722_v1.pdf",
+        "pdf_sha256": "4b3d10616d487fd7d6ce80e50416ad9c3768d432147b219ab5d7a5a5a6728bce",
+        "pages": [
+          25,
+          26,
+          53,
+          74,
+          75,
+          76,
+          78
+        ],
+        "scope": "DFC_MI_con",
+        "reference": "2025-12-31",
+        "version": "1"
+      },
+      "fixture_sha256": "4d17d2c783e06a6b1cc6a1440128a8b098eaeabc2ecc31baf1793efa55ba0d1e",
+      "scope": "Partial documentary counterevidence. Net PPE/discontinued entity cash remains unresolved; corporate/AFAC receipts and payments excluded only by their documented nature."
+    }
+  ],
+  "economic_checks": "Even p35 +12618 mixed acquisitions/disposals; Melnick p56 -8282 mixed acquisitions/disposals under incorrect structured related-parties label; TOTVS p76 -240844 investing summary does not reconcile formal -578823 or disclose gross operating acquisitions. All remain FCF unavailable."
+}

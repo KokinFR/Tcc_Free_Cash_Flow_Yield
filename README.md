@@ -1,5 +1,27 @@
 # Observatório FCF — ampliação documentada da cobertura
 
+## Etapa 2 estabilizada — 17/11/2026
+
+**Suíte integral: 396 testes e 272 subtestes aprovados, sem falhas, erros ou ignorados.** As 30 falhas e 14 preparações com erro foram reproduzidas no commit pré-integração e corrigidas por restauração das fixtures originais e declaração/instalação de PDFium, sem enfraquecer asserções.
+
+Resultado atual: **530 FCFs, 90 capitalizações e 79 yields retrospectivos elegíveis**. Os 78 yields da integração foram preservados exatamente; Unifique voltou após a recuperação do PDF com hash correto. Último fechamento continua com zero yields por insuficiência de prova temporal. Das 131 pendências contábeis retrospectivas iniciais, uma foi resolvida integralmente; 130 permanecem documentadas. Há uma revisão parcial Suzano, sem liberação de FCF/yield.
+
+[Relatório técnico final e limitações](docs/ESTABILIZACAO_VALIDACAO_FINAL.md) · [causa individual dos 44 testes](docs/evidencias/estabilizacao/report_20261117T180453085529/TESTES_INDIVIDUAIS.md) · [suíte final](docs/evidencias/estabilizacao/full_final_suite.xml) · [fila das 131 companhias](docs/evidencias/estabilizacao/report_20261117T180453085529/accounting_131.csv) · [último fechamento por classe](docs/evidencias/estabilizacao/report_20261117T180453085529/latest_class_audit.csv).
+
+Executar: `.venv/Scripts/python.exe -m pytest -q`; servidor: `.venv/Scripts/python.exe -m fcf.cli serve --port 8765`. A interface continua restrita a resultados completos/elegíveis e sem coleta ao navegar. Os registros de etapas abaixo conservam suas contagens históricas.
+
+## Integração da metodologia do notebook — 17/11/2026
+
+A interface principal mostra somente cálculos completos e elegíveis: `status=calculado&eligibility=eligible`. Universo e pendências permanecem na API e nas exportações de auditoria; não integram a navegação principal. O último fechamento vazio não reutiliza o retrospectivo.
+
+Auditoria e integração: [metodologia, decisões, casos e limitações](docs/INTEGRACAO_METODOLOGIA_PROFESSOR.md), [resultados reproduzíveis](docs/evidencias/integracao_metodologia/report_20261117T172125967175/RESULTADOS.md). Baseline confirmada: 526 FCFs, 90 capitalizações, 88 yields. Após recuperação de cinco FCFs e retirada de onze sem comprovação suficiente: **520 FCFs, 90 capitalizações e 78 yields retrospectivos elegíveis**; último fechamento: **zero yields**. Redução do ranking inclui exclusão de atividades financeiras, holdings sem natureza comprovada e documento de abertura ausente. Não representa alteração artificial de fórmulas.
+
+O notebook disponível não tem o sufixo `(4)` solicitado. Todas as 58 células foram examinadas; a referência e suas saídas estão preservadas por hash. `FCO + FCI total + arrendamentos` permanece diagnóstico separado; o ranking usa `FCO − CAPEX operacional`. Não há divisão do yield por mil por magnitude.
+
+Testes finais: 349 aprovados, 30 falhas, 14 erros e um ignorado; as falhas/erros já existiam, ligados a evidências/fixtures e dependência opcional ausentes. Bateria focal: 123 aprovados. Chrome/Playwright verificou desktop, móvel, filtros e ausência de coletas ao navegar. Consulte as evidências e comandos no relatório. As seções das etapas anteriores abaixo são registros históricos, não contagens atuais garantidas.
+
+Reproduzir a integração sem rede: `.venv/Scripts/python.exe scripts/report_methodology_integration.py --reprocess`. Validar a interface: `.venv/Scripts/python.exe scripts/validate_integration_browser.py --url http://127.0.0.1:8765`. Servidor: `.venv/Scripts/python.exe -m fcf.cli serve --port 8765`.
+
 Aplicação local do TCC: DFP anual CVM e capitalização conciliada por classe. `current` é o retrospectivo; `latest` combina a última DFP anual com os pregões efetivamente retornados. O catálogo histórico consultável permanece separado das companhias elegíveis ao ranking.
 
 [Resultados e comparação](docs/RESULTADOS.md) · [Validação](docs/VALIDACAO.md) · [Memórias](docs/MEMORIAS_REAIS.md) · [Fontes](docs/FONTES.md).

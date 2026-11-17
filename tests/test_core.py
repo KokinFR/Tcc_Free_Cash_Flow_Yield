@@ -241,7 +241,12 @@ class MarketTests(unittest.TestCase):
 
 class RankingTests(unittest.TestCase):
     def test_finite_complete_negative_zero_and_large_yields(self):
-        companies=[{"cnpj":str(i),"yield_percent":v,"issues":[]} for i,v in enumerate([-20,0,45,None,float('nan')])]
+        from test_methodology_integration import complete_company
+        companies=[]
+        for i,v in enumerate([-20,0,45,None,float('nan')]):
+            c=complete_company(v if v is not None and math.isfinite(v) else 0)
+            c.update(cnpj=str(i),yield_percent=v)
+            companies.append(c)
         companies.append({"cnpj":"x","yield_percent":200,"issues":["missing"]})
         self.assertEqual([c["yield_percent"] for c in ranking(companies)],[45,0,-20])
         self.assertEqual(yield_percent(900,1000),90)

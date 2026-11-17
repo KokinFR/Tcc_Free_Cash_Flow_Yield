@@ -1,0 +1,83 @@
+{
+  "cnpj": "09114805000130",
+  "name": "OCEANPACT SERVIÇOS MARITIMOS S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "09114805000130",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "OCEANPACT SERVIÇOS MARITIMOS S.A.",
+    "CD_CVM": "025534",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155072",
+    "DT_RECEB": "2026-03-04",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155072",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "025534"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T11:01:28.175698+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155072&numVersao=1&numProtocolo=025534DFP311220250100155072-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T11:01:55.741961+00:00",
+      "status": 200,
+      "bytes": 9018823,
+      "sha256": "b6fc5c62440dc484b86c5876045f6806e05430429c5125eecba6038ea00f074e",
+      "file": "docs/evidencias/etapa10/coverage/annual/raw_09114805000130_155072_attempt1_b6fc5c62440d.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "09114805000130",
+    "cvm": "025534",
+    "document_id": "155072",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjU1MzQiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa10/coverage/annual/index_09114805000130_2026.json",
+    "sha256": "08959888ed03b1d29093deed7a95a48a825cbb41f3d73ade54eccaae1f681b12"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "025534",
+      "companyName": "Oceanpact Serviços Maritimos S.A.",
+      "tradingName": "OCEANPACT"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "04/03/2026 23:26:53",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155072",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155072&numVersao=1&numProtocolo=025534DFP311220250100155072-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-04T23:26:53",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "Oceanpact Serviços Maritimos S.A."
+  },
+  "members": [
+    "025534DFP31-12-2025v1.xml",
+    "155072_025534_15112026080214.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa10/coverage/annual/dfp_09114805000130_155072_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155072&numVersao=1&numProtocolo=025534DFP311220250100155072-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "b6fc5c62440dc484b86c5876045f6806e05430429c5125eecba6038ea00f074e",
+  "bytes": 9018823
+}

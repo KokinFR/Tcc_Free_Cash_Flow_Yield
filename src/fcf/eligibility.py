@@ -8,7 +8,29 @@ from .normalization import text, number
 from datetime import date
 import math
 
-POLICY = 'equity-ranking-temporal-v1'
+POLICY = 'equity-ranking-temporal-v2'
+
+
+def activity_scope(sector):
+    """Política de comparabilidade por atividade CVM, sem lista de tickers.
+
+    Holdings operacionais com ramo explícito continuam no escopo. Holdings
+    genéricas não comprovam natureza não financeira e exigem revisão.
+    """
+    value = text(sector or '')
+    financial = ('BANCOS', 'BANCO ', 'SEGURADOR', 'CORRETORA', 'PREVID',
+                 'INTERMEDIACAO FINANCEIRA', 'SERVICOS FINANCEIROS',
+                 'CREDITO, FINANCIAMENTO', 'ARRENDAMENTO MERCANTIL',
+                 'CREDITO IMOBILIARIO', 'SECURITIZACAO', 'FACTORING', 'BOLSAS DE VALORES')
+    if any(term in value for term in financial):
+        state, reason = 'out_of_scope', 'financial_activity_out_of_scope'
+    elif (not value or 'SEM SETOR PRINCIPAL' in value or value in {'NAO INFORMADO', 'NAO INFORMADO NA FONTE',
+                                 'HOLDING', 'HOLDINGS', 'EMP. ADM. PART.', 'PARTICIPACOES'}):
+        state, reason = 'review', 'activity_scope_not_proven'
+    else:
+        state, reason = 'in_scope', 'documented_nonfinancial_sector'
+    return {'policy': 'operating-fcf-sector-v1', 'state': state, 'reason': reason,
+            'sector': sector, 'basis': 'SETOR_ATIV do cadastro CVM preservado; não inferido pelo ticker'}
 
 
 def _compatible_quote(share, target):
@@ -118,14 +140,18 @@ def assess_eligibility(bundle, doc, registry_records, market, scenario, target, 
         state, reason = 'review', status
     elif reg == 'active':
         state, reason = 'eligible', 'active_registry_and_documented_equity'
-    elif scenario != 'latest' and reg != 'conflict' and _quote_context_ok(market) and any(_compatible_quote(c,effective)
-            for c in market.get('classes', [])):
-        state, reason = 'eligible', 'historical_identity_and_quote'
     else:
         state, reason = 'review', 'registry_state_not_proven_at_target'
+    sectors = {r.get('SETOR_ATIV') for r in registry_records if r.get('SETOR_ATIV')}
+    scope = activity_scope(next(iter(sectors)) if len(sectors) == 1 else None)
+    if scope['state'] == 'out_of_scope':
+        state, reason = 'ineligible', scope['reason']
+    elif state == 'eligible' and scope['state'] == 'review':
+        state, reason = 'review', scope['reason']
     return {'policy': POLICY, 'state': state, 'eligible': state == 'eligible', 'reason': reason,
             'scenario': scenario, 'requested_date': target, 'assessment_date': effective,
-            'trading': trading, 'registry': registry,
+            'trading': trading, 'registry': registry, 'activity_scope': scope,
             'criteria': ['identidade documental de ação B3 na data', 'situação cadastral pertinente à data',
-                         'retrospectivo admite identidade e cotação históricas sem aplicar situação posterior'],
+                         'cotação não substitui prova de situação cadastral na data',
+                         'atividade não financeira documentada; holdings operacionais com ramo explícito admitidas'],
             'financial_requirements_separate': True}

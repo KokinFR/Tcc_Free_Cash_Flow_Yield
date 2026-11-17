@@ -1,0 +1,83 @@
+{
+  "cnpj": "24962466000136",
+  "name": "RUMO MALHA NORTE S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "24962466000136",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "RUMO MALHA NORTE S.A.",
+    "CD_CVM": "015300",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155604",
+    "DT_RECEB": "2026-03-23",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155604",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "015300"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T05:56:33.595489+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155604&numVersao=1&numProtocolo=015300DFP311220250100155604-76&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T05:56:34.148658+00:00",
+      "status": 200,
+      "bytes": 8265649,
+      "sha256": "3927cff8c478c9994b7d1d318ec16ea3f872d37dec678b2ad3f93b02bc3a26d5",
+      "file": "docs/evidencias/etapa9/coverage/malhas/annual/raw_24962466000136_155604_attempt1_3927cff8c478.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "24962466000136",
+    "cvm": "015300",
+    "document_id": "155604",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMTUzMDAiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa9/coverage/malhas/annual/index_24962466000136_2026.json",
+    "sha256": "5f175b7ee8155c2664e8be2488424a68bc1f7d09bd0eabdc246c2a99de42e380"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "015300",
+      "companyName": "RUMO MALHA NORTE S.A.",
+      "tradingName": "ALL NORTE"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "23/03/2026 23:19:28",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155604",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155604&numVersao=1&numProtocolo=015300DFP311220250100155604-76&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-23T23:19:28",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "RUMO MALHA NORTE S.A."
+  },
+  "members": [
+    "015300DFP31-12-2025v1.xml",
+    "155604_015300_15112026025646.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa9/coverage/malhas/annual/dfp_24962466000136_155604_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155604&numVersao=1&numProtocolo=015300DFP311220250100155604-76&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "3927cff8c478c9994b7d1d318ec16ea3f872d37dec678b2ad3f93b02bc3a26d5",
+  "bytes": 8265649
+}

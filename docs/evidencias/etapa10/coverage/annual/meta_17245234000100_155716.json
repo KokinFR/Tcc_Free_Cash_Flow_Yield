@@ -1,0 +1,83 @@
+{
+  "cnpj": "17245234000100",
+  "name": "CIA FIACAO TECIDOS CEDRO CACHOEIRA",
+  "annual_document": {
+    "CNPJ_CIA": "17245234000100",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "CIA FIACAO TECIDOS CEDRO CACHOEIRA",
+    "CD_CVM": "003077",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155716",
+    "DT_RECEB": "2026-03-26",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155716",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "003077"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T10:58:33.790909+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155716&numVersao=1&numProtocolo=003077DFP311220250100155716-73&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T10:58:34.214264+00:00",
+      "status": 200,
+      "bytes": 5479953,
+      "sha256": "a121631681f7f448edd12cd22ac614daf7ffed10c7af4c7f870916bd0dcb4971",
+      "file": "docs/evidencias/etapa10/coverage/annual/raw_17245234000100_155716_attempt1_a121631681f7.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "17245234000100",
+    "cvm": "003077",
+    "document_id": "155716",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMzA3NyIsImxhbmd1YWdlIjoicHQtYnIiLCJzdGF0dXMiOnRydWUsInllYXIiOiIyMDI2IiwidHlwZVJlcG9ydCI6IjQifQ==",
+    "status": 200,
+    "file": "docs/evidencias/etapa10/coverage/annual/index_17245234000100_2026.json",
+    "sha256": "896a15db711314e8c3a1912c85d04dd0b58fb0eaa273368bfebdb8088f7970fe"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "003077",
+      "companyName": "CIA FIACAO TECIDOS CEDRO CACHOEIRA",
+      "tradingName": "CEDRO"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "26/03/2026 08:55:11",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155716",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155716&numVersao=1&numProtocolo=003077DFP311220250100155716-73&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-26T08:55:11",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "CIA FIACAO TECIDOS CEDRO CACHOEIRA"
+  },
+  "members": [
+    "003077DFP31-12-2025v1.xml",
+    "155716_003077_15112026075854.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa10/coverage/annual/dfp_17245234000100_155716_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155716&numVersao=1&numProtocolo=003077DFP311220250100155716-73&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "a121631681f7f448edd12cd22ac614daf7ffed10c7af4c7f870916bd0dcb4971",
+  "bytes": 5479953
+}

@@ -1,0 +1,83 @@
+{
+  "cnpj": "09042817000105",
+  "name": "BEMOBI MOBILE TECH S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "09042817000105",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "BEMOBI MOBILE TECH S.A.",
+    "CD_CVM": "025500",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155508",
+    "DT_RECEB": "2026-03-19",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155508",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "025500"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T05:22:20.066697+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155508&numVersao=1&numProtocolo=025500DFP311220250100155508-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T05:22:20.403691+00:00",
+      "status": 200,
+      "bytes": 9389092,
+      "sha256": "735f07f272ae03c8c2c9592678c5fe802baeb3f1424b5ad4ce5dfcf896612c4b",
+      "file": "docs/evidencias/etapa9/coverage/annual/raw_09042817000105_155508_attempt1_735f07f272ae.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "09042817000105",
+    "cvm": "025500",
+    "document_id": "155508",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjU1MDAiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa9/coverage/annual/index_09042817000105_2026.json",
+    "sha256": "36b9ac6527e1d1c2e79a4773b6399e7eedb4ee2f34a82c03ce4fdf8baa4afb4b"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "025500",
+      "companyName": "BEMOBI MOBILE TECH S.A.",
+      "tradingName": "BEMOBI TECH"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "19/03/2026 20:07:36",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155508",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155508&numVersao=1&numProtocolo=025500DFP311220250100155508-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-19T20:07:36",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "BEMOBI MOBILE TECH S.A."
+  },
+  "members": [
+    "025500DFP31-12-2025v1.xml",
+    "155508_025500_15112026022244.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa9/coverage/annual/dfp_09042817000105_155508_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155508&numVersao=1&numProtocolo=025500DFP311220250100155508-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+  "sha256": "735f07f272ae03c8c2c9592678c5fe802baeb3f1424b5ad4ce5dfcf896612c4b",
+  "bytes": 9389092
+}

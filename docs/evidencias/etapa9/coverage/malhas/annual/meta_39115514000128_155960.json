@@ -1,0 +1,50 @@
+{
+  "cnpj": "39115514000128",
+  "name": "RUMO MALHA OESTE S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "39115514000128",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "RUMO MALHA OESTE S.A.",
+    "CD_CVM": "017850",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155960",
+    "DT_RECEB": "2026-03-31",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155960",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "017850"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T05:56:51.779886+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155960",
+      "collected_at": "2026-11-15T05:56:52.175489+00:00",
+      "status": 200,
+      "bytes": 149,
+      "sha256": "c3036b26347a7d2d0853a2c8669cdbc29c33502a5fcc16edd921f5769a7fe07d",
+      "file": "docs/evidencias/etapa9/coverage/malhas/annual/raw_39115514000128_155960_attempt1_c3036b26347a.bin",
+      "issue": "resposta_nao_e_pacote_nativo_zip"
+    }
+  ],
+  "expected": {
+    "cnpj": "39115514000128",
+    "cvm": "017850",
+    "document_id": "155960",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMTc4NTAiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa9/coverage/malhas/annual/index_39115514000128_2026.json",
+    "sha256": "c349b9dcd76ce1e566583d04e423d6cd3e36f91cd4a043251e7bea27b9478725"
+  },
+  "status": "source_unavailable"
+}

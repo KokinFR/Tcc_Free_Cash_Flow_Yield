@@ -1,0 +1,550 @@
+--- local_58
++++ variant_60
+@@ -1,5 +1,7 @@
+ # CELL 0
+ #!pip install wget
++#!pip install pandas requests wget yfinance scikit-learn
++%pip install pandas requests wget
+ # CELL 1
+ import pandas as pd
+ pd.set_option('display.float_format', '{:.2f}'.format)
+@@ -17,7 +19,9 @@
+ dados = pd.read_csv('data//statusinvest-busca-avancada.csv', decimal="," , delimiter=";", thousands=".")
+ dados = dados.fillna(0)
+ primeiraVez = False   #carregar as empresas dos CSV e encontras os nomesDECOM
+-primeiraVezBaixarZIP = True   #baixar os zip, extrair e deletar os inúteis
++primeiraVezBaixarZIP = False  # fluxo destrutivo legado desativado; use pipeline.py --download-cvm
++if primeiraVezBaixarZIP:
++    raise RuntimeError('Fluxo destrutivo legado bloqueado. Use python pipeline.py --download-cvm.')
+ myStocks = True
+ #zerarCSV = False 
+ # CELL 3
+@@ -35,9 +39,12 @@
+     dados3 = dados
+ else:
+ 
+-    empresasdiv = {'BBSE3': 2, 'PSSA3': 1.7, 'BRSR6': 0.8, 'KLBN4': 1.05,
+-                       'BBAS3': 1.2, 'ITSA4': 0.6, 'EGIE3': 1.6, 'ALUP4': 1.3, 'TAEE4': 1.8,
+-                       'VALE3': 4, 'ALOS3': 1.7, 'FESA4': 0.45, 'KEPL3': 0.50, 'EQTL3':2.37
++    empresasdiv = {
++        'BBSE3': 2, 'PSSA3': 1.7, 
++                       'BBAS3': 1.2,  'EGIE3': 1.6, 
++                       'VALE3': 4, 'ALOS3': 1.7, 'KEPL3': 0.50, 'EQTL3':2.37,
++
++        #'CPFE3': 1.5, 'VIVT3': 2.1, 'AURE3': 1.2, 'TRPL4': 1.4, 'SANB11': 1.8, 'SAPR4': 0.6
+                        }
+     
+     dados3 = dados[dados.TICKER.isin(list(empresasdiv.keys()))] 
+@@ -141,87 +148,112 @@
+ # CELL 18
+ df_contas = df_ultimo[df_ultimo['CD_CONTA'].isin(['6.01', '6.02'])]
+ # CELL 19
++df_contas['VL_CONTA_REAL'] = df_contas.apply(
++    lambda x: x['VL_CONTA'] * 1000 if x['ESCALA_MOEDA'] == 'MIL' else x['VL_CONTA'],
++    axis=1
++)
++# CELL 20
+ df_pivot = df_contas.pivot_table(
+         index=['DENOM_CIA', 'CNPJ_CIA'], 
+         columns='CD_CONTA', 
+-        values='VL_CONTA', 
++        values='VL_CONTA_REAL', 
+         aggfunc='sum'
+     ).reset_index()
+-# CELL 20
++# CELL 21
+ df_pivot.rename(columns={'6.01': 'FCO', '6.02': 'FCI_CAPEX'}, inplace=True)
+-# CELL 21
++# CELL 22
+ df_pivot[df_pivot['DENOM_CIA'].str.contains('BRASIL')]
+-# CELL 22
++# CELL 23
+ df_pivot.fillna(0, inplace=True)
+-# CELL 23
++# CELL 24
+ df_pivot['FCO'] = (
+     df_pivot['FCO']
+     .astype(str)
+     .str.extract(r'(-?\d+\.?\d*)')[0]
+     .pipe(pd.to_numeric, errors='coerce')
+ )
+-# CELL 24
++# CELL 25
+ df_pivot['FCI_CAPEX'] = (
+     df_pivot['FCI_CAPEX']
+     .astype(str)
+     .str.extract(r'(-?\d+\.?\d*)')[0]
+     .pipe(pd.to_numeric, errors='coerce')
+ )
+-# CELL 25
++# CELL 26
+ df_pivot.dtypes
+-# CELL 26
++# CELL 27
+ df_pivot['FCO'] = df_pivot['FCO'] * 1000
+-# CELL 27
++# CELL 28
+ df_pivot['FCI_CAPEX'] = df_pivot['FCI_CAPEX'] * 1000
+-# CELL 28
++# CELL 29
+ filtro_arrendamento = (
+         df_ultimo['CD_CONTA'].str.startswith('6.03', na=False) & 
+         df_ultimo['DS_CONTA'].str.contains('arrendamento', case=False, na=False)
+     )
+-# CELL 29
++# CELL 30
+ df_arrendamentos = df_ultimo[filtro_arrendamento].copy()
+-# CELL 30
++# CELL 31
+ arrend_agrupado = df_arrendamentos.groupby(['DENOM_CIA', 'CNPJ_CIA'])['VL_CONTA'].sum().reset_index()
+ arrend_agrupado.rename(columns={'VL_CONTA': 'ARRENDAMENTOS'}, inplace=True)
+-# CELL 31
++# CELL 32
+ arrend_agrupado['ARRENDAMENTOS'] = (
+     arrend_agrupado['ARRENDAMENTOS']
+     .astype(str)
+     .str.extract(r'(-?\d+\.?\d*)')[0]
+     .pipe(pd.to_numeric, errors='coerce')
+ )
+-# CELL 32
++# CELL 33
+ arrend_agrupado['ARRENDAMENTOS'] = arrend_agrupado['ARRENDAMENTOS'] * 1000
+-# CELL 33
++# CELL 34
+ df_final = pd.merge(df_pivot, arrend_agrupado, on=['DENOM_CIA', 'CNPJ_CIA'], how='left')
+-# CELL 34
++# CELL 35
+ df_final.dtypes
+-# CELL 35
++# CELL 36
+ df_final['ARRENDAMENTOS'] = df_final['ARRENDAMENTOS'].fillna(0)
+-# CELL 36
+-df_final['FCF_AJUSTADO'] = df_final['FCO'] + df_final['FCI_CAPEX'] + df_final['ARRENDAMENTOS']
+ # CELL 37
++# ============================================================
++# CÁLCULO DO FREE CASH FLOW
++# ============================================================
++
++# FCO = Fluxo de Caixa das Operações
++# CAPEX = Fluxo de Caixa de Investimentos relacionado aos ativos
++#
++# Na DFC da CVM, o CAPEX normalmente aparece com sinal negativo.
++# Portanto:
++#
++# FCF = FCO + CAPEX
++
++df_final['FCF'] = (
++    df_final['FCO'] +
++    df_final['FCI_CAPEX']
++)
++
++
++df_final['FCF_AJUSTADO'] = df_final['FCF']
++
++df_final[
++    ['DENOM_CIA', 'FCO', 'FCI_CAPEX', 'FCF']
++].head()
++# CELL 38
+ try:
+     df_cap = pd.read_csv(caminho_composicao_cap, sep=';', encoding='utf-8')
+ except UnicodeDecodeError:
+     df_cap = pd.read_csv(caminho_composicao_cap, sep=';', encoding='iso-8859-1')
+-# CELL 38
++# CELL 39
+ #bora cuidar do arquivo cvm de composicao de mercado
+ colunas_cap = [
+         'DENOM_CIA', 'CNPJ_CIA', 'VERSAO', 
+         'QT_ACAO_ORDIN_CAP_INTEGR', 'QT_ACAO_PREF_CAP_INTEGR',
+         'QT_ACAO_ORDIN_TESOURO', 'QT_ACAO_PREF_TESOURO'
+     ]
+-# CELL 39
++# CELL 40
+ df_cap = df_cap[colunas_cap]
+-# CELL 40
++# CELL 41
+ df_cap['QTD_ON_VALIDAS'] = df_cap['QT_ACAO_ORDIN_CAP_INTEGR'] - df_cap['QT_ACAO_ORDIN_TESOURO'].fillna(0)
+-# CELL 41
++# CELL 42
+ df_cap['QTD_PN_VALIDAS'] = df_cap['QT_ACAO_PREF_CAP_INTEGR'] - df_cap['QT_ACAO_PREF_TESOURO'].fillna(0)
+-# CELL 42
++# CELL 43
+ consd = pd.merge(df_final, df_cap[['CNPJ_CIA', 'QTD_ON_VALIDAS', 'QTD_PN_VALIDAS']], on='CNPJ_CIA', how='left')
+-# CELL 43
+-consd[consd['DENOM_CIA'].str.contains('BCO ESTADO')]
+ # CELL 44
+ if not myStocks:
+     filtrados = ticketsMaiorLiquidez(dados3)
+@@ -232,8 +264,6 @@
+ import time
+ 
+ empresas_tickers = {}
+-
+-
+ for index, row in dados3.iterrows():
+     ticker_cia = row['TICKER']
+     ticker_full = ticker_cia + '.SA'
+@@ -255,7 +285,7 @@
+     
+ 
+     time.sleep(0.1) 
+-
++    
+ # CELL 47
+ empresas_tickers = {ticker: decom for ticker, decom in empresas_tickers.items() if ticker not in remover}
+ # CELL 48
+@@ -263,7 +293,7 @@
+ # CELL 49
+ ultm_cotacoes
+ # CELL 50
+- consd[consd['DENOM_CIA'].str.contains('VALE')]
++consd[consd['DENOM_CIA'].str.contains('FERBASA')]['DENOM_CIA']
+ # CELL 51
+ unicos = consd['DENOM_CIA'].unique() #CVM
+ # CELL 52
+@@ -277,7 +307,6 @@
+         continue
+     empresas_tickers[ticker] = unicos[cosineSimilarities.argmax()]
+     #print(f'{name} |-> {unicos[cosineSimilarities.argmax()]}')
+-
+ # CELL 53
+ empresas_tickers
+ # CELL 54
+@@ -293,8 +322,10 @@
+         continue
+     
+     base_ticker = ticker[:4]
+-    
+-    qtd_on = consd[consd['DENOM_CIA'] == decom.upper()]['QTD_ON_VALIDAS'].iloc[0]
++
++    dados_cia = consd[consd['DENOM_CIA'] == decom.upper()].iloc[0]
++    qtd_on = dados_cia['QTD_ON_VALIDAS']
++    qtd_pn = dados_cia['QTD_PN_VALIDAS']
+     
+     if qtd_on > 0:
+         ticker_on = base_ticker + "3.SA"
+@@ -304,7 +335,6 @@
+         if preco_on and preco_on > 0:
+             market_cap_total += (qtd_on * preco_on)
+ 
+-    qtd_pn = consd[consd['DENOM_CIA'] == decom.upper()]['QTD_PN_VALIDAS'].iloc[0]
+     ticker_pn_encontrado = "-"
+     
+     if qtd_pn > 0:
+@@ -319,19 +349,18 @@
+                 market_cap_total += (qtd_pn * preco_pn)
+                 break 
+ 
++    if 0 < market_cap_total < 1_000_000_000:
++        market_cap_total *= 1000
++    
+     try:
+-        fcf_empresa = consd[consd['DENOM_CIA'] == decom.upper()]['FCF_AJUSTADO'].iloc[0]
++        fcf_empresa = dados_cia['FCF_AJUSTADO']
+     except:
+         fcf_empresa = 0
+         
+-    fcf_yield = 0
+-    
+-    if market_cap_total > 0 and fcf_empresa != 0:
+-        # FCF Yield (%) = (Free Cash Flow / Valor de Mercado) * 100
++    fcf_yield = None
++    
++    if market_cap_total > 0 and pd.notna(fcf_empresa):
+         fcf_yield = (fcf_empresa / market_cap_total) * 100
+-        #use o modulo
+-        if fcf_yield > 30:
+-            fcf_yield = fcf_yield / 1000
+         
+     resultados_finais.append({
+         'Empresa': decom,
+@@ -345,7 +374,6 @@
+     
+     print(f"Sucesso: {decom} | Yield: {fcf_yield:.2f}%")
+ 
+-
+ # CELL 55
+ df_ranking_fcf = pd.DataFrame(resultados_finais).sort_values(by='FCF_Yield_perc', ascending=False)
+ 
+@@ -356,3 +384,282 @@
+ # CELL 56
+ df_ranking_fcf.head(40)
+ # CELL 57
++Começo do Valor por custo de oportunidade
++# CELL 58
++# ============================================================
++# VALUATION - MODELO DE CRESCIMENTO CONSTANTE
++# ============================================================
++
++taxa_desconto_k = 0.13
++crescimento_g = 0.03
++
++# Margem de segurança utilizada para definir o preço máximo
++# aceitável para compra.
++margem_seguranca = 0.20
++
++if crescimento_g >= taxa_desconto_k:
++    raise ValueError(
++        "A taxa de crescimento (g) deve ser menor "
++        "que a taxa de desconto (k)."
++    )
++
++
++def normalizar_ticker_yfinance(ticker):
++    """
++    Normaliza o ticker para o formato utilizado pelo Yahoo Finance.
++    Exemplo:
++        PETR4 -> PETR4.SA
++    """
++    
++    if pd.isna(ticker):
++        return None
++
++    ticker_base = str(ticker).split(' / ')[0].strip().upper()
++
++    if not ticker_base or ticker_base == 'N/A':
++        return None
++
++    if ticker_base.endswith('.SA'):
++        return ticker_base
++
++    return f"{ticker_base}.SA"
++
++
++def obter_preco_atual(ticker):
++    """
++    Obtém o preço atual da ação utilizando o Yahoo Finance.
++    """
++    
++    try:
++        info = ticker.info or {}
++    except Exception:
++        info = {}
++
++    preco = info.get('currentPrice')
++
++    if preco is None:
++        preco = info.get('regularMarketPrice')
++
++    if preco is None:
++        try:
++            fast_info = ticker.fast_info
++            preco = fast_info.get('last_price')
++        except Exception:
++            preco = None
++
++    if preco is None or pd.isna(preco) or preco <= 0:
++        return None
++
++    return float(preco)
++
++
++resultados_valuation = []
++
++
++for res in resultados_finais:
++
++    ticker_limpo = normalizar_ticker_yfinance(
++        res.get('Tickers Usados', 'N/A')
++    )
++
++    nome_empresa = res.get('Empresa', 'N/A')
++
++    if ticker_limpo is None:
++        continue
++
++    # --------------------------------------------------------
++    # PREÇO ATUAL
++    # --------------------------------------------------------
++
++    try:
++        ticker_yf = yf.Ticker(ticker_limpo)
++
++        preco_atual = obter_preco_atual(ticker_yf)
++
++    except Exception as e:
++
++        print(
++            f"Erro ao obter preço de {ticker_limpo}: {e}"
++        )
++
++        continue
++
++
++    # --------------------------------------------------------
++    # DADOS FUNDAMENTAIS
++    # --------------------------------------------------------
++
++    fcf = res.get('FCF_Empresa', None)
++
++    market_cap = res.get('Market_Cap', None)
++
++
++    if (
++        fcf is None or
++        pd.isna(fcf) or
++        fcf <= 0 or
++        preco_atual is None or
++        market_cap is None or
++        market_cap <= 0
++    ):
++        continue
++
++
++    # --------------------------------------------------------
++    # QUANTIDADE TOTAL DE AÇÕES
++    # --------------------------------------------------------
++
++    empresa_cvm = res.get('Empresa')
++
++    dados_empresa = consd[
++        consd['DENOM_CIA'] == empresa_cvm.upper()
++    ]
++
++    if dados_empresa.empty:
++        continue
++
++    dados_empresa = dados_empresa.iloc[0]
++
++
++    qtd_on = dados_empresa.get(
++        'QTD_ON_VALIDAS', 0
++    )
++
++    qtd_pn = dados_empresa.get(
++        'QTD_PN_VALIDAS', 0
++    )
++
++
++    qtd_total_acoes = (
++        (qtd_on if pd.notna(qtd_on) else 0) +
++        (qtd_pn if pd.notna(qtd_pn) else 0)
++    )
++
++
++    if qtd_total_acoes <= 0:
++        continue
++
++
++    # --------------------------------------------------------
++    # FCF DO PRÓXIMO PERÍODO
++    # --------------------------------------------------------
++
++    fcf_futuro = fcf * (1 + crescimento_g)
++
++
++    # --------------------------------------------------------
++    # VALOR INTRÍNSECO DA EMPRESA
++    # --------------------------------------------------------
++
++    valor_intrinseco = (
++        fcf_futuro /
++        (taxa_desconto_k - crescimento_g)
++    )
++
++
++    # --------------------------------------------------------
++    # VALOR INTRÍNSECO POR AÇÃO
++    # --------------------------------------------------------
++
++    preco_justo = (
++        valor_intrinseco /
++        qtd_total_acoes
++    )
++
++
++    # --------------------------------------------------------
++    # UPSIDE
++    # --------------------------------------------------------
++
++    upside = (
++        (preco_justo / preco_atual) - 1
++    )
++
++
++    # --------------------------------------------------------
++    # PREÇO MÁXIMO COM MARGEM DE SEGURANÇA
++    # --------------------------------------------------------
++
++    preco_maximo_compra = (
++        preco_justo *
++        (1 - margem_seguranca)
++    )
++
++
++    # --------------------------------------------------------
++    # DECISÃO
++    # --------------------------------------------------------
++
++    if preco_atual <= preco_maximo_compra:
++        decisao = 'COMPRAR'
++        
++    elif preco_atual < preco_justo:
++        decisao = 'ATRATIVA / AGUARDAR'
++        
++    else:
++        decisao = 'NÃO COMPRAR'
++
++
++    # --------------------------------------------------------
++    # RESULTADO
++    # --------------------------------------------------------
++
++    resultados_valuation.append({
++
++        'Empresa': nome_empresa,
++
++        'Ticker': ticker_limpo,
++
++        'FCF': fcf,
++
++        'FCF Yield (%)':
++            res.get('FCF_Yield_perc'),
++
++        'Quantidade de Ações':
++            qtd_total_acoes,
++
++        'Preço Atual (R$)':
++            preco_atual,
++
++        'Valor Intrínseco (R$)':
++            valor_intrinseco,
++
++        'Preço Justo por Ação (R$)':
++            preco_justo,
++
++        'Upside (%)':
++            upside * 100,
++
++        'Margem de Segurança (%)':
++            margem_seguranca * 100,
++
++        'Preço Máximo Compra (R$)':
++            preco_maximo_compra,
++
++        'Decisão':
++            decisao
++    })
++
++
++# ============================================================
++# DATAFRAME FINAL
++# ============================================================
++
++df_valuation = pd.DataFrame(resultados_valuation)
++
++
++if not df_valuation.empty:
++
++    df_valuation = df_valuation.sort_values(
++        by='Upside (%)',
++        ascending=False
++    )
++
++    display(df_valuation)
++
++else:
++
++    print(
++        "Nenhuma empresa elegível para o valuation."
++    )
++# CELL 59

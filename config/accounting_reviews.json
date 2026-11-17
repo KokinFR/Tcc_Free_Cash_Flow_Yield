@@ -3058,5 +3058,132 @@
       }
     ],
     "scope": "Revisao documental parcial: preserva FCF pendente ate abertura de misturas/fluxos liquidos; sem substituir FCO ou contas brutas."
+  },
+  {
+    "cnpj": "16404287000155",
+    "reference": "2025-12-31",
+    "version": "1",
+    "document_id": "154674",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.03": {
+        "decision": "include",
+        "reason": "A DFC consolidada, físico 27, declara 7.913.483 MIL de caixa em adições de ativos biológicos. A nota 13, físico 148, identifica formação de florestas de eucalipto com ciclo de 6 a 7 anos e separa adições de exaustão, valor justo, baixas, alienações e compras de controladas. Pelo escopo de ativos operacionais de longo prazo, incluir uma vez o desembolso da DFC; não substituir pelo saldo ou pelo ganho de valor justo, nem generalizar para produtos agrícolas em estoque.",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154674&numVersao=1&numProtocolo=013986DFP311220250100154674-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "source_sha256": "deaef73629c318997660e352fceaa9e7dba1771394f99dcf675989bb1ec478b0",
+        "source_pdf_sha256": "deaef73629c318997660e352fceaa9e7dba1771394f99dcf675989bb1ec478b0",
+        "location": "DFP 154674 v1, consolidado 2025; físicos 27, 104, 115, 138, 148 e 149; imagens conferidas nesta estabilização",
+        "description": "Adições de ativos biológicos",
+        "raw_value": "-7913483.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "negative",
+        "reviewed_at": "2026-11-17",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade, moeda ou validade.",
+        "source_file": "docs/evidencias/etapa10/coverage/pdf/16404287000155_154674_v1.pdf"
+      },
+      "6.02.13": {
+        "decision": "exclude",
+        "reason": "Os 9.392 MIL de aquisição de outros investimentos na DFC, físico 27, pertencem à rubrica de instrumentos patrimoniais e participações descrita pela política 3.2.6.1.2 e notas 4.1.2 e 14.1, físicos 104, 115 e 149. A natureza é financeira/societária, distinta da aquisição operacional de imobilizado, intangível e formação florestal declarada em linhas próprias. Não usar variação de saldo como pagamento.",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154674&numVersao=1&numProtocolo=013986DFP311220250100154674-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "source_sha256": "deaef73629c318997660e352fceaa9e7dba1771394f99dcf675989bb1ec478b0",
+        "source_pdf_sha256": "deaef73629c318997660e352fceaa9e7dba1771394f99dcf675989bb1ec478b0",
+        "location": "DFP 154674 v1, consolidado 2025; físicos 27, 104, 115, 138, 148 e 149; imagens conferidas nesta estabilização",
+        "description": "Aquisição de outros investimentos",
+        "raw_value": "-9392.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "negative",
+        "reviewed_at": "2026-11-17",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade, moeda ou validade.",
+        "source_file": "docs/evidencias/etapa10/coverage/pdf/16404287000155_154674_v1.pdf"
+      },
+      "6.02.07": {
+        "decision": "ambiguous",
+        "reason": "A DFC consolidada, físico 27, declara -300.040 MIL de Adiantamento para aquisição (recebimento) de madeira de operações com fomento e parcerias. A nota 10, físico 138, distingue adiantamentos a produtores, liquidação em madeira, oferta de compra de floresta e possibilidade de quitação em dinheiro por terceiros. A palavra recebimento não prova alienação nem exclusão de todo o agregado. Falta separar o objeto financiado/adquirido e pagamentos/retornos brutos; manter ambígua e FCF pendente, sem incluir todo o saldo de fomento como CAPEX.",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154674&numVersao=1&numProtocolo=013986DFP311220250100154674-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "source_sha256": "deaef73629c318997660e352fceaa9e7dba1771394f99dcf675989bb1ec478b0",
+        "source_pdf_sha256": "deaef73629c318997660e352fceaa9e7dba1771394f99dcf675989bb1ec478b0",
+        "location": "DFP 154674 v1, consolidado 2025; físicos 27, 104, 115, 138, 148 e 149; imagens conferidas nesta estabilização",
+        "description": "Adiantamento para aquisição (recebimento) de madeira de operações com fomento e parcerias",
+        "raw_value": "-300040.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "negative",
+        "reviewed_at": "2026-11-17",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade, moeda ou validade.",
+        "source_file": "docs/evidencias/etapa10/coverage/pdf/16404287000155_154674_v1.pdf"
+      }
+    },
+    "supporting_sources": [
+      {
+        "cnpj": "16404287000155",
+        "name": "SUZANO S.A.",
+        "document_id": "154674",
+        "reference": "2025-12-31",
+        "version": "1",
+        "cvm": "013986",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154674&numVersao=1&numProtocolo=013986DFP311220250100154674-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "file": "docs/evidencias/etapa10/coverage/pdf/16404287000155_154674_v1.pdf",
+        "sha256": "deaef73629c318997660e352fceaa9e7dba1771394f99dcf675989bb1ec478b0",
+        "bytes": 8388608,
+        "package_file": "docs/evidencias/etapa10/coverage/annual/dfp_16404287000155_154674_v1.zip",
+        "package_sha256": "02d55f4da160601e231a2080b21a3e6cf0721de87b904659c2d85ad1f9b8a036",
+        "package_bytes": 8130221,
+        "xml_member": "013986DFP31-12-2025v1.xml",
+        "xml_sha256": "f1668f298c8fcce4b3770aacaf2935fc0440dc1ad3249743aa17ceb5a4be5362",
+        "xml_identity": {
+          "cnpj": "16404287000155",
+          "cvm": "013986",
+          "type_code": "4",
+          "version": "1",
+          "reference": "2025-12-31"
+        },
+        "package_crc_verified": true,
+        "pdf_header_versions": [
+          "1"
+        ],
+        "pdf_member": "154674_013986_15112026080122.pdf",
+        "page_count": 200,
+        "pages_file": "docs/evidencias/etapa10/coverage/pages/16404287000155_154674_v1.json",
+        "cashflow_candidates": [
+          9,
+          12,
+          17,
+          24,
+          27,
+          32,
+          38,
+          40,
+          51,
+          74,
+          84,
+          87,
+          88,
+          101,
+          104,
+          115,
+          117,
+          173,
+          184,
+          185
+        ],
+        "pages": [
+          19,
+          20,
+          27,
+          87,
+          104,
+          115,
+          138,
+          148,
+          149
+        ]
+      }
+    ],
+    "scope": "Revis?o parcial da natureza de duas rubricas e guarda documental sobre agregado de fomento; n?o resolve FCF, n?o altera FCO, capital ou eventos."
   }
 ]

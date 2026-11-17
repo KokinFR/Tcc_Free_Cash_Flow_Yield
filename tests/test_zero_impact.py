@@ -85,6 +85,10 @@ class ZeroImpactPipelineTests(unittest.TestCase):
             bpa_rows.append(flow_row("1", "Ativo total", "100", CNPJ_CIA=company_cnpj, CD_CVM=document["CD_CVM"]))
         (config / "market.json").write_text(json.dumps(evidence), encoding="utf-8")
         (config / "reviews.json").write_text("[]", encoding="utf-8")
+        pd.DataFrame([{'CNPJ_CIA': d['CNPJ_CIA'], 'CD_CVM': d['CD_CVM'],
+            'SIT': 'ATIVO', 'DT_INI_SIT': '2000-01-01',
+            'SETOR_ATIV': 'Metalurgia e Siderurgia'} for d in indices]).to_csv(
+                raw/'cad_cia_aberta.csv', sep=';', index=False, encoding='latin-1')
         tables = {
             "dfp_cia_aberta_2025.csv": pd.DataFrame(indices),
             "dfp_cia_aberta_DFC_MI_con_2025.csv": pd.concat(frames, ignore_index=True),

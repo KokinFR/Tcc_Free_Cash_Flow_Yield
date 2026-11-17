@@ -16,7 +16,8 @@ class EligibilityTests(unittest.TestCase):
     def test_current_registry_cancellation_does_not_exclude_prior_trading(self):
         reg = [{'SIT': 'CANCELADA', 'DT_INI_SIT': '2026-05-01', 'DT_CANCEL': '2026-05-01'}]
         result = assess_eligibility(self.bundle, self.doc, reg, self.market, 'current', '2025-12-31')
-        self.assertTrue(result['eligible'])
+        self.assertFalse(result['eligible'])
+        self.assertEqual(result['state'], 'review')
         self.assertEqual(result['registry']['state'], 'historical_state_unknown')
         result = assess_eligibility(self.bundle, self.doc, reg, {}, 'latest', '2026-11-14')
         self.assertEqual(result['state'], 'ineligible')

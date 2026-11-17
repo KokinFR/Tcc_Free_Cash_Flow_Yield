@@ -27,6 +27,9 @@ class PipelineAPITests(unittest.TestCase):
         (config / "market.json").write_text(json.dumps([evidence]),encoding="utf-8")
         (config / "reviews.json").write_text("[]",encoding="utf-8")
         row=doc();row.pop("archive")
+        pd.DataFrame([{'CNPJ_CIA': row['CNPJ_CIA'], 'CD_CVM': row['CD_CVM'],
+            'SIT': 'ATIVO', 'DT_INI_SIT': '2000-01-01',
+            'SETOR_ATIV': 'Metalurgia e Siderurgia'}]).to_csv(raw/'cad_cia_aberta.csv', sep=';', index=False, encoding='latin-1')
         with zipfile.ZipFile(raw / "dfp_cia_aberta_2025.zip","w") as z:
             z.writestr("dfp_cia_aberta_2025.csv",pd.DataFrame([row]).to_csv(index=False,sep=";").encode("latin-1"))
             z.writestr("dfp_cia_aberta_DFC_MI_con_2025.csv",cashframe().to_csv(index=False,sep=";").encode("latin-1"))

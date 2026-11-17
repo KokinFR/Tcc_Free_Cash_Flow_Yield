@@ -1,0 +1,99 @@
+[
+  {
+    "cnpj": "07594978000178",
+    "document_id": "155246",
+    "reference": "2025-12-31",
+    "version": "1",
+    "statement": "DFC_MI_con",
+    "cvm": "024260",
+    "accounts": {
+      "6.02.01": {
+        "decision": "components",
+        "policy": "operating_cash_assets_v1",
+        "source_outflow_sign": "negative",
+        "description": "Adições do ativo imobilizado e arrendamento",
+        "raw_value": "-2364219.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "source": "https://api.mziq.com/mzfilemanager/v2/d/757d3905-6a2d-496a-bbb0-32ddd17de6a0/45ddb5e6-3e5b-d499-4248-56cd2eeb69b4?origin=2",
+        "source_file": "docs/evidencias/etapa9/smartfit/ri_annual_2025.pdf",
+        "source_sha256": "d0fce7fac0aa92bf4e1534b34e65f28d334c0ec7c61e79fd9a7f6230d7f68a8b",
+        "location": "RI anual 2025, página física 7, DFC consolidada; física 56, transações sem caixa",
+        "reason": "A rubrica CVM agrega imobilizado de caixa e custos iniciais de direito de uso. A abertura anual do emissor concilia exatamente a conta original. Inclui somente imobilizado no CAPEX principal; custos iniciais ROU são preservados e excluídos pela política explícita de componentes de arrendamento. Não são pagamentos de passivo nem adições não caixa.",
+        "valid_until": "2027-11-15",
+        "reviewed_at": "2026-11-15",
+        "binding": {
+          "cnpj": "07594978000178",
+          "cvm": "024260",
+          "document_id": "155246",
+          "reference": "2025-12-31",
+          "version": "1",
+          "statement": "DFC_MI_con",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31"
+        },
+        "source_document": {
+          "annual": true,
+          "scope": "consolidated",
+          "cnpj": "07594978000178",
+          "cvm": "024260",
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "scale": "MIL",
+          "currency": "REAL"
+        },
+        "components": [
+          {
+            "id": "ppe_cash",
+            "description": "Adições do imobilizado",
+            "raw_value": "-2322912",
+            "scale": "MIL",
+            "currency": "REAL",
+            "nature": "property_plant_equipment",
+            "decision": "include",
+            "cash_effect": "cash_outflow",
+            "location": "Página física 7, coluna Consolidado 31/12/2025",
+            "reason": "Desembolso de aquisição de imobilizado operacional."
+          },
+          {
+            "id": "initial_rou_costs",
+            "description": "Custos diretos iniciais de ativos de direito de uso",
+            "raw_value": "-41307",
+            "scale": "MIL",
+            "currency": "REAL",
+            "nature": "lease_initial_direct_cost",
+            "decision": "exclude",
+            "cash_effect": "cash_outflow",
+            "location": "Página física 7, coluna Consolidado 31/12/2025",
+            "reason": "Custos iniciais ROU são caixa, mas permanecem fora do CAPEX principal segundo política explicitada; não se deduzem os pagamentos de passivo novamente."
+          }
+        ]
+      }
+    },
+    "supporting_sources": [
+      {
+        "file": "docs/evidencias/etapa9/smartfit/ri_annual_2025.pdf",
+        "url": "https://api.mziq.com/mzfilemanager/v2/d/757d3905-6a2d-496a-bbb0-32ddd17de6a0/45ddb5e6-3e5b-d499-4248-56cd2eeb69b4?origin=2",
+        "sha256": "d0fce7fac0aa92bf4e1534b34e65f28d334c0ec7c61e79fd9a7f6230d7f68a8b",
+        "bytes": 2294419,
+        "collected_at": "2026-11-15T05:22:00.693535+00:00",
+        "pages": 63
+      },
+      {
+        "file": "docs/evidencias/etapa8/capital/annual/dfp_07594978000178_155246_v1.zip",
+        "sha256": "5f8d71af91ebbceaeb835bbaca10e88794525e07d54106c679634b58b99b0e39",
+        "url": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155246",
+        "pdf_file": "docs/evidencias/etapa9/smartfit/selected_cvm_155246_v1.pdf",
+        "pdf_sha256": "bbd2341e4a4e1e1ca9569a727922eeea56390d842c8d4366c2ff194d86cbacea",
+        "physical_pages": [
+          24,
+          79,
+          133,
+          136,
+          137,
+          138
+        ]
+      }
+    ]
+  }
+]

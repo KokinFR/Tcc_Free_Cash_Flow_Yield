@@ -19,11 +19,12 @@ from .normalization import cnpj
 from .selection import match_document, select_documents
 from .storage import ROOT, digest, now, read_json, settings, write_json
 from .statements import select_statement
-from .reviews import review_matches
+from .reviews import review_matches, review_source_integrity
 from .market_batch import build_evidence
 from .market_selection import compose_evidence,trading_status
-from .eligibility import assess_eligibility, trading_assessment
+from .eligibility import POLICY as ELIGIBILITY_POLICY, assess_eligibility, trading_assessment
 from .blockers import blocker_tree
+from .methodology import PRIMARY_POLICY, notebook_comparison
 
 
 @contextmanager
@@ -105,6 +106,9 @@ def _process(refresh, as_of, reference_year, scenario, progress,market_provider=
             matching_reviews = [r for r in reviews if review_matches(r,doc,statement)]
             review = matching_reviews[0] if len(matching_reviews) == 1 else None
             flow = analyze_cashflow(matched[statement] if statement else pd.DataFrame(), review)
+            flow['source_checks'] = review_source_integrity(flow['accounts'], ROOT)
+            flow['issues'].extend('revisao_contabil_fonte_' + check['state'] + ':' + check['account']
+                                  for check in flow['source_checks'] if check['state'] != 'verified')
             issues = doc["selection_issues"] + statement_issues + flow["issues"]
             if len(matching_reviews)>1:issues.append('revisao_contabil_duplicada')
             warnings = list(flow["warnings"])+assessment['warnings']
@@ -125,6 +129,9 @@ def _process(refresh, as_of, reference_year, scenario, progress,market_provider=
             if issues:
                 flow['fcf']=None;flow['status']='pending'
                 flow['provisional_fcf']=(flow['fco']-flow['capex']) if flow['fco'] is not None and flow['capex'] is not None else None
+            flow['methodology'] = PRIMARY_POLICY
+            flow['formula'] = 'FCO - CAPEX_OPERACIONAL_DE_CAIXA'
+            flow['notebook_comparison'] = notebook_comparison(flow)
             matching_markets = [m for m in markets if m.get("document_id") == doc["ID_DOC"] and m.get("cnpj") == doc["CNPJ_CIA"]]
             evidence = matching_markets[0] if len(matching_markets) == 1 else None
             if len(matching_markets) > 1:
@@ -199,7 +206,7 @@ def _process(refresh, as_of, reference_year, scenario, progress,market_provider=
     run['registry_source']=registry_source
     run['identity_registry_update']=bundle.get('identity_registry_update')
     run['eligibility_summary']={
-        'policy':'equity-ranking-temporal-v1','consultable_universe':len(companies),
+        'policy':ELIGIBILITY_POLICY,'consultable_universe':len(companies),
         'states':dict(Counter(c['eligibility']['state'] for c in companies)),
         'trading_states':dict(Counter(c['trading_status'] for c in companies)),
         'primary_causes':dict(Counter(c['blockers']['primary']['requirement'] for c in companies)),

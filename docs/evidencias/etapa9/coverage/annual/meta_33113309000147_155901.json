@@ -1,0 +1,92 @@
+{
+  "cnpj": "33113309000147",
+  "name": "VALID SOLUÇÕES S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "33113309000147",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "3",
+    "DENOM_CIA": "VALID SOLUÇÕES S.A.",
+    "CD_CVM": "020028",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155901",
+    "DT_RECEB": "2026-03-31",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155901",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "020028"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T05:22:55.234188+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155901&numVersao=3&numProtocolo=020028DFP311220250300155901-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T05:22:55.578734+00:00",
+      "status": 200,
+      "bytes": 4263,
+      "sha256": "ffd5e7f1a4c26d05e73971fea218173d90793f56676efdda515a7b93e4ac20af",
+      "file": "docs/evidencias/etapa9/coverage/annual/raw_33113309000147_155901_attempt1_ffd5e7f1a4c2.bin",
+      "issue": "resposta_nao_e_pacote_nativo_zip"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155901",
+      "collected_at": "2026-11-15T05:22:55.907239+00:00",
+      "status": 200,
+      "bytes": 9188493,
+      "sha256": "6dcb85945d04340ec54367c8a14ad712d2c8bf9fc6ad24c50f13484f8c21f73e",
+      "file": "docs/evidencias/etapa9/coverage/annual/raw_33113309000147_155901_attempt2_6dcb85945d04.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "33113309000147",
+    "cvm": "020028",
+    "document_id": "155901",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "3"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiMjAwMjgiLCJsYW5ndWFnZSI6InB0LWJyIiwic3RhdHVzIjp0cnVlLCJ5ZWFyIjoiMjAyNiIsInR5cGVSZXBvcnQiOiI0In0=",
+    "status": 200,
+    "file": "docs/evidencias/etapa9/coverage/annual/index_33113309000147_2026.json",
+    "sha256": "9d440a326a479251668a258983e3cc43f2c83da09f05903f883819b675454ff4"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "020028",
+      "companyName": "VALID SOLUÇÕES S.A.",
+      "tradingName": "VALID"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Reapresentação",
+    "deliveryDate": "31/03/2026 17:22:40",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "3",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155901",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155901&numVersao=3&numProtocolo=020028DFP311220250300155901-71&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-31T17:22:40",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "VALID SOLUÇÕES S.A."
+  },
+  "members": [
+    "020028DFP31-12-2025v3.xml",
+    "155901_020028_15112026022322.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa9/coverage/annual/dfp_33113309000147_155901_v3.zip",
+  "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155901",
+  "sha256": "6dcb85945d04340ec54367c8a14ad712d2c8bf9fc6ad24c50f13484f8c21f73e",
+  "bytes": 9188493
+}

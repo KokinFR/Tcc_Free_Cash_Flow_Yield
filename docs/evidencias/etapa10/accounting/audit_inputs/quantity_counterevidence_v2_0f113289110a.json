@@ -1,0 +1,77 @@
+{
+  "capital": [
+    {
+      "cnpj": "42278473000103",
+      "cvm": "023590",
+      "document_id": "155497",
+      "reference": "2025-12-31",
+      "version": "1",
+      "position_date": "2025-12-31",
+      "valid_from": "2025-12-31",
+      "valid_to": "2025-12-31",
+      "class_id": "ON",
+      "kind": "ON",
+      "issued": "159907282",
+      "treasury": "137",
+      "scale": "1",
+      "precision": "exact",
+      "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465839&numSequencia=990545&numVersao=1",
+      "location": "Mensal próprio990545v1,página física1, titular CNPJ42.278.473/0001-03, encerramento12/2025; emitidas DFP155497v1,p3 em unidades.",
+      "unit_evidence": {
+        "method": "field_bound_primary_sources_conflict_preserved",
+        "issued_source": {
+          "file": "docs/evidencias/etapa10/coverage/pdf/42278473000103_155497_v1.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155497",
+          "sha256": "6215779fc106f6b5950975d629a9c7f2abe9906375bcff19446c7bbf8ac97a77",
+          "bytes": 16777216,
+          "pages": [
+            3,
+            12,
+            25,
+            100,
+            101
+          ],
+          "role": "primary_annual_complete"
+        },
+        "treasury_source": {
+          "file": "docs/evidencias/etapa10/capital/sources/42278473000103_990545_v1_ebcd4fc703a9.pdf",
+          "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465839&numSequencia=990545&numVersao=1",
+          "sha256": "ebcd4fc703a9a6ecf91864cced38e097074846788ac23696f2538abe076cc6e8",
+          "bytes": 134185,
+          "pages": [
+            1
+          ],
+          "role": "primary_ipe",
+          "source_document": {
+            "CNPJ_Companhia": "42.278.473/0001-03",
+            "Nome_Companhia": "WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A.",
+            "Codigo_CVM": "23590",
+            "Data_Referencia": "2025-12-01",
+            "Categoria": "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)",
+            "Tipo": "Posição Individual - Cia, Controladas e Coligadas",
+            "Especie": "",
+            "Assunto": "",
+            "Data_Entrega": "2026-01-09",
+            "Tipo_Apresentacao": "AP - Apresentação",
+            "Protocolo_Entrega": "023590IPE011220250125718571-14",
+            "Versao": "1",
+            "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1465839&numSequencia=990545&numVersao=1",
+            "cnpj": "42278473000103",
+            "index_archive": "docs/evidencias/etapa7/research/ipe_2026_recheck.zip",
+            "index_archive_sha256": "498337a805a0efb1f5856a79fa74c9507141b0b932ddf81f19a627dc46e5279e"
+          }
+        },
+        "automatic_conflict_resolution": false
+      },
+      "ingestion_mode": "documented_conflicting_primary_position",
+      "position_basis": "period_end",
+      "capital_document_id": "990545",
+      "capital_document_type": "IPE",
+      "capital_document_version": "1",
+      "source_reference": "2025-12-31",
+      "reconciliation_reason": "O próprio mensal declara137ON na abertura e fechamento de dezembro e nenhuma operação; o quadroDFP declara0ON próprias. MesmoCNPJ e mesma referência: posição simultânea contraditória, sem substituição automática. A razão social antiga no campoNome mantém o mesmoCNPJ da emissora atual. Necessária retificação ou conciliação documental específica das137ON."
+    }
+  ],
+  "active_records_modified": false,
+  "preserves_registered_lote1": true
+}

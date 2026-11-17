@@ -1,0 +1,212 @@
+[
+  {
+    "cnpj": "43470988000165",
+    "name": "EVEN CONSTRUTORA E INCORPORADORA S.A.",
+    "before": {
+      "fco": 88842000.0,
+      "capex": 12618000.0,
+      "fcf": null,
+      "issues": [
+        "capex_ambiguo:6.02.04",
+        "capex_ambiguo:6.02.05"
+      ]
+    },
+    "after": {
+      "fco": 88842000.0,
+      "capex": null,
+      "fcf": null,
+      "issues": [
+        "capex_ambiguo:6.02.01",
+        "capex_nao_identificado"
+      ]
+    },
+    "fixture": "docs/evidencias/etapa10/coverage/fixtures/43470988000165_DFC_MI_con.csv",
+    "fixture_sha256": "a312092c723ef50c6e1b70adc2d0d66e3a49b416d854fcab5c03134019fbc2f3",
+    "source": {
+      "cnpj": "43470988000165",
+      "name": "EVEN CONSTRUTORA E INCORPORADORA S.A.",
+      "document_id": "155582",
+      "reference": "2025-12-31",
+      "version": "1",
+      "cvm": "020524",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155582&numVersao=1&numProtocolo=020524DFP311220250100155582-61&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "file": "docs/evidencias/etapa10/coverage/pdf/43470988000165_155582_v1.pdf",
+      "sha256": "749781cf355d74f742622a9ca0f0276f6c4d0d4834b300803b0d81919ded5ee6",
+      "bytes": 8388608,
+      "package_file": "docs/evidencias/etapa10/coverage/annual/dfp_43470988000165_155582_v1.zip",
+      "package_sha256": "cef652a05e9a758bf81ceb0df0e2d7395f23ee3c12babbb4448420886e9ee632",
+      "package_bytes": 9129220,
+      "xml_member": "020524DFP31-12-2025v1.xml",
+      "xml_sha256": "2b3d186d8d8039f674ecc4775e8585920ac7a3bb08c831bc70d022c9dd7035e9",
+      "xml_identity": {
+        "cnpj": "43470988000165",
+        "cvm": "020524",
+        "type_code": "4",
+        "version": "1",
+        "reference": "2025-12-31"
+      },
+      "package_crc_verified": true,
+      "pdf_header_versions": [
+        "1"
+      ],
+      "pdf_member": "155582_020524_15112026080214.pdf",
+      "page_count": 87,
+      "pages_file": "docs/evidencias/etapa10/coverage/pages/43470988000165_155582_v1.json",
+      "cashflow_candidates": [
+        4,
+        6,
+        8,
+        9,
+        13,
+        17,
+        19,
+        22,
+        23,
+        27,
+        31,
+        35,
+        39,
+        53,
+        72
+      ]
+    }
+  },
+  {
+    "cnpj": "12181987000177",
+    "name": "MELNICK DESENVOLVIMENTO IMOBILIÁRIO S.A.",
+    "before": {
+      "fco": -137586000.0,
+      "capex": 0.0,
+      "fcf": null,
+      "issues": [
+        "capex_ambiguo:6.02.02"
+      ]
+    },
+    "after": {
+      "fco": -137586000.0,
+      "capex": 0.0,
+      "fcf": null,
+      "issues": [
+        "capex_ambiguo:6.02.02"
+      ]
+    },
+    "fixture": "docs/evidencias/etapa10/coverage/fixtures/12181987000177_DFC_MI_con.csv",
+    "fixture_sha256": "1a03017e61f04d96be781c740200c44c4503c8f4551e1d1f30017484ab5325ea",
+    "source": {
+      "cnpj": "12181987000177",
+      "name": "MELNICK DESENVOLVIMENTO IMOBILIÁRIO S.A.",
+      "document_id": "155461",
+      "reference": "2025-12-31",
+      "version": "1",
+      "cvm": "025119",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155461&numVersao=1&numProtocolo=025119DFP311220250100155461-77&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "file": "docs/evidencias/etapa10/coverage/pdf/12181987000177_155461_v1.pdf",
+      "sha256": "a7ec7f0760a0d278f16a91d5f23cb929d03c5fb717fc1776c1fe91f4211c7827",
+      "bytes": 8388608,
+      "package_file": "docs/evidencias/etapa10/coverage/annual/dfp_12181987000177_155461_v1.zip",
+      "package_sha256": "33c500cfda2478648fefe9d6e7787782f73e71539e097b8252f3eec36f2789f8",
+      "package_bytes": 8446186,
+      "xml_member": "025119DFP31-12-2025v1.xml",
+      "xml_sha256": "b32a617b1c61f458efe7b9b25a74f07a7aa7fbbdb8a7455c9e3997f47d1a3c99",
+      "xml_identity": {
+        "cnpj": "12181987000177",
+        "cvm": "025119",
+        "type_code": "4",
+        "version": "1",
+        "reference": "2025-12-31"
+      },
+      "package_crc_verified": true,
+      "pdf_header_versions": [
+        "1"
+      ],
+      "pdf_member": "155461_025119_15112026080032.pdf",
+      "page_count": 100,
+      "pages_file": "docs/evidencias/etapa10/coverage/pages/12181987000177_155461_v1.json",
+      "cashflow_candidates": [
+        6,
+        8,
+        10,
+        15,
+        19,
+        21,
+        23,
+        28,
+        51,
+        56,
+        65,
+        67,
+        68,
+        71
+      ]
+    }
+  },
+  {
+    "cnpj": "53113791000122",
+    "name": "TOTVS S.A.",
+    "before": {
+      "fco": 1203183000.0,
+      "capex": 257628000.0,
+      "fcf": null,
+      "issues": [
+        "capex_ambiguo:6.02.09",
+        "capex_ambiguo:6.02.12"
+      ]
+    },
+    "after": {
+      "fco": 1203183000.0,
+      "capex": 257628000.0,
+      "fcf": null,
+      "issues": [
+        "capex_ambiguo:6.02.17"
+      ]
+    },
+    "fixture": "docs/evidencias/etapa10/coverage/fixtures/53113791000122_DFC_MI_con.csv",
+    "fixture_sha256": "4d17d2c783e06a6b1cc6a1440128a8b098eaeabc2ecc31baf1793efa55ba0d1e",
+    "source": {
+      "cnpj": "53113791000122",
+      "name": "TOTVS S.A.",
+      "document_id": "154722",
+      "reference": "2025-12-31",
+      "version": "1",
+      "cvm": "019992",
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=154722&numVersao=1&numProtocolo=019992DFP311220250100154722-61&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "file": "docs/evidencias/etapa10/coverage/pdf/53113791000122_154722_v1.pdf",
+      "sha256": "4b3d10616d487fd7d6ce80e50416ad9c3768d432147b219ab5d7a5a5a6728bce",
+      "bytes": 8388608,
+      "package_file": "docs/evidencias/etapa10/coverage/annual/dfp_53113791000122_154722_v1.zip",
+      "package_sha256": "b48efdd95c40978ffa551beb370bf6d21ad46b963420240a990127b17721a52b",
+      "package_bytes": 8338141,
+      "xml_member": "019992DFP31-12-2025v1.xml",
+      "xml_sha256": "4b4d0afb72ba9f621a2a90c475b37175e4f9c62df5ba843b1fecb9c2171f8f39",
+      "xml_identity": {
+        "cnpj": "53113791000122",
+        "cvm": "019992",
+        "type_code": "4",
+        "version": "1",
+        "reference": "2025-12-31"
+      },
+      "package_crc_verified": true,
+      "pdf_header_versions": [
+        "1"
+      ],
+      "pdf_member": "154722_019992_15112026075951.pdf",
+      "page_count": 132,
+      "pages_file": "docs/evidencias/etapa10/coverage/pages/53113791000122_154722_v1.json",
+      "cashflow_candidates": [
+        7,
+        10,
+        11,
+        15,
+        22,
+        25,
+        26,
+        30,
+        57,
+        75,
+        76,
+        81,
+        122
+      ]
+    }
+  }
+]

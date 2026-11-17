@@ -2,6 +2,37 @@
 from datetime import date
 
 
+def review_source_integrity(accounts, root):
+    """Verifica os bytes de fontes físicas explicitamente consumidas.
+
+    Um hash escrito em uma revisão não prova que o arquivo está disponível.
+    Revisões legadas apenas por URL continuam identificadas como tal.
+    """
+    import hashlib
+    import re
+    checks, cache = [], {}
+    for account in accounts:
+        review = account.get('review') or {}
+        name = review.get('source_file')
+        if not name:
+            continue
+        sha = review.get('source_sha256')
+        path = (root / name).resolve()
+        if not path.is_relative_to(root.resolve()):
+            state = 'outside_workspace'
+        elif not path.is_file():
+            state = 'missing'
+        elif not re.fullmatch('[0-9a-f]{64}', str(sha)):
+            state = 'invalid_hash'
+        else:
+            if path not in cache:
+                cache[path] = hashlib.sha256(path.read_bytes()).hexdigest()
+            state = 'verified' if cache[path] == sha else 'hash_mismatch'
+        checks.append({'account': account['code'], 'file': name, 'expected_sha256': sha,
+                       'state': state, 'actual_sha256': cache.get(path)})
+    return checks
+
+
 def review_matches(review, doc, statement):
     return (review.get('document_id')==doc['ID_DOC'] and review.get('cnpj')==doc['CNPJ_CIA'] and
             review.get('reference')==doc['DT_REFER'] and str(review.get('version'))==doc['VERSAO'] and review.get('statement')==statement)

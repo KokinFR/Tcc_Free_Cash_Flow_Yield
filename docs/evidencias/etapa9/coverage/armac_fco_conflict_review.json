@@ -1,0 +1,176 @@
+[
+  {
+    "cnpj": "00242184000104",
+    "reference": "2025-12-31",
+    "version": "1",
+    "document_id": "155869",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.04": {
+        "decision": "exclude",
+        "reason": "A assunção de caixa de 587 MIL corresponde exatamente ao caixa da Termov adquirido na combinação de negócios da nota 3.1, PDF físico49–50. A compra de participação de 23.838 MIL está separada. Não é aquisição operacional. As compras de frota de 551.462 MIL e as vendas de 335.901 MIL já integram o FCO consolidado declarado de 450.644 MIL em 6.01.02.16/18; não deduzir essas compras novamente como CAPEX em 6.02. A única aquisição operacional em 6.02 é intangível de 7 MIL. O valor formal deFCO450.644MIL não deve ser confundido com450.645MIL nas anuais completas complementares; a divergência está registrada separadamente em6.01 e impedeFCF.",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155869&numVersao=1&numProtocolo=026069DFP311220250100155869-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "source_sha256": "b4022a4d811f5fc47e2c3df944912d34580e6fbd3325fba6f04782fd798aaf45",
+        "source_pdf_sha256": "4134eba2b63dbec7213774c558f854c634c5d65129933df49445e7fca141f604",
+        "location": "DFP 155869 v1; PDF físico 23, 49, 50",
+        "description": "Assunção de caixa",
+        "raw_value": "587.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "positive",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+      },
+      "6.01": {
+        "decision": "ambiguous",
+        "documentary_conflict": true,
+        "reason": "O CSV e a DFC padronizada da DFP155869v1, físico22, declaram FCO450.644MIL. As demonstrações anuais completas2025 IPE1023259v1 físico29 e IPE1023264v2 físico30 declaram FCO450.645MIL na mesma coluna Consolidado2025, emMIL. A diferença de1MIL está documentada em duas versões e não é só erro textual de justificativa ou do release. Preservar FCO450.644MIL bruto e CAPEXde7MIL; não substituir pelo valor complementar nem liberarFCF até conciliação/retificação do emissor. A revisão de natureza do recebimento587MIL daTermov é válida por conta, mas não sana a divergência doFCO.",
+        "description": "Caixa Líquido Atividades Operacionais",
+        "raw_value": "450644.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155869&numVersao=1&numProtocolo=026069DFP311220250100155869-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "source_file": "docs/evidencias/etapa9/coverage/pdf/00242184000104_155869_v1.pdf",
+        "source_sha256": "4134eba2b63dbec7213774c558f854c634c5d65129933df49445e7fca141f604",
+        "location": "DFP155869v1, PDF físico22; FCO6.01, Consolidado,01/01/2025–31/12/2025, ReaisMIL",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Qualquer mudança de documento/versão/período/coluna, valor, escala/moeda, ou conciliação formal das fontes; e validade.",
+        "counterevidence": [
+          {
+            "cnpj": "00242184000104",
+            "reference": "2025-12-31",
+            "period_start": "2025-01-01",
+            "period_end": "2025-12-31",
+            "scope": "consolidated",
+            "raw_value": "450645",
+            "scale": "MIL",
+            "currency": "REAL",
+            "file": "docs/evidencias/etapa9/coverage/supplementary/00242184000104_1023259_v1_0fad3088f26d.pdf",
+            "sha256": "0fad3088f26d2d074209603530ae375b6d72d65e319410ec2b660eaa98cb11b0",
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1498553&numSequencia=1023259&numVersao=1",
+            "location": "Anual completa CVM IPE1023259 v1; PDF físico29; DFC coluna Consolidado2025",
+            "source_ipe": {
+              "CNPJ_Companhia": "00.242.184/0001-04",
+              "Nome_Companhia": "ARMAC LOCAÇÃO, LOGÍSTICA E SERVIÇOS S.A.",
+              "Codigo_CVM": "26069",
+              "Data_Referencia": "2025-12-31",
+              "Categoria": "Dados Econômico-Financeiros",
+              "Tipo": "Demonstrações Financeiras Anuais Completas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-03-31",
+              "Tipo_Apresentacao": "AP - Apresentação",
+              "Protocolo_Entrega": "026069IPE311220250113265693-39",
+              "Versao": "1",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1498553&numSequencia=1023259&numVersao=1"
+            }
+          },
+          {
+            "cnpj": "00242184000104",
+            "reference": "2025-12-31",
+            "period_start": "2025-01-01",
+            "period_end": "2025-12-31",
+            "scope": "consolidated",
+            "raw_value": "450645",
+            "scale": "MIL",
+            "currency": "REAL",
+            "file": "docs/evidencias/etapa9/coverage/supplementary/00242184000104_1023264_v2_6474b6f2a7a4.pdf",
+            "sha256": "6474b6f2a7a440bfa6898d4d220afc0885ba4866f87504701f61ede92cd6721e",
+            "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1498558&numSequencia=1023264&numVersao=2",
+            "location": "Anual completa CVM IPE1023264 v2; PDF físico30; DFC coluna Consolidado2025",
+            "source_ipe": {
+              "CNPJ_Companhia": "00.242.184/0001-04",
+              "Nome_Companhia": "ARMAC LOCAÇÃO, LOGÍSTICA E SERVIÇOS S.A.",
+              "Codigo_CVM": "26069",
+              "Data_Referencia": "2025-12-31",
+              "Categoria": "Dados Econômico-Financeiros",
+              "Tipo": "Demonstrações Financeiras Anuais Completas",
+              "Especie": "",
+              "Assunto": "",
+              "Data_Entrega": "2026-03-31",
+              "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+              "Protocolo_Entrega": "026069IPE311220250226452476-34",
+              "Versao": "2",
+              "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1498558&numSequencia=1023264&numVersao=2"
+            }
+          }
+        ]
+      }
+    },
+    "supporting_sources": [
+      {
+        "kind": "selected_annual_cvm_native_package",
+        "file": "docs/evidencias/etapa9/coverage/annual/dfp_00242184000104_155869_v1.zip",
+        "sha256": "b4022a4d811f5fc47e2c3df944912d34580e6fbd3325fba6f04782fd798aaf45",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155869&numVersao=1&numProtocolo=026069DFP311220250100155869-79&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "pdf_file": "docs/evidencias/etapa9/coverage/pdf/00242184000104_155869_v1.pdf",
+        "pdf_sha256": "4134eba2b63dbec7213774c558f854c634c5d65129933df49445e7fca141f604",
+        "pages": [
+          23,
+          49,
+          50
+        ],
+        "reference": "2025-12-31",
+        "version": "1",
+        "scope": "DFC_MI_con"
+      },
+      {
+        "kind": "complete_annual_cvm_fco_counterevidence",
+        "file": "docs/evidencias/etapa9/coverage/supplementary/00242184000104_1023259_v1_0fad3088f26d.pdf",
+        "sha256": "0fad3088f26d2d074209603530ae375b6d72d65e319410ec2b660eaa98cb11b0",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1498553&numSequencia=1023259&numVersao=1",
+        "pages": [
+          29
+        ],
+        "reference": "2025-12-31",
+        "version": "1",
+        "scope": "consolidated",
+        "source_ipe": {
+          "CNPJ_Companhia": "00.242.184/0001-04",
+          "Nome_Companhia": "ARMAC LOCAÇÃO, LOGÍSTICA E SERVIÇOS S.A.",
+          "Codigo_CVM": "26069",
+          "Data_Referencia": "2025-12-31",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Anuais Completas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-03-31",
+          "Tipo_Apresentacao": "AP - Apresentação",
+          "Protocolo_Entrega": "026069IPE311220250113265693-39",
+          "Versao": "1",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1498553&numSequencia=1023259&numVersao=1"
+        }
+      },
+      {
+        "kind": "complete_annual_cvm_fco_counterevidence",
+        "file": "docs/evidencias/etapa9/coverage/supplementary/00242184000104_1023264_v2_6474b6f2a7a4.pdf",
+        "sha256": "6474b6f2a7a440bfa6898d4d220afc0885ba4866f87504701f61ede92cd6721e",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1498558&numSequencia=1023264&numVersao=2",
+        "pages": [
+          30
+        ],
+        "reference": "2025-12-31",
+        "version": "2",
+        "scope": "consolidated",
+        "source_ipe": {
+          "CNPJ_Companhia": "00.242.184/0001-04",
+          "Nome_Companhia": "ARMAC LOCAÇÃO, LOGÍSTICA E SERVIÇOS S.A.",
+          "Codigo_CVM": "26069",
+          "Data_Referencia": "2025-12-31",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Tipo": "Demonstrações Financeiras Anuais Completas",
+          "Especie": "",
+          "Assunto": "",
+          "Data_Entrega": "2026-03-31",
+          "Tipo_Apresentacao": "RE - Reapresentação Espontânea",
+          "Protocolo_Entrega": "026069IPE311220250226452476-34",
+          "Versao": "2",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1498558&numSequencia=1023264&numVersao=2"
+        }
+      }
+    ],
+    "scope": "Decisão de rubricas específicas do documento anual selecionado; sem alteração de FCO bruto, sem mudança de identidade/capital/preços/eventos."
+  }
+]

@@ -1,0 +1,88 @@
+{
+  "cnpj": "92781335000102",
+  "name": "TAURUS ARMAS S.A.",
+  "annual_document": {
+    "CNPJ_CIA": "92781335000102",
+    "DT_REFER": "2025-12-31",
+    "VERSAO": "1",
+    "DENOM_CIA": "TAURUS ARMAS S.A.",
+    "CD_CVM": "006173",
+    "CATEG_DOC": "DFP",
+    "ID_DOC": "155647",
+    "DT_RECEB": "2026-03-24",
+    "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155647",
+    "archive": "dfp_cia_aberta_2025.zip",
+    "selection_issues": [],
+    "cvm_codes_observed": [
+      "006173"
+    ],
+    "exercise": "2025",
+    "older_reference_restatement": false
+  },
+  "collected_at": "2026-11-15T11:02:21.479787+00:00",
+  "attempts": [
+    {
+      "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155647&numVersao=1&numProtocolo=006173DFP311220250100155647-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+      "collected_at": "2026-11-15T11:02:21.907653+00:00",
+      "error": "[WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto"
+    },
+    {
+      "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155647",
+      "collected_at": "2026-11-15T11:02:40.909256+00:00",
+      "status": 200,
+      "bytes": 7674551,
+      "sha256": "761f41ab3bd059a3bc29bc924bcc98e025103ffe26089c525184b31625925af3",
+      "file": "docs/evidencias/etapa10/coverage/annual/raw_92781335000102_155647_attempt2_761f41ab3bd0.bin"
+    }
+  ],
+  "expected": {
+    "cnpj": "92781335000102",
+    "cvm": "006173",
+    "document_id": "155647",
+    "type": "DFP",
+    "reference": "2025-12-31",
+    "version": "1"
+  },
+  "numerator_changed": false,
+  "index": {
+    "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListStructuredReports/eyJjb2RlQ1ZNIjoiNjE3MyIsImxhbmd1YWdlIjoicHQtYnIiLCJzdGF0dXMiOnRydWUsInllYXIiOiIyMDI2IiwidHlwZVJlcG9ydCI6IjQifQ==",
+    "status": 200,
+    "file": "docs/evidencias/etapa10/coverage/annual/index_92781335000102_2026.json",
+    "sha256": "d75f75b57a46260537d3d1fc383c28071bc443a62c21e53507f89a6489b2c6fe"
+  },
+  "index_filing": {
+    "company": {
+      "codeCVM": "006173",
+      "companyName": "TAURUS ARMAS S.A.",
+      "tradingName": "TAURUS ARMAS"
+    },
+    "dateReference": "31/12/2025",
+    "delivery": "Apresentação",
+    "deliveryDate": "24/03/2026 20:52:56",
+    "status": "Ativo",
+    "category": "DFP-Demonstrações Financeiras Padronizadas",
+    "type": "",
+    "kind": "",
+    "version": "1",
+    "subject": null,
+    "dateCancel": "",
+    "publishLocations": [],
+    "urlSearch": "https://www.rad.cvm.gov.br/ENETWEB/frmNBC.aspx?NSD=155647",
+    "urlDownload": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155647&numVersao=1&numProtocolo=006173DFP311220250100155647-72&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+    "deliveryDateTime": "2026-03-24T20:52:56",
+    "dateTimeReference": "2025-12-31T00:00:00",
+    "tradingName": "TAURUS ARMAS S.A."
+  },
+  "members": [
+    "006173DFP31-12-2025v1.xml",
+    "155647_006173_15112026080307.pdf",
+    "DadosDocumento.xlsx",
+    "FormularioCadastral.xml",
+    "FormularioDemonstracaoFinanceiraDFP.xml"
+  ],
+  "status": "package_obtained",
+  "path": "docs/evidencias/etapa10/coverage/annual/dfp_92781335000102_155647_v1.zip",
+  "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155647",
+  "sha256": "761f41ab3bd059a3bc29bc924bcc98e025103ffe26089c525184b31625925af3",
+  "bytes": 7674551
+}

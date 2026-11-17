@@ -1,0 +1,618 @@
+[
+  {
+    "nodeid": "tests.test_accounting10.EntityCashAggregateTests::test_real_selected_annual_aggregate_is_an_explicit_blocker",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\classifier\\\\totvs_selected_annual_dfc.csv'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\classifier\\\\totvs_selected_annual_dfc.csv'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\classifier\\\\totvs_selected_annual_dfc.csv'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\classifier\\\\totvs_selected_annual_dfc.csv'"
+    }
+  },
+  {
+    "nodeid": "tests.test_accounting8.DocumentedShoppingCenterCashflowTests::test_selected_annual_cash_payment_is_bound_to_document_and_values",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa8\\\\accounting\\\\allos_annual_dfc.csv'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa8\\\\accounting\\\\allos_annual_dfc.csv'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa8\\\\accounting\\\\allos_annual_dfc.csv'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa8\\\\accounting\\\\allos_annual_dfc.csv'"
+    }
+  },
+  {
+    "nodeid": "tests.test_accounting9.AdditionalPrimaryReferenceTests::test_sao_martinho_annual_reference_with_documented_crop_and_contract_split",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\accounting\\\\annual_inputs\\\\51466860000156_157941_DFC_MI_con.csv'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\accounting\\\\annual_inputs\\\\51466860000156_157941_DFC_MI_con.csv'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\accounting\\\\annual_inputs\\\\51466860000156_157941_DFC_MI_con.csv'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\accounting\\\\annual_inputs\\\\51466860000156_157941_DFC_MI_con.csv'"
+    }
+  },
+  {
+    "nodeid": "tests.test_accounting9.AdditionalPrimaryReferenceTests::test_unifique_direct_customer_portfolios_are_separate_from_shares_and_interest",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\coverage\\\\unifique_component_review.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\coverage\\\\unifique_component_review.json'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\coverage\\\\unifique_component_review.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\coverage\\\\unifique_component_review.json'"
+    }
+  },
+  {
+    "nodeid": "tests.test_accounting9.DocumentedComponentTests::test_all_excluded_components_do_not_infer_zero_global_capex",
+    "preexisting_proven": true,
+    "before": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'"
+    },
+    "after_integration": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'"
+    }
+  },
+  {
+    "nodeid": "tests.test_accounting9.DocumentedComponentTests::test_documented_gross_components_of_zero_net_are_not_labelled_no_impact",
+    "preexisting_proven": true,
+    "before": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'"
+    },
+    "after_integration": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'"
+    }
+  },
+  {
+    "nodeid": "tests.test_accounting9.DocumentedComponentTests::test_incomplete_or_inconsistent_component_evidence_stays_pending",
+    "preexisting_proven": true,
+    "before": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'"
+    },
+    "after_integration": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'"
+    }
+  },
+  {
+    "nodeid": "tests.test_accounting9.DocumentedComponentTests::test_native_descendants_cannot_double_count_a_documentary_opening",
+    "preexisting_proven": true,
+    "before": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'"
+    },
+    "after_integration": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'"
+    }
+  },
+  {
+    "nodeid": "tests.test_accounting9.DocumentedComponentTests::test_other_document_or_statement_cannot_reuse_the_opening",
+    "preexisting_proven": true,
+    "before": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'"
+    },
+    "after_integration": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'"
+    }
+  },
+  {
+    "nodeid": "tests.test_accounting9.DocumentedComponentTests::test_other_row_value_unit_period_version_or_company_is_rejected",
+    "preexisting_proven": true,
+    "before": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'"
+    },
+    "after_integration": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'"
+    }
+  },
+  {
+    "nodeid": "tests.test_accounting9.DocumentedComponentTests::test_real_annual_document_opening_reconciles_and_reverses_wrong_positive_fcf",
+    "preexisting_proven": true,
+    "before": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'"
+    },
+    "after_integration": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'"
+    }
+  },
+  {
+    "nodeid": "tests.test_accounting9.DocumentedComponentTests::test_zero_net_component_child_cannot_be_hidden_under_included_parent",
+    "preexisting_proven": true,
+    "before": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'"
+    },
+    "after_integration": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'"
+    }
+  },
+  {
+    "nodeid": "tests.test_accounting9.DocumentedComponentTests::test_zero_net_component_receives_global_sign_block_and_is_not_observation",
+    "preexisting_proven": true,
+    "before": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'"
+    },
+    "after_integration": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'"
+    }
+  },
+  {
+    "nodeid": "tests.test_accounting9.LeaseMixedRegressionTests::test_real_selected_dfc_cannot_publish_fcf_without_mixed_opening",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\smartfit\\\\selected_annual_dfc.csv'"
+    }
+  },
+  {
+    "nodeid": "tests.test_activity_sources11.ActivitySourceParsingTests::test_real_official_2w_fixture_matches_both_primary_sources",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa11\\\\activity\\\\registry_source.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa11\\\\activity\\\\registry_source.json'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa11\\\\activity\\\\registry_source.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa11\\\\activity\\\\registry_source.json'"
+    }
+  },
+  {
+    "nodeid": "tests.test_capital8.AnnualPrimaryCapitalTests::test_default_extractor_finds_the_composition_after_issuer_cover_and_summary",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "ModuleNotFoundError: No module named 'pypdfium2'",
+      "traceback": "E   ModuleNotFoundError: No module named 'pypdfium2'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "ModuleNotFoundError: No module named 'pypdfium2'",
+      "traceback": "E   ModuleNotFoundError: No module named 'pypdfium2'"
+    }
+  },
+  {
+    "nodeid": "tests.test_capital9_xml.LegacyCapitalTests::test_real_cosans_use_the_original_preserved_package_and_pdf_page",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\coverage\\\\cosan_historical\\\\validated_manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa9\\\\coverage\\\\cosan_historical\\\\validated_manifest.json'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\coverage\\\\cosan_historical\\\\validated_manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa9\\\\coverage\\\\cosan_historical\\\\validated_manifest.json'"
+    }
+  },
+  {
+    "nodeid": "tests.test_capital_positions7.RealDocumentCapitalTests::test_annual_conflict_does_not_invalidate_a_later_independent_point",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "TypeError: 'NoneType' object is not subscriptable",
+      "traceback": "E   TypeError: 'NoneType' object is not subscriptable"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "TypeError: 'NoneType' object is not subscriptable",
+      "traceback": "E   TypeError: 'NoneType' object is not subscriptable"
+    }
+  },
+  {
+    "nodeid": "tests.test_capital_positions7.RealDocumentCapitalTests::test_b3_one_share_conflict_is_preserved_and_monthly_does_not_supply_issued",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "TypeError: 'NoneType' object is not subscriptable",
+      "traceback": "E   TypeError: 'NoneType' object is not subscriptable"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "TypeError: 'NoneType' object is not subscriptable",
+      "traceback": "E   TypeError: 'NoneType' object is not subscriptable"
+    }
+  },
+  {
+    "nodeid": "tests.test_capital_positions7.RealDocumentCapitalTests::test_tegma_source_corrects_quantity_columns_without_authorizing_events",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "TypeError: 'NoneType' object is not subscriptable",
+      "traceback": "E   TypeError: 'NoneType' object is not subscriptable"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "TypeError: 'NoneType' object is not subscriptable",
+      "traceback": "E   TypeError: 'NoneType' object is not subscriptable"
+    }
+  },
+  {
+    "nodeid": "tests.test_documentary10.DocumentaryStage10RegressionTests::test_cm_hospitalar_version_two_and_real_company_binding_never_fall_back",
+    "preexisting_proven": true,
+    "before": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\coverage\\\\documented_account_reviews_v5.json'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\coverage\\\\documented_account_reviews_v5.json'"
+    },
+    "after_integration": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\coverage\\\\documented_account_reviews_v5.json'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\coverage\\\\documented_account_reviews_v5.json'"
+    }
+  },
+  {
+    "nodeid": "tests.test_documentary10.DocumentaryStage10RegressionTests::test_each_real_frame_and_own_review_share_identity_period_scale_and_scope",
+    "preexisting_proven": true,
+    "before": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\coverage\\\\documented_account_reviews_v5.json'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\coverage\\\\documented_account_reviews_v5.json'"
+    },
+    "after_integration": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\coverage\\\\documented_account_reviews_v5.json'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\coverage\\\\documented_account_reviews_v5.json'"
+    }
+  },
+  {
+    "nodeid": "tests.test_documentary10.DocumentaryStage10RegressionTests::test_expected_numbers_and_proposal_bytes_are_bound_to_independent_audits",
+    "preexisting_proven": true,
+    "before": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\coverage\\\\documented_account_reviews_v5.json'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\coverage\\\\documented_account_reviews_v5.json'"
+    },
+    "after_integration": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\coverage\\\\documented_account_reviews_v5.json'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\coverage\\\\documented_account_reviews_v5.json'"
+    }
+  },
+  {
+    "nodeid": "tests.test_documentary10.DocumentaryStage10RegressionTests::test_nine_own_documentary_replays_preserve_audited_fco_capex_and_fcf",
+    "preexisting_proven": true,
+    "before": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\coverage\\\\documented_account_reviews_v5.json'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\coverage\\\\documented_account_reviews_v5.json'"
+    },
+    "after_integration": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\coverage\\\\documented_account_reviews_v5.json'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\coverage\\\\documented_account_reviews_v5.json'"
+    }
+  },
+  {
+    "nodeid": "tests.test_documentary10.DocumentaryStage10RegressionTests::test_three_counterevidence_reviews_keep_fcf_null_and_original_mixed_values",
+    "preexisting_proven": true,
+    "before": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\coverage\\\\documented_account_reviews_v5.json'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\coverage\\\\documented_account_reviews_v5.json'"
+    },
+    "after_integration": {
+      "type": "error",
+      "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\coverage\\\\documented_account_reviews_v5.json'\"",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\coverage\\\\documented_account_reviews_v5.json'"
+    }
+  },
+  {
+    "nodeid": "tests.test_monthly10.MonthlyOwnScopeTests::test_conflicting_own_forms_in_same_document_do_not_get_precedence",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    }
+  },
+  {
+    "nodeid": "tests.test_monthly10.MonthlyOwnScopeTests::test_consolidated_or_subsidiary_holder_is_not_issuer_treasury",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    }
+  },
+  {
+    "nodeid": "tests.test_monthly10.MonthlyOwnScopeTests::test_continuation_pages_keep_holders_separate_without_repeated_header",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    }
+  },
+  {
+    "nodeid": "tests.test_monthly10.MonthlyOwnScopeTests::test_invalid_grouping_is_not_repaired_or_rounded",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    }
+  },
+  {
+    "nodeid": "tests.test_monthly10.MonthlyOwnScopeTests::test_missing_count_remains_missing",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    }
+  },
+  {
+    "nodeid": "tests.test_monthly10.MonthlyOwnScopeTests::test_own_on_and_pn_are_not_added_to_subsidiary_holdings",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    }
+  },
+  {
+    "nodeid": "tests.test_monthly10.MonthlyOwnScopeTests::test_real_issuer_zero_is_explicit_and_confined_to_october",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    }
+  },
+  {
+    "nodeid": "tests.test_monthly10.MonthlyOwnScopeTests::test_real_operations_and_changed_balance_are_not_invariance",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    }
+  },
+  {
+    "nodeid": "tests.test_monthly10.MonthlyOwnScopeTests::test_same_endpoints_do_not_override_conflicting_operation_declarations",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    }
+  },
+  {
+    "nodeid": "tests.test_monthly10.MonthlyOwnScopeTests::test_same_endpoints_without_explicit_no_operations_is_not_proof",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    }
+  },
+  {
+    "nodeid": "tests.test_monthly10.MonthlyOwnScopeTests::test_submission_date_does_not_become_position_date",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    }
+  },
+  {
+    "nodeid": "tests.test_monthly10.MonthlyOwnScopeTests::test_wrong_month_or_issuer_name_does_not_match",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa10\\\\latest\\\\fixtures\\\\manifest.json'"
+    }
+  },
+  {
+    "nodeid": "tests.test_stage2_batch.BatchAndReviewsTests::test_official_fca_multiple_issuers_no_suffix_inference",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa2\\\\cvm_fca2025.zip'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa2\\\\cvm_fca2025.zip'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa2\\\\cvm_fca2025.zip'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa2\\\\cvm_fca2025.zip'"
+    }
+  },
+  {
+    "nodeid": "tests.test_stage2_batch.ProviderContractTests::test_batch_real_recorded_raw_prices",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "TypeError: argument of type 'NoneType' is not a container or iterable",
+      "traceback": "E   TypeError: argument of type 'NoneType' is not a container or iterable"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "TypeError: argument of type 'NoneType' is not a container or iterable",
+      "traceback": "E   TypeError: argument of type 'NoneType' is not a container or iterable"
+    }
+  },
+  {
+    "nodeid": "tests.test_stage4_market.MarketStage4Tests::test_real_revee_overlapping_records_are_one_class_not_two",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "TypeError: 'NoneType' object is not subscriptable",
+      "traceback": "E   TypeError: 'NoneType' object is not subscriptable"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "TypeError: 'NoneType' object is not subscriptable",
+      "traceback": "E   TypeError: 'NoneType' object is not subscriptable"
+    }
+  },
+  {
+    "nodeid": "tests.test_stage6_account_review.RestrictedReceiptReviewTests::test_sao_martinho_return_of_capital_is_excluded_but_other_gaps_remain",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "TypeError: 'NoneType' object is not subscriptable",
+      "traceback": "E   TypeError: 'NoneType' object is not subscriptable"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "TypeError: 'NoneType' object is not subscriptable",
+      "traceback": "E   TypeError: 'NoneType' object is not subscriptable"
+    }
+  },
+  {
+    "nodeid": "tests.test_stage6_capital.NativeCapitalTests::test_real_issuer_pdf_fallback_and_native_eztec_scale_conflict",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa6\\\\latest\\\\issuer\\\\azzas_itr_3t26.pdf'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa6\\\\latest\\\\issuer\\\\azzas_itr_3t26.pdf'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa6\\\\latest\\\\issuer\\\\azzas_itr_3t26.pdf'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa6\\\\latest\\\\issuer\\\\azzas_itr_3t26.pdf'"
+    }
+  },
+  {
+    "nodeid": "tests.test_stage6_capital.NativeCapitalTests::test_real_weg_native_position_has_independent_identity_and_provenance",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa6\\\\latest\\\\native\\\\itr_84429695000111_161774_v1.zip'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\.audit\\\\preintegration\\\\docs\\\\evidencias\\\\etapa6\\\\latest\\\\native\\\\itr_84429695000111_161774_v1.zip'"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa6\\\\latest\\\\native\\\\itr_84429695000111_161774_v1.zip'",
+      "traceback": "E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\KokinFR\\\\Desktop\\\\Faculdade\\\\Faculdade\\\\Rene\\\\TCC 2\\\\docs\\\\evidencias\\\\etapa6\\\\latest\\\\native\\\\itr_84429695000111_161774_v1.zip'"
+    }
+  },
+  {
+    "nodeid": "tests.test_stage6_dates.SessionDateTests::test_real_telebras_bank_position_is_used_at_the_same_quote_date",
+    "preexisting_proven": true,
+    "before": {
+      "type": "failure",
+      "message": "TypeError: 'NoneType' object is not subscriptable",
+      "traceback": "E   TypeError: 'NoneType' object is not subscriptable"
+    },
+    "after_integration": {
+      "type": "failure",
+      "message": "TypeError: 'NoneType' object is not subscriptable",
+      "traceback": "E   TypeError: 'NoneType' object is not subscriptable"
+    }
+  }
+]

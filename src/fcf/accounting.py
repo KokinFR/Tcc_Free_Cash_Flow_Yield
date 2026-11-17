@@ -10,7 +10,7 @@ from .reviews import validate_account_review
 
 _NET_CAPEX_REASON = "Aquisições e alienações líquidas não separam desembolso bruto"
 _OPERATING_TERMS=("IMOBILIZ", "INTANGIV", "ATIVOS OPERACIONAIS", "DIREITO EXPLORATORIO", "SOFTWARE", "ATIVOS FIXOS", "ATIVO FIXO", "INFRAESTRUTURA EM CONSTRUCAO")
-_ACQUISITION_TERMS=("AQUIS", "ADICO", "ADICA", "COMPRA", "PAGAMENTO")
+_ACQUISITION_TERMS=("AQUIS", "ADICO", "ADICA", "ACRESCIMO", "COMPRA", "PAGAMENTO")
 
 
 def account_audit(account: dict, issues: list[str]) -> dict:
@@ -83,7 +83,7 @@ def classify(description: str) -> tuple[str, str]:
     operating = any(w in d for w in _OPERATING_TERMS)
     disposal = any(w in d for w in ("VENDA", "ALIENAC", "BAIXA", "DESINVEST", "RECEBIMENTO"))
     acquisition = any(w in d for w in _ACQUISITION_TERMS) or ("INVESTIMENTO" in d and not disposal) or (operating and 'APLICAC' in d)
-    if operating and acquisition and (disposal or "LIQUID" in d):
+    if operating and acquisition and (disposal or "LIQUID" in d or "REDUCA" in d):
         return "ambiguous", _NET_CAPEX_REASON
     generic_investment_mix=operating and acquisition and bool(re.search(
         r'\bINVESTIMENTOS?\s*[,;]|(?:,| E | / )\s*(?:OUTROS? )?INVESTIMENTOS?\b',d))
@@ -120,7 +120,13 @@ def classify(description: str) -> tuple[str, str]:
                                'AQUISICOES DE CONTROLAD', 'AQUISICAO DE COLIGAD',
                                'AQUISICOES DE EMPRES', 'AQUISICAO DE NEGOC',
                                'AQUISICOES DE NEGOC', 'AQUISICAO DE INVESTID',
-                               'AQUISICOES DE INVESTID')))
+                               'AQUISICOES DE INVESTID', 'AQUISICAO DE SUBSIDIAR',
+                               'AQUISICOES DE SUBSIDIAR')))
+    # CPC03,39/42: caixa que acompanha aquisição/alienação de subsidiária
+    # integra a operação societária, não compra de ativo operacional.
+    if (not operating and re.fullmatch(
+            r'CAIXA E EQUIVALENTES DE CAIXA DE SUBSIDIARIAS? (?:ADQUIRIDA|ALIENADA|INCORPORADA)S?', d)):
+        return 'exclude', 'Caixa de operação societária, distinto do CAPEX operacional (CPC03,39/42)'
     # O caixa agregado de uma entidade pode conter aquisições operacionais.
     # "Participações", "controladas" e "coligadas" podem ser nomes/escopo;
     # não comprovam, sozinhos, investimento societário ou fluxo financeiro.

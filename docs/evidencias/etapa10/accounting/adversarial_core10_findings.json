@@ -1,0 +1,35 @@
+{
+  "monthly_conflicting_duplicate_own_forms": {
+    "expected": "Conflicting own-holder same-month forms must not both support invariance",
+    "forms": [
+      {
+        "closing": {
+          "ON": 0
+        },
+        "issues": [],
+        "supported": true,
+        "covers_october": true
+      },
+      {
+        "closing": {
+          "ON": 10
+        },
+        "issues": [],
+        "supported": true,
+        "covers_october": true
+      }
+    ]
+  },
+  "accounting_entity_name_is_not_nature": [
+    {
+      "description": "Caixa utilizado pela Investimentos Imobilizados S.A.",
+      "actual": "include",
+      "expected": "ambiguous"
+    },
+    {
+      "description": "Caixa proveniente do recebimento da RJ Participa??es e Dimensa",
+      "actual": "exclude",
+      "expected": "ambiguous"
+    }
+  ]
+}

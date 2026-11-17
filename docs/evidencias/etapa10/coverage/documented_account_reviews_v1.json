@@ -1,0 +1,142 @@
+[
+  {
+    "cnpj": "15141799000103",
+    "reference": "2025-12-31",
+    "version": "1",
+    "document_id": "155153",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.02": {
+        "decision": "include",
+        "reason": "A DFC consolidada anual apresenta desembolso de 68.265 MIL em Ativo Biológico. A nota 18 identifica esse mesmo valor como Plantios e manutenção das florestas destinadas ao biorredutor usado na produção de ferroligas. A nota 6.4, físico 61, informa ciclo aproximado de sete anos; o BPA consolidado, físico 16, classifica as florestas no não circulante. Inclui-se a formação de outro ativo operacional de longo prazo; não se denomina a floresta planta portadora e não se estende a compra de produto biológico circulante ou estoque. A nota 6.3 separa madeira já colhida transferida a estoque, e a nota 37 discrimina transações sem caixa. Exaustão 78.397 MIL, variação de valor justo 143.401 MIL e baixas 76 MIL estão separados e não são adicionados ao caixa. Usar uma vez 68.265 MIL da DFC, junto ao imobilizado 231.851 MIL; não substituir o desembolso pela variação patrimonial nem pelo valor justo.",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155153&numVersao=1&numProtocolo=003069DFP311220250100155153-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "source_sha256": "93191fcbaa49fd89865583c0d87f95d9124d253d5191e6c54b29a386068482ea",
+        "source_pdf_sha256": "cdb4d888c88b65d75aa2c67f6af57ca5f67f27a358e6e92e85f2311344c73e30",
+        "location": "DFP 155153 v1; PDF físico 16, 23, 24, 61, 73, 86, 106",
+        "description": "Ativo Biológico",
+        "raw_value": "-68265.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "negative",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+      }
+    },
+    "supporting_sources": [
+      {
+        "kind": "selected_annual_cvm_native_package",
+        "file": "docs/evidencias/etapa10/coverage/annual/dfp_15141799000103_155153_v1.zip",
+        "sha256": "93191fcbaa49fd89865583c0d87f95d9124d253d5191e6c54b29a386068482ea",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155153&numVersao=1&numProtocolo=003069DFP311220250100155153-75&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "pdf_file": "docs/evidencias/etapa10/coverage/pdf/15141799000103_155153_v1.pdf",
+        "pdf_sha256": "cdb4d888c88b65d75aa2c67f6af57ca5f67f27a358e6e92e85f2311344c73e30",
+        "pages": [
+          16,
+          23,
+          24,
+          61,
+          73,
+          86,
+          106
+        ],
+        "reference": "2025-12-31",
+        "version": "1",
+        "scope": "DFC_MI_con"
+      }
+    ],
+    "scope": "Decisão de rubricas específicas do documento anual selecionado; sem alteração de FCO bruto, sem mudança de identidade/capital/preços/eventos."
+  },
+  {
+    "cnpj": "61374161000130",
+    "reference": "2025-12-31",
+    "version": "1",
+    "document_id": "155939",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.02": {
+        "decision": "exclude",
+        "reason": "A DFC consolidada declara 8.291 MIL em Aquisição Investimentos Permanentes, em linha separada da compra de imobilizados 12.874 MIL. A política 2.6 define investimentos como participações societárias avaliadas por equivalência; a nota 7 enumera as participações em investidas, enquanto a nota 8 apresenta o imobilizado separadamente. A fonte comprova o escopo societário desta rubrica; não converter a aquisição permanente em CAPEX de máquinas pelo nome investimento nem usar a diferença dos saldos de participações como caixa.",
+        "source": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155939&numVersao=1&numProtocolo=001562DFP311220250100155939-70&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "source_sha256": "cdd7e3dc9e36b00831e7e48bb5b05b526e690f13c9965aa97ccde403275f5efe",
+        "source_pdf_sha256": "54cc398e4ba796dfddf4af0a5078fb5a2924be5aac7bd4865a9fe99410cc4590",
+        "location": "DFP 155939 v1; PDF físico 23, 66, 71",
+        "description": "Aquisição Investimentos Permanentes",
+        "raw_value": "-8291.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "negative",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+      }
+    },
+    "supporting_sources": [
+      {
+        "kind": "selected_annual_cvm_native_package",
+        "file": "docs/evidencias/etapa10/coverage/annual/dfp_61374161000130_155939_v1.zip",
+        "sha256": "cdd7e3dc9e36b00831e7e48bb5b05b526e690f13c9965aa97ccde403275f5efe",
+        "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&numSequencia=155939&numVersao=1&numProtocolo=001562DFP311220250100155939-70&descTipo=Demonstrações Financeiras Padronizadas&CodigoInstituicao=1",
+        "pdf_file": "docs/evidencias/etapa10/coverage/pdf/61374161000130_155939_v1.pdf",
+        "pdf_sha256": "54cc398e4ba796dfddf4af0a5078fb5a2924be5aac7bd4865a9fe99410cc4590",
+        "pages": [
+          23,
+          66,
+          71
+        ],
+        "reference": "2025-12-31",
+        "version": "1",
+        "scope": "DFC_MI_con"
+      }
+    ],
+    "scope": "Decisão de rubricas específicas do documento anual selecionado; sem alteração de FCO bruto, sem mudança de identidade/capital/preços/eventos."
+  },
+  {
+    "cnpj": "12420164000157",
+    "reference": "2025-12-31",
+    "version": "2",
+    "document_id": "155992",
+    "statement": "DFC_MI_con",
+    "accounts": {
+      "6.02.01": {
+        "decision": "exclude",
+        "reason": "A DFC consolidada anual declara aquisição de investimentos líquida de caixa 14.209 MIL, separada dos desembolsos 45.494 MIL de imobilizado e 105.823 MIL de intangível. A nota 12 define investimentos como participações societárias em controladas/coligadas e apresenta sua composição; a nota 14(b) identifica goodwill como contraprestação de aquisição de negócios. A revisão se restringe à natureza societária de 6.02.01, sem confundir o preço líquido de participações com compras de ativos operacionais, sem tomar aquisições patrimoniais/mais-valias sem caixa como CAPEX e sem alterar o FCO bruto.",
+        "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155992",
+        "source_sha256": "12dc8ee6cfb43a69946c057e7244c05b3f75304a3337c779b34aa6f4df59ed27",
+        "source_pdf_sha256": "4eaf30eabbb3e35a09470f80d96ce77026c0e8d21c1fd7816de10e311e3fa106",
+        "location": "DFP 155992 v2; PDF físico 25, 26, 92, 93, 94, 99, 104",
+        "description": "Aquisição de investimentos, liquido de caixa",
+        "raw_value": "-14209.0000000000",
+        "scale": "MIL",
+        "currency": "REAL",
+        "sign": "negative",
+        "reviewed_at": "2026-11-15",
+        "valid_until": "2027-11-15",
+        "revalidate_on": "Mudança de CNPJ, documento, versão, período, escopo, conta, descrição, valor, unidade ou moeda; e ao vencer a validade."
+      }
+    },
+    "supporting_sources": [
+      {
+        "kind": "selected_annual_cvm_native_package",
+        "file": "docs/evidencias/etapa10/coverage/annual/dfp_12420164000157_155992_v2.zip",
+        "sha256": "12dc8ee6cfb43a69946c057e7244c05b3f75304a3337c779b34aa6f4df59ed27",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155992",
+        "pdf_file": "docs/evidencias/etapa10/coverage/pdf/12420164000157_155992_v2.pdf",
+        "pdf_sha256": "4eaf30eabbb3e35a09470f80d96ce77026c0e8d21c1fd7816de10e311e3fa106",
+        "pages": [
+          25,
+          26,
+          92,
+          93,
+          94,
+          99,
+          104
+        ],
+        "reference": "2025-12-31",
+        "version": "2",
+        "scope": "DFC_MI_con"
+      }
+    ],
+    "scope": "Decisão de rubricas específicas do documento anual selecionado; sem alteração de FCO bruto, sem mudança de identidade/capital/preços/eventos."
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "cnpj": "17346997000139",
+    "document": {
+      "CNPJ_CIA": "17346997000139",
+      "DT_REFER": "2019-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "COSAN LOGISTICA S.A.",
+      "CD_CVM": "023485",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "91019",
+      "DT_RECEB": "2020-02-17",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=91019",
+      "archive": "dfp_cia_aberta_2019.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "023485"
+      ],
+      "exercise": "2019",
+      "older_reference_restatement": false
+    },
+    "before": {
+      "fco": 3522242000.0,
+      "capex": 1943063000.0,
+      "fcf": 1579179000.0
+    },
+    "after": {
+      "fco": 3522242000.0,
+      "capex": 1943063000.0,
+      "fcf": 1579179000.0,
+      "issues": []
+    },
+    "source": {
+      "file": "docs/evidencias/etapa9/coverage/cosan_historical/gazette/gazette_20200220_p52_windows.pdf",
+      "sha256": "2bdb0791d6d5d2e39e778aecec3baa2bd900fb242ecd3f65717ddf95b1c0553a",
+      "extracted_pages": "docs/evidencias/etapa9/coverage/cosan_historical/gazette/gazette_20200220_p52_windows.json",
+      "source": "https://diariooficial.imprensaoficial.com.br/doflash/prototipo/2020/Fevereiro/20/empresarial/pdf/pg_0052.pdf",
+      "publication_date": "2020-02-20",
+      "gazette_page": 52,
+      "file_saved_at": "2026-11-15T06:10:12.266161+00:00",
+      "collection_method": "PowerShell Invoke-WebRequest, native Windows TLS validation enabled; Python httpx failed certificate-chain construction and attempts remain separately preserved."
+    },
+    "source_page": 1,
+    "screenshot": "docs/evidencias/etapa9/coverage/screens/17346997000139_historical_cash_p1.png",
+    "screenshot_sha256": "5b666140e975dfa8ef85d5e214b509a1d5a67217bd431fc19a0bb813bebbe9d2",
+    "unchanged_components_proved": true
+  },
+  {
+    "cnpj": "08887330000152",
+    "document": {
+      "CNPJ_CIA": "08887330000152",
+      "DT_REFER": "2017-12-31",
+      "VERSAO": "1",
+      "DENOM_CIA": "COSAN LIMITED",
+      "CD_CVM": "080071",
+      "CATEG_DOC": "DFP",
+      "ID_DOC": "71923",
+      "DT_RECEB": "2018-03-02",
+      "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=71923",
+      "archive": "dfp_cia_aberta_2017.zip",
+      "selection_issues": [],
+      "cvm_codes_observed": [
+        "080071"
+      ],
+      "exercise": "2017",
+      "older_reference_restatement": false
+    },
+    "before": {
+      "fco": 4088101000.0,
+      "capex": 2457458000.0,
+      "fcf": 1630643000.0
+    },
+    "after": {
+      "fco": 4088101000.0,
+      "capex": 2457458000.0,
+      "fcf": 1630643000.0,
+      "issues": []
+    },
+    "source": {
+      "cnpj": "08887330000152",
+      "document": {
+        "CNPJ_CIA": "08887330000152",
+        "DT_REFER": "2017-12-31",
+        "VERSAO": "1",
+        "DENOM_CIA": "COSAN LIMITED",
+        "CD_CVM": "080071",
+        "CATEG_DOC": "DFP",
+        "ID_DOC": "71923",
+        "DT_RECEB": "2018-03-02",
+        "LINK_DOC": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=71923",
+        "archive": "dfp_cia_aberta_2017.zip",
+        "selection_issues": [],
+        "cvm_codes_observed": [
+          "080071"
+        ],
+        "exercise": "2017",
+        "older_reference_restatement": false
+      },
+      "status": "legacy_package_identity_validated",
+      "file": "docs/evidencias/etapa9/coverage/cosan_historical/08887330000152_71923_936bbc1624eb.pdf",
+      "sha256": "936bbc1624eb4279fe7b7a6247eeb7f1cc7f974e8733c8d11e7d3e23acb36018",
+      "pages": 137,
+      "extracted_pages": "docs/evidencias/etapa9/coverage/cosan_historical/08887330000152_71923_936bbc1624eb.json",
+      "raw_file": "docs/evidencias/etapa9/coverage/cosan_historical/annual/raw_08887330000152_71923_attempt1_c3baa18adf06.bin",
+      "raw_sha256": "c3baa18adf06911a2be6419eb074843cf11aa2fed8e2d05c8177105f19e153e2",
+      "raw_file_saved_at": "2026-11-15T06:06:30.146904+00:00",
+      "source": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=71923",
+      "selected_document_canonical_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=71923",
+      "index_file": "docs/evidencias/etapa9/coverage/cosan_historical/annual/index_08887330000152_2018.json",
+      "index_sha256": "c349b9dcd76ce1e566583d04e423d6cd3e36f91cd4a043251e7bea27b9478725",
+      "index_filing": null,
+      "native_pdf_member": "71923_080071_15112026030628.pdf",
+      "xml_member": "FormularioDemonstracaoFinanceiraDFP.xml",
+      "validated_xml_fields": {
+        "CodigoCvm": "08007-1",
+        "NumeroCnpjCompanhiaAberta": "08.887.330/0001-52",
+        "NumeroSequencialDocumento": "71923",
+        "CodigoTipoDocumento": "4",
+        "DataReferenciaDocumento": "2017-12-31T00:00:00",
+        "NumeroVersaoDocumento": "1",
+        "DataEntrega": "2018-03-02T00:00:47.253"
+      },
+      "collector_limitation": "A resposta oficial era um pacote nativo válido do formato antigo: XML genérico FormularioDemonstracaoFinanceiraDFP.xml, não nomeado 6dígitosDFPdataVersão.xml. O coletor retornou source_unavailable por expectativa de nome; a identidade completa interna foi conferida antes da recuperação. Nenhuma fonte foi substituída."
+    },
+    "source_page": 58,
+    "screenshot": "docs/evidencias/etapa9/coverage/screens/08887330000152_historical_cash_p58.png",
+    "screenshot_sha256": "f13ef1f3d7c1b9c4ff249fe69b68a69bf96f265f4900f826f3432d3ed40d49c7",
+    "unchanged_components_proved": true
+  }
+]

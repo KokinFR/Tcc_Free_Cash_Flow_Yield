@@ -1,0 +1,1514 @@
+[
+  {
+    "cell_type": "code",
+    "execution_count": 1,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "#!pip install wget"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 1,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "import pandas as pd\n",
+      "pd.set_option('display.float_format', '{:.2f}'.format)\n",
+      "import requests\n",
+      "import wget\n",
+      "from zipfile import ZipFile\n",
+      "import statistics\n",
+      "import yfinance as yf\n",
+      "from sklearn.feature_extraction.text import TfidfVectorizer\n",
+      "from sklearn.metrics.pairwise import cosine_similarity\n",
+      "from sklearn.linear_model import LinearRegression\n",
+      "from sklearn.preprocessing import MinMaxScaler\n",
+      "import os #pacote python para tratar com windows explorer"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 12,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "dados = pd.read_csv('data//statusinvest-busca-avancada.csv', decimal=\",\" , delimiter=\";\", thousands=\".\")\n",
+      "dados = dados.fillna(0)\n",
+      "primeiraVez = False   #carregar as empresas dos CSV e encontras os nomesDECOM\n",
+      "primeiraVezBaixarZIP = True   #baixar os zip, extrair e deletar os inúteis\n",
+      "myStocks = True\n",
+      "#zerarCSV = False "
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 13,
+    "metadata": {},
+    "outputs": [
+      {
+        "data": {
+          "text/plain": [
+            "14"
+          ]
+        },
+        "execution_count": 13,
+        "metadata": {},
+        "output_type": "execute_result"
+      }
+    ],
+    "source": [
+      "if not myStocks:\n",
+      "    dados.drop(dados[dados[' LIQUIDEZ MEDIA DIARIA'] < 1000000].index, inplace=True)\n",
+      "    #dados.drop(dados[dados['P/L'] <= 0].index, inplace=True) \n",
+      "    #dados.drop(dados[dados[' VPA'] <= 0].index, inplace=True)\n",
+      "    #dados.drop(dados[dados[' LPA'] <= 0].index, inplace=True)\n",
+      "    #dados.drop(dados[dados['DY'] < 1].index, inplace=True)\n",
+      "    #dados.drop(dados[dados['ROE'] < 5].index, inplace=True)\n",
+      "    #dados.drop(dados[dados['EV/EBIT'] <= 0].index, inplace=True)\n",
+      "    #dados.drop(dados[dados['EV/EBIT'] > 30].index, inplace=True)\n",
+      "    dados.drop(dados[dados['PRECO'] <= 0].index, inplace=True)\n",
+      "\n",
+      "    dados3 = dados\n",
+      "else:\n",
+      "\n",
+      "    empresasdiv = {'BBSE3': 2, 'PSSA3': 1.7, 'BRSR6': 0.8, 'KLBN4': 1.05,\n",
+      "                       'BBAS3': 1.2, 'ITSA4': 0.6, 'EGIE3': 1.6, 'ALUP4': 1.3, 'TAEE4': 1.8,\n",
+      "                       'VALE3': 4, 'ALOS3': 1.7, 'FESA4': 0.45, 'KEPL3': 0.50, 'EQTL3':2.37\n",
+      "                       }\n",
+      "    \n",
+      "    dados3 = dados[dados.TICKER.isin(list(empresasdiv.keys()))] \n",
+      "    \n",
+      "len(dados3)"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 14,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "url = 'http://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/'\n",
+      "pathout = 'DRE/'\n",
+      "pathoutitr = pathout + 'ITR/'\n",
+      "pathoutdfp = pathout + 'DFP/'\n",
+      "pathcsv = 'DRE/CSV/'\n",
+      "inicio = 2025\n",
+      "fim = 2025\n",
+      "caminho_composicao_cap = pathoutdfp + f'dfp_cia_aberta_composicao_capital_{fim}.csv'"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 82,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "def isListedAndOld(dados):\n",
+      "    listed = []\n",
+      "    for i in dados['TICKER']:\n",
+      "        if( len(yf.Ticker(i + '.sa').history()) > 0 and len(yf.Ticker(i + '.sa').history(start=str(inicio) + '-01-01', end=str(inicio) + '-12-31')) > 0):\n",
+      "            listed.append(i)\n",
+      "    \n",
+      "    return dados[dados['TICKER'].isin(listed)]"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 83,
+    "metadata": {
+      "scrolled": true
+    },
+    "outputs": [],
+    "source": [
+      "def ticketsMaiorLiquidez(dados):\n",
+      "    \n",
+      "    tickets = dados['TICKER']\n",
+      "    \n",
+      "    ticketsNoNumber = set()\n",
+      "    for emp in tickets:\n",
+      "        ticketsNoNumber.add(emp[0:4])\n",
+      "        \n",
+      "    ticketsMaisLiquidos = []\n",
+      "    for j in ticketsNoNumber:\n",
+      "        ticketsMaisLiquidos.append(dados[dados['TICKER'].str.contains(j)].sort_values(by=[' LIQUIDEZ MEDIA DIARIA'], ascending=False)['TICKER'].iloc[0])\n",
+      "    \n",
+      "    return ticketsMaisLiquidos "
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 84,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "def nomeSA(ticket):\n",
+      "    comp = yf.Ticker(ticket + '.sa')\n",
+      "    nameSA = comp.info['longName'].upper()\n",
+      "    nameSA = nameSA.replace('BANCO','BCO')\n",
+      "    return nameSA"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 5,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "arquivos = []\n",
+      "for ano in range(inicio, fim+1):\n",
+      "    arquivos.append(f'dfp_cia_aberta_{ano}.zip')"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 10,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "#deletar os arquivos ZIP antigos \n",
+      "if primeiraVezBaixarZIP:\n",
+      "\n",
+      "    for arq in os.listdir(pathout):\n",
+      "        if(os.path.isfile(pathout+arq)):\n",
+      "            os.remove(pathout + arq)"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 11,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "#deletar todos os arquivos CSV (PERIGO)\n",
+      "if primeiraVezBaixarZIP:\n",
+      "\n",
+      "    for f in os.listdir(pathoutitr):\n",
+      "        os.remove(os.path.join(pathoutitr, f))\n",
+      "    \n",
+      "    for f in os.listdir(pathoutdfp):\n",
+      "        os.remove(os.path.join(pathoutdfp, f))"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 12,
+    "metadata": {},
+    "outputs": [
+      {
+        "name": "stdout",
+        "output_type": "stream",
+        "text": [
+          "100% [..........................................................................] 4392603 / 4392603"
+        ]
+      }
+    ],
+    "source": [
+      "#baixar os arquivos de balanço\n",
+      "if primeiraVezBaixarZIP:\n",
+      "    \n",
+      "    for arq in arquivos:\n",
+      "        wget.download(url+arq,out=pathout)"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 13,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "#extrair os arquivos zipados\n",
+      "if primeiraVezBaixarZIP:\n",
+      "    \n",
+      "    for arq in arquivos:\n",
+      "        ZipFile(pathout+arq, 'r').extractall(pathoutdfp)"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 14,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "#deletar os CSVs inúteis \n",
+      "if primeiraVezBaixarZIP:\n",
+      "    \n",
+      "    for f in os.listdir(pathoutitr):\n",
+      "        if not f.find('cia_aberta_DRE_ind_') > 0:\n",
+      "            os.remove(os.path.join(pathoutitr, f))\n",
+      "\n",
+      "    for f in os.listdir(pathoutdfp):\n",
+      "        if not f.find('cia_aberta_DFC_MI_con_') > 0 and not f.find('cia_aberta_composicao_capital_') > 0:\n",
+      "            os.remove(os.path.join(pathoutdfp, f))"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 15,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "#deletar os arquivos ZIP antigos \n",
+      "if primeiraVezBaixarZIP:\n",
+      "\n",
+      "    for arq in os.listdir(pathout):\n",
+      "        if(os.path.isfile(pathout+arq)):\n",
+      "            os.remove(pathout + arq)"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 15,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "data = pd.DataFrame()\n",
+      "for ano in range(inicio, fim + 1):\n",
+      "    data = pd.concat([data, pd.read_csv(pathoutdfp + f'dfp_cia_aberta_DFC_MI_con_{ano}.csv', sep=';', decimal=',', encoding='ISO-8859-1')])"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 16,
+    "metadata": {},
+    "outputs": [
+      {
+        "data": {
+          "text/plain": [
+            "16036"
+          ]
+        },
+        "execution_count": 16,
+        "metadata": {},
+        "output_type": "execute_result"
+      }
+    ],
+    "source": [
+      "len(data)"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 17,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "df_ultimo = data[data['ORDEM_EXERC'] == 'ÚLTIMO']"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 18,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "df_contas = df_ultimo[df_ultimo['CD_CONTA'].isin(['6.01', '6.02'])]"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 19,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "df_pivot = df_contas.pivot_table(\n",
+      "        index=['DENOM_CIA', 'CNPJ_CIA'], \n",
+      "        columns='CD_CONTA', \n",
+      "        values='VL_CONTA', \n",
+      "        aggfunc='sum'\n",
+      "    ).reset_index()"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 20,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "df_pivot.rename(columns={'6.01': 'FCO', '6.02': 'FCI_CAPEX'}, inplace=True)"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 21,
+    "metadata": {},
+    "outputs": [
+      {
+        "data": {
+          "text/html": [
+            "<div>\n",
+            "<style scoped>\n",
+            "    .dataframe tbody tr th:only-of-type {\n",
+            "        vertical-align: middle;\n",
+            "    }\n",
+            "\n",
+            "    .dataframe tbody tr th {\n",
+            "        vertical-align: top;\n",
+            "    }\n",
+            "\n",
+            "    .dataframe thead th {\n",
+            "        text-align: right;\n",
+            "    }\n",
+            "</style>\n",
+            "<table border=\"1\" class=\"dataframe\">\n",
+            "  <thead>\n",
+            "    <tr style=\"text-align: right;\">\n",
+            "      <th>CD_CONTA</th>\n",
+            "      <th>DENOM_CIA</th>\n",
+            "      <th>CNPJ_CIA</th>\n",
+            "      <th>FCO</th>\n",
+            "      <th>FCI_CAPEX</th>\n",
+            "    </tr>\n",
+            "  </thead>\n",
+            "  <tbody>\n",
+            "    <tr>\n",
+            "      <th>10</th>\n",
+            "      <td>B3 S.A. - BRASIL, BOLSA, BALCÃO</td>\n",
+            "      <td>09.346.601/0001-25</td>\n",
+            "      <td>4358630.0000000000</td>\n",
+            "      <td>-326752.0000000000</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>15</th>\n",
+            "      <td>BCO BRASIL S.A.</td>\n",
+            "      <td>00.000.000/0001-91</td>\n",
+            "      <td>159254089.0000000000</td>\n",
+            "      <td>-168393035.0000000000</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>17</th>\n",
+            "      <td>BCO MERCANTIL DO BRASIL S.A.</td>\n",
+            "      <td>17.184.037/0001-10</td>\n",
+            "      <td>1192471.0000000000</td>\n",
+            "      <td>-60613.0000000000</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>19</th>\n",
+            "      <td>BRASIL TECNOLOGIA E PARTICIPAÇÕES S.A.</td>\n",
+            "      <td>35.764.708/0001-01</td>\n",
+            "      <td>311600.0000000000</td>\n",
+            "      <td>-997433.0000000000</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>20</th>\n",
+            "      <td>BRASILAGRO - CIA BRAS DE PROP AGRICOLAS</td>\n",
+            "      <td>07.628.528/0001-59</td>\n",
+            "      <td>139307.0000000000</td>\n",
+            "      <td>-106683.0000000000</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>30</th>\n",
+            "      <td>CHINA THREE GORGES BRASIL ENERGIA S.A.</td>\n",
+            "      <td>19.014.221/0001-47</td>\n",
+            "      <td>2745117.0000000000</td>\n",
+            "      <td>-1577164.0000000000</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>31</th>\n",
+            "      <td>CIA BRASILEIRA DE DISTRIBUICAO</td>\n",
+            "      <td>47.508.411/0001-56</td>\n",
+            "      <td>1352000.0000000000</td>\n",
+            "      <td>-507000.0000000000</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>32</th>\n",
+            "      <td>CIA DE GER. E TRANS. DE ENERGIA ELÉTRICA DO SU...</td>\n",
+            "      <td>02.016.507/0001-69</td>\n",
+            "      <td>747695.0000000000</td>\n",
+            "      <td>-400642.0000000000</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>41</th>\n",
+            "      <td>COMPANHIA BRASILEIRA DE ALUMÍNIO</td>\n",
+            "      <td>61.409.892/0001-73</td>\n",
+            "      <td>856126.0000000000</td>\n",
+            "      <td>-332414.0000000000</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>42</th>\n",
+            "      <td>COMPANHIA BRASILEIRA DE EDUCAÇÃO E SISTEMA DE ...</td>\n",
+            "      <td>06.267.630/0001-03</td>\n",
+            "      <td>-138429.0000000000</td>\n",
+            "      <td>-255991.0000000000</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>52</th>\n",
+            "      <td>EDP - ENERGIAS DO BRASIL S.A.</td>\n",
+            "      <td>03.983.431/0001-03</td>\n",
+            "      <td>2613697.0000000000</td>\n",
+            "      <td>-758204.0000000000</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>57</th>\n",
+            "      <td>ENGIE BRASIL ENERGIA S.A.</td>\n",
+            "      <td>02.474.103/0001-19</td>\n",
+            "      <td>3345511.0000000000</td>\n",
+            "      <td>-3679998.0000000000</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>67</th>\n",
+            "      <td>HIDROVIAS DO BRASIL S.A.</td>\n",
+            "      <td>12.648.327/0001-53</td>\n",
+            "      <td>1055645.0000000000</td>\n",
+            "      <td>-535360.0000000000</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>71</th>\n",
+            "      <td>INTELBRAS S.A. IND. DE TELECOMUNICAÇÃO ELETRÔN...</td>\n",
+            "      <td>82.901.000/0001-27</td>\n",
+            "      <td>920024.0000000000</td>\n",
+            "      <td>-101700.0000000000</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>75</th>\n",
+            "      <td>IRB - BRASIL RESSEGUROS S.A.</td>\n",
+            "      <td>33.376.989/0001-91</td>\n",
+            "      <td>250920.0000000000</td>\n",
+            "      <td>-40495.0000000000</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>76</th>\n",
+            "      <td>ISA ENERGIA BRASIL</td>\n",
+            "      <td>02.998.611/0001-04</td>\n",
+            "      <td>-1215500.0000000000</td>\n",
+            "      <td>373931.0000000000</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>104</th>\n",
+            "      <td>PETROLEO BRASILEIRO S.A. PETROBRAS</td>\n",
+            "      <td>33.000.167/0001-01</td>\n",
+            "      <td>200333000.0000000000</td>\n",
+            "      <td>-86114000.0000000000</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>121</th>\n",
+            "      <td>TELEFÔNICA BRASIL S.A</td>\n",
+            "      <td>02.558.157/0001-62</td>\n",
+            "      <td>20717402.0000000000</td>\n",
+            "      <td>-10017519.0000000000</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>122</th>\n",
+            "      <td>TIM BRASIL SERVIÇOS E PARTICIPAÇÕES S.A.</td>\n",
+            "      <td>02.600.854/0001-34</td>\n",
+            "      <td>13153839.0000000000</td>\n",
+            "      <td>-4555006.0000000000</td>\n",
+            "    </tr>\n",
+            "  </tbody>\n",
+            "</table>\n",
+            "</div>"
+          ],
+          "text/plain": [
+            "CD_CONTA                                          DENOM_CIA  \\\n",
+            "10                          B3 S.A. - BRASIL, BOLSA, BALCÃO   \n",
+            "15                                          BCO BRASIL S.A.   \n",
+            "17                             BCO MERCANTIL DO BRASIL S.A.   \n",
+            "19                   BRASIL TECNOLOGIA E PARTICIPAÇÕES S.A.   \n",
+            "20                  BRASILAGRO - CIA BRAS DE PROP AGRICOLAS   \n",
+            "30                   CHINA THREE GORGES BRASIL ENERGIA S.A.   \n",
+            "31                           CIA BRASILEIRA DE DISTRIBUICAO   \n",
+            "32        CIA DE GER. E TRANS. DE ENERGIA ELÉTRICA DO SU...   \n",
+            "41                         COMPANHIA BRASILEIRA DE ALUMÍNIO   \n",
+            "42        COMPANHIA BRASILEIRA DE EDUCAÇÃO E SISTEMA DE ...   \n",
+            "52                            EDP - ENERGIAS DO BRASIL S.A.   \n",
+            "57                                ENGIE BRASIL ENERGIA S.A.   \n",
+            "67                                 HIDROVIAS DO BRASIL S.A.   \n",
+            "71        INTELBRAS S.A. IND. DE TELECOMUNICAÇÃO ELETRÔN...   \n",
+            "75                             IRB - BRASIL RESSEGUROS S.A.   \n",
+            "76                                       ISA ENERGIA BRASIL   \n",
+            "104                      PETROLEO BRASILEIRO S.A. PETROBRAS   \n",
+            "121                                   TELEFÔNICA BRASIL S.A   \n",
+            "122                TIM BRASIL SERVIÇOS E PARTICIPAÇÕES S.A.   \n",
+            "\n",
+            "CD_CONTA            CNPJ_CIA                   FCO              FCI_CAPEX  \n",
+            "10        09.346.601/0001-25    4358630.0000000000     -326752.0000000000  \n",
+            "15        00.000.000/0001-91  159254089.0000000000  -168393035.0000000000  \n",
+            "17        17.184.037/0001-10    1192471.0000000000      -60613.0000000000  \n",
+            "19        35.764.708/0001-01     311600.0000000000     -997433.0000000000  \n",
+            "20        07.628.528/0001-59     139307.0000000000     -106683.0000000000  \n",
+            "30        19.014.221/0001-47    2745117.0000000000    -1577164.0000000000  \n",
+            "31        47.508.411/0001-56    1352000.0000000000     -507000.0000000000  \n",
+            "32        02.016.507/0001-69     747695.0000000000     -400642.0000000000  \n",
+            "41        61.409.892/0001-73     856126.0000000000     -332414.0000000000  \n",
+            "42        06.267.630/0001-03    -138429.0000000000     -255991.0000000000  \n",
+            "52        03.983.431/0001-03    2613697.0000000000     -758204.0000000000  \n",
+            "57        02.474.103/0001-19    3345511.0000000000    -3679998.0000000000  \n",
+            "67        12.648.327/0001-53    1055645.0000000000     -535360.0000000000  \n",
+            "71        82.901.000/0001-27     920024.0000000000     -101700.0000000000  \n",
+            "75        33.376.989/0001-91     250920.0000000000      -40495.0000000000  \n",
+            "76        02.998.611/0001-04   -1215500.0000000000      373931.0000000000  \n",
+            "104       33.000.167/0001-01  200333000.0000000000   -86114000.0000000000  \n",
+            "121       02.558.157/0001-62   20717402.0000000000   -10017519.0000000000  \n",
+            "122       02.600.854/0001-34   13153839.0000000000    -4555006.0000000000  "
+          ]
+        },
+        "execution_count": 21,
+        "metadata": {},
+        "output_type": "execute_result"
+      }
+    ],
+    "source": [
+      "df_pivot[df_pivot['DENOM_CIA'].str.contains('BRASIL')]"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 22,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "df_pivot.fillna(0, inplace=True)"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 23,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "df_pivot['FCO'] = (\n",
+      "    df_pivot['FCO']\n",
+      "    .astype(str)\n",
+      "    .str.extract(r'(-?\\d+\\.?\\d*)')[0]\n",
+      "    .pipe(pd.to_numeric, errors='coerce')\n",
+      ")"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 24,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "df_pivot['FCI_CAPEX'] = (\n",
+      "    df_pivot['FCI_CAPEX']\n",
+      "    .astype(str)\n",
+      "    .str.extract(r'(-?\\d+\\.?\\d*)')[0]\n",
+      "    .pipe(pd.to_numeric, errors='coerce')\n",
+      ")"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 25,
+    "metadata": {},
+    "outputs": [
+      {
+        "data": {
+          "text/plain": [
+            "CD_CONTA\n",
+            "DENOM_CIA     object\n",
+            "CNPJ_CIA      object\n",
+            "FCO          float64\n",
+            "FCI_CAPEX    float64\n",
+            "dtype: object"
+          ]
+        },
+        "execution_count": 25,
+        "metadata": {},
+        "output_type": "execute_result"
+      }
+    ],
+    "source": [
+      "df_pivot.dtypes"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 26,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "df_pivot['FCO'] = df_pivot['FCO'] * 1000"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 27,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "df_pivot['FCI_CAPEX'] = df_pivot['FCI_CAPEX'] * 1000"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 28,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "filtro_arrendamento = (\n",
+      "        df_ultimo['CD_CONTA'].str.startswith('6.03', na=False) & \n",
+      "        df_ultimo['DS_CONTA'].str.contains('arrendamento', case=False, na=False)\n",
+      "    )"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 29,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "df_arrendamentos = df_ultimo[filtro_arrendamento].copy()"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 30,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "arrend_agrupado = df_arrendamentos.groupby(['DENOM_CIA', 'CNPJ_CIA'])['VL_CONTA'].sum().reset_index()\n",
+      "arrend_agrupado.rename(columns={'VL_CONTA': 'ARRENDAMENTOS'}, inplace=True)"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 31,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "arrend_agrupado['ARRENDAMENTOS'] = (\n",
+      "    arrend_agrupado['ARRENDAMENTOS']\n",
+      "    .astype(str)\n",
+      "    .str.extract(r'(-?\\d+\\.?\\d*)')[0]\n",
+      "    .pipe(pd.to_numeric, errors='coerce')\n",
+      ")"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 32,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "arrend_agrupado['ARRENDAMENTOS'] = arrend_agrupado['ARRENDAMENTOS'] * 1000"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 33,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "df_final = pd.merge(df_pivot, arrend_agrupado, on=['DENOM_CIA', 'CNPJ_CIA'], how='left')"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 34,
+    "metadata": {},
+    "outputs": [
+      {
+        "data": {
+          "text/plain": [
+            "DENOM_CIA         object\n",
+            "CNPJ_CIA          object\n",
+            "FCO              float64\n",
+            "FCI_CAPEX        float64\n",
+            "ARRENDAMENTOS    float64\n",
+            "dtype: object"
+          ]
+        },
+        "execution_count": 34,
+        "metadata": {},
+        "output_type": "execute_result"
+      }
+    ],
+    "source": [
+      "df_final.dtypes"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 35,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "df_final['ARRENDAMENTOS'] = df_final['ARRENDAMENTOS'].fillna(0)"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 36,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "df_final['FCF_AJUSTADO'] = df_final['FCO'] + df_final['FCI_CAPEX'] + df_final['ARRENDAMENTOS']"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 37,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "try:\n",
+      "    df_cap = pd.read_csv(caminho_composicao_cap, sep=';', encoding='utf-8')\n",
+      "except UnicodeDecodeError:\n",
+      "    df_cap = pd.read_csv(caminho_composicao_cap, sep=';', encoding='iso-8859-1')"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 38,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "#bora cuidar do arquivo cvm de composicao de mercado\n",
+      "colunas_cap = [\n",
+      "        'DENOM_CIA', 'CNPJ_CIA', 'VERSAO', \n",
+      "        'QT_ACAO_ORDIN_CAP_INTEGR', 'QT_ACAO_PREF_CAP_INTEGR',\n",
+      "        'QT_ACAO_ORDIN_TESOURO', 'QT_ACAO_PREF_TESOURO'\n",
+      "    ]"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 39,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "df_cap = df_cap[colunas_cap]"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 40,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "df_cap['QTD_ON_VALIDAS'] = df_cap['QT_ACAO_ORDIN_CAP_INTEGR'] - df_cap['QT_ACAO_ORDIN_TESOURO'].fillna(0)"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 41,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "df_cap['QTD_PN_VALIDAS'] = df_cap['QT_ACAO_PREF_CAP_INTEGR'] - df_cap['QT_ACAO_PREF_TESOURO'].fillna(0)"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 42,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "consd = pd.merge(df_final, df_cap[['CNPJ_CIA', 'QTD_ON_VALIDAS', 'QTD_PN_VALIDAS']], on='CNPJ_CIA', how='left')"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 43,
+    "metadata": {},
+    "outputs": [
+      {
+        "data": {
+          "text/html": [
+            "<div>\n",
+            "<style scoped>\n",
+            "    .dataframe tbody tr th:only-of-type {\n",
+            "        vertical-align: middle;\n",
+            "    }\n",
+            "\n",
+            "    .dataframe tbody tr th {\n",
+            "        vertical-align: top;\n",
+            "    }\n",
+            "\n",
+            "    .dataframe thead th {\n",
+            "        text-align: right;\n",
+            "    }\n",
+            "</style>\n",
+            "<table border=\"1\" class=\"dataframe\">\n",
+            "  <thead>\n",
+            "    <tr style=\"text-align: right;\">\n",
+            "      <th></th>\n",
+            "      <th>DENOM_CIA</th>\n",
+            "      <th>CNPJ_CIA</th>\n",
+            "      <th>FCO</th>\n",
+            "      <th>FCI_CAPEX</th>\n",
+            "      <th>ARRENDAMENTOS</th>\n",
+            "      <th>FCF_AJUSTADO</th>\n",
+            "      <th>QTD_ON_VALIDAS</th>\n",
+            "      <th>QTD_PN_VALIDAS</th>\n",
+            "    </tr>\n",
+            "  </thead>\n",
+            "  <tbody>\n",
+            "    <tr>\n",
+            "      <th>16</th>\n",
+            "      <td>BCO ESTADO DO RIO GRANDE DO SUL S.A.</td>\n",
+            "      <td>92.702.067/0001-96</td>\n",
+            "      <td>15096357000.00</td>\n",
+            "      <td>-14471916000.00</td>\n",
+            "      <td>-118339000.00</td>\n",
+            "      <td>506102000.00</td>\n",
+            "      <td>205065</td>\n",
+            "      <td>203909</td>\n",
+            "    </tr>\n",
+            "  </tbody>\n",
+            "</table>\n",
+            "</div>"
+          ],
+          "text/plain": [
+            "                               DENOM_CIA            CNPJ_CIA            FCO  \\\n",
+            "16  BCO ESTADO DO RIO GRANDE DO SUL S.A.  92.702.067/0001-96 15096357000.00   \n",
+            "\n",
+            "         FCI_CAPEX  ARRENDAMENTOS  FCF_AJUSTADO  QTD_ON_VALIDAS  \\\n",
+            "16 -14471916000.00  -118339000.00  506102000.00          205065   \n",
+            "\n",
+            "    QTD_PN_VALIDAS  \n",
+            "16          203909  "
+          ]
+        },
+        "execution_count": 43,
+        "metadata": {},
+        "output_type": "execute_result"
+      }
+    ],
+    "source": [
+      "consd[consd['DENOM_CIA'].str.contains('BCO ESTADO')]"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 87,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "if not myStocks:\n",
+      "    filtrados = ticketsMaiorLiquidez(dados3)\n",
+      "    dados3 = dados3[dados.TICKER.isin(filtrados)]"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 44,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "remover = ['CLSA3.SA', 'BRFS3.SA', 'PORT3.SA', 'CRFB3.SA', 'SULA11.SA', 'SRNA3.SA', 'SOMA3.SA', 'ENAT3.SA', 'STBP3.SA', 'AESB3.SA', 'JBSS3.SA', 'CPLE5.SA', 'NTCO3.SA', 'BPAN4.SA', 'PETZ3.SA', 'AZUL54.SA']"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 45,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "import time\n",
+      "\n",
+      "empresas_tickers = {}\n",
+      "\n",
+      "\n",
+      "for index, row in dados3.iterrows():\n",
+      "    ticker_cia = row['TICKER']\n",
+      "    ticker_full = ticker_cia + '.SA'\n",
+      "    if ticker_full in remover:\n",
+      "        continue\n",
+      "    \n",
+      "    try:\n",
+      "        info = yf.Ticker(ticker_full).info\n",
+      "        \n",
+      "        decom = info.get('longName', info.get('shortName', ticker_cia))\n",
+      "        \n",
+      "        if decom is None:\n",
+      "            continue\n",
+      "\n",
+      "        empresas_tickers[ticker_full] = decom.replace('Banco do', 'BCO').upper()\n",
+      "        \n",
+      "    except Exception as e:\n",
+      "        print(f\"ALERTA: Não foi possível obter nome para {ticker_full}. Erro: {e}\")\n",
+      "    \n",
+      "\n",
+      "    time.sleep(0.1) \n"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 90,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "empresas_tickers = {ticker: decom for ticker, decom in empresas_tickers.items() if ticker not in remover}"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 55,
+    "metadata": {},
+    "outputs": [
+      {
+        "name": "stderr",
+        "output_type": "stream",
+        "text": [
+          "C:\\Users\\reneg\\AppData\\Local\\Temp\\ipykernel_8348\\1071653984.py:1: FutureWarning: YF.download() has changed argument auto_adjust default to True\n",
+          "  ultm_cotacoes = yf.download(list(empresas_tickers.keys()), period=\"1d\", progress=False)\n"
+        ]
+      }
+    ],
+    "source": [
+      "ultm_cotacoes = yf.download(list(empresas_tickers.keys()), period=\"1d\", progress=False)"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 56,
+    "metadata": {},
+    "outputs": [
+      {
+        "data": {
+          "text/html": [
+            "<div>\n",
+            "<style scoped>\n",
+            "    .dataframe tbody tr th:only-of-type {\n",
+            "        vertical-align: middle;\n",
+            "    }\n",
+            "\n",
+            "    .dataframe tbody tr th {\n",
+            "        vertical-align: top;\n",
+            "    }\n",
+            "\n",
+            "    .dataframe thead tr th {\n",
+            "        text-align: left;\n",
+            "    }\n",
+            "\n",
+            "    .dataframe thead tr:last-of-type th {\n",
+            "        text-align: right;\n",
+            "    }\n",
+            "</style>\n",
+            "<table border=\"1\" class=\"dataframe\">\n",
+            "  <thead>\n",
+            "    <tr>\n",
+            "      <th>Price</th>\n",
+            "      <th colspan=\"10\" halign=\"left\">Close</th>\n",
+            "      <th>...</th>\n",
+            "      <th colspan=\"10\" halign=\"left\">Volume</th>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>Ticker</th>\n",
+            "      <th>ALOS3.SA</th>\n",
+            "      <th>ALUP4.SA</th>\n",
+            "      <th>BBAS3.SA</th>\n",
+            "      <th>BBSE3.SA</th>\n",
+            "      <th>BRSR6.SA</th>\n",
+            "      <th>EGIE3.SA</th>\n",
+            "      <th>EQTL3.SA</th>\n",
+            "      <th>FESA4.SA</th>\n",
+            "      <th>ITSA4.SA</th>\n",
+            "      <th>KEPL3.SA</th>\n",
+            "      <th>...</th>\n",
+            "      <th>BRSR6.SA</th>\n",
+            "      <th>EGIE3.SA</th>\n",
+            "      <th>EQTL3.SA</th>\n",
+            "      <th>FESA4.SA</th>\n",
+            "      <th>ITSA4.SA</th>\n",
+            "      <th>KEPL3.SA</th>\n",
+            "      <th>KLBN4.SA</th>\n",
+            "      <th>PSSA3.SA</th>\n",
+            "      <th>TAEE4.SA</th>\n",
+            "      <th>VALE3.SA</th>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>Date</th>\n",
+            "      <th></th>\n",
+            "      <th></th>\n",
+            "      <th></th>\n",
+            "      <th></th>\n",
+            "      <th></th>\n",
+            "      <th></th>\n",
+            "      <th></th>\n",
+            "      <th></th>\n",
+            "      <th></th>\n",
+            "      <th></th>\n",
+            "      <th></th>\n",
+            "      <th></th>\n",
+            "      <th></th>\n",
+            "      <th></th>\n",
+            "      <th></th>\n",
+            "      <th></th>\n",
+            "      <th></th>\n",
+            "      <th></th>\n",
+            "      <th></th>\n",
+            "      <th></th>\n",
+            "      <th></th>\n",
+            "    </tr>\n",
+            "  </thead>\n",
+            "  <tbody>\n",
+            "    <tr>\n",
+            "      <th>2026-03-12</th>\n",
+            "      <td>29.58</td>\n",
+            "      <td>10.86</td>\n",
+            "      <td>24.35</td>\n",
+            "      <td>34.10</td>\n",
+            "      <td>17.60</td>\n",
+            "      <td>31.56</td>\n",
+            "      <td>40.39</td>\n",
+            "      <td>7.46</td>\n",
+            "      <td>13.18</td>\n",
+            "      <td>7.97</td>\n",
+            "      <td>...</td>\n",
+            "      <td>391700</td>\n",
+            "      <td>412100</td>\n",
+            "      <td>2317600</td>\n",
+            "      <td>247200</td>\n",
+            "      <td>7349500</td>\n",
+            "      <td>1739800</td>\n",
+            "      <td>1321400</td>\n",
+            "      <td>431300</td>\n",
+            "      <td>62200</td>\n",
+            "      <td>9262200</td>\n",
+            "    </tr>\n",
+            "  </tbody>\n",
+            "</table>\n",
+            "<p>1 rows × 70 columns</p>\n",
+            "</div>"
+          ],
+          "text/plain": [
+            "Price         Close                                                        \\\n",
+            "Ticker     ALOS3.SA ALUP4.SA BBAS3.SA BBSE3.SA BRSR6.SA EGIE3.SA EQTL3.SA   \n",
+            "Date                                                                        \n",
+            "2026-03-12    29.58    10.86    24.35    34.10    17.60    31.56    40.39   \n",
+            "\n",
+            "Price                                  ...   Volume                    \\\n",
+            "Ticker     FESA4.SA ITSA4.SA KEPL3.SA  ... BRSR6.SA EGIE3.SA EQTL3.SA   \n",
+            "Date                                   ...                              \n",
+            "2026-03-12     7.46    13.18     7.97  ...   391700   412100  2317600   \n",
+            "\n",
+            "Price                                                                      \n",
+            "Ticker     FESA4.SA ITSA4.SA KEPL3.SA KLBN4.SA PSSA3.SA TAEE4.SA VALE3.SA  \n",
+            "Date                                                                       \n",
+            "2026-03-12   247200  7349500  1739800  1321400   431300    62200  9262200  \n",
+            "\n",
+            "[1 rows x 70 columns]"
+          ]
+        },
+        "execution_count": 56,
+        "metadata": {},
+        "output_type": "execute_result"
+      }
+    ],
+    "source": [
+      "ultm_cotacoes"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 52,
+    "metadata": {},
+    "outputs": [
+      {
+        "data": {
+          "text/html": [
+            "<div>\n",
+            "<style scoped>\n",
+            "    .dataframe tbody tr th:only-of-type {\n",
+            "        vertical-align: middle;\n",
+            "    }\n",
+            "\n",
+            "    .dataframe tbody tr th {\n",
+            "        vertical-align: top;\n",
+            "    }\n",
+            "\n",
+            "    .dataframe thead th {\n",
+            "        text-align: right;\n",
+            "    }\n",
+            "</style>\n",
+            "<table border=\"1\" class=\"dataframe\">\n",
+            "  <thead>\n",
+            "    <tr style=\"text-align: right;\">\n",
+            "      <th></th>\n",
+            "      <th>DENOM_CIA</th>\n",
+            "      <th>CNPJ_CIA</th>\n",
+            "      <th>FCO</th>\n",
+            "      <th>FCI_CAPEX</th>\n",
+            "      <th>ARRENDAMENTOS</th>\n",
+            "      <th>FCF_AJUSTADO</th>\n",
+            "      <th>QTD_ON_VALIDAS</th>\n",
+            "      <th>QTD_PN_VALIDAS</th>\n",
+            "    </tr>\n",
+            "  </thead>\n",
+            "  <tbody>\n",
+            "    <tr>\n",
+            "      <th>131</th>\n",
+            "      <td>VALE S.A.</td>\n",
+            "      <td>33.592.510/0001-54</td>\n",
+            "      <td>48765000000.00</td>\n",
+            "      <td>-38463000000.00</td>\n",
+            "      <td>-971000000.00</td>\n",
+            "      <td>9331000000.00</td>\n",
+            "      <td>4268779</td>\n",
+            "      <td>0</td>\n",
+            "    </tr>\n",
+            "  </tbody>\n",
+            "</table>\n",
+            "</div>"
+          ],
+          "text/plain": [
+            "     DENOM_CIA            CNPJ_CIA            FCO       FCI_CAPEX  \\\n",
+            "131  VALE S.A.  33.592.510/0001-54 48765000000.00 -38463000000.00   \n",
+            "\n",
+            "     ARRENDAMENTOS  FCF_AJUSTADO  QTD_ON_VALIDAS  QTD_PN_VALIDAS  \n",
+            "131  -971000000.00 9331000000.00         4268779               0  "
+          ]
+        },
+        "execution_count": 52,
+        "metadata": {},
+        "output_type": "execute_result"
+      }
+    ],
+    "source": [
+      " consd[consd['DENOM_CIA'].str.contains('VALE')]"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 48,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "unicos = consd['DENOM_CIA'].unique() #CVM"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 49,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "vectorizer = TfidfVectorizer()\n",
+      "docs_all = vectorizer.fit_transform(unicos)\n",
+      "for ticker, name in empresas_tickers.items():\n",
+      "\n",
+      "    query = vectorizer.transform([name])\n",
+      "    cosineSimilarities = cosine_similarity(query, docs_all).flatten()\n",
+      "    if cosineSimilarities.max() < 0.9:\n",
+      "        continue\n",
+      "    empresas_tickers[ticker] = unicos[cosineSimilarities.argmax()]\n",
+      "    #print(f'{name} |-> {unicos[cosineSimilarities.argmax()]}')\n"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 50,
+    "metadata": {},
+    "outputs": [
+      {
+        "data": {
+          "text/plain": [
+            "{'ALOS3.SA': 'ALLOS S.A.',\n",
+            " 'ALUP4.SA': 'ALUPAR INVESTIMENTO S/A',\n",
+            " 'BBAS3.SA': 'BCO BRASIL S.A.',\n",
+            " 'BBSE3.SA': 'BB SEGURIDADE PARTICIPAÇÕES S.A.',\n",
+            " 'BRSR6.SA': 'BCO ESTADO DO RIO GRANDE DO SUL S.A.',\n",
+            " 'EGIE3.SA': 'ENGIE BRASIL ENERGIA S.A.',\n",
+            " 'EQTL3.SA': 'EQUATORIAL S.A.',\n",
+            " 'FESA4.SA': 'CIA FERRO LIGAS DA BAHIA - FERBASA',\n",
+            " 'ITSA4.SA': 'ITAÚSA S.A.',\n",
+            " 'KEPL3.SA': 'KEPLER WEBER S.A.',\n",
+            " 'KLBN4.SA': 'KLABIN S.A.',\n",
+            " 'PSSA3.SA': 'PORTO SEGURO S.A.',\n",
+            " 'TAEE4.SA': 'TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.',\n",
+            " 'VALE3.SA': 'VALE S.A.'}"
+          ]
+        },
+        "execution_count": 50,
+        "metadata": {},
+        "output_type": "execute_result"
+      }
+    ],
+    "source": [
+      "empresas_tickers"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 57,
+    "metadata": {},
+    "outputs": [
+      {
+        "name": "stdout",
+        "output_type": "stream",
+        "text": [
+          "nao divulgou resultado: ALLOS S.A.\n",
+          "Sucesso: ALUPAR INVESTIMENTO S/A | Yield: 18.46%\n",
+          "Sucesso: BCO BRASIL S.A. | Yield: -7.51%\n",
+          "Sucesso: BB SEGURIDADE PARTICIPAÇÕES S.A. | Yield: 14.10%\n",
+          "Sucesso: BCO ESTADO DO RIO GRANDE DO SUL S.A. | Yield: 6.54%\n",
+          "Sucesso: ENGIE BRASIL ENERGIA S.A. | Yield: -0.93%\n",
+          "nao divulgou resultado: EQUATORIAL S.A.\n",
+          "Sucesso: CIA FERRO LIGAS DA BAHIA - FERBASA | Yield: 2.12%\n",
+          "nao divulgou resultado: ITAÚSA S.A.\n",
+          "Sucesso: KEPLER WEBER S.A. | Yield: 5.07%\n",
+          "Sucesso: KLABIN S.A. | Yield: 16.90%\n",
+          "Sucesso: PORTO SEGURO S.A. | Yield: -2880.14%\n",
+          "nao divulgou resultado: TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.\n",
+          "Sucesso: VALE S.A. | Yield: 2.79%\n"
+        ]
+      }
+    ],
+    "source": [
+      "resultados_finais = []\n",
+      "\n",
+      "for ticker, decom in empresas_tickers.items():\n",
+      "    market_cap_total = 0\n",
+      "    preco_on = 0\n",
+      "    preco_pn = 0\n",
+      "\n",
+      "    if len(consd[consd['DENOM_CIA'] == decom.upper()]) == 0:\n",
+      "        print(f\"nao divulgou resultado: {decom}\")\n",
+      "        continue\n",
+      "    \n",
+      "    base_ticker = ticker[:4]\n",
+      "    \n",
+      "    qtd_on = consd[consd['DENOM_CIA'] == decom.upper()]['QTD_ON_VALIDAS'].iloc[0]\n",
+      "    \n",
+      "    if qtd_on > 0:\n",
+      "        ticker_on = base_ticker + \"3.SA\"\n",
+      "        acao_on = yf.Ticker(ticker_on)\n",
+      "        info_on = acao_on.info\n",
+      "        preco_on = info_on.get('currentPrice', info_on.get('regularMarketPrice', 0))\n",
+      "        if preco_on and preco_on > 0:\n",
+      "            market_cap_total += (qtd_on * preco_on)\n",
+      "\n",
+      "    qtd_pn = consd[consd['DENOM_CIA'] == decom.upper()]['QTD_PN_VALIDAS'].iloc[0]\n",
+      "    ticker_pn_encontrado = \"-\"\n",
+      "    \n",
+      "    if qtd_pn > 0:\n",
+      "        for final in [\"4\", \"5\", \"6\"]:\n",
+      "            tentativa_ticker = base_ticker + final + \".SA\"\n",
+      "            acao_pn = yf.Ticker(tentativa_ticker)\n",
+      "            info_pn = acao_pn.info\n",
+      "            preco_teste = info_pn.get('currentPrice', info_pn.get('regularMarketPrice', 0))\n",
+      "            if preco_teste and preco_teste > 0:\n",
+      "                preco_pn = preco_teste\n",
+      "                ticker_pn_encontrado = tentativa_ticker\n",
+      "                market_cap_total += (qtd_pn * preco_pn)\n",
+      "                break \n",
+      "\n",
+      "    try:\n",
+      "        fcf_empresa = consd[consd['DENOM_CIA'] == decom.upper()]['FCF_AJUSTADO'].iloc[0]\n",
+      "    except:\n",
+      "        fcf_empresa = 0\n",
+      "        \n",
+      "    fcf_yield = 0\n",
+      "    \n",
+      "    if market_cap_total > 0 and fcf_empresa != 0:\n",
+      "        # FCF Yield (%) = (Free Cash Flow / Valor de Mercado) * 100\n",
+      "        fcf_yield = (fcf_empresa / market_cap_total) * 100\n",
+      "        #use o modulo\n",
+      "        if fcf_yield > 30:\n",
+      "            fcf_yield = fcf_yield / 1000\n",
+      "        \n",
+      "    resultados_finais.append({\n",
+      "        'Empresa': decom,\n",
+      "        'Tickers Usados': f\"{base_ticker}3 / {ticker_pn_encontrado}\",\n",
+      "        'Preço ON (R$)': preco_on if preco_on > 0 else '-',\n",
+      "        'Preço PN (R$)': preco_pn if preco_pn > 0 else '-',\n",
+      "        'Market_Cap': market_cap_total,\n",
+      "        'FCF_Empresa': fcf_empresa,\n",
+      "        'FCF_Yield_perc': fcf_yield\n",
+      "    })\n",
+      "    \n",
+      "    print(f\"Sucesso: {decom} | Yield: {fcf_yield:.2f}%\")\n",
+      "\n"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 58,
+    "metadata": {},
+    "outputs": [],
+    "source": [
+      "df_ranking_fcf = pd.DataFrame(resultados_finais).sort_values(by='FCF_Yield_perc', ascending=False)\n",
+      "\n",
+      "df_ranking_fcf['Market_Cap'] = df_ranking_fcf['Market_Cap'].apply(lambda x: f\"{x:,.2f}\".replace(',', '_').replace('.', ',').replace('_', '.'))\n",
+      "df_ranking_fcf['FCF_Empresa'] = df_ranking_fcf['FCF_Empresa'].apply(lambda x: f\"{x:,.2f}\".replace(',', '_').replace('.', ',').replace('_', '.'))\n",
+      "df_ranking_fcf['FCF_Yield_perc'] = df_ranking_fcf['FCF_Yield_perc'].apply(lambda x: f\"{x:.2f}%\")\n"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": 59,
+    "metadata": {},
+    "outputs": [
+      {
+        "data": {
+          "text/html": [
+            "<div>\n",
+            "<style scoped>\n",
+            "    .dataframe tbody tr th:only-of-type {\n",
+            "        vertical-align: middle;\n",
+            "    }\n",
+            "\n",
+            "    .dataframe tbody tr th {\n",
+            "        vertical-align: top;\n",
+            "    }\n",
+            "\n",
+            "    .dataframe thead th {\n",
+            "        text-align: right;\n",
+            "    }\n",
+            "</style>\n",
+            "<table border=\"1\" class=\"dataframe\">\n",
+            "  <thead>\n",
+            "    <tr style=\"text-align: right;\">\n",
+            "      <th></th>\n",
+            "      <th>Empresa</th>\n",
+            "      <th>Tickers Usados</th>\n",
+            "      <th>Preço ON (R$)</th>\n",
+            "      <th>Preço PN (R$)</th>\n",
+            "      <th>Market_Cap</th>\n",
+            "      <th>FCF_Empresa</th>\n",
+            "      <th>FCF_Yield_perc</th>\n",
+            "    </tr>\n",
+            "  </thead>\n",
+            "  <tbody>\n",
+            "    <tr>\n",
+            "      <th>0</th>\n",
+            "      <td>ALUPAR INVESTIMENTO S/A</td>\n",
+            "      <td>ALUP3 / ALUP4.SA</td>\n",
+            "      <td>12.61</td>\n",
+            "      <td>10.86</td>\n",
+            "      <td>11.914.358.313,36</td>\n",
+            "      <td>2.199.506.000,00</td>\n",
+            "      <td>18.46%</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>7</th>\n",
+            "      <td>KLABIN S.A.</td>\n",
+            "      <td>KLBN3 / KLBN4.SA</td>\n",
+            "      <td>3.88</td>\n",
+            "      <td>3.87</td>\n",
+            "      <td>23.767.020.985,40</td>\n",
+            "      <td>4.016.932.000,00</td>\n",
+            "      <td>16.90%</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>2</th>\n",
+            "      <td>BB SEGURIDADE PARTICIPAÇÕES S.A.</td>\n",
+            "      <td>BBSE3 / -</td>\n",
+            "      <td>34.13</td>\n",
+            "      <td>-</td>\n",
+            "      <td>66.253.664.844,17</td>\n",
+            "      <td>9.338.969.000,00</td>\n",
+            "      <td>14.10%</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>3</th>\n",
+            "      <td>BCO ESTADO DO RIO GRANDE DO SUL S.A.</td>\n",
+            "      <td>BRSR3 / BRSR5.SA</td>\n",
+            "      <td>19.05</td>\n",
+            "      <td>18.79</td>\n",
+            "      <td>7.737.938,36</td>\n",
+            "      <td>506.102.000,00</td>\n",
+            "      <td>6.54%</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>6</th>\n",
+            "      <td>KEPLER WEBER S.A.</td>\n",
+            "      <td>KEPL3 / -</td>\n",
+            "      <td>7.96</td>\n",
+            "      <td>-</td>\n",
+            "      <td>1.379.722,72</td>\n",
+            "      <td>70.017.000,00</td>\n",
+            "      <td>5.07%</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>9</th>\n",
+            "      <td>VALE S.A.</td>\n",
+            "      <td>VALE3 / -</td>\n",
+            "      <td>78.27</td>\n",
+            "      <td>-</td>\n",
+            "      <td>334.117.332,33</td>\n",
+            "      <td>9.331.000.000,00</td>\n",
+            "      <td>2.79%</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>5</th>\n",
+            "      <td>CIA FERRO LIGAS DA BAHIA - FERBASA</td>\n",
+            "      <td>FESA3 / FESA4.SA</td>\n",
+            "      <td>11.77</td>\n",
+            "      <td>7.48</td>\n",
+            "      <td>3.039.233.648,00</td>\n",
+            "      <td>64.453.000,00</td>\n",
+            "      <td>2.12%</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>4</th>\n",
+            "      <td>ENGIE BRASIL ENERGIA S.A.</td>\n",
+            "      <td>EGIE3 / -</td>\n",
+            "      <td>31.57</td>\n",
+            "      <td>-</td>\n",
+            "      <td>36.062.374.252,52</td>\n",
+            "      <td>-334.487.000,00</td>\n",
+            "      <td>-0.93%</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>1</th>\n",
+            "      <td>BCO BRASIL S.A.</td>\n",
+            "      <td>BBAS3 / -</td>\n",
+            "      <td>24.37</td>\n",
+            "      <td>-</td>\n",
+            "      <td>139.115.258.931,17</td>\n",
+            "      <td>-10.448.256.000,00</td>\n",
+            "      <td>-7.51%</td>\n",
+            "    </tr>\n",
+            "    <tr>\n",
+            "      <th>8</th>\n",
+            "      <td>PORTO SEGURO S.A.</td>\n",
+            "      <td>PSSA3 / -</td>\n",
+            "      <td>48.82</td>\n",
+            "      <td>-</td>\n",
+            "      <td>31.262.375,20</td>\n",
+            "      <td>-900.401.000,00</td>\n",
+            "      <td>-2880.14%</td>\n",
+            "    </tr>\n",
+            "  </tbody>\n",
+            "</table>\n",
+            "</div>"
+          ],
+          "text/plain": [
+            "                                Empresa    Tickers Usados  Preço ON (R$)  \\\n",
+            "0               ALUPAR INVESTIMENTO S/A  ALUP3 / ALUP4.SA          12.61   \n",
+            "7                           KLABIN S.A.  KLBN3 / KLBN4.SA           3.88   \n",
+            "2      BB SEGURIDADE PARTICIPAÇÕES S.A.         BBSE3 / -          34.13   \n",
+            "3  BCO ESTADO DO RIO GRANDE DO SUL S.A.  BRSR3 / BRSR5.SA          19.05   \n",
+            "6                     KEPLER WEBER S.A.         KEPL3 / -           7.96   \n",
+            "9                             VALE S.A.         VALE3 / -          78.27   \n",
+            "5    CIA FERRO LIGAS DA BAHIA - FERBASA  FESA3 / FESA4.SA          11.77   \n",
+            "4             ENGIE BRASIL ENERGIA S.A.         EGIE3 / -          31.57   \n",
+            "1                       BCO BRASIL S.A.         BBAS3 / -          24.37   \n",
+            "8                     PORTO SEGURO S.A.         PSSA3 / -          48.82   \n",
+            "\n",
+            "  Preço PN (R$)          Market_Cap         FCF_Empresa FCF_Yield_perc  \n",
+            "0         10.86   11.914.358.313,36    2.199.506.000,00         18.46%  \n",
+            "7          3.87   23.767.020.985,40    4.016.932.000,00         16.90%  \n",
+            "2             -   66.253.664.844,17    9.338.969.000,00         14.10%  \n",
+            "3         18.79        7.737.938,36      506.102.000,00          6.54%  \n",
+            "6             -        1.379.722,72       70.017.000,00          5.07%  \n",
+            "9             -      334.117.332,33    9.331.000.000,00          2.79%  \n",
+            "5          7.48    3.039.233.648,00       64.453.000,00          2.12%  \n",
+            "4             -   36.062.374.252,52     -334.487.000,00         -0.93%  \n",
+            "1             -  139.115.258.931,17  -10.448.256.000,00         -7.51%  \n",
+            "8             -       31.262.375,20     -900.401.000,00      -2880.14%  "
+          ]
+        },
+        "execution_count": 59,
+        "metadata": {},
+        "output_type": "execute_result"
+      }
+    ],
+    "source": [
+      "df_ranking_fcf.head(40)"
+    ]
+  },
+  {
+    "cell_type": "code",
+    "execution_count": null,
+    "metadata": {},
+    "outputs": [],
+    "source": []
+  }
+]
