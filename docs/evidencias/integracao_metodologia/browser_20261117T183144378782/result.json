@@ -1,0 +1,142 @@
+{
+  "status": "passed",
+  "checks": [
+    "Página inicial e resumo restritos a cálculos validados",
+    "Ranking: busca por CNPJ, paginação e memória por classe",
+    "Cenários vazios sem reutilização de resultados retrospectivos",
+    "Layout móvel e redirecionamento da antiga listagem pública",
+    "Todas as consultas da interface filtradas; nenhuma coleta ou POST"
+  ],
+  "errors": [],
+  "public_count": 79,
+  "requests": [
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/static/style.css"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/static/app.js"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/summary?scenario=current&scope=ranking"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/companies?scenario=current&status=calculado&eligibility=eligible&sort=yield_percent&direction=desc&limit=5"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/summary?scenario=current&scope=ranking"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/sectors?scenario=current&status=calculado&eligibility=eligible"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/companies?scenario=current&q=&sector=&status=calculado&profile=all&eligibility=eligible&sort=yield_percent&direction=desc&offset=0&limit=50"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/companies?scenario=current&q=&sector=&status=calculado&profile=all&eligibility=eligible&sort=yield_percent&direction=desc&offset=50&limit=50"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/companies?scenario=current&q=&sector=&status=calculado&profile=all&eligibility=eligible&sort=yield_percent&direction=desc&offset=0&limit=50"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/companies?scenario=current&q=33000167000101&sector=&status=calculado&profile=all&eligibility=eligible&sort=yield_percent&direction=desc&offset=0&limit=50"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/summary?scenario=current&scope=ranking"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/company/33000167000101?scenario=current"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/summary?scenario=current&scope=ranking"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/sectors?scenario=current&status=calculado&eligibility=eligible"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/companies?scenario=current&q=&sector=&status=calculado&profile=all&eligibility=eligible&sort=yield_percent&direction=desc&offset=0&limit=50"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/companies?scenario=current&q=&sector=&status=calculado&profile=all&eligibility=eligible&sort=name&direction=asc&offset=0&limit=50"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/companies?scenario=current&q=&sector=Com%C3%A9rcio+%28Atacado+e+Varejo%29&status=calculado&profile=all&eligibility=eligible&sort=name&direction=asc&offset=0&limit=50"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/summary?scenario=latest&scope=ranking"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/sectors?scenario=latest&status=calculado&eligibility=eligible"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/companies?scenario=latest&q=&sector=&status=calculado&profile=all&eligibility=eligible&sort=yield_percent&direction=desc&offset=0&limit=50"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/summary?scenario=historical&scope=ranking"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/sectors?scenario=historical&status=calculado&eligibility=eligible"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/companies?scenario=historical&q=&sector=&status=calculado&profile=all&eligibility=eligible&sort=yield_percent&direction=desc&offset=0&limit=50"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/summary?scenario=latest&scope=ranking"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/sectors?scenario=latest&status=calculado&eligibility=eligible"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/companies?scenario=latest&q=&sector=&status=calculado&profile=all&eligibility=eligible&sort=yield_percent&direction=desc&offset=0&limit=50"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/summary?scenario=latest&scope=ranking"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/companies?scenario=latest&status=calculado&eligibility=eligible&sort=yield_percent&direction=desc&limit=5"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/summary?scenario=current&scope=ranking"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/companies?scenario=current&status=calculado&eligibility=eligible&sort=yield_percent&direction=desc&limit=5"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8766/api/summary?scenario=current&scope=ranking"
+    }
+  ]
+}

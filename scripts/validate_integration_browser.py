@@ -53,8 +53,15 @@ def main():
         expect(page.get_by_role('heading', name='Memória contábil')).to_be_visible()
         expect(page.get_by_role('heading', name='Capital, classes e preços')).to_be_visible()
         expect(page.get_by_text('Comparação com o notebook · fora do ranking', exact=True)).to_be_visible()
+        included = page.get_by_text('Valor utilizado no cálculo', exact=True).first
+        zero = page.get_by_text('Zero declarado — sem impacto no cálculo', exact=True).first
+        expect(included).to_have_css('background-color', 'rgb(233, 245, 238)')
+        expect(zero).to_have_css('background-color', 'rgb(229, 231, 235)')
+        assert page.locator('.tag.green').get_by_text('Zero declarado — sem impacto no cálculo', exact=True).count() == 0
+        assert '/static/app.js?v=' in page.locator('script[src*="/static/app.js"]').get_attribute('src')
+        assert '/static/style.css?v=' in page.locator('link[href*="/static/style.css"]').get_attribute('href')
         page.screenshot(path=str(out/'petrobras.png'), full_page=True)
-        checks.append('Ranking: busca por CNPJ, paginação e memória por classe')
+        checks.append('Ranking: busca por CNPJ, paginação, memória por classe e cores dos estados contábeis')
         page.goto(args.url+'/#ranking', wait_until='networkidle')
         page.locator('#sort').select_option('name')
         expect(page.locator('#result-count')).to_contain_text(str(ranked['total']))

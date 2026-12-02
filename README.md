@@ -1,5 +1,9 @@
 # Observatório FCF — ampliação documentada da cobertura
 
+## Auditoria final do TCC
+
+Aplicação local para consultar FCF Yield anual de companhias com cálculo e elegibilidade comprovados. O [relatório de alinhamento](docs/AUDITORIA_FINAL_TCC_PROJETO.md) relaciona o texto acadêmico às regras do software. A [versão revisada em PDF](<output/pdf/Francisco Rafael Batista Vieira - TCC revisado.pdf>) usa a [fonte editável](docs/TCC_TEXTO_REVISADO.md) e mantém o original preservado. A [reconciliação individual dos 79 yields](docs/evidencias/estabilizacao/auditoria_79_yields.csv) confrontou 895 linhas de DFC e 91 classes. A maior diferença foi de 3,19 × 10⁻¹⁴ ponto percentual. Na memória contábil, valor usado no cálculo aparece em verde e zero declarado sem impacto aparece em cinza.
+
 ## Etapa 2 estabilizada — 17/11/2026
 
 **Suíte integral: 396 testes e 272 subtestes aprovados, sem falhas, erros ou ignorados.** As 30 falhas e 14 preparações com erro foram reproduzidas no commit pré-integração e corrigidas por restauração das fixtures originais e declaração/instalação de PDFium, sem enfraquecer asserções.
@@ -24,17 +28,32 @@ Reproduzir a integração sem rede: `.venv/Scripts/python.exe scripts/report_met
 
 Aplicação local do TCC: DFP anual CVM e capitalização conciliada por classe. `current` é o retrospectivo; `latest` combina a última DFP anual com os pregões efetivamente retornados. O catálogo histórico consultável permanece separado das companhias elegíveis ao ranking.
 
-[Resultados e comparação](docs/RESULTADOS.md) · [Validação](docs/VALIDACAO.md) · [Memórias](docs/MEMORIAS_REAIS.md) · [Fontes](docs/FONTES.md).
+[Resultados e comparação](docs/ESTABILIZACAO_VALIDACAO_FINAL.md) · [Validação e fontes](docs/AUDITORIA_FINAL_TCC_PROJETO.md) · [Memórias documentais](docs/evidencias/estabilizacao/casos_financeiros_auditoria_final.md).
 
 ## Executar
 
+Instale Python 3.11 ou superior. No PowerShell, a partir da pasta do projeto:
+
 ```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e '.[test,documents]'
 .\.venv\Scripts\python.exe -m fcf.cli serve
-.\.venv\Scripts\python.exe -m fcf.cli process
-.\.venv\Scripts\python.exe -m fcf.cli process --scenario latest
 ```
 
-Aplicação: http://127.0.0.1:8000. Instalação: Python3.11+, `python -m venv .venv` e `.venv/Scripts/python.exe -m pip install -e .`. Atualização explícita com preços: `python -m fcf.cli process --market-provider yfinance`. Abrir telas não coleta dados. `python scripts/report_results.py` atualiza os relatórios a partir dos runs preservados.
+A interface abre em http://127.0.0.1:8000. O servidor lê a execução indicada pelo ponteiro de cada cenário. O pacote local `data/raw/`, `data/market/` e `data/runs/` com os insumos e runs datados permite reproduzir o lote descrito no TCC. Em outro terminal, reprocese com cache ou execute os testes:
+
+```powershell
+.\.venv\Scripts\python.exe -m fcf.cli process
+.\.venv\Scripts\python.exe -m fcf.cli process --scenario latest
+.\.venv\Scripts\python.exe -m pytest -q
+```
+
+A coleta é explícita. `python -m fcf.cli update` atualiza as fontes CVM. `python -m fcf.cli process --market-provider yfinance` solicita coleta de preços e conciliação de capital. Consultas no navegador leem os resultados persistidos. `python scripts/audit_final_alignment.py` confere os runs preservados e os comparativos desta auditoria. Use o Python do ambiente virtual para esses comandos.
+
+- `src/fcf/` contém a seleção da DFP, validação contábil, mercado, elegibilidade e API. `web/` contém os arquivos da interface.
+- `config/` e `data/market/` concentram políticas e registros estruturados. `data/raw/` e `data/runs/` são insumos e execuções locais. `tests/` e `scripts/` reúnem verificações e rotinas de auditoria.
+- `docs/evidencias/` mantém documentos referenciados pelos testes e hashes. `docs/` contém os relatórios e o texto acadêmico. A geração do PDF usa `requirements-tcc.txt` e `scripts/build_revised_tcc.py`.
+- `current` relaciona a DFP anual à data do balanço ou pregão anterior compatível. `latest` exige prova temporal no pregão mais recente retornado e está sem resultados completos. `historical` restringe o recorte por corte de recebimento ou exercício, nos limites das versões preservadas.
 
 ## Políticas e consulta
 
@@ -47,7 +66,7 @@ Aplicação: http://127.0.0.1:8000. Instalação: Python3.11+, `python -m venv .
 
 API: `/api/companies?scenario=current&eligibility=eligible`; filtros independentes `registry` e `trading`; `/api/requirements?scenario=current&format=csv`; `/api/export?scenario=latest&format=json`. JSON/CSV mantêm causa principal, causas agrupadas, consequências e diagnóstico integral.
 
-[Baseline e snapshots da etapa8](docs/evidencias/etapa8/baseline.json), [fila deduplicada](docs/evidencias/etapa8/queue_final.csv), [conciliação de eventos](docs/evidencias/etapa8/events/RESEARCH.md), [capital primário](docs/evidencias/etapa8/capital/PRIMARY_CAPITAL_FINDINGS.md), [contabilidade](docs/evidencias/etapa8/accounting/RESEARCH.md). Originais, runs e pacotes anteriores são preservados. A documentação anterior está arquivada em [README anterior](docs/evidencias/etapa8/antes/README.md).
+O arquivo histórico local da etapa 8 está em `../Test/docs/evidencias/etapa8/`, com `baseline.json`, `queue_final.csv`, os dossiês `events/RESEARCH.md`, `capital/PRIMARY_CAPITAL_FINDINGS.md`, `accounting/RESEARCH.md` e a cópia `antes/README.md`. A pasta vizinha pertence ao pacote local de evidências. Este checkout conserva os arquivos exigidos pelos testes e a [auditoria consolidada](docs/ESTABILIZACAO_VALIDACAO_FINAL.md).
 
 ## Extração documental de capital
 
@@ -55,14 +74,14 @@ Instale `pip install -e ".[documents]"` para o adaptador XML/PDF (pdfplumber0.11
 
 O adaptador aceita DFP/ITR nativos e PDF primário com prova de identidade, unidade e contagens. Um agregado PN não comprova a distribuição entre subclasses. Revisões rejeitadas permanecem arquivadas e não retornam ao cálculo em nova coleta do mesmo fato econômico. Datas de aprovação, divulgação, posição, ex e crédito são fatos distintos.
 
-Para reproduzir a etapa8, use o ambiente virtual do projeto: `scripts/run_stage8_batch.py --label NOVO_LOTE` processa os dois cenários e atualiza a fila; `scripts/test_stage8.py` executa a suíte integral; `scripts/report_stage8.py` publica relatórios a partir das execuções preservadas. Coleta de preços é explícita em `scripts/collect_stage8_prices.py --label NOVA_COLETA`. Os identificadores e logs de cada lote estão em [batches](docs/evidencias/etapa8/comparison.json).
+Para reproduzir a etapa 8, use o ambiente virtual do projeto. `scripts/run_stage8_batch.py --label NOVO_LOTE` processa os dois cenários e atualiza a fila. `scripts/test_stage8.py` executa a suíte. `scripts/report_stage8.py` gera relatórios a partir das execuções preservadas. A coleta de preços é explícita em `scripts/collect_stage8_prices.py --label NOVA_COLETA`. O histórico identifica os lotes em `../Test/docs/evidencias/etapa8/comparison.json`.
 
 <!-- ETAPA9:START -->
 ## Auditoria da etapa 9
 
 Execuções: `current: 20261115T033937_36481ffc`, `latest: 20261115T034006_58923370`. Retrospectivo: 517 FCFs, 83 capitalizações e 81 yields. Último fechamento: 0 yields completos.
 
-[Auditoria consultável](docs/evidencias/etapa9/README.md), [comparação](docs/evidencias/etapa9/comparison.json), [pendências](docs/evidencias/etapa9/pending_by_company.md). A correção de Smart Fit, as aberturas documentais e as contraprovas estão descritas nos relatórios. A igualdade de assinaturas e a suíte não certificam economicamente todas as demonstrações.
+O pacote histórico local `../Test/docs/evidencias/etapa9/` conserva `README.md`, `comparison.json` e `pending_by_company.md` com a correção de Smart Fit, as aberturas documentais e as contraprovas. O [relatório de alinhamento](docs/AUDITORIA_FINAL_TCC_PROJETO.md) descreve o alcance da validação econômica desta revisão.
 
 Reprodução da auditoria: `.venv/Scripts/python.exe scripts/report_stage9.py` lê os runs atuais preservados; opções `--current-run ID --latest-run ID` fixam o par atual a publicar. Testes: `scripts/test_stage9.py`; processamento autorizado em lote: `scripts/run_stage9_batch.py --label NOVO_LOTE`. A documentação da etapa anterior permanece preservada.
 <!-- ETAPA9:END -->
@@ -72,7 +91,7 @@ Reprodução da auditoria: `.venv/Scripts/python.exe scripts/report_stage9.py` l
 
 Par final: `current: 20261115T083709_7327e5f0`, `latest: 20261115T083740_ebceb69b`. Retrospectivo: 526 FCFs, 90 capitalizações e 88 yields. Último fechamento: 0 yields.
 
-[Resultados e cobertura entre elegíveis](docs/RESULTADOS.md), [auditoria](docs/evidencias/etapa10/README.md), [comparação por CNPJ](docs/evidencias/etapa10/financial_by_company.csv), [validação](docs/VALIDACAO.md), [pendências](docs/evidencias/etapa10/pending_by_company.md). Os dados e as execuções anteriores são preservados. Testes e aritmética não certificam economicamente todo o ranking.
+O pacote histórico local `../Test/docs/evidencias/etapa10/` conserva `README.md`, `financial_by_company.csv` e `pending_by_company.md` com a cobertura, a comparação por CNPJ e as pendências. Consulte também a [comparação de recortes](docs/AUDITORIA_FINAL_TCC_PROJETO.md).
 
 Reproduzir relatório: `.venv/Scripts/python.exe scripts/report_stage10.py --current-run ID --latest-run ID`. Processar novo lote autorizado: `scripts/run_stage10_batch.py --label NOVO_LOTE`. A seção anterior da etapa 9 permanece como registro histórico.
 <!-- ETAPA10:END -->
